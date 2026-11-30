@@ -44,6 +44,9 @@ color=mix(color,distant,mask);gl_FragColor=vec4(color,1.0);
  const color=hex=>new THREE.Color(hex).convertSRGBToLinear();
  function setElevation(floor,height){floorLevel=floor;storeyHeight=height;elevation=(floor-1)*height;siteContext.setElevation(floor,height);ground.position.y=-.32-elevation;}
  function update(p,mode){preset=p;view=mode;const plan=mode==='plan',context=document.getElementById('showContext').checked;sky.visible=!plan;group.visible=!plan&&context;skyUniforms.contextEnabled.value=context?1:0;
+  // The mapped ground and its outer ring own the terrain when context is on.
+  // Keep the legacy platform only for the plan / context-off fallback.
+  ground.visible=plan||!context;
   scene.background=new THREE.Color(plan?'#edf2ef':p.horizon);scene.fog=plan?null:new THREE.FogExp2(color(p.fog),p.id==='night'?.0018:.00125);
   ground.material.color.copy(color(plan?'#e7ecea':'#a0ad98'));skyUniforms.zenith.value.copy(color(p.zenith));skyUniforms.horizon.value.copy(color(p.horizon));skyUniforms.cloudColor.value.copy(color(p.cloud));skyUniforms.sunDir.value.fromArray(p.direction);skyUniforms.night.value=p.night;skyUniforms.clouds.value=document.getElementById('showClouds').checked?1:0;siteContext.update(p,mode);
  }

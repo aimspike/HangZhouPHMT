@@ -36,6 +36,8 @@ V16.1 家装 A 重建及接缝修复已合入 `main`，同时保留阳台顶板�
 
 新增小区与周边环境：[实际网页展示及阳台前后比较](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/environment.html)。四幢24层住宅、中央活动空间、诚业南路/创智街、西侧公租房和相邻街区接入三维场景，城市与山体远景接入昼夜天空球。主画面提供“小区总览”，设置中可切换1—4号楼西端定位；89-A所属楼号未确认时暂按3号楼。来源、估算与当前照明边界见[环境建模说明](context/SITE_ENVIRONMENT.md)。
 
+地面闪烁修复：[地面重叠诊断与前后比较](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/ground-flicker.html)。停用道路下方仅差5cm的旧大型底板，外围改为相邻环带拼接，保留关闭环境/平面模式的底板回退；桌面、手机与WebKit的144个诊断视角未再测到旧底板穿出。
+
 ## 文档分工与任务入口
 
 | 文档 | 用途 |
