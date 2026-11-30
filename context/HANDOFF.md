@@ -1,5 +1,11 @@
 # Codex 续接上下文
 
+## 资料隐私清理（2026-11-30）
+
+用户要求检查全部资料、脱敏并移除高风险合同性质文件，随后明确赞赏付款二维码保留。高风险早期`references/apartment-original.jpg`包含签名、指印、合同用章及背景二维码，已撤出公开文件，仅在Git忽略的本地私有目录保留；引用改为复原平面图。G01图框姓名、G04联系人/电话删除后栅格化重建为无隐藏文字/表单/附件/元数据的公开PDF，改用`G01-asbuilt-plan-redacted.pdf`与`G04-design-tender-redacted.pdf`。预览、`catalog-redacted.pdf`、`phmt-drawings-redacted.zip`、CSV/JSON与网站副本统一重建，旧路径列入`scripts/privacy-blocked-paths.json`防回流。姓名号码不写报告，赞赏码原文件hash及内嵌保持。
+
+检查范围与分类处理见`context/PRIVACY_REVIEW.md`；本地OCR/原照/未脱敏PDF及历史备份只在忽略目录。G01源哈希更新到building-profile/site-environment和楼层证据，建筑几何、光照、219图不变。隐私清理将对公开分支/标签的指定旧路径执行定向历史移除，并核验远程；GitHub旧提交直链及缓存仍需单独报告，不能宣称全互联网彻底删除。未整体发布main到release。
+
 ## 小区/街道地面深度争夺修复（2026-11-30）
 
 用户报告环境地面闪烁。同步干净main后隔离实际WebGL地面：纹理地面局部y=-.21，旧2km平台顶面=-.26，仅差5cm；旧平台仍visible且在整个纹理区下方。相同机位分别显示/隐藏旧平台，24位深度缓冲下已复现旧底板红色诊断像素穿出绿色纹理地面，移动方向小偏移时穿出区变化。此前把道路/标线合在一张纹理仍不够，遗漏了全局平台。
@@ -8,7 +14,9 @@
 
 `verify-ground-flicker.cjs`对before(main9d44755 HTML)与after真实WebGL隔离：PC960、390触屏微信UA、740缺ANGLE/HDR/depth、Windows WebKit4环境×36视角(near .04/.15/.8，距离300/600/900/1300，各3个方向偏移)；144帧after地面内部的旧底板穿出像素均0，before四环境均复现。4楼号×1/18/24层×4环境的132采样/组无内部重复覆盖和空洞，拼接边界只共享边不视为面积重叠；真实鼠标拖动昼夜、环境关闭/plan回退通过。诊断色只在测试中替换材质，不进产品。证据`ground-flicker-before/after.json`，同机位诊断和普通图由`compose_ground_flicker_report.py`发布至`quality-report/ground-flicker.html`。
 
-本地环境5环境28画布回归、画质扩展回退、单HTML离线与Pages8项通过；219/13PBR、屋顶0缺口和建筑快照保持，无JS/Shader错误及外部请求，保存仍暂停。环境预算34004/19184三角形、178绘制对象，纹理72/18MiB保持，反复切换几何内存稳定。12张报告图逐字节hash与1280/390各6种切换/链接通过。构建41,628,867字节，规范化SHA256 `64c1657d4e21432726667b9dee40915194817e51c92d791d6c03b10f81fa3c1d`；本轮建筑和太阳/烘焙hash保持。公开部署随后补记，仅main。
+本地环境5环境28画布回归、画质扩展回退、单HTML离线与Pages8项通过；219/13PBR、屋顶0缺口和建筑快照保持，无JS/Shader错误及外部请求，保存仍暂停。环境预算34004/19184三角形、178绘制对象，纹理72/18MiB保持，反复切换几何内存稳定。12张报告图逐字节hash与1280/390各6种切换/链接通过。构建41,628,867字节，规范化SHA256 `64c1657d4e21432726667b9dee40915194817e51c92d791d6c03b10f81fa3c1d`；本轮建筑和太阳/烘焙hash保持。仅main。
+
+地面修复提交`e474524`已公开部署main，HTML规范化SHA256 `f3cf3634e59d13031dcc2318652cd0e24b2fa1d23939eef521388884882dd232`与Pages装配一致。`ground-flicker-public.json`四环境/144诊断帧旧底板穿出均0，48组地面覆盖(6336采样)无内部重叠和空洞、真实鼠标昼夜及模式回退通过；`ground-flicker-report-public.json`12图hash、双宽各6选择/链接通过。公开截图work/ground-flicker/public；部署记录确认release329dd49及正式HTMLhash3e0c591f…保持。后续证据提交不改应用。
 
 ## 小区、街道与天空远景整合（2026-11-30）
 

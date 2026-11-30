@@ -1,5 +1,15 @@
 # 发布信息
 
+## 小区/街道地面深度争夺修复（2026-11-30）
+
+功能提交[`e474524`](https://github.com/aimspike/HangZhouPHMT/commit/e47452499ae681053ae28513a09ef1e424453c31)已部署[main测试页](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)。道路纹理地面与旧2km底板原来只差5cm，24位深度缓冲和移动视角下已复现穿出。环境开启时停用旧底板，外围改为四块相邻环带，与680×520纹理区域共享边界；关闭环境或平面模式才恢复旧底板。没有改曝光、深度测试或用polygonOffset掩盖重叠。
+
+公开HTML规范化SHA256 `f3cf3634e59d13031dcc2318652cd0e24b2fa1d23939eef521388884882dd232`与本地Pages装配一致。公开Chrome桌面、390手机微信UA、740缺ANGLE/HDR/depth回退与Windows WebKit四环境×36视角共144诊断帧，旧底板穿出像素均0。四楼号×三楼层共48组/6336覆盖采样，内部无重复覆盖和空洞；真实鼠标拖动昼夜、context开关和plan回退正常，无页面/Shader错误或外部依赖请求。模拟不能称真机验收。
+
+[地面诊断与普通画面对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/ground-flicker.html)12图hash逐字节一致，1280/390各6组切换与链接通过。证据`ground-flicker-public.json`、`ground-flicker-report-public.json`和`ground-flicker-deployment.json`；诊断色只在测试中替换，不进产品。原建筑/太阳/固定烘焙保持，本地219图/13PBR/屋顶快照、5环境场景/画质回退/离线及Pages8项通过。仅增8三角形，纹理预算不变。
+
+本轮仅推main。release仍`329dd4936346f0562dd56e68ef5e3d26cafbe48d`，正式HTML SHA256 `3e0c591f57b606c3a6b1fdf3f1a02bcc51bc4ca4181fe16c9b6c67a3ac114421`，历史feature预览保留；后续证据提交不改已验应用。
+
 ## 小区、街道与天空远景 main 验证（2026-11-30）
 
 功能提交[`05c61a4`](https://github.com/aimspike/HangZhouPHMT/commit/05c61a4291cf9a97cb10f514649f1f41371984c6)已部署[main看房](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)。按G01关系概化四幢24层、中央场地和附属用房，结合N02/P01/E02接入42幢周边体量、路网/园林及连续昼夜天空远景；提供小区总览及1—4号楼西端定位切换。89-A楼号未确认，默认3号楼是标明的暂定定位。室内墙门、家具、太阳/曝光与原烘焙保持；不是360°实拍、逐栋竣工立面或真实日照分析。
