@@ -12,7 +12,9 @@
 
 `src/building-profile.json`统一记录逐栋24层、官方来源、平台差异、复核日期、默认18层/3m与历史控件边界；构建器内嵌配置、来源链接和文字。模板初始及运行时透明楼栋总层数26→24，新浏览所在层/总层数均1—24，总层数不低于所在层。已有旧设置在原floor1—60/total1—70范围内只读恢复，超24显示“历史自定义，仅作示意”，不写回；保存/账号同步继续暂停。未修改interior.js中的未渲染初始化种子（首次updateFloor立即按新配置重建），避免无意义改变静态烘焙输入哈希。户型墙门、楼栋轮廓、周边程序化环境、层高假设、太阳方向/曝光与烘焙均保持；无需重烘焙。
 
-本地`validation/building-height.json`通过桌面1280、手机390/320、740横屏及Windows WebKit共5环境：默认18/24、实际控件最高24、首层、总层数随所在层提升、层高端点、整栋/平面/室内及昼夜；4组旧记录（含18/26、60/70、26/26、缺总层数）只读恢复，0次写入。219图、13PBR纹理、建筑快照一致、屋顶0缺口、无JS/Shader错误及外部请求。`building-height-render-quality.json`通过桌面/微信UA/缺HDR与depth扩展回退；`building-height-offline.json`带家具单HTML离线通过；Pages8项装配通过。实际WebGL截图在`work/building-height/captures/`，手机均为模拟。构建41,602,894字节，规范化SHA256 `09005086cbc1f54d6931b10da019544352582df77a3ef90ffe752224f3b60a7e`。公开部署结果随后补记。仅推main，不推进release。此前“总楼层默认26、范围1—70”由本条覆盖。
+本地`validation/building-height.json`通过桌面1280、手机390/320、740横屏及Windows WebKit共5环境：默认18/24、实际控件最高24、首层、总层数随所在层提升、层高端点、整栋/平面/室内及昼夜；4组旧记录（含18/26、60/70、26/26、缺总层数）只读恢复，0次写入。219图、13PBR纹理、建筑快照一致、屋顶0缺口、无JS/Shader错误及外部请求。`building-height-render-quality.json`通过桌面/微信UA/缺HDR与depth扩展回退；`building-height-offline.json`带家具单HTML离线通过；Pages8项装配通过。实际WebGL截图在`work/building-height/captures/`，手机均为模拟。构建41,602,894字节，规范化SHA256 `09005086cbc1f54d6931b10da019544352582df77a3ef90ffe752224f3b60a7e`。仅推main，不推进release。此前“总楼层默认26、范围1—70”由本条覆盖。
+
+功能提交`391e07e`已部署公开main，公开HTML SHA256 `9ac8c7dc6a50428fb183cd23ae592e78eb541f6001eeac3867c0e803456e1bf1`与Pages装配一致。`building-height-public.json`通过同样5环境和4组旧记录，219/PBR/屋顶/建筑快照保持，0写入、无JS/Shader错误及外部请求；真实公开截图在`work/building-height/public/`。`building-height-deployment.json`确认release仍`329dd49`、正式HTML hash `3e0c591f…`，feature历史预览保留。后续证据提交不改应用或烘焙。
 
 ## 近期开发日志汇总（2026-11-26）
 

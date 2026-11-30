@@ -1,5 +1,15 @@
 # 发布信息
 
+## 官方24层资料整合 main 验证（2026-11-30）
+
+功能提交[`391e07e`](https://github.com/aimspike/HangZhouPHMT/commit/391e07ede1e038bcc17648cf5d88cb2c1c50e7cd)已部署[main测试页](https://aimspike.github.io/HangZhouPHMT/preview/main/)。G01官方竣工总平图（2026-10-28）中1—4号楼各标“砼24”，采用地上最高24层；平台21—25层保留为差异。透明楼栋默认26→24，新浏览楼层上限24，默认18层/3m保持；旧自定义楼层只读恢复，超24提示示意，保存/账号同步继续暂停。
+
+公开HTML规范化SHA256 `9ac8c7dc6a50428fb183cd23ae592e78eb541f6001eeac3867c0e803456e1bf1`与本地Pages装配一致。公开桌面1280、390/320手机、740横屏、Windows WebKit共5环境通过默认/最高/首层、总层数不低于所在层、层高端点、环境地面偏移、整栋/平面/室内及昼夜；4组旧记录只读恢复，0写入，来源链接正确，无页面/Shader错误及外部依赖请求。219纹理、13PBR、屋顶0缺口和建筑快照一致。本地画质/HDR与depth缺失回退、带家具单HTML离线及8项Pages装配通过；手机/微信UA/WebKit均为模拟，非真机。
+
+证据为`validation/building-height-public.json`、`building-height-deployment.json`；原件hash、四幢局部标注及平台差异见`building-height-sources.json`、`building-height-1/2/3/4.webp`。公开实际画布与界面截图在`work/building-height/public/`，原建筑、太阳与家具烘焙保持，无需重烘焙。
+
+本轮仅推main。release仍`329dd4936346f0562dd56e68ef5e3d26cafbe48d`，正式HTML SHA256 `3e0c591f57b606c3a6b1fdf3f1a02bcc51bc4ca4181fe16c9b6c67a3ac114421`，历史feature预览保持。后续证据提交不改变已验证应用与烘焙。
+
 ## 主次卧枕头稳定黑斑 main 修复（2026-11-26）
 
 功能提交[`4b9896c`](https://github.com/aimspike/HangZhouPHMT/commit/4b9896cd69800c140aa656923f2b164661de73f1)已部署[main家装A](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)。四个枕头改为连续闭合布面/细缝边，取消部分埋入枕面的独立细管，手机保留同一表面；完整重新导出并烘焙124张固定照明/AO/反射。曝光、光源能量、太阳方向/时刻、建筑/门和219张回退纹理保持；其余18类模型逐项一致。VIS-05原前沿/角部成串黑点和锯齿暗线在同机位实际网页复核消除。

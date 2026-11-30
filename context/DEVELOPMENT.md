@@ -12,7 +12,7 @@
 
 ## 2026-11-30 · 最高楼层资料整合
 
-放大核对G01官方竣工总平图（2026-10-28）中1—4号楼各自“砼24”标注，采用地上最高24层；平台21—25层保留为差异，E03不一致的面积/层数标注不采用。新增`src/building-profile.json`，透明楼栋默认26→24层，新浏览上限24，页面附官方来源及轮廓/层高示意边界。默认所在18层 / 3m、既有历史自定义楼层只读恢复保持，超过资料上限显示示意提示。原户型、周边示意、光照/烘焙不变，仅main开发测试。资料见[来源目录](../references/phmt/README.md)。[楼层验证](../validation/building-height.json)通过5环境与4组旧记录恢复；[画质/扩展回退](../validation/building-height-render-quality.json)、[单HTML离线](../validation/building-height-offline.json)及8项Pages装配通过。公开部署后在DEPLOYMENT.md补记。
+放大核对G01官方竣工总平图（2026-10-28）中1—4号楼各自“砼24”标注，采用地上最高24层；平台21—25层保留为差异，E03不一致的面积/层数标注不采用。新增`src/building-profile.json`，透明楼栋默认26→24层，新浏览上限24，页面附官方来源及轮廓/层高示意边界。默认所在18层 / 3m、既有历史自定义楼层只读恢复保持，超过资料上限显示示意提示。原户型、周边示意、光照/烘焙不变，仅main开发测试。资料见[来源目录](../references/phmt/README.md)。[楼层验证](../validation/building-height.json)通过5环境与4组旧记录恢复；[画质/扩展回退](../validation/building-height-render-quality.json)、[单HTML离线](../validation/building-height-offline.json)及8项Pages装配通过。功能提交`391e07e`及[公开5环境/4组旧记录验证](../validation/building-height-public.json)已通过，release保持；见[部署记录](DEPLOYMENT.md)。
 
 ## 开发日志：近期修改清单（2026-11-24—2026-11-26）
 
