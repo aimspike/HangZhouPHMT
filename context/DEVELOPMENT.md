@@ -4,6 +4,12 @@
 
 <a id="recent-changes"></a>
 
+## 2026-11-30：建筑与户型资料入库和目录
+
+将用户全部认可的19份原件（4份PDF共6页、15张图）归档至[建筑与户型资料库](../references/phmt/drawings/README.md)，保留原始字节、水印、来源、采集日及G/H/P/E/R/N编号。新增[项目资料总目录](../references/README.md)，并更新根README、小区资料页和仓库展示首页的入口。
+
+统一生成分类/搜索图文目录、24页带书签和页码目录的PDF、CSV/JSON清单与ZIP；Pages副本在`/preview/main/library/phmt-drawings/`。记录2022年早期方案、销售图、2026年官方核实总图及西侧公租房的使用范围，6条未取得资料线索单独保留。生成脚本为`build_reference_catalog.py`，验证记录为`validation/reference-catalog*.json`。本轮仅资料整理，应用和烘焙不变，不推进release。
+
 ## 开发日志：近期修改清单（2026-11-24—2026-11-26）
 
 整理日期：2026-11-26，时间按北京时间。汇总截至 `main` 提交 `2bb14ab`；当时 `release` 为 `329dd49`（正式发布 v1.1，应用版本 V16.2）。以下按实际功能变更合并记录，后续验证提交通过报告追踪，不把单纯补充证据重复列为新功能。

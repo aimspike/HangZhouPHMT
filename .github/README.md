@@ -41,6 +41,8 @@
 
 [先翻翻房间截图](../assets/interior/preset-a/README.md) · [看看装修灵感](../references/interior/preset-a/README.md) · [了解小区与资料来源](../references/phmt/README.md)
 
+想对照原图看户型或小区布局，可以[打开建筑与户型资料目录（main）](https://aimspike.github.io/HangZhouPHMT/preview/main/library/phmt-drawings/)。已整理19份原件，包括A/B/C户型、官方竣工总平、早期规划与楼栋户型分布；也可从[仓库资料目录](../references/README.md)下载合订册。
+
 想体验最近的调整，可以[打开新版预览](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)。预览与正式入口的既有设置相互隔离。正式版与预览目前均暂停保存与账号同步，新调整仅本次浏览生效。
 
 ## 遇到显示问题，再来这里

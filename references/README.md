@@ -1,0 +1,39 @@
+# 项目资料目录
+
+建筑与户型原图、小区公开资料和装修参考统一从本目录查找。原始资料、程序复原图和实际网页截图分别标注，引用时保留来源及版本。
+
+## 建筑与户型资料册
+
+**[19份资料目录与原件](phmt/drawings/README.md)** · [图文浏览](phmt/drawings/index.html) · [24页合订册](phmt/drawings/catalog.pdf) · [全部下载](phmt/drawings/phmt-drawings.zip) · [在线浏览（main）](https://aimspike.github.io/HangZhouPHMT/preview/main/library/phmt-drawings/)
+
+2026-11-26收集，2026-11-30经用户确认全部入库；4份PDF（共6页）和15张图片，原编号保留。
+
+| 类别 | 编号 | 数量 | 主要内容 |
+| --- | --- | --- | --- |
+| 官方文件 | G01—G04 | 4份 | 盖章竣工总平、规划核实附件和确认书、设计招标公告 |
+| 销售户型 | H01—H03 | 3张 | A约89㎡、B约89㎡、C约65㎡ |
+| 早期小区规划 | P01—P04 | 4张 | 2022年位置关系、指标、共有产权房总平与片区鸟瞰 |
+| 销售示意 | E01—E03 | 3张 | 区位、楼栋与户型分布、楼层及面积标注 |
+| 沙盘与施工 | R01—R02 | 2张 | 售楼沙盘、施工阶段工地照片 |
+| 西侧公租房对照 | N01—N03 | 3张 | 周边地块指标、总平和片区鸟瞰 |
+
+G01为2026年官方竣工总平，P/N为2022年早期方案，H/E为平台转载销售图；这些资料不混用为同一设计版本。详细分幢建筑/结构/机电施工图、CAD和可确认的开发商首发楼书仍待补充，线索独立列在资料册后部。
+
+## 其他已有资料
+
+| 资料 | 入口 | 性质及用途 |
+| --- | --- | --- |
+| 89-A原始户型照片 | [apartment-original.jpg](apartment-original.jpg) | 用户提供的原始纸图照片，作为当前户型复原来源 |
+| 整层楼栋参考 | [whole-building-reference.png](whole-building-reference.png) | 用户提供的整层示意，当前户型位于左端；非完整测绘图 |
+| 小区概况与文字来源 | [小区公开资料](phmt/README.md) · [来源摘记](phmt/source-notes.md) | 2026-11-19文字采集记录，保留不同页面的历史差异 |
+| 家装A原始参考图 | [分类目录](interior/preset-a/README.md) | 用户提供的9张装修参考，按空间分类并保留原图 |
+| 阳台洗漱角参考 | [参考来源](interior/laundry-corner.md) | 家具造型和功能布置参考 |
+| 程序复原平面图 | [SVG](../plans/restored-floor-plan.svg) · [PDF](../plans/restored-floor-plan.pdf) · [PNG](../plans/restored-floor-plan.png) | 本项目根据原图复原的衍生图，非开发商原件 |
+| 家装A网页场景截图 | [截图目录](../assets/interior/preset-a/README.md) | 实际网页场景截图，与装修原始参考区分 |
+
+## 文件维护
+
+- 新入库原件的编号、来源、日期、字节数、尺寸/页数及SHA256保存在 [manifest.json](phmt/drawings/manifest.json)，可下载 [CSV目录](phmt/drawings/sources.csv)。
+- 原件位于 `phmt/drawings/files/`；图文目录、缩略图、带书签及页码目录的合订PDF与ZIP由 `scripts/build_reference_catalog.py` 统一生成，公开副本在 `docs/library/phmt-drawings/`。
+- 使用项目Python环境安装 Pillow、reportlab、pypdf，并提供Poppler；运行 `python scripts/build_reference_catalog.py` 重建。中文字体默认Windows微软雅黑，其他系统用 `HOUSE_FONT` 指定覆盖中文的TrueType字体。
+- 本轮只更新main资料库和测试目录，正式入口继续使用release内容。

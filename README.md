@@ -166,6 +166,10 @@ python src/build_house.py
 
 ## 资料与边界
 
+**[项目资料总目录](references/README.md)** · [建筑与户型资料册：19份原件](references/phmt/drawings/README.md) · [在线图文目录（main）](https://aimspike.github.io/HangZhouPHMT/preview/main/library/phmt-drawings/) · [24页合订PDF](references/phmt/drawings/catalog.pdf)
+
+2026-11-30已将此前收集的19份资料全部入库，包含官方竣工总平与配套文件、A/B/C三种销售户型、早期规划、楼栋户型分布、沙盘与施工照片、西侧公租房对照。保留原件、水印、编号、采集日期与来源；完整施工图/CAD和开发商首发楼书线索单独列出。
+
 [小区公开资料与来源](references/phmt/README.md) · [图纸复核记录](context/PLAN_AUDIT.md) · [光照方案评估](context/LIGHTING_OPTIONS.md) · [第三方授权](licenses/THIRD_PARTY.md)
 
 照片复原与程序化环境用于浏览、讨论及方案示意；尺寸和结构性质以正式图纸为准。自动化浏览器、WebKit 和微信 UA 检查与真实手机检查分开记录，未经实机验证不得补记真机通过。

@@ -1,5 +1,11 @@
 # Codex 续接上下文
 
+## 建筑与户型资料全部入库（2026-11-30）
+
+用户认可2026-11-26采集的全部19份原件，要求整理入册并建立资料目录。干净main按Skill快进同步后，将原件逐字节归档到`references/phmt/drawings/files/`，G01—G04/H01—H03/P01—P04/E01—E03/R01—R02/N01—N03编号保持；4份PDF共6页、15张图片。官方2026年竣工总平与2022年规划、销售示意及西侧公租房分别标注，6条未取得资料线索仍单列；不把平台户型称开发商首发，不把招标公告称完整设计图。
+
+`references/README.md`为总目录，`references/phmt/drawings/README.md`为本批明细；`scripts/build_reference_catalog.py`读取manifest、校验原件hash、渲染缩略图、生成可搜索/分类图文目录、24页带目录/书签/页码跳转的PDF及ZIP/CSV。公开副本在`docs/library/phmt-drawings/`，main路径`/preview/main/library/phmt-drawings/`；根README、仓库展示首页和小区资料页增加入口。旧work候选包保留，未提交工作目录或下载凭据。未修改应用HTML、几何、模型或烘焙，无需重建房屋/重烘焙；只推main，release按既有规则保持。
+
 ## 近期开发日志汇总（2026-11-26）
 
 用户要求把效果提升、功能开发等近期修改整理成 list 写入开发日志。已在 [DEVELOPMENT.md 开发日志](DEVELOPMENT.md#recent-changes)汇总2026-11-24—26的修改，按效果 / 模型、功能 / 交互、开发流程 / 资料 / 发布分类，关联功能提交及效果报告 / 验证记录。汇总截至main `2bb14ab`、release `329dd49`，明确区分历史亮度试验、当前四时段固定曝光、VIS-04待修、VIS-05仅main已修和保存同步暂停；T02–T06保持既有待办状态。README增加直接入口。本轮为文档整理，不修改应用或烘焙，不推进release。
