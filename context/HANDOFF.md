@@ -8,6 +8,8 @@ W01第8页是89㎡边套东西向客厅900mm高窗台窗改落地窗前后立面
 
 配套W03示例签名、人像、账号/业务记录与W05右侧个人批注栏已真正删除并栅格化重建，无隐藏文本/原对象；所有源PDF清理元数据。下载原件/网页/OCR仅`.local/`和`work/`，不提交。付款赞赏码保持。没有据公示修改房屋几何、应用HTML或烘焙。仅推main，不推进release；验证入口`verify_window_change_archive.py`与`verify-window-change-catalog.cjs`，结果在`validation/window-change-*.json`。
 
+资料提交`82d67ab2ac75b7f50ec261baf9aa78ec587cc87f`已部署main。公开专题57资源和基础册46资源（合计103）全部哈希一致，1280/390/320/740视口的6组分类、41预览展开、下载/册内页码和相互入口通过；基础册19份/六类/搜索保持，无溢出、JS错误或外部资源请求。45页/10书签/56个ZIP成员及源PDF元数据/脱敏无隐藏文本验证通过。首次基础册PDF返回503，重试后通过；不是文件缺失。证据`window-change-catalog-public.json`、`window-change-base-catalog-public.json`与`window-change-deployment.json`。应用HTML、建筑快照及付款码Git对象保持；release640878b和feature2bbbfe1保持。后续证据提交只更新记录，不改变已验证资源。
+
 ## 资料隐私清理（2026-11-30）
 
 用户要求检查全部资料、脱敏并移除高风险合同性质文件，随后明确赞赏付款二维码保留。高风险早期`references/apartment-original.jpg`包含签名、指印、合同用章及背景二维码，已撤出公开文件，仅在Git忽略的本地私有目录保留；引用改为复原平面图。G01图框姓名、G04联系人/电话删除后栅格化重建为无隐藏文字/表单/附件/元数据的公开PDF，改用`G01-asbuilt-plan-redacted.pdf`与`G04-design-tender-redacted.pdf`。预览、`catalog-redacted.pdf`、`phmt-drawings-redacted.zip`、CSV/JSON与网站副本统一重建，旧路径列入`scripts/privacy-blocked-paths.json`防回流。姓名号码不写报告，赞赏码原文件hash及内嵌保持。
