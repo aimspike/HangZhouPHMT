@@ -4,7 +4,7 @@
 
 用户要求检查全部资料、脱敏并移除高风险合同性质文件，随后明确赞赏付款二维码保留。高风险早期`references/apartment-original.jpg`包含签名、指印、合同用章及背景二维码，已撤出公开文件，仅在Git忽略的本地私有目录保留；引用改为复原平面图。G01图框姓名、G04联系人/电话删除后栅格化重建为无隐藏文字/表单/附件/元数据的公开PDF，改用`G01-asbuilt-plan-redacted.pdf`与`G04-design-tender-redacted.pdf`。预览、`catalog-redacted.pdf`、`phmt-drawings-redacted.zip`、CSV/JSON与网站副本统一重建，旧路径列入`scripts/privacy-blocked-paths.json`防回流。姓名号码不写报告，赞赏码原文件hash及内嵌保持。
 
-检查范围与分类处理见`context/PRIVACY_REVIEW.md`；本地OCR/原照/未脱敏PDF及历史备份只在忽略目录。G01源哈希更新到building-profile/site-environment和楼层证据，建筑几何、光照、219图不变。隐私清理将对公开分支/标签的指定旧路径执行定向历史移除，并核验远程；GitHub旧提交直链及缓存仍需单独报告，不能宣称全互联网彻底删除。未整体发布main到release。
+检查范围与分类处理见`context/PRIVACY_REVIEW.md`；本地OCR/原照/未脱敏PDF及历史备份只在忽略目录。G01源哈希更新到building-profile/site-environment和楼层证据，建筑几何、光照、219图不变。已清理3分支/2标签、重写100提交，移除17路径/9内容对象并用lease原子更新远程，本地两个工作区安全同步。46个公开资源哈希及29个旧入口404通过，正式/main赞赏码均保留；580个视频抽样帧未发现额外个人字段。**旧提交合同直链仍HTTP200，需要GitHub Support清理不可达对象/缓存，本地已备好申请说明；不能宣称GitHub及互联网彻底删除。** 不要将旧备份/其他旧克隆推回远程。未整体发布main到release。
 
 ## 小区/街道地面深度争夺修复（2026-11-30）
 
