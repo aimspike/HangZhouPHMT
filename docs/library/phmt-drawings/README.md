@@ -1,8 +1,8 @@
 # 璞荟铭庭建筑与户型资料目录
 
-[图文目录](index.html) · [24页合订资料册](catalog.pdf) · [全部原件与目录ZIP](phmt-drawings.zip) · [CSV目录](sources.csv) · [详细来源及SHA256](manifest.json)
+[图文目录](index.html) · [24页脱敏合订册](catalog-redacted.pdf) · [公开资料与目录ZIP](phmt-drawings-redacted.zip) · [CSV目录](sources.csv) · [详细来源及SHA256](manifest.json)
 
-**采集：2026-11-26；全部入库：2026-11-30。** 共19份原件，4份PDF共6页、15张图片；保留G/H/P/E/R/N编号。
+**采集：2026-11-26；入库及隐私复核：2026-11-30。** 共19份公开资料（G01/G04为脱敏副本），4份PDF共6页、15张图片；保留G/H/P/E/R/N编号。
 
 G01为官方盖章竣工总平（1:500）；H01-H03为A89/B89/C65销售户型；P03为早期小区总平；E02为楼栋与户型分布示意。
 
@@ -10,55 +10,54 @@ G01为官方盖章竣工总平（1:500）；H01-H03为A89/B89/C65销售户型；
 
 | 编号 | 内容与原件 | 来源及资料日期 | 册内页码 |
 | --- | --- | --- | --- |
-| G01 | [官方竣工总平面图 / 2026-10-28](files/G01-official-asbuilt-plan-20261028.pdf) | [杭州市规划和自然资源局](https://ghzy.hangzhou.gov.cn/col/col1228968948/art/2026/art_111eea0c0b984d20b8cdf9916c433f8b.html)；2026-10-28 | [3](catalog.pdf#page=3) |
-| G02 | [官方规划核实确认书附件 / 2026-10-28](files/G02-official-asbuilt-annex-20261028.pdf) | [杭州市规划和自然资源局](https://ghzy.hangzhou.gov.cn/col/col1228968948/art/2026/art_111eea0c0b984d20b8cdf9916c433f8b.html)；2026-10-28 | [4](catalog.pdf#page=4) |
-| G03 | [官方规划核实确认书 / 2026-10-28](files/G03-official-asbuilt-certificate-20261028.pdf) | [杭州市规划和自然资源局](https://ghzy.hangzhou.gov.cn/col/col1228968948/art/2026/art_111eea0c0b984d20b8cdf9916c433f8b.html)；2026-10-28 | [5](catalog.pdf#page=5) |
-| G04 | [设计招标公告 / 2022-08-23](files/G04-design-tender-notice-20220823.pdf) | [浙江省公共资源交易服务平台](https://ggzy.zj.gov.cn/jyxxgk/002001/002001001/20220823/262a4a26-3543-4e69-adde-7cea7a8ea37c.html)；2022-08-23 | [6-8](catalog.pdf#page=6) |
+| G01 | [官方竣工总平面图 / 2026-10-28](files/G01-asbuilt-plan-redacted.pdf) | [杭州市规划和自然资源局](https://ghzy.hangzhou.gov.cn/col/col1228968948/art/2026/art_111eea0c0b984d20b8cdf9916c433f8b.html)；2026-10-28 | [3](catalog-redacted.pdf#page=3) |
+| G02 | [官方规划核实确认书附件 / 2026-10-28](files/G02-official-asbuilt-annex-20261028.pdf) | [杭州市规划和自然资源局](https://ghzy.hangzhou.gov.cn/col/col1228968948/art/2026/art_111eea0c0b984d20b8cdf9916c433f8b.html)；2026-10-28 | [4](catalog-redacted.pdf#page=4) |
+| G03 | [官方规划核实确认书 / 2026-10-28](files/G03-official-asbuilt-certificate-20261028.pdf) | [杭州市规划和自然资源局](https://ghzy.hangzhou.gov.cn/col/col1228968948/art/2026/art_111eea0c0b984d20b8cdf9916c433f8b.html)；2026-10-28 | [5](catalog-redacted.pdf#page=5) |
+| G04 | [设计招标公告 / 2022-08-23](files/G04-design-tender-redacted.pdf) | [浙江省公共资源交易服务平台](https://ggzy.zj.gov.cn/jyxxgk/002001/002001001/20220823/262a4a26-3543-4e69-adde-7cea7a8ea37c.html)；2022-08-23 | [6-8](catalog-redacted.pdf#page=6) |
 
 ## 销售户型图
 
 | 编号 | 内容与原件 | 来源及资料日期 | 册内页码 |
 | --- | --- | --- | --- |
-| H01 | [A户型 / 约89平方米](files/H01-type-A-89-anjuke.jpg) | [安居客；经必应图片展示找到原图](https://hz.fang.anjuke.com/fangyuan/14574884.html)；未标注 | [9](catalog.pdf#page=9) |
-| H02 | [B户型 / 约89平方米](files/H02-type-B-89.jpg) | [杭州楼盘网](https://hz.loupan.com/layout/7165191/tu-2012658.html)；未标注；图片地址含2024/1223 | [10](catalog.pdf#page=10) |
-| H03 | [C户型 / 约65平方米](files/H03-type-C-65.jpg) | [杭州楼盘网](https://hz.loupan.com/layout/7165191/tu-2012657.html)；未标注；图片地址含2024/1223 | [11](catalog.pdf#page=11) |
+| H01 | [A户型 / 约89平方米](files/H01-type-A-89-anjuke.jpg) | [安居客；经必应图片展示找到原图](https://hz.fang.anjuke.com/fangyuan/14574884.html)；未标注 | [9](catalog-redacted.pdf#page=9) |
+| H02 | [B户型 / 约89平方米](files/H02-type-B-89.jpg) | [杭州楼盘网](https://hz.loupan.com/layout/7165191/tu-2012658.html)；未标注；图片地址含2024/1223 | [10](catalog-redacted.pdf#page=10) |
+| H03 | [C户型 / 约65平方米](files/H03-type-C-65.jpg) | [杭州楼盘网](https://hz.loupan.com/layout/7165191/tu-2012657.html)；未标注；图片地址含2024/1223 | [11](catalog-redacted.pdf#page=11) |
 
 ## 早期小区规划
 
 | 编号 | 内容与原件 | 来源及资料日期 | 册内页码 |
 | --- | --- | --- | --- |
-| P01 | [两地块位置关系图 / 2022年](files/P01-site-location-2022.jpg) | [好地网](https://cdn.keyland.com.cn/news/78673.html)；2022-11-10 | [12](catalog.pdf#page=12) |
-| P02 | [共有产权房规划指标表 / 2022年](files/P02-ownership-indicators-2022.jpg) | [好地网](https://cdn.keyland.com.cn/news/78673.html)；2022-11-10 | [13](catalog.pdf#page=13) |
-| P03 | [共有产权房总平面图 / 2022年](files/P03-ownership-site-plan-2022.jpg) | [好地网](https://cdn.keyland.com.cn/news/78673.html)；2022-11-10 | [14](catalog.pdf#page=14) |
-| P04 | [片区整体鸟瞰 / 共有产权房段配图](files/P04-ownership-aerial-2022.jpg) | [好地网](https://cdn.keyland.com.cn/news/78673.html)；2022-11-10 | [15](catalog.pdf#page=15) |
+| P01 | [两地块位置关系图 / 2022年](files/P01-site-location-2022.jpg) | [好地网](https://cdn.keyland.com.cn/news/78673.html)；2022-11-10 | [12](catalog-redacted.pdf#page=12) |
+| P02 | [共有产权房规划指标表 / 2022年](files/P02-ownership-indicators-2022.jpg) | [好地网](https://cdn.keyland.com.cn/news/78673.html)；2022-11-10 | [13](catalog-redacted.pdf#page=13) |
+| P03 | [共有产权房总平面图 / 2022年](files/P03-ownership-site-plan-2022.jpg) | [好地网](https://cdn.keyland.com.cn/news/78673.html)；2022-11-10 | [14](catalog-redacted.pdf#page=14) |
+| P04 | [片区整体鸟瞰 / 共有产权房段配图](files/P04-ownership-aerial-2022.jpg) | [好地网](https://cdn.keyland.com.cn/news/78673.html)；2022-11-10 | [15](catalog-redacted.pdf#page=15) |
 
 ## 销售示意图
 
 | 编号 | 内容与原件 | 来源及资料日期 | 册内页码 |
 | --- | --- | --- | --- |
-| E01 | [区位航拍标注图](files/E01-aerial-location.jpg) | [杭州楼盘网](https://hz.loupan.com/photo/7165191/tu1-955709.html)；未标注；图片地址含2024/1223 | [16](catalog.pdf#page=16) |
-| E02 | [楼栋与 A/B/C 户型分布示意图](files/E02-community-render.jpg) | [杭州楼盘网](https://hz.loupan.com/photo/7165191/tu1-955709.html)；未标注；图片地址含2024/1223 | [17](catalog.pdf#page=17) |
-| E03 | [楼栋楼层与面积标注示意图](files/E03-facade-render.jpg) | [杭州楼盘网](https://hz.loupan.com/photo/7165191/tu1-955709.html)；未标注；图片地址含2024/1223 | [18](catalog.pdf#page=18) |
+| E01 | [区位航拍标注图](files/E01-aerial-location.jpg) | [杭州楼盘网](https://hz.loupan.com/photo/7165191/tu1-955709.html)；未标注；图片地址含2024/1223 | [16](catalog-redacted.pdf#page=16) |
+| E02 | [楼栋与 A/B/C 户型分布示意图](files/E02-community-render.jpg) | [杭州楼盘网](https://hz.loupan.com/photo/7165191/tu1-955709.html)；未标注；图片地址含2024/1223 | [17](catalog-redacted.pdf#page=17) |
+| E03 | [楼栋楼层与面积标注示意图](files/E03-facade-render.jpg) | [杭州楼盘网](https://hz.loupan.com/photo/7165191/tu1-955709.html)；未标注；图片地址含2024/1223 | [18](catalog-redacted.pdf#page=18) |
 
 ## 沙盘与施工照片
 
 | 编号 | 内容与原件 | 来源及资料日期 | 册内页码 |
 | --- | --- | --- | --- |
-| R01 | [售楼沙盘照片](files/R01-site-photo-1.jpg) | [杭州楼盘网](https://hz.loupan.com/photo/7165191/tu3-1024441.html)；未标注；图片地址含2024/1223 | [19](catalog.pdf#page=19) |
-| R02 | [施工阶段工地照片](files/R02-site-photo-2.jpg) | [杭州楼盘网](https://hz.loupan.com/photo/7165191/tu3-1024441.html)；未标注；图片地址含2024/1223 | [20](catalog.pdf#page=20) |
+| R01 | [售楼沙盘照片](files/R01-site-photo-1.jpg) | [杭州楼盘网](https://hz.loupan.com/photo/7165191/tu3-1024441.html)；未标注；图片地址含2024/1223 | [19](catalog-redacted.pdf#page=19) |
+| R02 | [施工阶段工地照片](files/R02-site-photo-2.jpg) | [杭州楼盘网](https://hz.loupan.com/photo/7165191/tu3-1024441.html)；未标注；图片地址含2024/1223 | [20](catalog-redacted.pdf#page=20) |
 
 ## 西侧公租房对照
 
 | 编号 | 内容与原件 | 来源及资料日期 | 册内页码 |
 | --- | --- | --- | --- |
-| N01 | [西侧公租房规划指标表 / 对照资料](files/N01-rental-indicators-2022.jpg) | [好地网](https://cdn.keyland.com.cn/news/78673.html)；2022-11-10 | [21](catalog.pdf#page=21) |
-| N02 | [西侧公租房总平面图 / 对照资料](files/N02-rental-site-plan-2022.jpg) | [好地网](https://cdn.keyland.com.cn/news/78673.html)；2022-11-10 | [22](catalog.pdf#page=22) |
-| N03 | [片区整体鸟瞰 / 公租房段配图](files/N03-rental-aerial-2022.jpg) | [好地网](https://cdn.keyland.com.cn/news/78673.html)；2022-11-10 | [23](catalog.pdf#page=23) |
+| N01 | [西侧公租房规划指标表 / 对照资料](files/N01-rental-indicators-2022.jpg) | [好地网](https://cdn.keyland.com.cn/news/78673.html)；2022-11-10 | [21](catalog-redacted.pdf#page=21) |
+| N02 | [西侧公租房总平面图 / 对照资料](files/N02-rental-site-plan-2022.jpg) | [好地网](https://cdn.keyland.com.cn/news/78673.html)；2022-11-10 | [22](catalog-redacted.pdf#page=22) |
+| N03 | [片区整体鸟瞰 / 公租房段配图](files/N03-rental-aerial-2022.jpg) | [好地网](https://cdn.keyland.com.cn/news/78673.html)；2022-11-10 | [23](catalog-redacted.pdf#page=23) |
 
 ## 来源、版本与使用范围
 
-- 2026-11-30用户确认全部19份原件入库；原件保留，衍生目录与资料册供阅览。
-- 原始下载文件逐字节保存；预览册只排版，不补画、不去水印、不做AI放大。
+- 2026-11-30隐私复核：G01/G04仅提供脱敏副本；原始合同照片移出公开仓库。其他17份资料未发现需要遮盖的个人身份字段。
 - P/N为2022年早期方案，H/E为销售平台图，G01为2026年官方竣工总平面图，不混作同一版本。
 - 尚未取得分层建筑平面、剖面、结构、给排水、电气、暖通等完整施工图或CAD/DWG。
 - 销售图没有尺寸链，实黑墙线不构成结构鉴定；同名/近名外地楼盘结果已排除。

@@ -2,7 +2,7 @@
 
 [返回项目首页](../../README.md) · [在线户型浏览](https://aimspike.github.io/HangZhouPHMT/) · [来源索引 JSON](sources.json) · [来源摘记](source-notes.md)
 
-**新增：[建筑与户型资料目录（19份原件）](drawings/README.md) · [图文浏览](drawings/index.html) · [24页合订册](drawings/catalog.pdf) · [完整下载](drawings/phmt-drawings.zip) · [项目资料总目录](../README.md)**
+**新增：[建筑与户型资料目录（19份原件）](drawings/README.md) · [图文浏览](drawings/index.html) · [24页合订册](drawings/catalog-redacted.pdf) · [完整下载](drawings/phmt-drawings-redacted.zip) · [项目资料总目录](../README.md)**
 
 图纸资料于2026-11-26收集、2026-11-30全部入库，包含官方2026年竣工总平与配套确认文件、A/B/C销售户型、2022年早期规划、楼栋户型分布及周边对照；来源与版本分别标注。
 
@@ -71,7 +71,7 @@
 | S4 | [住在杭州网：璞荟铭庭楼盘详情](https://xinpan.zjol.com.cn/m/more-detail/4179.html) | 未标注 | 地址、户型、开发单位、建筑类型和户数。 |
 | S5 | [房天下：璞荟铭庭基本信息](https://hz.newhouse.fang.com/loupan/2010201150/housedetail.htm) | 未给出统一发布日期 | 楼栋与层数、容积率、绿化率及交叉核对。 |
 | S6 | [杭州购房通：璞荟铭庭（人才共有）](https://hz.cdgoufangtong.com/building/7842?category=hot) | 选房后续动态标注 2024-11-19 | 指标交叉核对与选房历史。 |
-| G01 | [杭州市规划和自然资源局：竣工规划核实公示及附图](https://ghzy.hangzhou.gov.cn/col/col1228968948/art/2026/art_111eea0c0b984d20b8cdf9916c433f8b.html) | 2026-10-28；2026-11-30复核 | 1—4号楼各标“砼24”，作为当前地上层数依据。[原件](drawings/files/G01-official-asbuilt-plan-20261028.pdf) |
+| G01 | [杭州市规划和自然资源局：竣工规划核实公示及附图](https://ghzy.hangzhou.gov.cn/col/col1228968948/art/2026/art_111eea0c0b984d20b8cdf9916c433f8b.html) | 2026-10-28；2026-11-30复核 | 1—4号楼各标“砼24”，作为当前地上层数依据。[原件](drawings/files/G01-asbuilt-plan-redacted.pdf) |
 
 S1—S6于 **2026-11-19** 访问并阅读正文；2026-11-30重新读取S5/S6及G01官方公示，逐栋放大核对G01原件。仅整理相关信息，不转载销售广告或购房家庭名单。来源日后可能更新，本目录保留查阅日期与资料版本。定位摘记见 [source-notes.md](source-notes.md)。
 

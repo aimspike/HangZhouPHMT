@@ -69,7 +69,7 @@ const evidence = process.env.CATALOG_EVIDENCE || path.join(root, 'validation/ref
         assert(await page.locator('#H03').isVisible());
         assert.equal(await page.locator('.card:visible').count(), 19);
         assert.equal(await page.locator('#search').inputValue(), '');
-        assert.equal(await page.locator('#H03 a[href^="catalog.pdf#page="]').getAttribute('href'), 'catalog.pdf#page=11');
+        assert.equal(await page.locator('#H03 a[href^="catalog-redacted.pdf#page="]').getAttribute('href'), 'catalog-redacted.pdf#page=11');
         assert.deepEqual(external, []);
         const file = path.join(root, `work/reference-catalog/catalog-${viewport.width}.png`);
         await page.goto(base.href);

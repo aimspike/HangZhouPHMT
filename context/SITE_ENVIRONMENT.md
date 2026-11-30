@@ -24,7 +24,7 @@
 
 | 资料 | 采用部分 | 精度与边界 |
 | --- | --- | --- |
-| [G01官方竣工总平](../references/phmt/drawings/files/G01-official-asbuilt-plan-20261028.pdf)，2026-10-28 | 四幢楼号及24层、相互位置、道路、附属用房和活动场地 | 扫描总图的正交概化；未转录完整测量坐标，也未取得分层施工图 |
+| [G01官方竣工总平](../references/phmt/drawings/files/G01-asbuilt-plan-redacted.pdf)，2026-10-28 | 四幢楼号及24层、相互位置、道路、附属用房和活动场地 | 扫描总图的正交概化；未转录完整测量坐标，也未取得分层施工图 |
 | [N02西侧公租房早期总平](../references/phmt/drawings/files/N02-rental-site-plan-2022.jpg)，2022年 | 西侧地块布置、火炬大道、南侧火炬小区与北侧冠新佳苑方向 | 早期规划及图上既有体量；不能宣称西侧公租房已按本次模型逐栋竣工核实 |
 | [P01区位图](../references/phmt/drawings/files/P01-site-location-2022.jpg)，2022年 | 街区密度和山地方向的概化参考 | 历史区位背景，非当前卫星测绘或360°实拍 |
 | [E02楼栋/户型示意](../references/phmt/drawings/files/E02-community-render.jpg) | 立面浅色基调、竖向线条与屋顶构件风格 | 销售效果示意，不作为竣工立面尺寸 |

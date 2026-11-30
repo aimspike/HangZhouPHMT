@@ -61,7 +61,7 @@
 
 - **采用G01官方《竣工总平面图》**（2026-10-28，盖章扫描PDF，第1页，1:500）。对应浦乐单元R21-21a地块保障性住房项目（共有产权房），证号浙规核字第3301082026HY0039648号。来源为[杭州市规划和自然资源局](https://ghzy.hangzhou.gov.cn/col/col1228968948/art/2026/art_111eea0c0b984d20b8cdf9916c433f8b.html)，原始附件ID14663057，SHA256 `67ad166dc3f86521c5505e34c796bd74a5d83d99e0c4dd1a426fd88ac604bef5`。
 - 将完整第1页用Poppler渲染为4400像素后逐栋放大目视核对：1#、2#、3#、4#各自轮廓内均写 **“砼24”**，按图面结构/层数标注采用地上24层，最高24层。图中楼梯间、电梯间、女儿墙另有标高，不能将其当成第25层，也不由屋顶标高反推层数。
-- 复核局部图：[1号楼](../../validation/building-height-1.webp)、[2号楼](../../validation/building-height-2.webp)、[3号楼](../../validation/building-height-3.webp)、[4号楼](../../validation/building-height-4.webp)。仅裁切原件渲染，不补字、不去水印、不做AI放大；每图含楼号和“砼24”。完整原件见[资料册G01](drawings/files/G01-official-asbuilt-plan-20261028.pdf)。
+- 复核局部图：[1号楼](../../validation/building-height-1.webp)、[2号楼](../../validation/building-height-2.webp)、[3号楼](../../validation/building-height-3.webp)、[4号楼](../../validation/building-height-4.webp)。仅裁切原件渲染，不补字、不去水印、不做AI放大；每图含楼号和“砼24”。完整原件见[资料册G01](drawings/files/G01-asbuilt-plan-redacted.pdf)。
 - **平台差异保留**：S5正文“小区规划 → 楼层状况”为`21-25F，4幢，2T4`；S6正文“楼盘基本信息 → 楼层状况”为`21-25F`、楼栋总数`4幢`。两页本轮均重新取得HTTP200并读取正文，但平台文字与官方竣工图不一致，采用较新的一手竣工资料，不能把两类数据混成逐栋结论。
 - E03销售示意图还出现185/195/240㎡和21F，与本项目65/89㎡及G01不符；本轮不将E03作为层数依据，原归档及来源保持待复核。P03为2022早期规划，也不能覆盖2026竣工资料。
 - 页面默认总层数及新浏览上限采用24；默认所在18层、3m层高保持，模型的72m总高只是3m×24的示意计算，非实测建筑高度。已有用户楼层设置仍只读恢复。

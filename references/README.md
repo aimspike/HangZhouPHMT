@@ -2,9 +2,11 @@
 
 建筑与户型原图、小区公开资料和装修参考统一从本目录查找。原始资料、程序复原图和实际网页截图分别标注，引用时保留来源及版本。
 
+**[2026-11-30隐私检查与处理清单](../context/PRIVACY_REVIEW.md)**：合同性质原照已撤下，G01/G04仅提供脱敏副本；赞赏付款码按用户要求保留。
+
 ## 建筑与户型资料册
 
-**[19份资料目录与原件](phmt/drawings/README.md)** · [图文浏览](phmt/drawings/index.html) · [24页合订册](phmt/drawings/catalog.pdf) · [全部下载](phmt/drawings/phmt-drawings.zip) · [在线浏览（main）](https://aimspike.github.io/HangZhouPHMT/preview/main/library/phmt-drawings/)
+**[19份资料目录与原件](phmt/drawings/README.md)** · [图文浏览](phmt/drawings/index.html) · [24页合订册](phmt/drawings/catalog-redacted.pdf) · [全部下载](phmt/drawings/phmt-drawings-redacted.zip) · [在线浏览（main）](https://aimspike.github.io/HangZhouPHMT/preview/main/library/phmt-drawings/)
 
 2026-11-26收集，2026-11-30经用户确认全部入库；4份PDF（共6页）和15张图片，原编号保留。
 
@@ -23,7 +25,7 @@ G01为2026年官方竣工总平，P/N为2022年早期方案，H/E为平台转载
 
 | 资料 | 入口 | 性质及用途 |
 | --- | --- | --- |
-| 89-A原始户型照片 | [apartment-original.jpg](apartment-original.jpg) | 用户提供的原始纸图照片，作为当前户型复原来源 |
+| 89-A户型公开参考 | [复原平面图](../plans/restored-floor-plan.svg) | 合同性质原照含签名、指印及合同用章，已移出公开仓库；公开仅提供无个人字段的复原图 |
 | 整层楼栋参考 | [whole-building-reference.png](whole-building-reference.png) | 用户提供的整层示意，当前户型位于左端；非完整测绘图 |
 | 小区概况与文字来源 | [小区公开资料](phmt/README.md) · [来源摘记](phmt/source-notes.md) | 2026-11-19文字采集记录，保留不同页面的历史差异 |
 | 家装A原始参考图 | [分类目录](interior/preset-a/README.md) | 用户提供的9张装修参考，按空间分类并保留原图 |
