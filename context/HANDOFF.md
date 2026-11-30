@@ -12,7 +12,9 @@
 
 `site-environment-floors.json`含4组历史楼层只读恢复；`site-environment-lights.json`主灯控6环境、旧明确灯态恢复/时段规则通过；`site-environment-render-quality.json`画质与HDR/depth回退通过；`site-environment-offline.json`带家具单HTML离线、Pages8项装配通过。模板近裁切户内.04/整栋.15/小区.8，far小区2400避免外围被裁断、户内/反射保持1000。道路/标线改单地面，手机1024/桌面2048；天空手机1024×256/桌面2048×512。此前该节2048描述以此双档为准。
 
-`scripts/compose_site_environment_report.py`发布24张真实WebGL图、16种选择，路径`quality-report/environment.html`；阳台前后同机位/方向/FOV/曝光，基线main1c49b68，无后期亮度调整。`site-environment-report.json`24图hash、桌面/手机各16选择和链接通过；源图在work/site-environment，发布副本已入docs。构建41,627,852字节，规范化SHA256 `8abdbe1f06b9a82c48163ab3d64cb957d2efa49ddf1f9dcc51689ecc9db170a4`。公开部署随后补记。只推main，release保持。
+`scripts/compose_site_environment_report.py`发布24张真实WebGL图、16种选择，路径`quality-report/environment.html`；阳台前后同机位/方向/FOV/曝光，基线main1c49b68，无后期亮度调整。`site-environment-report.json`24图hash、桌面/手机各16选择和链接通过；源图在work/site-environment，发布副本已入docs。构建41,627,852字节，规范化SHA256 `8abdbe1f06b9a82c48163ab3d64cb957d2efa49ddf1f9dcc51689ecc9db170a4`。只推main，release保持。
+
+功能提交`05c61a4`已部署main，公开规范化HTML SHA256 `7586c81ed649a599e1c20581fc7993e761f6939e9a953c3e3fc37b07bc6ea91c`与Pages装配一致。`site-environment-public.json`同样5环境/28画布、四楼号、三楼层/四时段/模式/开关与0写入/无错误/无外部请求通过；219/PBR/屋顶/建筑快照保持。`site-environment-report-public.json`24图hash、1280/390宽各16选择/链接通过。实际公开截图在`work/site-environment/public/`。`site-environment-deployment.json`确认release仍329dd49、正式HTMLhash3e0c591f…、feature历史预览保留。后续证据提交不改已验应用与烘焙。
 
 ## 建筑与户型资料全部入库（2026-11-30）
 

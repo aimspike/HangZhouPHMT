@@ -1,5 +1,15 @@
 # 发布信息
 
+## 小区、街道与天空远景 main 验证（2026-11-30）
+
+功能提交[`05c61a4`](https://github.com/aimspike/HangZhouPHMT/commit/05c61a4291cf9a97cb10f514649f1f41371984c6)已部署[main看房](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)。按G01关系概化四幢24层、中央场地和附属用房，结合N02/P01/E02接入42幢周边体量、路网/园林及连续昼夜天空远景；提供小区总览及1—4号楼西端定位切换。89-A楼号未确认，默认3号楼是标明的暂定定位。室内墙门、家具、太阳/曝光与原烘焙保持；不是360°实拍、逐栋竣工立面或真实日照分析。
+
+公开HTML规范化SHA256 `7586c81ed649a599e1c20581fc7993e761f6939e9a953c3e3fc37b07bc6ea91c`与本地Pages装配一致。公开PC1440、手机390/320微信UA、740横屏缺ANGLE/HDR/depth扩展及Windows WebKit共5环境28张画布通过四时段、四楼号、1/24/18层、模式/环境/云开关、控件布局；219图/13PBR、屋顶0缺口及建筑快照一致，0本地写入、无页面/Shader错误或外部依赖请求。缺ANGLE合并几何回退正常。手机为模拟，真机尚待验收。
+
+[实际网页环境展示](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/environment.html)24张WebGL图在公开页逐字节hash通过，1280/390宽各16种选择、图片及链接通过；阳台前后相机、方向、FOV与曝光相同，无后期调亮。证据`site-environment-public.json`、`site-environment-report-public.json`、`site-environment-deployment.json`。本地预算33996/19176三角形与72/18MiB环境纹理、反复切换内存稳定、灯控/旧楼层恢复/画质回退/离线及Pages8项通过见对应`site-environment-*`记录。详细来源与精度见[SITE_ENVIRONMENT.md](SITE_ENVIRONMENT.md)。
+
+只推main；release仍`329dd4936346f0562dd56e68ef5e3d26cafbe48d`，正式HTML SHA256 `3e0c591f57b606c3a6b1fdf3f1a02bcc51bc4ca4181fe16c9b6c67a3ac114421`，feature历史预览保持。后续证据提交不改应用、模型或烘焙。
+
 ## 官方24层资料整合 main 验证（2026-11-30）
 
 功能提交[`391e07e`](https://github.com/aimspike/HangZhouPHMT/commit/391e07ede1e038bcc17648cf5d88cb2c1c50e7cd)已部署[main测试页](https://aimspike.github.io/HangZhouPHMT/preview/main/)。G01官方竣工总平图（2026-10-28）中1—4号楼各标“砼24”，采用地上最高24层；平台21—25层保留为差异。透明楼栋默认26→24，新浏览楼层上限24，默认18层/3m保持；旧自定义楼层只读恢复，超24提示示意，保存/账号同步继续暂停。

@@ -46,4 +46,4 @@ E01图中文字是“璞誉宸庭”，与本项目身份不一致；E03有185/1
 
 [实际网页展示](../docs/quality-report/environment.html)包含桌面/手机各4时段小区图、阳台前后共24张真实画布和16种选择；阳台成对相机/方向/FOV/曝光一致，没有后期调亮。源基线为main `1c49b68`，使用`validation/capture-site-environment-before.cjs`采集；报告由`compose_site_environment_report.py`生成并校验机位参数，`verify-site-report.cjs`验证所有图片hash、1280/390布局各16种选择及链接。动态云截图时间不同。
 
-本地构建41,627,852字节（规范化换行），SHA256 `8abdbe1f06b9a82c48163ab3d64cb957d2efa49ddf1f9dcc51689ecc9db170a4`。公开验证在部署后补记。模拟手机、微信UA和Windows WebKit不等于真机验收。
+本地构建41,627,852字节（规范化换行），SHA256 `8abdbe1f06b9a82c48163ab3d64cb957d2efa49ddf1f9dcc51689ecc9db170a4`。功能提交`05c61a4`已部署main，公开HTML经过Pages标题/存储空间隔离后的SHA256 `7586c81ed649a599e1c20581fc7993e761f6939e9a953c3e3fc37b07bc6ea91c`与装配一致。公开同样5环境28张画布通过，24张报告图片hash、1280/390宽各16选择及链接通过。见[公开环境验证](../validation/site-environment-public.json)、[公开报告验证](../validation/site-environment-report-public.json)和[部署记录](../validation/site-environment-deployment.json)。release保持`329dd49`，本轮未正式发布。模拟手机、微信UA和Windows WebKit不等于真机验收。
