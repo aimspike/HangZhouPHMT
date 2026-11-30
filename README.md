@@ -32,6 +32,8 @@ V16.1 家装 A 重建及接缝修复已合入 `main`，同时保留阳台顶板�
 
 枕头细节修复：[主次卧枕头前沿、角部黑点与锯齿暗线前后对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/pillow-fix.html)。四个枕头的埋入式独立缝边改为连续布面，手机档保留完整轮廓，并全量重算静态照明/AO/反射；曝光与光源强度保持。报告含Chrome/WebKit、桌面/手机均衡、正午关灯/夜晚开灯与2秒重复帧，图像来自实际网页。
 
+楼层资料更新（2026-11-30）：G01官方竣工总平图（2026-10-28）中1—4号楼均标“砼24”，采用**地上最高24层**；平台21—25层保留为差异记录。透明楼栋默认总层数由26改为24，新浏览的楼层上限为24，保留18层 / 3m默认值及既有自定义楼层只读恢复。层数采用官方依据，轮廓、邻户内部与层高仍有示意内容；详见[楼层复核资料](references/phmt/README.md)与[统一配置](src/building-profile.json)。
+
 ## 文档分工与任务入口
 
 | 文档 | 用途 |
@@ -59,6 +61,7 @@ GitHub 优先展示所浏览分支的 `.github/README.md`；仓库根首页采�
 | [src/render-quality.js](src/render-quality.js) | 画质档位、分房间反射及接触遮蔽 |
 | [src/settings-storage.js](src/settings-storage.js) | 保存/同步原型及暂停期的既有设置只读恢复 |
 | [src/plan-layout.json](src/plan-layout.json) | 图纸与网页共用的墙线、门洞、门配置及原图实黑标记 |
+| [src/building-profile.json](src/building-profile.json) | 四幢地上24层、官方来源与默认 / 历史楼层边界 |
 | [src/wall_junctions.py](src/wall_junctions.py) | 网页与矢量图共用的 11 处直角补片 |
 | [src/roof_geometry.py](src/roof_geometry.py) | 从网页导出的屋顶轮廓生成烘焙遮挡体与贴图范围，含阳台顶板 |
 | [src/bake-source.json](src/bake-source.json) | 建筑烘焙几何快照，当前 133 mesh、屋顶 id 130 |

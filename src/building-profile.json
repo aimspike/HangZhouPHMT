@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "project": "杭州·璞荟铭庭",
+  "checkedOn": "2026-11-30",
+  "buildingCount": 4,
+  "floorRange": [24, 24],
+  "maxFloors": 24,
+  "buildings": [
+    {"id": "1", "floors": 24, "drawingLabel": "砼24"},
+    {"id": "2", "floors": 24, "drawingLabel": "砼24"},
+    {"id": "3", "floors": 24, "drawingLabel": "砼24"},
+    {"id": "4", "floors": 24, "drawingLabel": "砼24"}
+  ],
+  "defaultFloor": 18,
+  "defaultStoreyHeight": 3,
+  "evidence": "official_asbuilt_plan",
+  "currentBuilding": null,
+  "caveat": "1—4号楼地上层数按官方竣工总平图的砼24标注；89-A所属楼号未定位，楼栋轮廓与邻户内部仍为示意，3m层高不是实测值。",
+  "conflicts": [{"sourceIds": ["S5", "S6"], "reportedFloorRange": [21, 25], "resolution": "采用较新的官方竣工总平面图；平台文字保留为差异记录。"}],
+  "legacyLimits": {"floorLevel": 60, "totalFloors": 70},
+  "sources": [
+    {
+      "id": "G01",
+      "title": "官方竣工总平（2026-10-28）",
+      "url": "https://ghzy.hangzhou.gov.cn/col/col1228968948/art/2026/art_111eea0c0b984d20b8cdf9916c433f8b.html",
+      "attachmentUrl": "https://zdzggs.hzsgis.com:5443/wwgs/download?materialFileId=14663057",
+      "sha256": "67ad166dc3f86521c5505e34c796bd74a5d83d99e0c4dd1a426fd88ac604bef5",
+      "locator": "第1页，1#、2#、3#、4#楼各自轮廓内均标注砼24。"
+    }
+  ]
+}

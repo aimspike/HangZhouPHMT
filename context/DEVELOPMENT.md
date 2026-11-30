@@ -10,6 +10,10 @@
 
 统一生成分类/搜索图文目录、24页带书签和页码目录的PDF、CSV/JSON清单与ZIP；Pages副本在`/preview/main/library/phmt-drawings/`。记录2022年早期方案、销售图、2026年官方核实总图及西侧公租房的使用范围，6条未取得资料线索单独保留。生成脚本为`build_reference_catalog.py`，验证记录为`validation/reference-catalog*.json`。本轮仅资料整理，应用和烘焙不变，不推进release。
 
+## 2026-11-30 · 最高楼层资料整合
+
+放大核对G01官方竣工总平图（2026-10-28）中1—4号楼各自“砼24”标注，采用地上最高24层；平台21—25层保留为差异，E03不一致的面积/层数标注不采用。新增`src/building-profile.json`，透明楼栋默认26→24层，新浏览上限24，页面附官方来源及轮廓/层高示意边界。默认所在18层 / 3m、既有历史自定义楼层只读恢复保持，超过资料上限显示示意提示。原户型、周边示意、光照/烘焙不变，仅main开发测试。资料见[来源目录](../references/phmt/README.md)。[楼层验证](../validation/building-height.json)通过5环境与4组旧记录恢复；[画质/扩展回退](../validation/building-height-render-quality.json)、[单HTML离线](../validation/building-height-offline.json)及8项Pages装配通过。公开部署后在DEPLOYMENT.md补记。
+
 ## 开发日志：近期修改清单（2026-11-24—2026-11-26）
 
 整理日期：2026-11-26，时间按北京时间。汇总截至 `main` 提交 `2bb14ab`；当时 `release` 为 `329dd49`（正式发布 v1.1，应用版本 V16.2）。以下按实际功能变更合并记录，后续验证提交通过报告追踪，不把单纯补充证据重复列为新功能。

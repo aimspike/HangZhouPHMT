@@ -1,7 +1,66 @@
 {
   "project": "杭州·璞荟铭庭",
   "retrieved_on": "2026-11-19",
+  "floor_verification": {
+    "checked_on": "2026-11-30",
+    "sources": [
+      "G01"
+    ],
+    "building_count": 4,
+    "floor_range": [
+      24,
+      24
+    ],
+    "max_floors": 24,
+    "evidence": "official_asbuilt_plan",
+    "current_building": null,
+    "caveat": "1—4号楼地上层数按官方竣工总平图；89-A所属楼号未定位，层高/轮廓与邻户内部仍含示意。",
+    "record": "../../validation/building-height-sources.json",
+    "buildings": [
+      {
+        "id": "1",
+        "floors": 24,
+        "drawing_label": "砼24"
+      },
+      {
+        "id": "2",
+        "floors": 24,
+        "drawing_label": "砼24"
+      },
+      {
+        "id": "3",
+        "floors": 24,
+        "drawing_label": "砼24"
+      },
+      {
+        "id": "4",
+        "floors": 24,
+        "drawing_label": "砼24"
+      }
+    ],
+    "conflict_sources": [
+      "S5",
+      "S6"
+    ],
+    "conflict_floor_range": [
+      21,
+      25
+    ]
+  },
   "sources": [
+    {
+      "id": "G01",
+      "publisher": "杭州市规划和自然资源局",
+      "title": "浦乐单元R21-21a地块保障性住房项目（共有产权房）竣工总平面图",
+      "url": "https://ghzy.hangzhou.gov.cn/col/col1228968948/art/2026/art_111eea0c0b984d20b8cdf9916c433f8b.html",
+      "attachment_url": "https://zdzggs.hzsgis.com:5443/wwgs/download?materialFileId=14663057",
+      "published": "2026-10-28",
+      "retrieved_on": "2026-11-30",
+      "type": "government_asbuilt_plan",
+      "locator": "第1页，1#—4#楼各自轮廓内的砼24标注",
+      "adopted": ["四幢地上24层", "地上最高24层"],
+      "caveat": "图面层数依据；89-A所属楼号未定位，不能将模型层高、轮廓及邻户内部视为实测。"
+    },
     {
       "id": "S1",
       "publisher": "杭州市民政局",

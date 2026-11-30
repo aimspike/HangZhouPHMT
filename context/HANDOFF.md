@@ -6,6 +6,14 @@
 
 `references/README.md`为总目录，`references/phmt/drawings/README.md`为本批明细；`scripts/build_reference_catalog.py`读取manifest、校验原件hash、渲染缩略图、生成可搜索/分类图文目录、24页带目录/书签/页码跳转的PDF及ZIP/CSV。公开副本在`docs/library/phmt-drawings/`，main路径`/preview/main/library/phmt-drawings/`；根README、仓库展示首页和小区资料页增加入口。旧work候选包保留，未提交工作目录或下载凭据。未修改应用HTML、几何、模型或烘焙，无需重建房屋/重烘焙；只推main，release按既有规则保持。
 
+## 最高楼层资料整合（2026-11-30）
+
+用户要求根据现有资料确认最高楼层并整合。干净main快进同步后，先复读S5/S6平台正文均为21—25F，再读取资料归档任务本轮带入的G01官方竣工总平（2026-10-28，第1页1:500）：逐栋核对1#、2#、3#、4#均标“砼24”，采用**四幢地上24层，最高24层**。平台21—25保留为差异，不用于新默认。E03图有185/195/240㎡及21F，与本项目资料不符，不采用作层数依据；不改另一任务的原件归档。原件hash和裁图见`validation/building-height-sources.json`及`building-height-1/2/3/4.webp`。
+
+`src/building-profile.json`统一记录逐栋24层、官方来源、平台差异、复核日期、默认18层/3m与历史控件边界；构建器内嵌配置、来源链接和文字。模板初始及运行时透明楼栋总层数26→24，新浏览所在层/总层数均1—24，总层数不低于所在层。已有旧设置在原floor1—60/total1—70范围内只读恢复，超24显示“历史自定义，仅作示意”，不写回；保存/账号同步继续暂停。未修改interior.js中的未渲染初始化种子（首次updateFloor立即按新配置重建），避免无意义改变静态烘焙输入哈希。户型墙门、楼栋轮廓、周边程序化环境、层高假设、太阳方向/曝光与烘焙均保持；无需重烘焙。
+
+本地`validation/building-height.json`通过桌面1280、手机390/320、740横屏及Windows WebKit共5环境：默认18/24、实际控件最高24、首层、总层数随所在层提升、层高端点、整栋/平面/室内及昼夜；4组旧记录（含18/26、60/70、26/26、缺总层数）只读恢复，0次写入。219图、13PBR纹理、建筑快照一致、屋顶0缺口、无JS/Shader错误及外部请求。`building-height-render-quality.json`通过桌面/微信UA/缺HDR与depth扩展回退；`building-height-offline.json`带家具单HTML离线通过；Pages8项装配通过。实际WebGL截图在`work/building-height/captures/`，手机均为模拟。构建41,602,894字节，规范化SHA256 `09005086cbc1f54d6931b10da019544352582df77a3ef90ffe752224f3b60a7e`。公开部署结果随后补记。仅推main，不推进release。此前“总楼层默认26、范围1—70”由本条覆盖。
+
 ## 近期开发日志汇总（2026-11-26）
 
 用户要求把效果提升、功能开发等近期修改整理成 list 写入开发日志。已在 [DEVELOPMENT.md 开发日志](DEVELOPMENT.md#recent-changes)汇总2026-11-24—26的修改，按效果 / 模型、功能 / 交互、开发流程 / 资料 / 发布分类，关联功能提交及效果报告 / 验证记录。汇总截至main `2bb14ab`、release `329dd49`，明确区分历史亮度试验、当前四时段固定曝光、VIS-04待修、VIS-05仅main已修和保存同步暂停；T02–T06保持既有待办状态。README增加直接入口。本轮为文档整理，不修改应用或烘焙，不推进release。

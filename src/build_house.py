@@ -4,6 +4,7 @@ import shutil
 import json
 import base64
 import hashlib
+from html import escape
 from wall_junctions import junction_fills
 
 SOURCE = Path(__file__).resolve().parent
@@ -11,6 +12,17 @@ ROOT = SOURCE.parent
 OUTPUT = ROOT / 'docs'
 OUTPUT.mkdir(exist_ok=True)
 html = (SOURCE / 'house.template.html').read_text(encoding='utf-8')
+building_profile = json.loads((SOURCE/'building-profile.json').read_text(encoding='utf-8'))
+if (building_profile['floorRange'][-1] != building_profile['maxFloors']
+        or len(building_profile['buildings']) != building_profile['buildingCount']
+        or max(b['floors'] for b in building_profile['buildings']) != building_profile['maxFloors']):
+    raise ValueError('Building floor range and maximum must agree')
+html = html.replace('/*__BUILDING_PROFILE__*/', json.dumps(building_profile, ensure_ascii=False).replace('</', '<\\/'))
+html = html.replace('/*__MAX_FLOORS__*/', str(building_profile['maxFloors']))
+html = html.replace('/*__BUILDING_COUNT__*/', str(building_profile['buildingCount']))
+html = html.replace('/*__BUILDING_CHECKED_ON__*/', escape(building_profile['checkedOn']))
+building_sources = ' · '.join(f'<a href="{escape(s["url"], quote=True)}" target="_blank" rel="noopener noreferrer">{escape(s["title"])}</a>' for s in building_profile['sources'])
+html = html.replace('/*__BUILDING_SOURCES__*/', building_sources)
 html = html.replace('/*__FALLBACK_PLAN__*/', (ROOT/'plans/restored-floor-plan.svg').read_text(encoding='utf-8'))
 html = html.replace('/*__APPRECIATION_IMAGE__*/', 'data:image/png;base64,' + base64.b64encode((ROOT/'assets/wechat-appreciation.png').read_bytes()).decode('ascii'))
 for marker, filename in [('THREE','three.min.js'),('ORBIT','OrbitControls.js'),('LUCIDE','lucide-lite.js'),('FXAA','FXAAShader.js'),('REBUILD_ASSETS','asset-rebuild.js'),('RENDER_QUALITY','render-quality.js'),('STATIC_LIGHTING','static-lighting.js'),('ENVIRONMENT','environment.js'),('INTERIOR','interior.js'),('DECOR_PRESET_A','decor-preset-a.js'),('SETTINGS_STORAGE','settings-storage.js'),('APPRECIATION','appreciation.js')]:

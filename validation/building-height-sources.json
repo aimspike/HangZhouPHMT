@@ -1,0 +1,112 @@
+{
+  "checkedOn": "2026-11-30",
+  "method": "Poppler render of complete official page at 4400x4331, then manual visual review of all four labelled buildings; lossless unaltered crops",
+  "result": "verified",
+  "buildingCount": 4,
+  "floorRange": [
+    24,
+    24
+  ],
+  "maxFloors": 24,
+  "caveat": "1—4号楼地上层数按官方竣工总平图的砼24标注；89-A所属楼号未定位，楼栋轮廓与邻户内部仍为示意，3m层高不是实测值。",
+  "official": {
+    "id": "G01",
+    "title": "官方竣工总平（2026-10-28）",
+    "url": "https://ghzy.hangzhou.gov.cn/col/col1228968948/art/2026/art_111eea0c0b984d20b8cdf9916c433f8b.html",
+    "attachmentUrl": "https://zdzggs.hzsgis.com:5443/wwgs/download?materialFileId=14663057",
+    "sha256": "67ad166dc3f86521c5505e34c796bd74a5d83d99e0c4dd1a426fd88ac604bef5",
+    "locator": "第1页，1#、2#、3#、4#楼各自轮廓内均标注砼24。",
+    "file": "references/phmt/drawings/files/G01-official-asbuilt-plan-20261028.pdf",
+    "page": 1,
+    "renderSize": [
+      4400,
+      4331
+    ],
+    "buildings": [
+      {
+        "id": "1",
+        "floors": 24,
+        "drawingLabel": "砼24",
+        "cropBox": [
+          2500,
+          2300,
+          3090,
+          2690
+        ],
+        "crop": "validation/building-height-1.webp",
+        "cropSha256": "74cda45f28ef16fb29700063c1d9090998ef7ef01bc5bfa1e16510c8ebcb2168"
+      },
+      {
+        "id": "2",
+        "floors": 24,
+        "drawingLabel": "砼24",
+        "cropBox": [
+          1750,
+          2580,
+          2430,
+          2950
+        ],
+        "crop": "validation/building-height-2.webp",
+        "cropSha256": "4ba1daaaeaef16dc913f68a4d4223601e357fcd0bfcae3801b931c5d55e720b0"
+      },
+      {
+        "id": "3",
+        "floors": 24,
+        "drawingLabel": "砼24",
+        "cropBox": [
+          1080,
+          1370,
+          2040,
+          1830
+        ],
+        "crop": "validation/building-height-3.webp",
+        "cropSha256": "395c11442e02c90c00c618d96e0cd870be583a381f08a547c1b4fce1bc0bcc7d"
+      },
+      {
+        "id": "4",
+        "floors": 24,
+        "drawingLabel": "砼24",
+        "cropBox": [
+          2070,
+          1090,
+          2780,
+          1510
+        ],
+        "crop": "validation/building-height-4.webp",
+        "cropSha256": "57cb9d9064ef2f359e3e1b5e1e0785d78ac0f44e4c5c2cf3c63a3f77d6a40c3d"
+      }
+    ],
+    "pageRecheck": {
+      "httpStatus": 200,
+      "checkedOn": "2026-11-30",
+      "attachmentLinked": true,
+      "bodySha256": "d63f964ea8664a951eaa33b4ceabefc9e7afdff63ecf22d0d50e02935082c5ce"
+    }
+  },
+  "conflictingPlatforms": [
+    {
+      "id": "S5",
+      "url": "https://hz.newhouse.fang.com/loupan/2010201150/housedetail.htm",
+      "observedFloorText": "21-25F，4幢，2T4",
+      "httpStatus": 200,
+      "bodySha256": "df7af8d180ef822189cd168a78bf34319d12707fd065757eb8afcfb0b3a935da"
+    },
+    {
+      "id": "S6",
+      "url": "https://hz.cdgoufangtong.com/building/7842?category=hot",
+      "observedFloorText": "21-25F",
+      "httpStatus": 200,
+      "bodySha256": "5e1d4fdf4dd1f173174384e6d8147ef7d1b39c6135c2612e098f3daaa9755134"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "E03",
+      "reason": "185/195/240 square metres and 21F conflict with this project and the official plan; not used as floor evidence"
+    },
+    {
+      "id": "P03",
+      "reason": "2022 early planning version does not supersede the 2026 as-built plan"
+    }
+  ]
+}
