@@ -177,6 +177,8 @@ python src/build_house.py
 
 资料已完成[隐私复核与处理](context/PRIVACY_REVIEW.md)：早期合同性质原照移出公开库，G01/G04及其预览、资料册和ZIP提供脱敏版；赞赏付款码保留。
 
+新增：[客厅落地窗变更专题](references/phmt/window-change-2025/README.md) · [在线图文目录](https://aimspike.github.io/HangZhouPHMT/preview/main/library/window-change-2025/)。已取得2025年8月25日公示转载、15页优化方案与配套资料，方案第8页记载89㎡边套客厅900mm窗台窗改落地窗，内侧仍设置900mm高内衬墙；45页专题册及独立ZIP已入库。2026年阳台/设备平台封窗独立标注，尚缺规划批复及最终竣工节点。
+
 **[项目资料总目录](references/README.md)** · [建筑与户型资料册：19份资料](references/phmt/drawings/README.md) · [在线图文目录（main）](https://aimspike.github.io/HangZhouPHMT/preview/main/library/phmt-drawings/) · [24页合订PDF](references/phmt/drawings/catalog-redacted.pdf)
 
 2026-11-30已将此前收集的19份资料全部入库，包含官方竣工总平与配套文件、A/B/C三种销售户型、早期规划、楼栋户型分布、沙盘与施工照片、西侧公租房对照。G01/G04提供脱敏副本，其余原件、水印、编号、采集日期与来源保留；完整施工图/CAD和开发商首发楼书线索单独列出。

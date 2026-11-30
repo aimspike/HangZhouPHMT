@@ -167,8 +167,8 @@ def build_pdf(data):
             footer(item['booklet_pages'][index])
             document.showPage()
     document.bookmarkPage('leads')
-    document.addOutlineEntry('后续补充线索（尚未取得）', 'leads')
-    text('后续补充线索（尚未取得）', 32, 558, 22)
+    document.addOutlineEntry('补充线索与后续归档', 'leads')
+    text('补充线索与后续归档', 32, 558, 22)
     y = 517
     for lead in data['leads']:
         y = text(lead['id'] + ' · ' + lead['title'], 32, y, 12)
@@ -210,7 +210,7 @@ def build():
         rows.append(f'<tr><td><a href="#{item["id"]}" data-jump>{item["id"]}</a></td><td>{esc(item["title"])}</td><td>{LABELS[item["category"]]}</td><td><a href="catalog-redacted.pdf#page={pages[0]}">{page_label}</a></td></tr>')
     filters = '<button data-filter="all" aria-pressed="true">全部 19</button>' + ''.join(
         f'<button data-filter="{key}" aria-pressed="false">{label} {sum(i["category"]==key for i in items)}</button>' for key, label in LABELS.items())
-    leads = ''.join(f'<div class="lead"><b>{lead["id"]} · {esc(lead["title"])}</b><p>{esc(lead["status"])}</p><p>{esc(lead["use"])}</p><a href="{esc(lead["url"])}" target="_blank" rel="noopener">查看线索 ↗</a></div>' for lead in data['leads'])
+    leads = ''.join(f'<div class="lead"><b>{lead["id"]} · {esc(lead["title"])}</b><p>{esc(lead["status"])}</p><p>{esc(lead["use"])}</p><a href="{esc(lead["url"])}" target="_blank" rel="noopener">查看来源 ↗</a>' + (f' · <a href="{esc(lead["archived_url"])}">已归档专题 ↗</a>' if lead.get('archived_url') else '') + '</div>' for lead in data['leads'])
     template = (ROOT / 'scripts/reference_catalog.template.html').read_text(encoding='utf-8')
     for key, value in {'FILTERS': filters, 'CARDS': '\n'.join(cards), 'ROWS': '\n'.join(rows), 'LEADS': leads}.items():
         template = template.replace('@@' + key + '@@', value)
@@ -225,7 +225,8 @@ def build():
     lines = ['# 璞荟铭庭建筑与户型资料目录', '',
              '[图文目录](index.html) · [24页脱敏合订册](catalog-redacted.pdf) · [公开资料与目录ZIP](phmt-drawings-redacted.zip) · [CSV目录](sources.csv) · [详细来源及SHA256](manifest.json)', '',
              '**采集：2026-11-26；入库及隐私复核：2026-11-30。** 共19份公开资料（G01/G04为脱敏副本），4份PDF共6页、15张图片；保留G/H/P/E/R/N编号。', '',
-             'G01为官方盖章竣工总平（1:500）；H01-H03为A89/B89/C65销售户型；P03为早期小区总平；E02为楼栋与户型分布示意。', '']
+             'G01为官方盖章竣工总平（1:500）；H01-H03为A89/B89/C65销售户型；P03为早期小区总平；E02为楼栋与户型分布示意。', '',
+             '**新增：[客厅落地窗与外立面优化变更专题](../window-change-2025/README.md)**，含2025年完整15页方案、公示和配套附件、45页专题册；2026年相关封窗事项独立标注，不计入本目录原19份资料。', '']
     for category, label in LABELS.items():
         lines += ['## ' + label, '', '| 编号 | 内容与原件 | 来源及资料日期 | 册内页码 |', '| --- | --- | --- | --- |']
         for item in items:
@@ -238,8 +239,8 @@ def build():
     lines += ['## 来源、版本与使用范围', ''] + ['- ' + note for note in data['notes']] + [
         '- R01为售楼沙盘照片，R02为施工阶段照片，拍摄日期未标；均不代表当前建成现状。',
         '- 每份原件的来源页、图片/附件URL、采集日、尺寸/页数与SHA256保存在manifest.json。',
-        '- 合订册和缩略图为阅览衍生文件；图纸量读请打开原件。版权归原权利人。', '', '## 后续补充线索', '',
-        '以下入口在2026-11-26收集时尚未取得相关文件，不计入19份原件；登录权限和页面内容可能变化。', '']
+        '- 合订册和缩略图为阅览衍生文件；图纸量读请打开原件。版权归原权利人。', '', '## 补充线索与后续归档', '',
+        '以下为2026-11-26保留的入口；L03于2026-11-30补齐到独立专题，其余缺件按当前状态说明。专题不计入原19份资料；访问权限和页面内容可能变化。', '']
     lines += [f"- **{lead['id']} [{lead['title']}]({lead['url']})**：{lead['status']}。{lead['use']}" for lead in data['leads']]
     write_text(LIB / 'README.md', '\n'.join(lines) + '\n')
     package_files = ['README.md', 'manifest.json', 'sources.csv', 'index.html', 'catalog-redacted.pdf']

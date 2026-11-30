@@ -1,5 +1,13 @@
 # Codex 续接上下文
 
+## 客厅落地窗变更资料专题（2026-11-30）
+
+按用户要求查找曾修改的客厅落地窗方案并入库。干净main按git-sync-before-feature快进同步后，从phmt.site公开门户取得2025年8月25日开发商署名公示的5张全文截图、15页《外立面优化提升方案》、1页未填确认书及6页公证指引，另取8月23日汇总票数图和2026年13页阳台/设备平台封窗选项。共6组/10个公开源文件/41页或张；`references/phmt/window-change-2025/`为源，`docs/library/window-change-2025/`为公开副本。`build_window_change_catalog.py`生成41张预览、45页带书签专题册、ZIP、CSV与哈希目录；旧19份/24页基础册保持独立，L03从未核验线索更新为已归档并链接专题。
+
+W01第8页是89㎡边套东西向客厅900mm高窗台窗改落地窗前后立面，第9/10页是89㎡/65㎡中间套南向卧室。公示明确内侧设置900mm高内衬墙，不能理解为室内全高通透；变更最终以规划批复意见为准。本轮未取得规划变更批复、完整公证书或最终外窗竣工节点。公众号原链接直连触发环境验证，未绕过；资料明确为开发商署名附件的社区转载，社区票数及会谈不冒称部门批复。2026封窗是另一事项，W06单列。
+
+配套W03示例签名、人像、账号/业务记录与W05右侧个人批注栏已真正删除并栅格化重建，无隐藏文本/原对象；所有源PDF清理元数据。下载原件/网页/OCR仅`.local/`和`work/`，不提交。付款赞赏码保持。没有据公示修改房屋几何、应用HTML或烘焙。仅推main，不推进release；验证入口`verify_window_change_archive.py`与`verify-window-change-catalog.cjs`，结果在`validation/window-change-*.json`。
+
 ## 资料隐私清理（2026-11-30）
 
 用户要求检查全部资料、脱敏并移除高风险合同性质文件，随后明确赞赏付款二维码保留。高风险早期`references/apartment-original.jpg`包含签名、指印、合同用章及背景二维码，已撤出公开文件，仅在Git忽略的本地私有目录保留；引用改为复原平面图。G01图框姓名、G04联系人/电话删除后栅格化重建为无隐藏文字/表单/附件/元数据的公开PDF，改用`G01-asbuilt-plan-redacted.pdf`与`G04-design-tender-redacted.pdf`。预览、`catalog-redacted.pdf`、`phmt-drawings-redacted.zip`、CSV/JSON与网站副本统一重建，旧路径列入`scripts/privacy-blocked-paths.json`防回流。姓名号码不写报告，赞赏码原文件hash及内嵌保持。

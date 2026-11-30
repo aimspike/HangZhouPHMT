@@ -23,6 +23,10 @@ G01为2026年官方竣工总平，P/N为2022年早期方案，H/E为平台转载
 
 ## 其他已有资料
 
+**新增：[客厅落地窗与外立面优化变更专题](phmt/window-change-2025/README.md)** · [图文预览](phmt/window-change-2025/index.html) · [45页专题册](phmt/window-change-2025/window-change-dossier.pdf) · [专题ZIP](phmt/window-change-2025/window-change-reviewed.zip) · [在线浏览（main）](https://aimspike.github.io/HangZhouPHMT/preview/main/library/window-change-2025/)
+
+6组资料、10个公开源文件、41页/张；核心为2025年8月25日公示及15页方案，方案第8页为89㎡边套客厅落地窗前后对比，内侧900mm高内衬墙仍保留。2026年阳台/设备平台封窗单列，公示不代替规划批复及最终竣工节点。示例签名、人像和个人业务记录已脱敏。
+
 | 资料 | 入口 | 性质及用途 |
 | --- | --- | --- |
 | 89-A户型公开参考 | [复原平面图](../plans/restored-floor-plan.svg) | 合同性质原照含签名、指印及合同用章，已移出公开仓库；公开仅提供无个人字段的复原图 |
