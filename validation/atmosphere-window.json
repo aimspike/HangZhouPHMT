@@ -1,0 +1,917 @@
+{
+  "date": "2026-12-01",
+  "url": "http://127.0.0.1:8887/docs/",
+  "scope": "Chrome WebGL1; desktop and mobile/WeChat UA simulation, not physical devices",
+  "cases": [
+    {
+      "id": "pc",
+      "width": 1280,
+      "height": 900,
+      "geometry": {
+        "source": {
+          "id": "external-window-2025",
+          "source": "references/phmt/window-change-2025/window-change-dossier.pdf",
+          "page": 12,
+          "attachmentSource": "references/phmt/window-change-2025/files/W01-facade-window-optimization-20250825.pdf",
+          "attachmentPage": 8,
+          "figure": "二、外窗：89方边套户型，客厅900mm高窗台窗户变更为落地窗 / 调整后立面",
+          "type": "89-A",
+          "scope": "客厅一块宽幅通高玻璃＋一列窄窗，900mm处横档仅在窄列；按2026-12-01用户最新要求拆除窗下墙与内衬墙，室内外均为落地玻璃；生活阳台、南北设备平台不封窗。",
+          "orientation": "PDF东边套外侧正视为左宽右窄；当前西边套镜像后外侧正视为左窄右宽，窄列在北端。",
+          "status": "分格拓扑按指定立面；宽窄比例约2:1按图面近似，窗净宽/完整窗高/节点厚度未标注，沿用近似值；非竣工节点认定。"
+        },
+        "parts": [
+          {
+            "id": "living-window-2025",
+            "role": "exterior-glass",
+            "bakeId": 53,
+            "position": [
+              -0.065,
+              1.0882500000000002,
+              4.675
+            ],
+            "size": [
+              0.025,
+              2.2235,
+              2.35
+            ],
+            "lo": -0.0235,
+            "hi": 2.2
+          },
+          {
+            "id": "living-window-2025",
+            "role": "vertical-frame",
+            "bakeId": 54,
+            "position": [
+              -0.065,
+              1.0882500000000002,
+              3.5175
+            ],
+            "size": [
+              0.05,
+              2.2235,
+              0.035
+            ],
+            "lo": -0.0235,
+            "hi": 2.2
+          },
+          {
+            "id": "living-window-2025",
+            "role": "vertical-frame",
+            "bakeId": 55,
+            "position": [
+              -0.065,
+              1.0882500000000002,
+              4.283333333333333
+            ],
+            "size": [
+              0.05,
+              2.2235,
+              0.035
+            ],
+            "lo": -0.0235,
+            "hi": 2.2
+          },
+          {
+            "id": "living-window-2025",
+            "role": "vertical-frame",
+            "bakeId": 56,
+            "position": [
+              -0.065,
+              1.0882500000000002,
+              5.8325
+            ],
+            "size": [
+              0.05,
+              2.2235,
+              0.035
+            ],
+            "lo": -0.0235,
+            "hi": 2.2
+          },
+          {
+            "id": "living-window-2025",
+            "role": "horizontal-frame",
+            "bakeId": 57,
+            "position": [
+              -0.065,
+              -0.011,
+              4.675
+            ],
+            "size": [
+              0.05,
+              0.025,
+              2.35
+            ],
+            "lo": -0.0235,
+            "hi": 0.0015000000000000013
+          },
+          {
+            "id": "living-window-2025",
+            "role": "horizontal-frame",
+            "bakeId": 58,
+            "position": [
+              -0.065,
+              0.9,
+              3.8916666666666666
+            ],
+            "size": [
+              0.05,
+              0.050000000000000044,
+              0.7833333333333333
+            ],
+            "lo": 0.875,
+            "hi": 0.925
+          },
+          {
+            "id": "living-window-2025",
+            "role": "horizontal-frame",
+            "bakeId": 59,
+            "position": [
+              -0.065,
+              2.1875,
+              4.675
+            ],
+            "size": [
+              0.05,
+              0.02499999999999991,
+              2.35
+            ],
+            "lo": 2.1750000000000003,
+            "hi": 2.2
+          }
+        ],
+        "platformEnclosures": false
+      },
+      "opening": {
+        "rays": 28,
+        "blocked": [],
+        "glassCollision": true
+      },
+      "junction": {
+        "samples": 30,
+        "gaps": [],
+        "minHeight": 0.0015000000745057918,
+        "maxHeight": 0.0015000000745058056,
+        "frameTop": 0.0015000000000000013,
+        "returns": [
+          {
+            "id": "living-window-2025",
+            "room": "living",
+            "bakeId": 120,
+            "position": [
+              -0.02,
+              -0.016,
+              4.675
+            ],
+            "box": [
+              0.04,
+              0.035,
+              2.35
+            ],
+            "finishedFloor": 0.0015,
+            "materialRooms": [
+              null,
+              "living"
+            ]
+          }
+        ],
+        "continuousUV": true
+      },
+      "fixedStoreyHeight": 3,
+      "roofGaps": 0,
+      "states": [
+        {
+          "time": "morning",
+          "on": false,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "morning",
+          "on": true,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "noon",
+          "on": false,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "noon",
+          "on": true,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "dusk",
+          "on": false,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "dusk",
+          "on": true,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "night",
+          "on": false,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "night",
+          "on": true,
+          "reflection": "Blender Cycles static bases + PMREM"
+        }
+      ],
+      "doorMotion": "passed",
+      "doorClosure": "passed",
+      "furnitureClearance": "passed",
+      "allModes": "passed",
+      "writes": 0,
+      "overflow": false
+    },
+    {
+      "id": "wechat",
+      "width": 390,
+      "height": 844,
+      "mobile": true,
+      "geometry": {
+        "source": {
+          "id": "external-window-2025",
+          "source": "references/phmt/window-change-2025/window-change-dossier.pdf",
+          "page": 12,
+          "attachmentSource": "references/phmt/window-change-2025/files/W01-facade-window-optimization-20250825.pdf",
+          "attachmentPage": 8,
+          "figure": "二、外窗：89方边套户型，客厅900mm高窗台窗户变更为落地窗 / 调整后立面",
+          "type": "89-A",
+          "scope": "客厅一块宽幅通高玻璃＋一列窄窗，900mm处横档仅在窄列；按2026-12-01用户最新要求拆除窗下墙与内衬墙，室内外均为落地玻璃；生活阳台、南北设备平台不封窗。",
+          "orientation": "PDF东边套外侧正视为左宽右窄；当前西边套镜像后外侧正视为左窄右宽，窄列在北端。",
+          "status": "分格拓扑按指定立面；宽窄比例约2:1按图面近似，窗净宽/完整窗高/节点厚度未标注，沿用近似值；非竣工节点认定。"
+        },
+        "parts": [
+          {
+            "id": "living-window-2025",
+            "role": "exterior-glass",
+            "bakeId": 53,
+            "position": [
+              -0.065,
+              1.0882500000000002,
+              4.675
+            ],
+            "size": [
+              0.025,
+              2.2235,
+              2.35
+            ],
+            "lo": -0.0235,
+            "hi": 2.2
+          },
+          {
+            "id": "living-window-2025",
+            "role": "vertical-frame",
+            "bakeId": 54,
+            "position": [
+              -0.065,
+              1.0882500000000002,
+              3.5175
+            ],
+            "size": [
+              0.05,
+              2.2235,
+              0.035
+            ],
+            "lo": -0.0235,
+            "hi": 2.2
+          },
+          {
+            "id": "living-window-2025",
+            "role": "vertical-frame",
+            "bakeId": 55,
+            "position": [
+              -0.065,
+              1.0882500000000002,
+              4.283333333333333
+            ],
+            "size": [
+              0.05,
+              2.2235,
+              0.035
+            ],
+            "lo": -0.0235,
+            "hi": 2.2
+          },
+          {
+            "id": "living-window-2025",
+            "role": "vertical-frame",
+            "bakeId": 56,
+            "position": [
+              -0.065,
+              1.0882500000000002,
+              5.8325
+            ],
+            "size": [
+              0.05,
+              2.2235,
+              0.035
+            ],
+            "lo": -0.0235,
+            "hi": 2.2
+          },
+          {
+            "id": "living-window-2025",
+            "role": "horizontal-frame",
+            "bakeId": 57,
+            "position": [
+              -0.065,
+              -0.011,
+              4.675
+            ],
+            "size": [
+              0.05,
+              0.025,
+              2.35
+            ],
+            "lo": -0.0235,
+            "hi": 0.0015000000000000013
+          },
+          {
+            "id": "living-window-2025",
+            "role": "horizontal-frame",
+            "bakeId": 58,
+            "position": [
+              -0.065,
+              0.9,
+              3.8916666666666666
+            ],
+            "size": [
+              0.05,
+              0.050000000000000044,
+              0.7833333333333333
+            ],
+            "lo": 0.875,
+            "hi": 0.925
+          },
+          {
+            "id": "living-window-2025",
+            "role": "horizontal-frame",
+            "bakeId": 59,
+            "position": [
+              -0.065,
+              2.1875,
+              4.675
+            ],
+            "size": [
+              0.05,
+              0.02499999999999991,
+              2.35
+            ],
+            "lo": 2.1750000000000003,
+            "hi": 2.2
+          }
+        ],
+        "platformEnclosures": false
+      },
+      "opening": {
+        "rays": 28,
+        "blocked": [],
+        "glassCollision": true
+      },
+      "junction": {
+        "samples": 30,
+        "gaps": [],
+        "minHeight": 0.0015000000745057918,
+        "maxHeight": 0.0015000000745058056,
+        "frameTop": 0.0015000000000000013,
+        "returns": [
+          {
+            "id": "living-window-2025",
+            "room": "living",
+            "bakeId": 120,
+            "position": [
+              -0.02,
+              -0.016,
+              4.675
+            ],
+            "box": [
+              0.04,
+              0.035,
+              2.35
+            ],
+            "finishedFloor": 0.0015,
+            "materialRooms": [
+              null,
+              "living"
+            ]
+          }
+        ],
+        "continuousUV": true
+      },
+      "fixedStoreyHeight": 3,
+      "roofGaps": 0,
+      "states": [
+        {
+          "time": "morning",
+          "on": false,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "morning",
+          "on": true,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "noon",
+          "on": false,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "noon",
+          "on": true,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "dusk",
+          "on": false,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "dusk",
+          "on": true,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "night",
+          "on": false,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "night",
+          "on": true,
+          "reflection": "Blender Cycles static bases + PMREM"
+        }
+      ],
+      "doorMotion": "passed",
+      "doorClosure": "passed",
+      "furnitureClearance": "passed",
+      "allModes": "passed",
+      "writes": 0,
+      "overflow": false
+    },
+    {
+      "id": "small",
+      "width": 320,
+      "height": 740,
+      "mobile": true,
+      "geometry": {
+        "source": {
+          "id": "external-window-2025",
+          "source": "references/phmt/window-change-2025/window-change-dossier.pdf",
+          "page": 12,
+          "attachmentSource": "references/phmt/window-change-2025/files/W01-facade-window-optimization-20250825.pdf",
+          "attachmentPage": 8,
+          "figure": "二、外窗：89方边套户型，客厅900mm高窗台窗户变更为落地窗 / 调整后立面",
+          "type": "89-A",
+          "scope": "客厅一块宽幅通高玻璃＋一列窄窗，900mm处横档仅在窄列；按2026-12-01用户最新要求拆除窗下墙与内衬墙，室内外均为落地玻璃；生活阳台、南北设备平台不封窗。",
+          "orientation": "PDF东边套外侧正视为左宽右窄；当前西边套镜像后外侧正视为左窄右宽，窄列在北端。",
+          "status": "分格拓扑按指定立面；宽窄比例约2:1按图面近似，窗净宽/完整窗高/节点厚度未标注，沿用近似值；非竣工节点认定。"
+        },
+        "parts": [
+          {
+            "id": "living-window-2025",
+            "role": "exterior-glass",
+            "bakeId": 53,
+            "position": [
+              -0.065,
+              1.0882500000000002,
+              4.675
+            ],
+            "size": [
+              0.025,
+              2.2235,
+              2.35
+            ],
+            "lo": -0.0235,
+            "hi": 2.2
+          },
+          {
+            "id": "living-window-2025",
+            "role": "vertical-frame",
+            "bakeId": 54,
+            "position": [
+              -0.065,
+              1.0882500000000002,
+              3.5175
+            ],
+            "size": [
+              0.05,
+              2.2235,
+              0.035
+            ],
+            "lo": -0.0235,
+            "hi": 2.2
+          },
+          {
+            "id": "living-window-2025",
+            "role": "vertical-frame",
+            "bakeId": 55,
+            "position": [
+              -0.065,
+              1.0882500000000002,
+              4.283333333333333
+            ],
+            "size": [
+              0.05,
+              2.2235,
+              0.035
+            ],
+            "lo": -0.0235,
+            "hi": 2.2
+          },
+          {
+            "id": "living-window-2025",
+            "role": "vertical-frame",
+            "bakeId": 56,
+            "position": [
+              -0.065,
+              1.0882500000000002,
+              5.8325
+            ],
+            "size": [
+              0.05,
+              2.2235,
+              0.035
+            ],
+            "lo": -0.0235,
+            "hi": 2.2
+          },
+          {
+            "id": "living-window-2025",
+            "role": "horizontal-frame",
+            "bakeId": 57,
+            "position": [
+              -0.065,
+              -0.011,
+              4.675
+            ],
+            "size": [
+              0.05,
+              0.025,
+              2.35
+            ],
+            "lo": -0.0235,
+            "hi": 0.0015000000000000013
+          },
+          {
+            "id": "living-window-2025",
+            "role": "horizontal-frame",
+            "bakeId": 58,
+            "position": [
+              -0.065,
+              0.9,
+              3.8916666666666666
+            ],
+            "size": [
+              0.05,
+              0.050000000000000044,
+              0.7833333333333333
+            ],
+            "lo": 0.875,
+            "hi": 0.925
+          },
+          {
+            "id": "living-window-2025",
+            "role": "horizontal-frame",
+            "bakeId": 59,
+            "position": [
+              -0.065,
+              2.1875,
+              4.675
+            ],
+            "size": [
+              0.05,
+              0.02499999999999991,
+              2.35
+            ],
+            "lo": 2.1750000000000003,
+            "hi": 2.2
+          }
+        ],
+        "platformEnclosures": false
+      },
+      "opening": {
+        "rays": 28,
+        "blocked": [],
+        "glassCollision": true
+      },
+      "junction": {
+        "samples": 30,
+        "gaps": [],
+        "minHeight": 0.0015000000745057918,
+        "maxHeight": 0.0015000000745058056,
+        "frameTop": 0.0015000000000000013,
+        "returns": [
+          {
+            "id": "living-window-2025",
+            "room": "living",
+            "bakeId": 120,
+            "position": [
+              -0.02,
+              -0.016,
+              4.675
+            ],
+            "box": [
+              0.04,
+              0.035,
+              2.35
+            ],
+            "finishedFloor": 0.0015,
+            "materialRooms": [
+              null,
+              "living"
+            ]
+          }
+        ],
+        "continuousUV": true
+      },
+      "fixedStoreyHeight": 3,
+      "roofGaps": 0,
+      "states": [
+        {
+          "time": "morning",
+          "on": false,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "morning",
+          "on": true,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "noon",
+          "on": false,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "noon",
+          "on": true,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "dusk",
+          "on": false,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "dusk",
+          "on": true,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "night",
+          "on": false,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "night",
+          "on": true,
+          "reflection": "Blender Cycles static bases + PMREM"
+        }
+      ],
+      "doorMotion": "passed",
+      "doorClosure": "passed",
+      "furnitureClearance": "passed",
+      "allModes": "passed",
+      "writes": 0,
+      "overflow": false
+    },
+    {
+      "id": "landscape",
+      "width": 740,
+      "height": 360,
+      "mobile": true,
+      "geometry": {
+        "source": {
+          "id": "external-window-2025",
+          "source": "references/phmt/window-change-2025/window-change-dossier.pdf",
+          "page": 12,
+          "attachmentSource": "references/phmt/window-change-2025/files/W01-facade-window-optimization-20250825.pdf",
+          "attachmentPage": 8,
+          "figure": "二、外窗：89方边套户型，客厅900mm高窗台窗户变更为落地窗 / 调整后立面",
+          "type": "89-A",
+          "scope": "客厅一块宽幅通高玻璃＋一列窄窗，900mm处横档仅在窄列；按2026-12-01用户最新要求拆除窗下墙与内衬墙，室内外均为落地玻璃；生活阳台、南北设备平台不封窗。",
+          "orientation": "PDF东边套外侧正视为左宽右窄；当前西边套镜像后外侧正视为左窄右宽，窄列在北端。",
+          "status": "分格拓扑按指定立面；宽窄比例约2:1按图面近似，窗净宽/完整窗高/节点厚度未标注，沿用近似值；非竣工节点认定。"
+        },
+        "parts": [
+          {
+            "id": "living-window-2025",
+            "role": "exterior-glass",
+            "bakeId": 53,
+            "position": [
+              -0.065,
+              1.0882500000000002,
+              4.675
+            ],
+            "size": [
+              0.025,
+              2.2235,
+              2.35
+            ],
+            "lo": -0.0235,
+            "hi": 2.2
+          },
+          {
+            "id": "living-window-2025",
+            "role": "vertical-frame",
+            "bakeId": 54,
+            "position": [
+              -0.065,
+              1.0882500000000002,
+              3.5175
+            ],
+            "size": [
+              0.05,
+              2.2235,
+              0.035
+            ],
+            "lo": -0.0235,
+            "hi": 2.2
+          },
+          {
+            "id": "living-window-2025",
+            "role": "vertical-frame",
+            "bakeId": 55,
+            "position": [
+              -0.065,
+              1.0882500000000002,
+              4.283333333333333
+            ],
+            "size": [
+              0.05,
+              2.2235,
+              0.035
+            ],
+            "lo": -0.0235,
+            "hi": 2.2
+          },
+          {
+            "id": "living-window-2025",
+            "role": "vertical-frame",
+            "bakeId": 56,
+            "position": [
+              -0.065,
+              1.0882500000000002,
+              5.8325
+            ],
+            "size": [
+              0.05,
+              2.2235,
+              0.035
+            ],
+            "lo": -0.0235,
+            "hi": 2.2
+          },
+          {
+            "id": "living-window-2025",
+            "role": "horizontal-frame",
+            "bakeId": 57,
+            "position": [
+              -0.065,
+              -0.011,
+              4.675
+            ],
+            "size": [
+              0.05,
+              0.025,
+              2.35
+            ],
+            "lo": -0.0235,
+            "hi": 0.0015000000000000013
+          },
+          {
+            "id": "living-window-2025",
+            "role": "horizontal-frame",
+            "bakeId": 58,
+            "position": [
+              -0.065,
+              0.9,
+              3.8916666666666666
+            ],
+            "size": [
+              0.05,
+              0.050000000000000044,
+              0.7833333333333333
+            ],
+            "lo": 0.875,
+            "hi": 0.925
+          },
+          {
+            "id": "living-window-2025",
+            "role": "horizontal-frame",
+            "bakeId": 59,
+            "position": [
+              -0.065,
+              2.1875,
+              4.675
+            ],
+            "size": [
+              0.05,
+              0.02499999999999991,
+              2.35
+            ],
+            "lo": 2.1750000000000003,
+            "hi": 2.2
+          }
+        ],
+        "platformEnclosures": false
+      },
+      "opening": {
+        "rays": 28,
+        "blocked": [],
+        "glassCollision": true
+      },
+      "junction": {
+        "samples": 30,
+        "gaps": [],
+        "minHeight": 0.0015000000745057918,
+        "maxHeight": 0.0015000000745058056,
+        "frameTop": 0.0015000000000000013,
+        "returns": [
+          {
+            "id": "living-window-2025",
+            "room": "living",
+            "bakeId": 120,
+            "position": [
+              -0.02,
+              -0.016,
+              4.675
+            ],
+            "box": [
+              0.04,
+              0.035,
+              2.35
+            ],
+            "finishedFloor": 0.0015,
+            "materialRooms": [
+              null,
+              "living"
+            ]
+          }
+        ],
+        "continuousUV": true
+      },
+      "fixedStoreyHeight": 3,
+      "roofGaps": 0,
+      "states": [
+        {
+          "time": "morning",
+          "on": false,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "morning",
+          "on": true,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "noon",
+          "on": false,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "noon",
+          "on": true,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "dusk",
+          "on": false,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "dusk",
+          "on": true,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "night",
+          "on": false,
+          "reflection": "Blender Cycles static bases + PMREM"
+        },
+        {
+          "time": "night",
+          "on": true,
+          "reflection": "Blender Cycles static bases + PMREM"
+        }
+      ],
+      "doorMotion": "passed",
+      "doorClosure": "passed",
+      "furnitureClearance": "passed",
+      "allModes": "passed",
+      "writes": 0,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "result": "passed"
+}

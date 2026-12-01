@@ -2,15 +2,25 @@
 function createHouseEnvironment(options){
  const scene=options.scene,renderer=options.renderer,ground=options.ground,data=window.HOUSE_SITE_ENVIRONMENT;
  const group=new THREE.Group();group.name='phmt-site-context';scene.add(group);
- const skyUniforms={zenith:{value:new THREE.Color()},horizon:{value:new THREE.Color()},cloudColor:{value:new THREE.Color()},sunDir:{value:new THREE.Vector3()},night:{value:0},clock:{value:0},clouds:{value:1},contextEnabled:{value:1},contextPanorama:{value:null},contextLights:{value:null},eyeAltitude:{value:52.5}};
+ const skyPalettes={morning:{zenith:'#6d9dcc',horizon:'#f6c8a8',cloud:'#ffe4d2',glow:'#ffb18b',rose:'#eaa9bb',twilight:.85},noon:{zenith:'#347fc6',horizon:'#b2d7f1',cloud:'#f7fbff',glow:'#ffe7b0',rose:'#f7fbff',twilight:0},dusk:{zenith:'#595e9c',horizon:'#f1b085',cloud:'#f3c1ae',glow:'#ff9c6c',rose:'#d995bb',twilight:1}};
+ const skyUniforms={zenith:{value:new THREE.Color()},horizon:{value:new THREE.Color()},cloudColor:{value:new THREE.Color()},glowColor:{value:new THREE.Color()},roseColor:{value:new THREE.Color()},twilight:{value:0},sunDir:{value:new THREE.Vector3()},night:{value:0},clock:{value:0},clouds:{value:1},contextEnabled:{value:1},contextPanorama:{value:null},contextLights:{value:null},eyeAltitude:{value:52.5}};
  const skyMaterial=new THREE.ShaderMaterial({side:THREE.BackSide,depthWrite:false,toneMapped:false,uniforms:skyUniforms,
   vertexShader:'varying vec3 direction;void main(){direction=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}',
-  fragmentShader:`varying vec3 direction;uniform vec3 zenith,horizon,cloudColor,sunDir;uniform float night,clock,clouds,contextEnabled,eyeAltitude;uniform sampler2D contextPanorama,contextLights;
+  fragmentShader:`varying vec3 direction;uniform vec3 zenith,horizon,cloudColor,glowColor,roseColor,sunDir;uniform float twilight,night,clock,clouds,contextEnabled,eyeAltitude;uniform sampler2D contextPanorama,contextLights;
 float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 float noise(vec2 p){vec2 a=floor(p),b=fract(p);b=b*b*(3.0-2.0*b);return mix(mix(hash(a),hash(a+vec2(1.0,0.0)),b.x),mix(hash(a+vec2(0.0,1.0)),hash(a+1.0),b.x),b.y);}
 float fbm(vec2 p){return noise(p)*0.57+noise(p*2.03+8.1)*0.28+noise(p*4.07)*0.15;}
 void main(){vec3 d=normalize(direction);float h=max(d.y,0.0);vec3 color=mix(horizon,zenith,pow(h,0.45));
-vec2 uv=d.xz/(0.24+h)*1.8+vec2(clock*0.003,clock*0.001);float cloud=smoothstep(0.46,0.77,fbm(uv)+.10*fbm(uv*2.8+12.0))*smoothstep(-0.02,0.15,d.y)*clouds;color=mix(color,cloudColor,cloud*(0.84-night*0.36));
+float towardSun=pow(max(dot(d.xz/max(length(d.xz),.0001),sunDir.xz/max(length(sunDir.xz),.0001))*.5+.5,0.0),3.0);
+float warmBand=exp(-pow((h-.075)/.22,2.0))*twilight;
+color=mix(color,glowColor,warmBand*(.18+.38*towardSun));
+color=mix(color,roseColor,exp(-pow((h-.27)/.19,2.0))*twilight*.22);
+vec2 uv=d.xz/(0.24+h)*1.8+vec2(clock*0.003,clock*0.001);
+float cloudNoise=fbm(uv)+.10*fbm(uv*2.8+12.0);
+float cloud=smoothstep(0.46,0.77,cloudNoise)*smoothstep(-0.02,0.15,d.y)*clouds;
+float wisps=smoothstep(.53,.72,fbm(uv*vec2(.52,2.4)+6.8))*exp(-pow((h-.24)/.20,2.0))*twilight*clouds;
+vec3 cloudLight=mix(cloudColor,roseColor,twilight*(.18+.22*h));cloudLight=mix(cloudLight,glowColor,warmBand*towardSun*.48);
+color=mix(color,cloudLight,max(cloud*(.84-night*.36),wisps*.43));
 float s=max(dot(d,sunDir),0.0);color+=vec3(1.0,0.64,0.28)*pow(s,55.0)*(1.0-night)*0.19;color=mix(color,vec3(1.0,0.91,0.69),smoothstep(0.99975,0.99994,s)*(1.0-night));
 vec3 moon=normalize(vec3(-0.42,0.57,-0.7));float m=max(dot(d,moon),0.0);color+=vec3(0.25,0.34,0.5)*pow(m,95.0)*night*0.3;color=mix(color,vec3(0.8,0.86,0.91),smoothstep(0.9997,0.99995,m)*night);
 vec2 starUv=vec2(atan(d.z,d.x),asin(d.y))*260.0;vec2 cell=floor(starUv);float star=step(0.997,hash(cell))*(1.0-smoothstep(0.05,0.21,length(fract(starUv)-0.5)));color+=star*pow(night,4.0)*smoothstep(0.03,0.25,d.y)*(1.0-cloud)*vec3(0.7,0.8,1.0);
@@ -48,7 +58,7 @@ color=mix(color,distant,mask);gl_FragColor=vec4(color,1.0);
   // Keep the legacy platform only for the plan / context-off fallback.
   ground.visible=plan||!context;
   scene.background=new THREE.Color(plan?'#edf2ef':p.horizon);scene.fog=plan?null:new THREE.FogExp2(color(p.fog),p.id==='night'?.0018:.00125);
-  ground.material.color.copy(color(plan?'#e7ecea':'#a0ad98'));skyUniforms.zenith.value.copy(color(p.zenith));skyUniforms.horizon.value.copy(color(p.horizon));skyUniforms.cloudColor.value.copy(color(p.cloud));skyUniforms.sunDir.value.fromArray(p.direction);skyUniforms.night.value=p.night;skyUniforms.clouds.value=document.getElementById('showClouds').checked?1:0;siteContext.update(p,mode);
+  const palette=skyPalettes[p.id];ground.material.color.copy(color(plan?'#e7ecea':'#a0ad98'));skyUniforms.zenith.value.copy(color(palette?.zenith||p.zenith));skyUniforms.horizon.value.copy(color(palette?.horizon||p.horizon));skyUniforms.cloudColor.value.copy(color(palette?.cloud||p.cloud));skyUniforms.glowColor.value.copy(color(palette?.glow||p.horizon));skyUniforms.roseColor.value.copy(color(palette?.rose||p.cloud));skyUniforms.twilight.value=palette?.twilight||0;skyUniforms.sunDir.value.fromArray(p.direction);skyUniforms.night.value=p.night;skyUniforms.clouds.value=document.getElementById('showClouds').checked?1:0;siteContext.update(p,mode);
  }
  function tick(time,camera){sky.position.copy(camera.position);skyUniforms.clock.value=time/1000;skyUniforms.eyeAltitude.value=elevation+camera.position.y;}
  return {update,tick,setElevation,setLocation:id=>siteContext.setLocation(id),setOverview:value=>siteContext.setOverview(value),get bounds(){return siteContext.bounds;},localPoint:(...args)=>siteContext.localPoint(...args),get diagnostics(){return {...siteContext.diagnostics,visible:group.visible,sky:sky.visible,clouds:skyUniforms.clouds.value,preset:preset&&preset.id,floor:floorLevel,storeyHeight,elevation,contextOffset:group.position.y,groundHeight:ground.position.y,panorama:{radius:420,size:[width,height],projectionRadius:1200,eyeAltitude:skyUniforms.eyeAltitude.value,enabled:skyUniforms.contextEnabled.value===1,realPhoto:false,source:'P01 directional city/mountain synthesis',seamWrapped:true},texturesReady:2};}};

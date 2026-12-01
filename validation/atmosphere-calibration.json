@@ -1,0 +1,83 @@
+{
+  "url": "http://127.0.0.1:8887/docs/",
+  "scope": "Actual WebGL1 calibration, saved multiplier and legacy fallback; isolated storage",
+  "errors": [],
+  "cases": [
+    {
+      "time": "morning",
+      "fixtureGain": 0.5,
+      "exposurePresets": {
+        "morning": 1,
+        "noon": 0.92,
+        "dusk": 1.04,
+        "night": 0.86
+      },
+      "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+      "userLampMultiplier": 1,
+      "effectiveLampPower": 0.5,
+      "exposure": 0.86
+    },
+    {
+      "time": "noon",
+      "fixtureGain": 0.5,
+      "exposurePresets": {
+        "morning": 1,
+        "noon": 0.92,
+        "dusk": 1.04,
+        "night": 0.86
+      },
+      "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+      "userLampMultiplier": 1,
+      "effectiveLampPower": 0.5,
+      "exposure": 0.86
+    },
+    {
+      "time": "dusk",
+      "fixtureGain": 0.5,
+      "exposurePresets": {
+        "morning": 1,
+        "noon": 0.92,
+        "dusk": 1.04,
+        "night": 0.86
+      },
+      "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+      "userLampMultiplier": 1,
+      "effectiveLampPower": 0.5,
+      "exposure": 0.86
+    },
+    {
+      "time": "night",
+      "fixtureGain": 0.5,
+      "exposurePresets": {
+        "morning": 1,
+        "noon": 0.92,
+        "dusk": 1.04,
+        "night": 0.86
+      },
+      "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+      "userLampMultiplier": 1,
+      "effectiveLampPower": 0.5,
+      "exposure": 0.86
+    }
+  ],
+  "savedMultiplierRestored": false,
+  "persistenceSuspended": true,
+  "legacyFallback": {
+    "fixtureGain": 0.5,
+    "exposurePresets": {
+      "morning": 1,
+      "noon": 0.92,
+      "dusk": 1.04,
+      "night": 0.86
+    },
+    "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+    "time": "noon",
+    "userLampMultiplier": 1.8,
+    "effectiveLampPower": 0.9,
+    "exposure": 0.86
+  },
+  "offHasZeroLampEnergy": true,
+  "outsideExposureRetained": true,
+  "result": "passed",
+  "HTMLSHA256": "8d34d1c73ff959a7f5134bbbbff8dcfd4df97be65ad324b506685fb8c1a17016"
+}

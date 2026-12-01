@@ -112,9 +112,10 @@ def tube(name,points,radius=.012,mat='chrome',closed=False,surface=None):
 
 def move(o,p):o.location+=Vector(xyz(p));return o
 
-def sampled_slab(name,width,depth,height,mat):
+def sampled_slab(name,width,depth,height,mat,spacing=None):
     # Vertex transport needs interior floor samples, not four occluded corners.
-    n=12;vertices=[];faces=[];stride=n+1;plane=stride*stride
+    n=max(12,math.ceil(max(width,depth)/spacing)) if spacing else 12
+    vertices=[];faces=[];stride=n+1;plane=stride*stride
     for y in [0,height]:
         for k in range(stride):
             for j in range(stride):vertices.append(xyz((-width/2+width*j/n,y,-depth/2+depth*k/n)))
@@ -128,7 +129,22 @@ def sampled_slab(name,width,depth,height,mat):
     for p in me.polygons:p.use_smooth=False
     ob['preserve_surface']=True;return ob
 
-def ceramic_shell(name,profiles,planes=(),material='porcelain'):
+def ceramic_shell(name,profiles,planes=(),material='porcelain',sample_spacing=None):
+    if sample_spacing:
+        # Bake transport at interior deck/bowl points, rather than interpolate
+        # between an occluded rim and a few far corners across the whole deck.
+        dense=[];dense_planes=[]
+        for i,p in enumerate(profiles):
+            if i in planes:dense_planes.append(len(dense))
+            dense.append(p)
+            q=profiles[(i+1)%len(profiles)]
+            steps=math.ceil(max(abs(p[j]-q[j]) for j in (1,2,3,4))/sample_spacing)
+            for k in range(1,steps):
+                t=k/steps
+                r=(p[5] if len(p)>5 else .012)*(1-t)+(q[5] if len(q)>5 else .012)*t
+                dense.append((p[0] if p[1] else q[0],*(p[j]*(1-t)+q[j]*t for j in (1,2,3,4)),r))
+                if abs(p[3]-q[3])<1e-8:dense_planes.append(len(dense)-1)
+        profiles=dense;planes=dense_planes
     # Equal regular rings, with single vertices at poles. No collapsed fans.
     vertices=[];rings=[];faces=[];owners=[];count=96
     for kind,rx,rz,y,cz,*radius in profiles:
@@ -384,7 +400,8 @@ current='kitchen-east'
 # Local X is cabinet run, local +Z faces the room. Rotation maps it west.
 cube('toe kick',(0,.085,-.012),(2.49,.17,.51),'black',.002)
 cube('carcass bottom',(0,.17,.009),(2.494,.018,.602),'wood',.002)
-cube('stone worktop',(0,.91,.02),(2.56,.055,.67),'ceramic',.005,4)
+east_top=sampled_slab('stone worktop',2.56,.67,.055,'ceramic',spacing=.04)
+move(east_top,(0,.8825,.02))
 for x in [-1.256,1.256]:cube('side return',(x,.528,0),(.018,.714,.62),'oak',.002)
 cube('carcass backing',(0,.528,-.301),(2.494,.714,.018),'wood',.002)
 cube('counter front support',(0,.866,.287),(2.51,.038,.026),'wood',.002)
@@ -406,9 +423,9 @@ cube('counter front support',(-.015,.866,.275),(.964,.038,.026),'oak',.002)
 # Its right end butts against the east worktop instead of penetrating it.
 counter=ceramic_shell('single opening countertop',[
  ('rect',.515,.315,.8825,0,.002),('rect',.515,.315,.9355,0,.002),
- ('rect',.513,.313,.9375,0,.002),('rect',.414,.210,.9375,0,.027),
+ ('rect',.515,.315,.9375,0,.002),('rect',.414,.210,.9375,0,.027),
  ('rect',.414,.210,.9315,0,.027),('rect',.390,.185,.9315,0,.020),
- ('rect',.390,.185,.8825,0,.020)],planes=[0,2,3,4,5,6],material='ceramic')
+ ('rect',.390,.185,.8825,0,.020)],planes=[0,2,3,4,5,6],material='ceramic',sample_spacing=.014)
 move(counter,(-.015,0,0))
 seal=ceramic_shell('flush sink perimeter seal',[
  ('rect',.414,.210,.9345,0,.027),('rect',.414,.210,.9375,0,.027),
@@ -422,7 +439,7 @@ sink=ceramic_shell('satin stainless sink vessel',[
  ('rect',.28,.084,.793,0,.030),('ellipse',0,0,.793,0),('ellipse',0,0,.789,0),
  ('rect',.28,.084,.789,0,.030),('rect',.307,.104,.791,0,.036),('rect',.329,.127,.799,0,.040),
  ('rect',.347,.144,.835,0,.041),('rect',.352,.154,.925,0,.038),('rect',.365,.167,.936,0,.035)],
- planes=[2,3,12,13,14,15],material='stainless')
+ planes=[2,3,12,13,14,15],material='stainless',sample_spacing=.014)
 move(sink,(-.015,-.0045,0))
 move(lathe('sink strainer flange',[(0,.792),(.026,.792),(.028,.796),(.025,.799),(0,.799)],'stainless',48),(-.015,-.0045,0))
 for a in range(8):

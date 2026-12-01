@@ -21,17 +21,31 @@ def log(*s):print('STATIC_BAKE',round(time.monotonic()-START,1),*s,flush=True)
 def signature():
     return {p:hashlib.sha256((ROOT/p).read_text(encoding='utf-8').encode()).hexdigest() for p in ['src/house.template.html','src/interior.js','src/decor-preset-a.js','src/asset-rebuild.js','src/plan-layout.json','src/solar-presets.json']}
 def pack():
-    scale=.24
+    # Pack faces independently. Scaling the old per-mesh sheet also scaled
+    # its 3px gutters below one texel, allowing unrelated window faces to bleed.
+    scale=.30
+    faces=[]
+    for m in OLD:
+        regions=[[0,0,m['width'],m['height']]] if m.get('roof') else m['rects']
+        faces.extend((m,r) for r in regions)
     while True:
-        x=y=row=0;rects={}
-        for m in sorted(OLD,key=lambda m:m['height'],reverse=True):
-            w=max(12,math.ceil(m['width']*scale));h=max(12,math.ceil(m['height']*scale))
-            if x+w>SIZE:x=0;y+=row;row=0
-            if y+h>SIZE:break
-            rects[m['id']]=[x+2,y+2,w-4,h-4];x+=w;row=max(row,h)
-        else:return rects,scale
+        x=y=row=0;charts={m['id']:[] for m in OLD}
+        for m,r in sorted(faces,key=lambda item:item[1][3],reverse=True):
+            w=max(2,math.ceil((r[2]-1)*scale)+1);h=max(2,math.ceil((r[3]-1)*scale)+1)
+            if x+w+8>SIZE:x=0;y+=row;row=0
+            if y+h+8>SIZE:break
+            charts[m['id']].append({'source':r,'rect':[x+4,y+4,w,h]});x+=w+8;row=max(row,h+8)
+        else:return charts,scale
         scale*=.96
-RECTS,DENSITY=pack();log('atlas density scale',DENSITY)
+CHARTS,DENSITY=pack();RECTS={k:v[0]['rect'] for k,v in CHARTS.items()};log('atlas density scale',DENSITY)
+OLD_BY_ID={m['id']:m for m in OLD}
+
+def atlas_uv(bake_id,u,v):
+    m=OLD_BY_ID[bake_id];px=u*m['width'];py=v*m['height']
+    chart=min(CHARTS[bake_id],key=lambda c:max(c['source'][0]+.5-px,0,px-(c['source'][0]+c['source'][2]-.5))**2+max(c['source'][1]+.5-py,0,py-(c['source'][1]+c['source'][3]-.5))**2)
+    x,y,w,h=chart['source'];rx,ry,rw,rh=chart['rect']
+    a=max(0,min(1,(px-x-.5)/max(1,w-1)));b=max(0,min(1,(py-y-.5)/max(1,h-1)))
+    return ((rx+.5+a*(rw-1))/SIZE,(ry+.5+b*(rh-1))/SIZE)
 def xyz(p):return (p[0],-p[2],p[1])
 def mesh_key(o):
     # FNV over quantized local-plan position/normal is also implemented in JS.
@@ -82,9 +96,9 @@ def scene_setup(layout):
         for p,mi in zip(me.polygons,assigned):p.material_index=int(mi);p.use_smooth=not is_arch
         if not is_arch:me.normals_split_custom_set([xyz(n) for n in norm[receiver_idx].reshape(-1,3)])
         if is_arch:
-            uv=me.uv_layers.new(name='StaticIrradiance');uvs=np.array(o['uv2']).reshape(-1,2);rx,ry,rw,rh=RECTS[o['bakeId']]
+            uv=me.uv_layers.new(name='StaticIrradiance');uvs=np.array(o['uv2']).reshape(-1,2)
             for loop in me.loops:
-                u,v=uvs[loop.vertex_index];uv.data[loop.index].uv=((rx+u*rw)/SIZE,(ry+v*rh)/SIZE)
+                u,v=uvs[loop.vertex_index];uv.data[loop.index].uv=atlas_uv(o['bakeId'],u,v)
             architecture.append(ob)
             if not keep.all():
                 hidden=bpy.data.meshes.new('closed occluder');hidden.from_pydata([xyz(p) for p in pos],[],idx[~keep].tolist());hidden.update();occ=bpy.data.objects.new('roof exterior occluder',hidden);scene.collection.objects.link(occ)
@@ -104,7 +118,7 @@ def scene_setup(layout):
         first=np.full(len(o['positions'])//3,-1,dtype=np.int32)
         for loop in ob.data.loops:
             if first[loop.vertex_index]<0:first[loop.vertex_index]=offset+loop.index
-        lookup[mesh_key(o)]={'porcelain':any(data['materials'][g['material']].get('tag')=='porcelain' for g in o['groups']),'sampleLoops':first,'positions':np.array(o['positions']).reshape(-1,3),'normals':np.array(o['normals']).reshape(-1,3)}
+        lookup[mesh_key(o)]={'porcelain':any(data['materials'][g['material']].get('tag')=='porcelain' for g in o['groups']),'kitchenSurface':any(data['materials'][g['material']].get('room')=='kitchen' and data['materials'][g['material']].get('tag') in ['ceramic','stainless'] for g in o['groups']),'sampleLoops':first,'positions':np.array(o['positions']).reshape(-1,3),'normals':np.array(o['normals']).reshape(-1,3)}
         offset+=len(ob.data.loops)
     arch=join(architecture,'Architectural lightmap receiver');furn=join(furniture,'Furniture irradiance receiver') if furniture else None
     if furn:
@@ -145,23 +159,19 @@ def encode_png(name,array,ao=False,precision=8):
     return {'width':w,'height':h,'precision':precision,'image':'data:image/png;base64,'+base64.b64encode(blob).decode(),'encoding':'linear AO' if ao else f'sqrt-linear RGB{precision} / range 8','range':1 if ao else RANGE,'file':name+'.png'}
 
 def filter_atlas(values):
-    # Filter only inside each independent UV chart, preserving atlas gutters.
-    # This is low-frequency irradiance, while detailed direct sun stays separate.
+    # Filter independently, then refill every gutter with the final edge value.
+    # Direct sunlight is not blurred across a narrow reveal or wall junction.
     result=values.copy()
-    for m in OLD:
-        rx,ry,rw,rh=RECTS[m['id']]
-        regions=[[0,0,m['width'],m['height']]] if m.get('roof') else m['rects']
-        for x,y,w,h in regions:
-            x0=max(0,int(math.floor(rx+(x+.5)/m['width']*rw)));x1=min(SIZE,int(math.ceil(rx+(x+w-.5)/m['width']*rw)))
-            y0=max(0,int(math.floor(ry+(y+.5)/m['height']*rh)));y1=min(SIZE,int(math.ceil(ry+(y+h-.5)/m['height']*rh)))
-            if x1<=x0 or y1<=y0:continue
+    for charts in CHARTS.values():
+        for chart in charts:
+            x0,y0,w,h=chart['rect'];x1=x0+w;y1=y0+h
             region=values[y0:y1,x0:x1].copy()
             if CURRENT in ['sky','lamps']:region=denoise_hdr(region)
-            for repeat in range(1 if CURRENT in ['morning','noon','dusk'] else 2):
+            for repeat in range(1 if CURRENT in ['sky','lamps'] else 0):
                 for axis in [0,1]:
                     padding=[(0,0)]*3;padding[axis]=(2,2);padded=np.pad(region,padding,mode='edge')
                     region=sum(np.take(padded,np.arange(region.shape[axis])+i,axis=axis)*weight for i,weight in enumerate([1/16,4/16,6/16,4/16,1/16]))
-            result[y0:y1,x0:x1]=region
+            result[y0-4:y1+4,x0-4:x1+4]=np.pad(region,((4,4),(4,4),(0,0)),mode='edge')
     return result
 
 def bake_target(scene,target,image=None):
@@ -174,7 +184,7 @@ def bake_target(scene,target,image=None):
     if image:return np.array(image.pixels[:],dtype=np.float32).reshape(SIZE,SIZE,4)[:,:,:3]
     values=np.empty(len(target.data.loops)*4,dtype=np.float32);target.data.color_attributes['StaticLighting'].data.foreach_get('color',values);return values.reshape(-1,4)[:,:3]
 
-output={'version':1,'engine':'Blender 5.3 / Cycles OptiX offline bake','samples':SAMPLES,'furnitureSamples':1024,'aoSamples':256,'denoiser':'Open Image Denoise RT HDR per independent UV chart','ceramicFiltering':'position radius 35mm / normal dot > .86, two bilateral passes','bounces':4,'atlasSize':SIZE,'range':RANGE,'rects':RECTS,'layouts':{},'sourceHashes':signature(),'inputHashes':{p:hashlib.sha256((ROOT/p).read_text(encoding='utf-8').encode()).hexdigest() for p in ['src/plan-layout.json','src/bake-source.json','src/solar-presets.json','src/decor-preset-a.js','src/interior.js','assets/rebuild/models.json','scripts/denoise_bake_charts.py']},'states':[{'time':t,'lights':l,'decor':d} for t in ['morning','noon','dusk','night'] for l in [False,True] for d in ['bare','a']], 'doorReference':SOURCE['layouts']['a']['doors']}
+output={'version':1,'engine':'Blender 5.3 / Cycles OptiX offline bake','samples':SAMPLES,'furnitureSamples':1024,'aoSamples':256,'denoiser':'Open Image Denoise RT HDR per independent UV chart','ceramicFiltering':'position radius 35mm / normal dot > .86, two bilateral passes','bounces':4,'atlasSize':SIZE,'range':RANGE,'rects':RECTS,'charts':CHARTS,'chartGutter':4,'layouts':{},'sourceHashes':signature(),'inputHashes':{p:hashlib.sha256((ROOT/p).read_text(encoding='utf-8').encode()).hexdigest() for p in ['src/plan-layout.json','src/bake-source.json','src/solar-presets.json','src/decor-preset-a.js','src/interior.js','assets/rebuild/models.json','scripts/denoise_bake_charts.py']},'states':[{'time':t,'lights':l,'decor':d} for t in ['morning','noon','dusk','night'] for l in [False,True] for d in ['bare','a']], 'doorReference':SOURCE['layouts']['a']['doors']}
 PREVIOUS=json.loads((OUT/'static-lighting.json').read_text()) if os.environ.get('STATIC_REUSE_REFLECTIONS')=='1' else None
 for layout in ['bare','a','a-mobile']:
     scene,data,arch,furn,lookup,lamps,sun=scene_setup(layout);log(layout,'scene built',len(scene.objects))
@@ -193,26 +203,28 @@ for layout in ['bare','a','a-mobile']:
         entry['vertexSamples']=len(sample_loops);log('exact furniture samples',len(sample_loops),layout)
         # Smooth only dense manufactured porcelain radiance, using spatial and
         # normal similarity. It never filters material/specular normals.
-        ceramic_neighbors={}
+        ceramic_neighbors={};kitchen_neighbors={}
         for key,v in lookup.items():
-            if not v['porcelain']:continue
+            if not v['porcelain'] and not v['kitchenSurface']:continue
             refs=np.frombuffer(base64.b64decode(entry['meshes'][key]['indices']),dtype='<u4');unique_refs,source_ids=np.unique(refs,return_index=True);positions=v['positions'][source_ids];normals=v['normals'][source_ids];tree=KDTree(len(positions))
             for i,p in enumerate(positions):tree.insert(Vector(p),i)
             tree.balance()
             for i,(ref,p,n) in enumerate(zip(unique_refs,positions,normals)):
-                candidates=[(j,d) for _,j,d in tree.find_range(Vector(p),.035) if np.dot(n,normals[j])>.86]
-                ids=np.array([unique_refs[j] for j,d in candidates],dtype=np.int32);weights=np.array([math.exp(-d*d/(.018**2)) for j,d in candidates],dtype=np.float32)
-                ceramic_neighbors[int(ref)]=(ids,weights/weights.sum())
+                radius,sigma,threshold=(.065,.035,.98) if v['kitchenSurface'] else (.035,.018,.86)
+                candidates=[(j,d) for _,j,d in tree.find_range(Vector(p),radius) if np.dot(n,normals[j])>threshold]
+                ids=np.array([unique_refs[j] for j,d in candidates],dtype=np.int32);weights=np.array([math.exp(-d*d/(sigma**2)) for j,d in candidates],dtype=np.float32)
+                (kitchen_neighbors if v['kitchenSurface'] else ceramic_neighbors)[int(ref)]=(ids,weights/weights.sum())
     for CURRENT in ['sky','morning','noon','dusk','lamps','ao']:
         set_basis(scene,lamps,sun,CURRENT);scene.cycles.samples=SAMPLES if CURRENT!='ao' else 256
         if layout!='a-mobile':
-            pixels=bake_target(scene,arch,img);pixels=filter_atlas(pixels) if CURRENT!='ao' else pixels;entry['atlas'][CURRENT]=encode_png(f'{layout}-atlas-{CURRENT}',pixels,ao=CURRENT=='ao',precision=8 if CURRENT=='ao' else 16);log(layout,CURRENT,'atlas done',float(pixels.mean()),float(pixels.max()))
+            pixels=bake_target(scene,arch,img);pixels=filter_atlas(pixels);entry['atlas'][CURRENT]=encode_png(f'{layout}-atlas-{CURRENT}',pixels,ao=CURRENT=='ao',precision=8 if CURRENT=='ao' else 16);log(layout,CURRENT,'atlas done',float(pixels.mean()),float(pixels.max()))
         if furn:
             scene.render.bake.use_pass_direct=True;scene.cycles.samples=1024 if CURRENT!='ao' else 256
             vals=bake_target(scene,furn);vals=vals[sample_loops]
             for _ in range(2):
                 filtered=vals.copy()
-                for ref,(ids,weights) in ceramic_neighbors.items():filtered[ref]=(vals[ids]*weights[:,None]).sum(axis=0)
+                neighbors={**ceramic_neighbors,**kitchen_neighbors} if CURRENT in ['sky','lamps','ao'] else ceramic_neighbors
+                for ref,(ids,weights) in neighbors.items():filtered[ref]=(vals[ids]*weights[:,None]).sum(axis=0)
                 vals=filtered
             width=512;height=math.ceil(len(vals)/width);padded=np.zeros((width*height,3),dtype=np.float32);padded[:len(vals)]=vals
             entry['vertices'][CURRENT]=encode_png(f'{layout}-vertices-{CURRENT}',padded.reshape(height,width,3),ao=CURRENT=='ao',precision=8 if CURRENT=='ao' else 16);log(layout,CURRENT,'furniture done',float(vals.mean()),float(vals.max()))
