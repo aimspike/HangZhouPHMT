@@ -37,7 +37,7 @@ def visibility(points,directions,distance):
 
 sun=np.array([-9,8,7],dtype=np.float32);sun/=np.linalg.norm(sun)
 
-def calculate(points,normals):
+def calculate(points,normals,floor_room=None):
     p=points+normals*.006
     daylight=np.zeros(len(p),dtype=np.float32)
     for offset in [(-.018,0),(0,-.018),(0,0),(0,.018),(.018,0)]:
@@ -52,6 +52,7 @@ def calculate(points,normals):
     for ri,r in enumerate(rooms):
         mask=(owner<0)&(sample[:,0]>=r['x']-1e-5)&(sample[:,0]<=r['x']+r['w']+1e-5)&(sample[:,2]>=r['z']-1e-5)&(sample[:,2]<=r['z']+r['d']+1e-5)
         owner[mask]=ri
+    if floor_room is not None:owner[owner<0]=next(i for i,r in enumerate(rooms) if r['id']==floor_room)
     for ri,r in enumerate(rooms):
         if r['id'].startswith('equipment'):continue
         connected=[ri]
@@ -84,7 +85,7 @@ def calculate(points,normals):
 maps=[];start=time.monotonic()
 for mesh in meshes:
     if mesh['glass']:continue
-    if not mesh['roof'] and np.sort(mesh['box'])[1]<.12:continue
+    if not mesh['roof'] and np.sort(mesh['box'])[1]<.12 and not mesh.get('floorRoomId'):continue
     if mesh['roof']:
         min_x,min_z,max_x,max_z=roof_bounds(source)
         width,height=640,round((max_z-min_z)*100)
@@ -112,7 +113,7 @@ for mesh in meshes:
             xx,yy,fw,fh=rectangles[face]
             u,v=np.meshgrid(np.linspace(0,1,fw,dtype=np.float32),np.linspace(0,1,fh,dtype=np.float32))
             points=(c[None,:]+(d-c)[None,:]*u.ravel()[:,None]+(a-c)[None,:]*v.ravel()[:,None])
-            values=calculate(points,np.tile(normal,(len(points),1))).reshape(fh,fw,3)
+            values=calculate(points,np.tile(normal,(len(points),1)),mesh.get('floorRoomId')).reshape(fh,fw,3)
             # Filter each face independently so shadow texels blend without atlas bleeding.
             values=np.asarray(Image.fromarray(np.uint8(np.clip(values*255,0,255))).filter(ImageFilter.GaussianBlur(.85)),dtype=np.float32)/255
             pixels[yy-3:yy+fh+3,xx-3:xx+fw+3]=np.pad(values,((3,3),(3,3),(0,0)),mode='edge')

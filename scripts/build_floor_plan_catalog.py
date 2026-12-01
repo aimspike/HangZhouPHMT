@@ -87,7 +87,7 @@ def svg_plan(p, stage='combined', mirror=False):
         else: v+=(-22 if key=='1' else 22)
         out.append(f'<circle cx="{u:.2f}" cy="{v:.2f}" r="14" fill="{color}"/><text x="{u:.2f}" y="{v+5:.2f}" text-anchor="middle" class="tag">{key}</text>')
     label={'original':'① 原方案：900mm高窗台窗','notice':'① 2025公示：外窗向下扩展；内侧仍设900mm高内衬墙','combined':'① 2025外窗　② 2026生活阳台　③ 2026南侧设备平台'}[stage]
-    if p['id']=='A' and stage!='original': label='① 当前修订：拆除窗下墙，改为完整落地窗'
+    if p['id']=='A' and stage!='original': label='① 当前：落地窗顶约2200mm，下框齐地；层高固定3000mm模型值'
     out += [f'<text x="28" y="795" class="small">{label}</text>',
             '<text x="28" y="819" class="small">②③仅标正面范围，侧向收口见W06；是否同时实施待确认。</text>',
             f'<text x="28" y="841" class="small">依据 W01 第{p["notice_page"]}页 / W06 第{p["scope_page"]}页；门洞仅作位置示意。</text>','</svg>']
@@ -138,7 +138,7 @@ def build():
     sheets=[]
     for p in data['plans']:
         id=p['id']
-        window_note='客厅按用户最新修订拆除900mm窗下墙、内衬墙和窗台，改为完整落地窗。' if id=='A' else '原900mm高窗台窗 → 公示落地窗；室内仍有900mm高内衬墙。'
+        window_note='客厅拆除窗下墙改落地窗；窗顶按立面比例约2200mm，下框齐地。层高固定3000mm为项目模型值，非资料直接标注。' if id=='A' else '原900mm高窗台窗 → 公示落地窗；室内仍有900mm高内衬墙。'
         cards.append(f'''<article class="plan-card" id="{id}"><div class="card-head"><div><span class="kicker">{p['family']}</span><h2>{id} · 约{p['area']}㎡</h2></div><p>{p['program']}</p></div>
 <p class="alias">{p['alias']}</p><p>{p['layout_note']}</p>
 <div class="diagram-grid"><figure><img class="diagram" src="assets/{id}-combined-source.svg" alt="{id}户型窗改综合标注示意"/><figcaption>W01 图向 · {p['source_orientation']}</figcaption></figure><figure><img class="diagram" src="assets/{id}-combined-mirror.svg" alt="{id}户型左右镜像示意"/><figcaption>左右镜像示意 · 文字保持正读</figcaption></figure></div>

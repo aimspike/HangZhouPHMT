@@ -7,7 +7,7 @@ from pypdf import PdfReader
 import io
 
 ROOT=Path(__file__).resolve().parents[1]
-WORK=ROOT/'work/window-89a-open'
+WORK=ROOT/'work/window-height'
 OUT=ROOT/'docs/quality-report/window-89a'
 OUT.mkdir(parents=True,exist_ok=True)
 assets={}
@@ -17,14 +17,14 @@ for state in ['before','after']:
         with Image.open(image) as im:
             im.convert('RGB').save(OUT/name,'WEBP',quality=94,method=6)
         assets[name]=hashlib.sha256((OUT/name).read_bytes()).hexdigest()
-assert len(assets)==16
+assert len(assets)==24
 pdf=ROOT/'references/phmt/window-change-2025/window-change-dossier.pdf'
 source=PdfReader(pdf).pages[11].images[2]
 with Image.open(io.BytesIO(source.data)) as image:
     assert image.size==(613,445)
     image.save(OUT/'source-after-facade.webp','WEBP',quality=98,method=6)
 assets['source-after-facade.webp']=hashlib.sha256((OUT/'source-after-facade.webp').read_bytes()).hexdigest()
-data={'date':'2026-12-01','source':'用户指定window-change-dossier.pdf第12页，调整后立面（W01第8页）','sourcePdfSha256':hashlib.sha256(pdf.read_bytes()).hexdigest(),'sourceImage':source.name,'scope':'按用户最新要求拆除A客厅900mm窗下墙、内衬墙与木窗台，玻璃通至近地面；宽玻璃＋窄列上下分格，当前西边套镜像；阳台/设备平台不封窗','authority':'2026-12-01 explicit user revision; original PDF remains unchanged','baseline':'bd789d642820e3c6de6e7ccb06df1fdbf28b968d','capture':'Actual WebGL1 canvas, same camera position/yaw/pitch/FOV/exposure per comparison; no exposure postprocessing','camera':{'exterior':{'positionLocal':[-2.9,1.5,4.65],'yaw':-1.5707963267948966,'pitch':-.08,'fov':58},'interior':{'positionLocal':[2.35,1.5,4.65],'yaw':1.5707963267948966,'pitch':-.08,'fov':78}},'images':assets}
+data={'date':'2026-12-01','source':'用户指定window-change-dossier.pdf第12页，调整后立面（W01第8页）','sourcePdfSha256':hashlib.sha256(pdf.read_bytes()).hexdigest(),'sourceImage':source.name,'scope':'按用户最新要求拆除A客厅900mm窗下墙、内衬墙与木窗台，玻璃通至近地面；宽玻璃＋窄列上下分格，当前西边套镜像；阳台/设备平台不封窗','authority':'2026-12-01 explicit user revision; original PDF remains unchanged','baseline':'a293e6042129b2f7b853c53f49c864b4115a5235','capture':'Actual WebGL1 canvas, same camera position/yaw/pitch/FOV/exposure per comparison; no exposure postprocessing','camera':{'exterior':{'positionLocal':[-2.9,1.5,4.65],'yaw':-1.5707963267948966,'pitch':-.08,'fov':58},'interior':{'positionLocal':[2.35,1.5,4.65],'yaw':1.5707963267948966,'pitch':-.08,'fov':78}},'heightReview':'validation/window-height-source-review.json','windowHeadMetres':2.2,'fixedStoreyHeightMetres':3.0,'floorJoint':'flush recessed frame + 40mm interior floor return','images':assets}
 (OUT/'manifest.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 html='''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>89A客厅落地窗 · 修改前后</title><style>
 *{box-sizing:border-box}body{margin:0;background:#f1f5f2;color:#24434a;font-family:"Microsoft YaHei",sans-serif;line-height:1.8}header{padding:30px max(18px,calc((100% - 1380px)/2));background:#193e47;color:white}h1{font-size:29px;margin:5px 0 14px}header p{max-width:1050px;color:#dce9e8}main{max-width:1420px;margin:auto;padding:22px 20px 45px}a{color:#16737b;overflow-wrap:anywhere}.links{display:flex;gap:12px 24px;flex-wrap:wrap}.notice{border-left:4px solid #2b8580;padding:16px 20px;background:#e3eeea;margin:20px 0}.controls{display:flex;gap:20px;flex-wrap:wrap;margin:24px 0}label{display:flex;align-items:center;gap:10px;font-size:14px}select{font:inherit;padding:8px 10px;background:white;border:1px solid #b2cac3;border-radius:6px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}figure{margin:0;border:1px solid #ceddd8;background:white;border-radius:8px;overflow:hidden}figcaption{padding:11px 16px;font-size:14px}img{width:100%;height:520px;object-fit:contain;background:#e3eae5;display:block}p.note{font-size:13px;color:#55717a}table{border-collapse:collapse;width:100%;font-size:14px;background:white}th,td{padding:12px;border-bottom:1px solid #d8e4dd;text-align:left;vertical-align:top}th{background:#e3eee7}h2{font-size:21px;margin-top:30px}footer{font-size:12px;color:#58717a;margin-top:25px}a:focus-visible,select:focus-visible{outline:3px solid #cd923a}@media(max-width:650px){h1{font-size:25px}.pair{grid-template-columns:1fr}main{padding:17px 12px}header{padding:24px 18px}img{height:auto;max-height:700px}.controls{gap:10px}label{width:100%;justify-content:space-between}select{max-width:70%}td,th{font-size:12px;padding:9px}}
@@ -51,5 +51,11 @@ html=re.sub(r'<tr><td>900mm内衬墙</td><td>.*?</td></tr>', '<tr><td>窗下墙�
 html=html.replace('室内画面反映衬墙遮挡。','室内画面可检查玻璃下部已无遮挡。')
 html=html.replace('<nav class="links">','<nav class="links"><a href="../library/floor-plans/#A">打开更新的户型图册</a>')
 
+html=html.replace('89A客厅：拆除窗下墙，改为完整落地窗','89A落地窗：窗高校准与地面衔接')
+html=html.replace('修改前 · 矮墙与木窗台遮挡玻璃下部','修改前 · 旧窗高与窗边空隙').replace('修改后 · 窗下墙及窗台已拆除，完整落地玻璃','修改后 · 窗顶约2.20m，下框与地板齐平')
+html=re.sub(r'(<header>.*?</h1>)<p>.*?</p>',r'\1<p>落地窗按指定立面的三层重复比例校准至窗顶约2.20m。下框嵌入地面，窗边木地板延至框内沿，封闭原4cm水平缝与约4.85cm竖向缺口。层高固定3.00m，室内净高2.80m另列。</p>',html,count=1,flags=re.S)
+html=re.sub(r'<div class="notice">.*?</div>','<div class="notice">资料未直接标出标准层高及完整窗高：3.00m沿用为固定项目模型值，窗顶约2.20m来自立面比例，均不称实测或厂家尺寸。原窗下墙不恢复，阳台和设备平台不封窗。地坪回口使用同一房间材质、连续木纹UV和新照明。</div>',html,count=1)
+html=html.replace('<h2>此次改变与依据</h2>','<h2>本轮尺寸与地坪修复</h2>').replace('<tr><td>窗下墙和窗台</td>', '<tr><td>窗高与地坪</td><td>窗顶约2.20m；底框顶面与地板齐平，地板延至框内侧，消除窗下透空和木地板断口。</td></tr><tr><td>层高固定</td><td>3.00m固定模型值；现有资料未标标准层高，2.80m单列为室内净高。旧层高自定义不影响渲染，原存储记录不改写。</td></tr><tr><td>窗下墙和窗台</td>')
+html=html.replace('<option value="interior">室内朝客厅窗</option>','<option value="interior">室内朝客厅窗</option><option value="junction">窗框与地板近景</option>')
 (ROOT/'docs/quality-report/window-89a.html').write_text(html,encoding='utf-8',newline='\n')
 print(json.dumps({'images':len(assets),'report':'docs/quality-report/window-89a.html'}))

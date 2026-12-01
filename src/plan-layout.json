@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "units": "metres",
   "defaultDoorType": "hinged",
   "source": "references/apartment-original.jpg",
@@ -14,7 +14,7 @@
     {"id":"balcony-east-post","a":[6.2,11],"b":[6.2,11.35],"t":0.18},
     {"id":"balcony-east","a":[6.2,11.35],"b":[6.2,12.5],"t":0.18,"height":2.96,"role":"solid-wall","note":"用户确认：阳台东侧为全高实墙，与东侧墙端接齐"},
     {"id":"living-north","a":[0,2.9],"b":[1.7,2.9],"t":0.18,"openings":[{"a":0.45,"b":1.25,"kind":"window"}]},
-    {"id":"west","a":[0,2.9],"b":[0,11.8],"t":0.18,"openings":[{"a":0.6,"b":2.95,"kind":"window","id":"living-window-2025","scheme":"floor-to-ceiling-2025","bottom":0.05,"top":2.3,"exteriorSide":-1,"frameDepth":0.05,"mullions":[0,0.3333333333333333,1],"transoms":[{"height":0.9,"from":0,"to":0.3333333333333333}],"facadePattern":"wide-full-height-pane+narrow-stacked-column","narrowSide":"north","userRevision":"2026-12-01：拆除900mm窗下墙/内衬墙及窗台，改为室内通高落地窗；原件文字留在归档中，当前方案以用户修订为准。","note":"指定专题册第12页（W01第8页）调整后立面：宽幅玻璃无中间竖框/横档，窄列900mm标高上下分格；当前为原图镜像。净宽、窗顶及节点厚度未标尺寸，沿用近似值。"},{"a":3.69,"b":4.37,"kind":"window"}]},
+    {"id":"west","a":[0,2.9],"b":[0,11.8],"t":0.18,"openings":[{"a":0.6,"b":2.95,"kind":"window","id":"living-window-2025","scheme":"floor-to-ceiling-2025","bottom":-0.0235,"top":2.2,"floorJoint":{"room":"living","finishedFloor":0.0015,"floorThickness":0.035,"frameTop":0.0015,"type":"flush recessed bottom frame"},"heightBasis":"指定立面三层窗高约107/149层间距；固定3.00m层高下约2.15—2.20m，取2.20m作图面比例建模值，非标注尺寸。","exteriorSide":-1,"frameDepth":0.05,"mullions":[0,0.3333333333333333,1],"transoms":[{"height":0.9,"from":0,"to":0.3333333333333333}],"facadePattern":"wide-full-height-pane+narrow-stacked-column","narrowSide":"north","userRevision":"2026-12-01：拆除900mm窗下墙/内衬墙及窗台，改为室内通高落地窗；原件文字留在归档中，当前方案以用户修订为准。","note":"指定专题册第12页（W01第8页）调整后立面：宽幅玻璃无中间竖框/横档，窄列900mm标高上下分格；当前为原图镜像。净宽、窗顶及节点厚度未标尺寸，沿用近似值。"},{"a":3.69,"b":4.37,"kind":"window"}]},
     {"id":"south-platform-west","a":[0,11.8],"b":[0,12.5],"t":0.08,"height":0.95,"guard":true},
     {"id":"south-guard","a":[0,12.5],"b":[6.2,12.5],"t":0.08,"height":0.95,"guard":true},
     {"id":"study-north","a":[1.7,0.7],"b":[4.3,0.7],"t":0.18,"openings":[{"a":0.47,"b":1.96,"kind":"window"}]},

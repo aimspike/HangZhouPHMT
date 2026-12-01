@@ -64,6 +64,11 @@ def owners(points,normals):
     for i,r in enumerate(groups):
         mask=(result<0)&(p[:,0]>=r['x']-1e-5)&(p[:,0]<=r['x']+r['w']+1e-5)&(p[:,2]>=r['z']-1e-5)&(p[:,2]<=r['z']+r['d']+1e-5)
         result[mask]=i
+    for m in meshes.values():
+        if not m.get('floorRoomId'):continue
+        centre=np.array(m['position']);half=np.array(m['box'])/2
+        mask=(result<0)&(points[:,0]>=centre[0]-half[0]-1e-5)&(points[:,0]<=centre[0]+half[0]+1e-5)&(points[:,2]>=centre[2]-half[2]-1e-5)&(points[:,2]<=centre[2]+half[2]+1e-5)&(points[:,1]<.08)
+        result[mask]=next(i for i,r in enumerate(groups) if r['id']==m['floorRoomId'])
     return result
 
 

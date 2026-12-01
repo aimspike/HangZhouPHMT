@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-01",
+  "result": "reviewed",
+  "sources": [
+    {
+      "file": "references/phmt/window-change-2025/window-change-dossier.pdf",
+      "sha256": "239c1c410e46b258ab9d74d9f7d8bfcef9990230d2b69e8232d69909da340388",
+      "page": 12,
+      "attachmentPage": 8,
+      "figure": "调整后立面",
+      "embeddedImage": "IM63.jpg",
+      "imagePixels": [
+        613,
+        445
+      ]
+    },
+    {
+      "file": "references/phmt/drawings/files/G01-asbuilt-plan-redacted.pdf",
+      "sha256": "aef24301fe642da7312c378db8a7498fba381a10265d386112eef4a165c53567",
+      "page": 1,
+      "observed": "1—4号楼砼24；三/四号楼一层室内地坪±0.00、女儿墙顶+73.69、楼梯间女儿墙顶+76.49；没有标准层高标注。"
+    }
+  ],
+  "heightReview": {
+    "windowVerticalPixelSpans": [
+      [
+        17,
+        124
+      ],
+      [
+        165,
+        273
+      ],
+      [
+        314,
+        422
+      ]
+    ],
+    "storeyPitchPixels": [
+      148,
+      149
+    ],
+    "windowToStoreyRatioApprox": 0.725,
+    "calibrationStoreyMetres": 3.0,
+    "estimatedWindowMetres": [
+      2.15,
+      2.2
+    ],
+    "adoptedWindowHeadMetres": 2.2,
+    "status": "relative calibration from un-dimensioned perspective elevation, not construction dimension"
+  },
+  "storey": {
+    "fixedMetres": 3.0,
+    "previousDefaultMetres": 3.0,
+    "status": "fixed project model value; no explicit standard-storey dimension found in existing archived material",
+    "clearHeightMetres": 2.8,
+    "clearHeightStatus": "existing model value, separate from floor-to-floor height",
+    "elevationCaution": "parapet/stair-head elevations are not standard-storey dimensions and are not divided by 24 as a measured storey height",
+    "legacyPolicy": "old custom layer height ignored in rendering; original stored record stays intact"
+  },
+  "floorJoint": {
+    "finishedFloorMetres": 0.0015,
+    "oldFrameBottomMetres": 0.05,
+    "oldFloorEndX": 0,
+    "frameInteriorEdgeX": -0.04,
+    "oldVerticalGapMetres": 0.0485,
+    "oldHorizontalGapMetres": 0.04,
+    "newFrameBottomMetres": -0.0235,
+    "newFrameTopMetres": 0.0015,
+    "floorReturnX": [
+      -0.04,
+      0
+    ],
+    "floorReturnThickness": 0.035,
+    "status": "authored flush junction; frame recess and floor reveal are model construction details, not acquired manufacturer nodes"
+  },
+  "sourceFilesUnmodified": true,
+  "windowSillWallRestored": false,
+  "balconyOrEquipmentEnclosureAdded": false
+}

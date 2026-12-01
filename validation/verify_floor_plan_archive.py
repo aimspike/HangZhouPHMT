@@ -24,7 +24,7 @@ def check():
     assert data['plans'][1:]==baseline['plans'][1:], 'B/C drawing data unchanged'
     for orientation in ['source','mirror']:
         current=(LIB/f'assets/A-notice-{orientation}.svg').read_text(encoding='utf-8')
-        assert '拆除窗下墙' in current and '仍设900mm高内衬墙' not in current
+        assert '落地窗顶约2200mm' in current and '层高固定3000mm' in current and '仍设900mm高内衬墙' not in current
     assert len(data['sources'])==5
     for source in data['sources']:
         assert digest((ROOT/source['repo_path']).read_bytes())==source['sha256']

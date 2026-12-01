@@ -1,5 +1,5 @@
 {
-  "url": "http://127.0.0.1:8879/docs/",
+  "url": "http://127.0.0.1:8886/docs/",
   "scope": "Real WebGL1 desktop, simulated mobile/WeChat and Windows WebKit; not physical phones",
   "cases": [
     {
@@ -102,9 +102,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -113,7 +309,21 @@
           "storeyHeight": 3,
           "elevation": 51,
           "contextOffset": -51,
-          "groundHeight": -51.32
+          "groundHeight": -51.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              2048,
+              512
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 65.51182406106015,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 51,
         "camera": [
@@ -241,9 +451,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -252,7 +658,21 @@
           "storeyHeight": 3,
           "elevation": 69,
           "contextOffset": -69,
-          "groundHeight": -69.32
+          "groundHeight": -69.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              2048,
+              512
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 65.51182406106015,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 69,
         "camera": [
@@ -380,9 +800,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -391,7 +1007,21 @@
           "storeyHeight": 3,
           "elevation": 0,
           "contextOffset": 0,
-          "groundHeight": -0.32
+          "groundHeight": -0.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              2048,
+              512
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 14.511824061060151,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 0,
         "camera": [
@@ -519,9 +1149,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -530,7 +1356,21 @@
           "storeyHeight": 3,
           "elevation": 69,
           "contextOffset": -69,
-          "groundHeight": -69.32
+          "groundHeight": -69.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              2048,
+              512
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 83.51182406106015,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 69,
         "camera": [
@@ -562,6 +1402,7 @@
         },
         "writes": 0
       },
+      "layerHeightFixed": true,
       "buildingView": {
         "floor": 24,
         "storey": 3,
@@ -658,9 +1499,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "building",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": true,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -669,7 +1706,21 @@
           "storeyHeight": 3,
           "elevation": 69,
           "contextOffset": -69,
-          "groundHeight": -69.32
+          "groundHeight": -69.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              2048,
+              512
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 83.51182406106015,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 69,
         "camera": [
@@ -806,9 +1857,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -817,7 +2064,21 @@
           "storeyHeight": 3,
           "elevation": 51,
           "contextOffset": -51,
-          "groundHeight": -51.32
+          "groundHeight": -51.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 79.83709477059922,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 51,
         "camera": [
@@ -945,9 +2206,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -956,7 +2413,21 @@
           "storeyHeight": 3,
           "elevation": 69,
           "contextOffset": -69,
-          "groundHeight": -69.32
+          "groundHeight": -69.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 79.83709477059922,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 69,
         "camera": [
@@ -1084,9 +2555,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -1095,7 +2762,21 @@
           "storeyHeight": 3,
           "elevation": 0,
           "contextOffset": 0,
-          "groundHeight": -0.32
+          "groundHeight": -0.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 79.83709477059922,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 0,
         "camera": [
@@ -1223,9 +2904,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -1234,7 +3111,21 @@
           "storeyHeight": 3,
           "elevation": 69,
           "contextOffset": -69,
-          "groundHeight": -69.32
+          "groundHeight": -69.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 79.83709477059922,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 69,
         "camera": [
@@ -1266,6 +3157,7 @@
         },
         "writes": 0
       },
+      "layerHeightFixed": true,
       "buildingView": {
         "floor": 24,
         "storey": 3,
@@ -1362,9 +3254,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "building",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": true,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -1373,7 +3461,21 @@
           "storeyHeight": 3,
           "elevation": 69,
           "contextOffset": -69,
-          "groundHeight": -69.32
+          "groundHeight": -69.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 97.83709477059922,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 69,
         "camera": [
@@ -1510,9 +3612,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -1521,7 +3819,21 @@
           "storeyHeight": 3,
           "elevation": 51,
           "contextOffset": -51,
-          "groundHeight": -51.32
+          "groundHeight": -51.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 82.44481591686362,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 51,
         "camera": [
@@ -1649,9 +3961,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -1660,7 +4168,21 @@
           "storeyHeight": 3,
           "elevation": 69,
           "contextOffset": -69,
-          "groundHeight": -69.32
+          "groundHeight": -69.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 82.44481591686362,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 69,
         "camera": [
@@ -1788,9 +4310,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -1799,7 +4517,21 @@
           "storeyHeight": 3,
           "elevation": 0,
           "contextOffset": 0,
-          "groundHeight": -0.32
+          "groundHeight": -0.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 31.444815916863618,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 0,
         "camera": [
@@ -1927,9 +4659,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -1938,7 +4866,21 @@
           "storeyHeight": 3,
           "elevation": 69,
           "contextOffset": -69,
-          "groundHeight": -69.32
+          "groundHeight": -69.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 31.444815916863618,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 69,
         "camera": [
@@ -1970,6 +4912,7 @@
         },
         "writes": 0
       },
+      "layerHeightFixed": true,
       "buildingView": {
         "floor": 24,
         "storey": 3,
@@ -2066,9 +5009,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "building",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": true,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -2077,7 +5216,21 @@
           "storeyHeight": 3,
           "elevation": 69,
           "contextOffset": -69,
-          "groundHeight": -69.32
+          "groundHeight": -69.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 100.44481591686362,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 69,
         "camera": [
@@ -2214,9 +5367,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -2225,7 +5574,21 @@
           "storeyHeight": 3,
           "elevation": 51,
           "contextOffset": -51,
-          "groundHeight": -51.32
+          "groundHeight": -51.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 68.20936082149916,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 51,
         "camera": [
@@ -2353,9 +5716,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -2364,7 +5923,21 @@
           "storeyHeight": 3,
           "elevation": 69,
           "contextOffset": -69,
-          "groundHeight": -69.32
+          "groundHeight": -69.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 68.20936082149916,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 69,
         "camera": [
@@ -2492,9 +6065,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -2503,7 +6272,21 @@
           "storeyHeight": 3,
           "elevation": 0,
           "contextOffset": 0,
-          "groundHeight": -0.32
+          "groundHeight": -0.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 86.20936082149916,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 0,
         "camera": [
@@ -2631,9 +6414,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -2642,7 +6621,21 @@
           "storeyHeight": 3,
           "elevation": 69,
           "contextOffset": -69,
-          "groundHeight": -69.32
+          "groundHeight": -69.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 86.20936082149916,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 69,
         "camera": [
@@ -2674,6 +6667,7 @@
         },
         "writes": 0
       },
+      "layerHeightFixed": true,
       "buildingView": {
         "floor": 24,
         "storey": 3,
@@ -2770,9 +6764,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "building",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": true,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -2781,7 +6971,21 @@
           "storeyHeight": 3,
           "elevation": 69,
           "contextOffset": -69,
-          "groundHeight": -69.32
+          "groundHeight": -69.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 86.20936082149916,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 69,
         "camera": [
@@ -2919,9 +7123,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -2930,7 +7330,21 @@
           "storeyHeight": 3,
           "elevation": 51,
           "contextOffset": -51,
-          "groundHeight": -51.32
+          "groundHeight": -51.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 79.83709477059922,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 51,
         "camera": [
@@ -3058,9 +7472,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -3069,7 +7679,21 @@
           "storeyHeight": 3,
           "elevation": 69,
           "contextOffset": -69,
-          "groundHeight": -69.32
+          "groundHeight": -69.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 79.83709477059922,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 69,
         "camera": [
@@ -3197,9 +7821,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -3208,7 +8028,21 @@
           "storeyHeight": 3,
           "elevation": 0,
           "contextOffset": 0,
-          "groundHeight": -0.32
+          "groundHeight": -0.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 28.837094770599226,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 0,
         "camera": [
@@ -3336,9 +8170,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -3347,7 +8377,21 @@
           "storeyHeight": 3,
           "elevation": 69,
           "contextOffset": -69,
-          "groundHeight": -69.32
+          "groundHeight": -69.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 28.837094770599226,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 69,
         "camera": [
@@ -3379,6 +8423,7 @@
         },
         "writes": 0
       },
+      "layerHeightFixed": true,
       "buildingView": {
         "floor": 24,
         "storey": 3,
@@ -3475,9 +8520,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "building",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": true,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -3486,7 +8727,21 @@
           "storeyHeight": 3,
           "elevation": 69,
           "contextOffset": -69,
-          "groundHeight": -69.32
+          "groundHeight": -69.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              1024,
+              256
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 97.83709477059922,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 69,
         "camera": [
@@ -3626,9 +8881,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -3637,7 +9088,21 @@
           "storeyHeight": 3,
           "elevation": 51,
           "contextOffset": -51,
-          "groundHeight": -51.32
+          "groundHeight": -51.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              2048,
+              512
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 65.51182406106015,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 51,
         "camera": [
@@ -3679,14 +9144,14 @@
       },
       "state": {
         "floor": 60,
-        "storey": 3.5,
+        "storey": 3,
         "building": {
           "visible": true,
           "floor": 60,
-          "storeyHeight": 3.5,
+          "storeyHeight": 3,
           "totalFloors": 70,
-          "bottom": -206.5,
-          "top": 38.5,
+          "bottom": -177,
+          "top": 33,
           "apartmentLocation": "left",
           "footprint": [
             [
@@ -3773,20 +9238,230 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
           "preset": "night",
           "floor": 60,
-          "storeyHeight": 3.5,
-          "elevation": 206.5,
-          "contextOffset": -206.5,
-          "groundHeight": -206.82
+          "storeyHeight": 3,
+          "elevation": 177,
+          "contextOffset": -177,
+          "groundHeight": -177.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              2048,
+              512
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 191.51182406106014,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
-        "elevation": 206.5,
+        "elevation": 177,
         "camera": [
           8.669630012369762,
           14.511824061060151,
@@ -3919,9 +9594,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -3930,7 +9801,21 @@
           "storeyHeight": 3,
           "elevation": 75,
           "contextOffset": -75,
-          "groundHeight": -75.32
+          "groundHeight": -75.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              2048,
+              512
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 89.51182406106015,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 75,
         "camera": [
@@ -4064,9 +9949,205 @@
           "reference": "用户整层示意图"
         },
         "environment": {
-          "districtBuildings": 14,
-          "cityBuildings": 30,
-          "trees": 42,
+          "sourceRevision": "phmt-site-20261130",
+          "selectedBuilding": "3",
+          "locationConfirmed": false,
+          "overview": "apartment",
+          "mainBuildings": [
+            {
+              "id": "1",
+              "floors": 24,
+              "position": [
+                28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "2",
+              "floors": 24,
+              "position": [
+                -28,
+                34
+              ],
+              "height": 72
+            },
+            {
+              "id": "3",
+              "floors": 24,
+              "position": [
+                -28,
+                -34
+              ],
+              "height": 72
+            },
+            {
+              "id": "4",
+              "floors": 24,
+              "position": [
+                28,
+                -34
+              ],
+              "height": 72
+            }
+          ],
+          "mainBuildingCount": 4,
+          "districtBuildings": 11,
+          "cityBuildings": 31,
+          "trees": 247,
+          "roads": [
+            {
+              "id": "chengye",
+              "name": "诚业南路",
+              "width": 18,
+              "points": [
+                [
+                  68,
+                  -180
+                ],
+                [
+                  68,
+                  180
+                ]
+              ]
+            },
+            {
+              "id": "chuangzhi",
+              "name": "创智街",
+              "width": 18,
+              "points": [
+                [
+                  -360,
+                  76
+                ],
+                [
+                  210,
+                  76
+                ]
+              ]
+            },
+            {
+              "id": "north",
+              "name": "北侧道路",
+              "width": 14,
+              "points": [
+                [
+                  -360,
+                  -75
+                ],
+                [
+                  210,
+                  -75
+                ]
+              ]
+            },
+            {
+              "id": "huoju",
+              "name": "火炬大道",
+              "width": 30,
+              "points": [
+                [
+                  -319,
+                  -220
+                ],
+                [
+                  -319,
+                  270
+                ]
+              ]
+            },
+            {
+              "id": "site-loop",
+              "name": "小区消防通道",
+              "width": 4,
+              "points": [
+                [
+                  -47,
+                  -51
+                ],
+                [
+                  47,
+                  -51
+                ],
+                [
+                  47,
+                  50
+                ],
+                [
+                  -47,
+                  50
+                ],
+                [
+                  -47,
+                  -51
+                ]
+              ]
+            },
+            {
+              "id": "centre-east",
+              "name": "东侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  45,
+                  -20
+                ],
+                [
+                  38,
+                  -8
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  45,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "centre-west",
+              "name": "西侧园路",
+              "width": 2.1,
+              "points": [
+                [
+                  -45,
+                  -20
+                ],
+                [
+                  -36,
+                  -10
+                ],
+                [
+                  -37,
+                  13
+                ],
+                [
+                  -44,
+                  25
+                ]
+              ]
+            }
+          ],
+          "facilities": [
+            "P1",
+            "power-north",
+            "power-south",
+            "gate"
+          ],
+          "anchor": [
+            -40.65,
+            -32.3
+          ],
+          "horizontalOffset": [
+            40.65,
+            32.3
+          ],
+          "hostUpperVisible": false,
+          "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+          "castOutdoorShadows": false,
+          "instancing": true,
           "visible": true,
           "sky": true,
           "clouds": 1,
@@ -4075,7 +10156,21 @@
           "storeyHeight": 3,
           "elevation": 51,
           "contextOffset": -51,
-          "groundHeight": -51.32
+          "groundHeight": -51.32,
+          "panorama": {
+            "radius": 420,
+            "size": [
+              2048,
+              512
+            ],
+            "projectionRadius": 1200,
+            "eyeAltitude": 65.51182406106015,
+            "enabled": true,
+            "realPhoto": false,
+            "source": "P01 directional city/mountain synthesis",
+            "seamWrapped": true
+          },
+          "texturesReady": 2
         },
         "elevation": 51,
         "camera": [
@@ -4112,6 +10207,6 @@
   ],
   "errors": [],
   "external": [],
-  "htmlSHA256": "09005086cbc1f54d6931b10da019544352582df77a3ef90ffe752224f3b60a7e",
+  "htmlSHA256": "287e8f4be596f6a39e1348af857c3bee262c29475ff7ac51cd19596ef8163ea4",
   "result": "passed"
 }

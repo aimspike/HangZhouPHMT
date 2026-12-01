@@ -148,7 +148,7 @@ for w in layout['walls']:
                 offset=side*(w['t']-op['frameDepth'])/2*1000
                 move=lambda p,d:(p[0]+(0 if along else d),p[1]+(d if along else 0))
                 window(*move(a,offset),*move(b,offset),op['frameDepth']*1000)
-                x,y=xy(500,3490);line(x-35,y,x+10,y,1,'#a96b2d');text(x+15,y-4,'客厅落地窗',12,'#a96b2d',anchor='start');text(x+15,y+15,'拆除窗下墙',11,'#626a70',anchor='start')
+                x,y=xy(500,3490);line(x-35,y,x+10,y,1,'#a96b2d');text(x+15,y-4,'客厅落地窗',12,'#a96b2d',anchor='start');text(x+15,y+15,'窗顶约2200 / 下框齐地',11,'#626a70',anchor='start')
             else:window(*a,*b,w['t']*1000)
 # Two low equipment areas and the kitchen service shaft shown in the photograph.
 ml(3150,0,3150,700,26)
@@ -214,7 +214,7 @@ line(122,1426,149,1426,7,'#b4513f')
 text(162,1431,'承重墙标记：按原图实黑区域转录，结构性质以正式结构图为准。',13,'#626a70',anchor='start')
 text(120,1460,'尺寸单位：mm；标注数字按原图转录，门窗净宽及墙厚为近似值。',13,'#626a70',anchor='start')
 text(120,1487,'门扇按当前网页默认补充：全部入户与房间门窄边全包平开，卧室贴墙开启。',13,'#626a70',anchor='start')
-text(120,1514,'客厅：拆除窗下墙，改落地窗；宽玻璃＋窄列上下分格；阳台 / 平台不封窗；节点尺寸近似。',12,'#626a70',anchor='start')
+text(120,1514,'客厅窗顶约2200、下框齐地；层高固定3000（模型值），净高2800；阳台 / 平台不封窗。',12,'#626a70',anchor='start')
 end()
 svg.append('</svg>')
 (OUT/'restored-floor-plan.svg').write_text('\n'.join(svg),encoding='utf-8')

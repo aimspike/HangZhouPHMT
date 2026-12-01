@@ -17,21 +17,28 @@ const set=(p,id,value)=>p.locator('#'+id).evaluate((e,v)=>{if(e.type==='checkbox
   page.on('pageerror',e=>report.errors.push(e.message));page.on('console',m=>{if(m.type()==='error')report.errors.push(m.text())});page.on('request',r=>{if(!r.url().startsWith(new URL(url).origin)&&!/^data:|^blob:/.test(r.url()))report.external.push(r.url())});
   await page.addInitScript(()=>{window.__windowWrites=[];const original=Storage.prototype.setItem;Storage.prototype.setItem=function(k,v){__windowWrites.push(k);return original.call(this,k,v)}});
   await page.addLocatorHandler(page.locator('#appreciationDialog:not([hidden])'),()=>page.locator('#closeAppreciation').click());
-  await page.goto(url+'?decor=a');await page.waitForFunction(()=>houseBoot.ready&&houseViewer.bakedMaps[0]===216&&houseViewer.rebuiltAssets.texturesReady===13);
+  await page.goto(url+'?decor=a');await page.waitForFunction(()=>houseBoot.ready&&houseViewer.bakedMaps[0]===219&&houseViewer.rebuiltAssets.texturesReady===13);
   assert(await page.locator('#sidebar').evaluate(e=>e.hidden));assert.equal(await page.evaluate(()=>houseViewer.daylight),'night');
   assert.equal(await page.evaluate(()=>JSON.stringify(houseBakeSource())),JSON.stringify(source));assert.deepEqual(await page.evaluate(()=>houseViewer.planLayout),layout);
   const geometry=await page.evaluate(()=>houseViewer.windowScheme),parts=geometry.parts;
   assert.equal(geometry.source.page,12);assert.equal(geometry.source.attachmentPage,8);assert.equal(geometry.platformEnclosures,false);
   assert.equal(parts.length,7);assert(!parts.some(p=>p.role==='interior-lining'));
   const glass=parts.find(p=>p.role==='exterior-glass');
-  close(glass.lo,.05);close(glass.hi,2.3);close(glass.position[0],-.065);close(glass.size[2],2.35);
+  close(glass.lo,-.0235);close(glass.hi,2.2);close(glass.position[0],-.065);close(glass.size[2],2.35);
   // Independent rays on the actual rendered scene catch a retained wall or decorative sill.
   const opening=await page.evaluate(()=>{const {root,colliders}=__windowGeometry;root.updateMatrixWorld(true);const meshes=[];root.traverse(m=>{if(!m.isMesh)return;let visible=true;for(let a=m;a&&a!==root;a=a.parent)visible&&=a.visible;if(visible)meshes.push(m)});let rays=0;const blocked=[];
    for(const z of [3.7,3.95,4.5,5.1,5.6])for(const y of [.2,.5,.75,.91,.93]){if(y===.91&&z<3.5+2.35/3)continue;const a=root.localToWorld(new THREE.Vector3(.11,y,z)),b=root.localToWorld(new THREE.Vector3(-.2,y,z)),r=new THREE.Raycaster(a,b.clone().sub(a).normalize(),0,a.distanceTo(b));const hits=r.intersectObjects(meshes,false).filter(h=>{const mats=Array.isArray(h.object.material)?h.object.material:[h.object.material],m=mats[h.face.materialIndex]||mats[0];return !m.transparent&&m.colorWrite!==false});rays++;if(hits.length)blocked.push({z,y,object:hits[0].object.name,role:hits[0].object.userData.windowRole||null});}
    for(const z of [3.7,3.95,4.5,5.1,5.6]){const a=root.localToWorld(new THREE.Vector3(.14,.035,z)),b=root.localToWorld(new THREE.Vector3(.075,.035,z)),r=new THREE.Raycaster(a,b.clone().sub(a).normalize(),0,a.distanceTo(b));const hits=r.intersectObjects(meshes,false).filter(h=>{const m=(Array.isArray(h.object.material)?h.object.material:[h.object.material])[h.face.materialIndex]||h.object.material;return !m.transparent&&m.colorWrite!==false});rays++;if(hits.length)blocked.push({z,y:.035,object:'residual skirting'});}
    return {rays,blocked,glassCollision:colliders.some(c=>Math.abs(c.minX+.09)<1e-5&&Math.abs(c.maxX+.04)<1e-5&&c.minZ===3.5&&Math.abs(c.maxZ-5.85)<1e-5)};});
   assert.deepEqual(opening.blocked,[],'no opaque wall or sill across lower glazing');assert(opening.glassCollision,'glass still blocks walking outside');
-  for(const part of parts.filter(p=>p.role.includes('frame'))){assert(part.position[2]-part.size[2]/2>=3.5-1e-6&&part.position[2]+part.size[2]/2<=5.85+1e-6,'frame inside opening: no coplanar facade overlap');assert(part.lo>=.05&&part.hi<=2.3,'frame inside sill/head');}
+  for(const part of parts.filter(p=>p.role.includes('frame'))){assert(part.position[2]-part.size[2]/2>=3.5-1e-6&&part.position[2]+part.size[2]/2<=5.85+1e-6,'frame inside opening: no coplanar facade overlap');assert(part.lo>=-.0235&&part.hi<=2.2,'frame inside sill/head');}
+  const junction=await page.evaluate(()=>{const {root}=__windowGeometry;root.updateMatrixWorld(true);const floor=[];root.traverse(m=>{if(m.isMesh&&m.userData.surface==='floor'&&!m.userData.floorFill)floor.push(m)});const heights=[],gaps=[];
+   for(const z of [3.55,3.9,4.6,5.3,5.8])for(const x of [-.039,-.02,-.001,.001,.02,.05]){const a=root.localToWorld(new THREE.Vector3(x,.12,z)),b=root.localToWorld(new THREE.Vector3(x,-.1,z)),r=new THREE.Raycaster(a,b.clone().sub(a).normalize(),0,a.distanceTo(b)),hits=r.intersectObjects(floor,false);if(!hits.length)gaps.push({x,z});else heights.push(root.worldToLocal(hits[0].point.clone()).y);}
+   const meshes=__windowGeometry.architecturalMeshes;const lower=meshes.filter(m=>m.userData.windowRole==='horizontal-frame').sort((a,b)=>a.userData.lo-b.userData.lo)[0];
+   const returns=houseViewer.windowFloorJunction,mesh=floor.find(m=>m.userData.floorReturn),uv=mesh.geometry.attributes.uv,positions=mesh.geometry.attributes.position,normals=mesh.geometry.attributes.normal;let continuousUV=true;for(let i=0;i<uv.count;i++)if(normals.getY(i)>.5){const world=new THREE.Vector3().fromBufferAttribute(positions,i).applyMatrix4(mesh.matrix);if(Math.abs(uv.getX(i)-world.x)>1e-5||Math.abs(uv.getY(i)-world.z)>1e-5)continuousUV=false;}
+   return {samples:heights.length,gaps,minHeight:Math.min(...heights),maxHeight:Math.max(...heights),frameTop:lower.userData.hi,returns,continuousUV};});
+  assert.deepEqual(junction.gaps,[]);assert.equal(junction.samples,30);close(junction.minHeight,.0015);close(junction.maxHeight,.0015);close(junction.frameTop,.0015);assert(junction.continuousUV);assert(junction.returns[0].materialRooms.includes('living'));
+  assert.equal(await page.locator('#storeyHeight').count(),0);assert.equal(await page.evaluate(()=>houseViewer.storeyHeight),3);
   const verticals=parts.filter(p=>p.role==='vertical-frame'),rails=parts.filter(p=>p.role==='horizontal-frame');
   assert.equal(verticals.length,3);assert.equal(rails.length,3);
   // The dossier p12 after-elevation has a wide uninterrupted pane and a narrow
@@ -54,7 +61,7 @@ const set=(p,id,value)=>p.locator('#'+id).evaluate((e,v)=>{if(e.type==='checkbox
    for(const on of [false,true]){
     await set(page,'showLights',on);await settle(page);
     const s=await page.evaluate(()=>({light:houseViewer.staticLighting,quality:houseViewer.renderQuality,maps:houseViewer.bakedMaps}));
-    assert.equal(s.light.error,null);assert.equal(s.quality.reflectionError,null);assert.equal(s.light.irradianceBits,16);assert.deepEqual(s.maps,[216,216]);states.push({time,on,reflection:s.quality.reflectionSource});
+    assert.equal(s.light.error,null);assert.equal(s.quality.reflectionError,null);assert.equal(s.light.irradianceBits,16);assert.deepEqual(s.maps,[219,219]);states.push({time,on,reflection:s.quality.reflectionSource});
    }
   }
   for(const mode of ['orbit','plan','walk']){await page.locator(`button[data-mode=${mode}]`).click();assert.equal(await page.evaluate(()=>houseViewer.mode),mode);}
@@ -62,7 +69,7 @@ const set=(p,id,value)=>p.locator('#'+id).evaluate((e,v)=>{if(e.type==='checkbox
   assert((await page.evaluate(()=>houseViewer.doorClosure())).every(d=>d.gaps===0));
   assert((await page.evaluate(()=>houseViewer.decorDoorClearance())).every(d=>!d.collisions.length));
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);assert.deepEqual(await page.evaluate(()=>__windowWrites),[]);
-  report.cases.push({...spec,geometry,opening,roofGaps:0,states,doorMotion:'passed',doorClosure:'passed',furnitureClearance:'passed',allModes:'passed',writes:0,overflow:false});await context.close();
+  report.cases.push({...spec,geometry,opening,junction,fixedStoreyHeight:3,roofGaps:0,states,doorMotion:'passed',doorClosure:'passed',furnitureClearance:'passed',allModes:'passed',writes:0,overflow:false});await context.close();
  }}finally{await browser.close()}
  assert.deepEqual(report.errors,[]);assert.deepEqual(report.external,[]);report.result='passed';
 }finally{fs.writeFileSync(path.join(root,output),JSON.stringify(report,null,2)+'\n')}})().catch(e=>{console.error(e);process.exitCode=1});

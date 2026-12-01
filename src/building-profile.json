@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "杭州·璞荟铭庭",
-  "checkedOn": "2026-11-30",
+  "checkedOn": "2026-12-01",
   "buildingCount": 4,
   "floorRange": [
     24,
@@ -34,7 +34,7 @@
   "defaultStoreyHeight": 3,
   "evidence": "official_asbuilt_plan",
   "currentBuilding": null,
-  "caveat": "1—4号楼地上层数按官方竣工总平图的砼24标注；89-A所属楼号未定位，楼栋轮廓与邻户内部仍为示意，3m层高不是实测值。",
+  "caveat": "1—4号楼地上24层按官方竣工总平；层高固定为项目3.00m模型值，现有资料未直接标注标准层高；室内净高2.80m为既有模型值。89-A所属楼号、轮廓及邻户内部仍含示意。",
   "conflicts": [
     {
       "sourceIds": [
@@ -62,5 +62,15 @@
       "locator": "第1页，1#、2#、3#、4#楼各自轮廓内均标注砼24。",
       "privacy": "public redacted derivative; architectural geometry retained"
     }
-  ]
+  ],
+  "storeyHeightFixed": true,
+  "storeyHeightBasis": {
+    "value": 3.0,
+    "status": "fixed model value; no standard-storey dimension found in archived drawings",
+    "sourceReview": "validation/window-height-source-review.json",
+    "note": "现有G01总平标24层和建筑标高，未标标准层高；本轮固定沿用3.00m模型值，非实测。",
+    "clearHeight": 2.8,
+    "clearHeightStatus": "existing interior model value; not floor-to-floor height",
+    "legacyPolicy": "ignore old storeyHeight controls in rendering; preserve stored payload read-only"
+  }
 }
