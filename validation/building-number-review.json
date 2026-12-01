@@ -1,0 +1,141 @@
+{
+  "checkedOn": "2026-12-01",
+  "baselineCommit": "78a445594f687eb81d4f298d355669acfd23c67a",
+  "method": "Poppler full-page render at 4400x4331, visual review of north arrow / roads / all four labels; original existing lossless label crops crosschecked by SHA256; actual WebGL label positions inspected",
+  "authoritative": {
+    "file": "C:\\PHMT\\references\\phmt\\drawings\\files\\G01-asbuilt-plan-redacted.pdf",
+    "sha256": "aef24301fe642da7312c378db8a7498fba381a10265d386112eef4a165c53567",
+    "date": "2026-10-28",
+    "page": 1,
+    "northRowWestToEast": [
+      "3",
+      "4"
+    ],
+    "southRowWestToEast": [
+      "2",
+      "1"
+    ],
+    "eastBoundary": "诚业南路",
+    "southBoundary": "创智街",
+    "buildings": [
+      {
+        "id": "1",
+        "quadrant": "southeast",
+        "modelPosition": [
+          28,
+          34
+        ],
+        "sourceCrop": "validation/building-height-1.webp"
+      },
+      {
+        "id": "2",
+        "quadrant": "southwest",
+        "modelPosition": [
+          -28,
+          34
+        ],
+        "sourceCrop": "validation/building-height-2.webp"
+      },
+      {
+        "id": "3",
+        "quadrant": "northwest",
+        "modelPosition": [
+          -28,
+          -34
+        ],
+        "sourceCrop": "validation/building-height-3.webp"
+      },
+      {
+        "id": "4",
+        "quadrant": "northeast",
+        "modelPosition": [
+          28,
+          -34
+        ],
+        "sourceCrop": "validation/building-height-4.webp"
+      }
+    ]
+  },
+  "comparison": [
+    {
+      "file": "references/phmt/drawings/files/P03-ownership-site-plan-2022.jpg",
+      "sha256": "794b83ebde255dd6d2d0f29db4345f5f757ab02d3c276f99a149b63872fadddf",
+      "observation": "Earlier plan also labels north row 3/4 and south row 2/1; retained only as corroboration."
+    },
+    {
+      "file": "references/phmt/drawings/files/E02-community-render.jpg",
+      "sha256": "efe4d3925bba77097e5f8ee9e47b5f68507541905cc1dbf87f56dbd7657f4682",
+      "observation": "Perspective sales image shows back pair 3/2 and front pair 4/1. Comparing corresponding rows suggests a 2/4 mismatch with G01; image has no north arrow.",
+      "limits": "No evidence establishes whether these are sales/doorplate numbers versus design numbers. Do not silently swap model labels based on this image."
+    }
+  ],
+  "runtime": {
+    "labels": [
+      {
+        "text": "1号楼",
+        "local": [
+          28,
+          80,
+          34
+        ],
+        "world": [
+          12.649999999999999,
+          29,
+          -1.7000000000000028
+        ]
+      },
+      {
+        "text": "2号楼",
+        "local": [
+          -28,
+          80,
+          34
+        ],
+        "world": [
+          -43.35,
+          29,
+          -1.7000000000000028
+        ]
+      },
+      {
+        "text": "3号楼",
+        "local": [
+          -28,
+          80,
+          -34
+        ],
+        "world": [
+          -43.35,
+          29,
+          -69.7
+        ]
+      },
+      {
+        "text": "4号楼",
+        "local": [
+          28,
+          80,
+          -34
+        ],
+        "world": [
+          12.649999999999999,
+          29,
+          -69.7
+        ]
+      }
+    ],
+    "defaultResidence": {
+      "building": "1",
+      "floor": 18,
+      "unit": "01",
+      "apartment": "1801",
+      "totalFloors": 24
+    },
+    "errors": [],
+    "matchesG01": true
+  },
+  "publicHTMLSHA256": "bdc1ba19e4cb47f6733fbf22ebbe72878e546e06e205f7e2fbdcf6c80f4c4b0a",
+  "applicationChanged": false,
+  "decision": "Keep existing G01-derived numbering and default 1栋1801; record the E02 difference without claiming delivered doorplate verification.",
+  "result": "passed"
+}
