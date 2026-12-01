@@ -3,10 +3,10 @@ const base=process.env.HOUSE_URL||'http://127.0.0.1:8887/docs/',out=process.env.
 const report={url:base,scope:'Actual WebGL1, phone/WeChat UA and Windows WebKit simulated',cases:[],errors:[],external:[]};
 const set=(p,id,v)=>p.locator('#'+id).evaluate((e,v)=>{e[e.type==='checkbox'?'checked':'value']=v;e.dispatchEvent(new Event(e.type==='checkbox'||e.tagName==='SELECT'?'change':'input',{bubbles:true}))},v);
 const ready=async p=>{await p.waitForFunction(()=>window.houseBoot?.ready&&window.houseViewer&&houseViewer.bakedMaps[0]>0&&houseViewer.bakedMaps[0]===houseViewer.bakedMaps[1]&&houseViewer.rebuiltAssets.texturesReady===houseViewer.rebuiltAssets.texturesExpected);};
-const settle=async p=>p.waitForFunction(()=>houseViewer.staticLighting.enabled&&(houseViewer.renderQuality.effective==='light'||houseViewer.renderQuality.probeReady));
+const settle=async p=>{try{await p.waitForFunction(()=>houseViewer.staticLighting.enabled&&(houseViewer.renderQuality.effective==='light'||houseViewer.renderQuality.probeReady));}catch(error){console.error('Unsettled state',await p.evaluate(()=>({boot:{...houseBoot},static:houseViewer.staticLighting,quality:houseViewer.renderQuality,doors:houseViewer.doors,maps:houseViewer.bakedMaps})));throw error;}};
 (async()=>{try{for(const spec of [{id:'pc',width:1280,height:900},{id:'mobile',width:390,height:844,mobile:true},{id:'compact',width:320,height:740,mobile:true},{id:'webkit',width:390,height:844,mobile:true,webkit:true},{id:'fallback',width:740,height:360,mobile:true,fallback:true}].filter(s=>!process.env.APARTMENT_SPECS||process.env.APARTMENT_SPECS.split(',').includes(s.id))){
  const b=await(spec.webkit?webkit:chromium).launch(spec.webkit?{headless:true}:{headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',args:['--enable-unsafe-swiftshader']});try{
- for(const family of ['b','c']){
+ for(const family of (process.env.APARTMENT_FAMILIES||'b,c').split(',')){
   const ctx=await b.newContext({viewport:{width:spec.width,height:spec.height},...(spec.mobile?{isMobile:true,hasTouch:true,userAgent:'Mozilla/5.0 Mobile Chrome/120 MicroMessenger/8.0.50'}:{})});
   if(spec.fallback)await ctx.addInitScript(()=>{const f=WebGLRenderingContext.prototype.getExtension;WebGLRenderingContext.prototype.getExtension=function(name){return /WEBGL_depth_texture|OES_texture_half_float|EXT_color_buffer_half_float|ANGLE_instanced_arrays/i.test(name)?null:f.call(this,name)}});
   const prefix=base.includes('/preview/main/')?'house89a.preview.main.settings.v1.':'house89a.settings.v1.';

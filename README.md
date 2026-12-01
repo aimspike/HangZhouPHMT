@@ -1,5 +1,7 @@
 # HangZhouPHMT · 项目说明与制作规范
 
+**启动与效果审计（2026-12-01）：[完整在线报告与逐房间图册](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/audit-20261201/) · [问题、修复及验证记录](context/VISUAL_AUDIT_2026-12-01.md)**。修复大文件下载/后台等待期间的启动误报，复查三类户型及镜像；纠正B/C家具正反面、柜背外露、椅子朝向、厨房五金和C厨房开向，重新生成对应照明/AO/反射。任意改门态后的兼容照明仍与默认固定烘焙有质感差别，真机微信尚未验收。
+
 **当前图纸复审：[三户型图纸与建筑交付核对报告](references/phmt/plan-review-20261201/README.md)** · [在线报告](https://aimspike.github.io/HangZhouPHMT/preview/main/library/plan-review-20261201/) · [45页PDF](references/phmt/plan-review-20261201/plan-review.pdf)。含原始资料、审核平面及镜像、实黑结构待核图、四向外立面、改窗前后图和38项门窗/洞口清单。C餐厅北窗及左纵链2600/3100/3500/700以本次复审为准；承重性质与开发商交付规格待正式结构图、门窗表和合同确认。
 
 璞荟铭庭 89-A 户型的平面图复原与单文件 3D 浏览项目。支持西边套与东边套镜像，设置切换或用 `?side=east&decor=a` 打开东边套；世界太阳朝向保持，东侧日光与反射独立烘焙。main 当前版本 V16.2，运行时使用 WebGL1、实时烘焙照明与分房间场景反射。

@@ -8,6 +8,7 @@
  function loading(text){if(!boot.ready&&!boot.failed){$('loading').style.display='block';$('loading').textContent=text;}}
  boot.phase=function(stage){boot.stage=stage;active=0;last=performance.now();loading(stage==='download'?'正在加载户型与内嵌资源…':stage==='scene'?'正在构建三维模型…':'正在准备首帧画面…');};
  boot.complete=function(){if(boot.failed)return;boot.ready=true;boot.stage='ready';boot.activeMs=active;$('loading').style.display='none';$('error').style.display='none';};
+ boot.recover=function(){boot.failed=false;boot.error=null;boot.stage=boot.ready?'ready':'first-frame';active=0;last=performance.now();$('error').style.display='none';};
  window.showHouseError=function(message){boot.failed=true;boot.stage='failed';boot.error=message;$('loading').style.display='none';$('error').style.display='flex';$('errorText').textContent=message;};
  $('retryView').onclick=function(){location.reload();};
  $('openSafePlan').onclick=function(){$('error').style.display='none';$('safePlan').style.display='block';};

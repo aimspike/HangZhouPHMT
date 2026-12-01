@@ -42,7 +42,8 @@ def write_variants(base,preview=False):
             for key in ['rects','charts','atlasSize','doorReference']:
                 if static[key]!=other[key]:raise RuntimeError(f'{family} east/west chart mismatch')
             static['east']={'layouts':{name:{key:value for key,value in v.items() if key in ['atlas','vertices','mobileVertices','reflections']} for name,v in other['layouts'].items()}}
-        if preview and '--geometry-preview' in sys.argv:baked={'maps':[]};static=None
+        if preview:static=None
+        if preview and '--geometry-preview' in sys.argv:baked={'maps':[]}
         if preview:
             for m in baked['maps']:
                 m.setdefault('sunImage',m['image']);m.setdefault('sunBounceImage',m['image'])

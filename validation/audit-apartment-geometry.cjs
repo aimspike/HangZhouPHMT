@@ -1,4 +1,4 @@
-const fs=require('fs'),{chromium}=require(process.env.PLAYWRIGHT_MODULE);
+const fs=require('fs'),assert=require('assert/strict'),{chromium}=require(process.env.PLAYWRIGHT_MODULE);
 (async()=>{const b=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',args:['--enable-unsafe-swiftshader']});try{for(const f of ['b','c']){
  const ctx=await b.newContext({viewport:{width:1280,height:900}}),url='http://127.0.0.1:8887/work/apartment-preview/'+f+'/';
  await ctx.route(url+'*',async r=>{const response=await r.fetch();let html=await response.text();html=html.replace('return {segments,validateFurnishings','return {testItems:items,testPose:pose,segments,validateFurnishings').replace('window.houseViewer={','window.__family={root,rooms,doors,architecturalMeshes,decor};window.houseViewer={');await r.fulfill({response,body:html})});
@@ -16,6 +16,6 @@ const fs=require('fs'),{chromium}=require(process.env.PLAYWRIGHT_MODULE);
  const paths=HOUSE_APARTMENT.id==='b'?[[6.8,4.15,6.8,5.9],[6.8,5.9,8,5.9],[8,5.9,8,5.8]]:[[5.3,2.2,5.3,1.3],[5.3,1.3,3.75,1.3],[3.75,1.3,3.75,1.5]];report.pathDebug=[];
  for(const [x,z,xx,zz] of paths)for(let i=0;i<=20;i++){const px=x+(xx-x)*i/20+ox-3.1,pz=z+(zz-z)*i/20+oz-6.25;if(!houseViewer.walkClearance(px,pz))report.pathDebug.push({x:px+3.1-ox,z:pz+6.25-oz,door:doors.clearAt(px,pz),decor:__family.decor.clearAt(px,pz)});}
  return report;});
- fs.writeFileSync('work/apartment-preview/'+f+'/geometry.json',JSON.stringify({errors,...result},null,2));console.log(f,JSON.stringify({errors,hinged:result.hinged,views:result.views.filter(v=>!v.clear),connectivity:result.connectivity.filter(v=>!v.reachable),furniture:result.furnishings.filter(v=>v.collisions.length)}));
+ fs.writeFileSync('work/apartment-preview/'+f+'/geometry.json',JSON.stringify({errors,...result},null,2));assert.deepEqual(errors,[]);assert(result.closure.every(d=>!d.gaps));assert(result.hinged.every(d=>!d.collisions.length));assert(result.furnishings.every(d=>!d.collisions.length));assert(result.views.every(d=>d.clear));assert(result.connectivity.every(d=>d.reachable));assert.equal(result.roof.gaps,0);console.log(f,JSON.stringify({errors,hinged:result.hinged,views:result.views.filter(v=>!v.clear),connectivity:result.connectivity.filter(v=>!v.reachable),furniture:result.furnishings.filter(v=>v.collisions.length)}));
  await p.locator('button[data-mode="orbit"]').click();await p.screenshot({path:'work/apartment-preview/'+f+'/overview.png'});await ctx.close();
  }}finally{await b.close()}})().catch(e=>{console.error(e);process.exit(1)});

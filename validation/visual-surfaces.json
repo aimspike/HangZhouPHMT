@@ -1,0 +1,4381 @@
+{
+  "scope": "Actual WebGL close views with fixed lighting/reflections ready; two frames two seconds apart. Same-floor geometry comparison after warmup for floor-switch stability.",
+  "cases": [
+    {
+      "family": "a",
+      "room": "kitchen",
+      "samples": [
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 73,
+            "furnitureMeshes": 136,
+            "matchedVertices": 882516,
+            "decodedImages": 11,
+            "decodeCacheBytes": 46940160,
+            "updates": 2,
+            "reflectionBakes": 1,
+            "error": null,
+            "composeMs": 138.60000000149012,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "kitchen",
+            "captures": 2,
+            "revision": 26,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen"
+            ],
+            "materials": 310,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 24,
+            "meter": 0.5365056552602749,
+            "target": 0.53,
+            "exposure": 1.605398366756717,
+            "targetExposure": 1.605398366756717,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5363198621952597,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        },
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 73,
+            "furnitureMeshes": 136,
+            "matchedVertices": 882516,
+            "decodedImages": 11,
+            "decodeCacheBytes": 46940160,
+            "updates": 2,
+            "reflectionBakes": 1,
+            "error": null,
+            "composeMs": 138.60000000149012,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "kitchen",
+            "captures": 2,
+            "revision": 26,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen"
+            ],
+            "materials": 310,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 32,
+            "meter": 0.5365056552602749,
+            "target": 0.53,
+            "exposure": 1.605398366756717,
+            "targetExposure": 1.605398366756717,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5364977254151856,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        }
+      ]
+    },
+    {
+      "family": "a",
+      "room": "bath",
+      "samples": [
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 73,
+            "furnitureMeshes": 136,
+            "matchedVertices": 882516,
+            "decodedImages": 14,
+            "decodeCacheBytes": 48119808,
+            "updates": 2,
+            "reflectionBakes": 2,
+            "error": null,
+            "composeMs": 138.60000000149012,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "bath",
+            "captures": 3,
+            "revision": 26,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath"
+            ],
+            "materials": 310,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 55,
+            "meter": 0.44888476678977096,
+            "target": 0.53,
+            "exposure": 1.7989611754686465,
+            "targetExposure": 1.8,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.4486606321173201,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        },
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 73,
+            "furnitureMeshes": 136,
+            "matchedVertices": 882516,
+            "decodedImages": 14,
+            "decodeCacheBytes": 48119808,
+            "updates": 2,
+            "reflectionBakes": 2,
+            "error": null,
+            "composeMs": 138.60000000149012,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "bath",
+            "captures": 3,
+            "revision": 26,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath"
+            ],
+            "materials": 310,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 63,
+            "meter": 0.4490395322243793,
+            "target": 0.53,
+            "exposure": 1.79985502379227,
+            "targetExposure": 1.8,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.44900594948768413,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        }
+      ]
+    },
+    {
+      "family": "a",
+      "room": "master",
+      "samples": [
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 73,
+            "furnitureMeshes": 136,
+            "matchedVertices": 882516,
+            "decodedImages": 17,
+            "decodeCacheBytes": 49299456,
+            "updates": 2,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 138.60000000149012,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "master",
+            "captures": 4,
+            "revision": 26,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath",
+              "master"
+            ],
+            "materials": 310,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 86,
+            "meter": 0.5348695860254575,
+            "target": 0.53,
+            "exposure": 1.7108246362519062,
+            "targetExposure": 1.7108246362519062,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5348772415576449,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        },
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 73,
+            "furnitureMeshes": 136,
+            "matchedVertices": 882516,
+            "decodedImages": 17,
+            "decodeCacheBytes": 49299456,
+            "updates": 2,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 138.60000000149012,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "master",
+            "captures": 4,
+            "revision": 26,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath",
+              "master"
+            ],
+            "materials": 310,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 94,
+            "meter": 0.5348695860254575,
+            "target": 0.53,
+            "exposure": 1.7108246362519062,
+            "targetExposure": 1.7108246362519062,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5348699299473575,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        }
+      ]
+    },
+    {
+      "family": "a",
+      "room": "second",
+      "samples": [
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 73,
+            "furnitureMeshes": 136,
+            "matchedVertices": 882516,
+            "decodedImages": 20,
+            "decodeCacheBytes": 37896192,
+            "updates": 2,
+            "reflectionBakes": 4,
+            "error": null,
+            "composeMs": 138.60000000149012,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "second",
+            "captures": 5,
+            "revision": 26,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath",
+              "master",
+              "second"
+            ],
+            "materials": 310,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 117,
+            "meter": 0.5305777563240136,
+            "target": 0.53,
+            "exposure": 1.4060023679159013,
+            "targetExposure": 1.4060023679159013,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5306475431707974,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        },
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 73,
+            "furnitureMeshes": 136,
+            "matchedVertices": 882516,
+            "decodedImages": 20,
+            "decodeCacheBytes": 37896192,
+            "updates": 2,
+            "reflectionBakes": 4,
+            "error": null,
+            "composeMs": 138.60000000149012,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "second",
+            "captures": 5,
+            "revision": 26,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath",
+              "master",
+              "second"
+            ],
+            "materials": 310,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 125,
+            "meter": 0.5305777563240136,
+            "target": 0.53,
+            "exposure": 1.4060023679159013,
+            "targetExposure": 1.4060023679159013,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5305806597955105,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        }
+      ]
+    },
+    {
+      "family": "a",
+      "room": "balcony",
+      "samples": [
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 73,
+            "furnitureMeshes": 136,
+            "matchedVertices": 882516,
+            "decodedImages": 23,
+            "decodeCacheBytes": 39075840,
+            "updates": 2,
+            "reflectionBakes": 5,
+            "error": null,
+            "composeMs": 138.60000000149012,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "balcony",
+            "captures": 6,
+            "revision": 26,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath",
+              "master",
+              "second",
+              "balcony"
+            ],
+            "materials": 310,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 148,
+            "meter": 0.5306791355750409,
+            "target": 0.53,
+            "exposure": 0.3299961987846319,
+            "targetExposure": 0.3299961987846319,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5368206601029466,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        },
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 73,
+            "furnitureMeshes": 136,
+            "matchedVertices": 882516,
+            "decodedImages": 23,
+            "decodeCacheBytes": 39075840,
+            "updates": 2,
+            "reflectionBakes": 5,
+            "error": null,
+            "composeMs": 138.60000000149012,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "balcony",
+            "captures": 6,
+            "revision": 26,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath",
+              "master",
+              "second",
+              "balcony"
+            ],
+            "materials": 310,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 156,
+            "meter": 0.530776508364224,
+            "target": 0.53,
+            "exposure": 0.3299961987846319,
+            "targetExposure": 0.3299961987846319,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5310070512183663,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        }
+      ]
+    },
+    {
+      "family": "b",
+      "room": "kitchen",
+      "samples": [
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 690168,
+            "decodedImages": 11,
+            "decodeCacheBytes": 44728320,
+            "updates": 2,
+            "reflectionBakes": 1,
+            "error": null,
+            "composeMs": 2627.699999999255,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "kitchen",
+            "captures": 3,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen"
+            ],
+            "materials": 284,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 22,
+            "meter": 0.44717963546204326,
+            "target": 0.53,
+            "exposure": 1.7888386591507803,
+            "targetExposure": 1.8,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.44487044481418575,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        },
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 690168,
+            "decodedImages": 11,
+            "decodeCacheBytes": 44728320,
+            "updates": 2,
+            "reflectionBakes": 1,
+            "error": null,
+            "composeMs": 2627.699999999255,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "kitchen",
+            "captures": 3,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen"
+            ],
+            "materials": 284,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 30,
+            "meter": 0.44900958572499683,
+            "target": 0.53,
+            "exposure": 1.7984646522223282,
+            "targetExposure": 1.8,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.4486460340860734,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        }
+      ]
+    },
+    {
+      "family": "b",
+      "room": "bath",
+      "samples": [
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 690168,
+            "decodedImages": 14,
+            "decodeCacheBytes": 45907968,
+            "updates": 2,
+            "reflectionBakes": 2,
+            "error": null,
+            "composeMs": 2627.699999999255,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "bath",
+            "captures": 4,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath"
+            ],
+            "materials": 284,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 53,
+            "meter": 0.43280715470902187,
+            "target": 0.53,
+            "exposure": 1.7999926258222276,
+            "targetExposure": 1.8,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.4328055975736313,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        },
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 690168,
+            "decodedImages": 14,
+            "decodeCacheBytes": 45907968,
+            "updates": 2,
+            "reflectionBakes": 2,
+            "error": null,
+            "composeMs": 2627.699999999255,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "bath",
+            "captures": 4,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath"
+            ],
+            "materials": 284,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 61,
+            "meter": 0.43280715470902187,
+            "target": 0.53,
+            "exposure": 1.799998982917175,
+            "targetExposure": 1.8,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.4328070882283793,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        }
+      ]
+    },
+    {
+      "family": "b",
+      "room": "master",
+      "samples": [
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 690168,
+            "decodedImages": 17,
+            "decodeCacheBytes": 47087616,
+            "updates": 2,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 2627.699999999255,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "master",
+            "captures": 5,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath",
+              "master"
+            ],
+            "materials": 284,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 83,
+            "meter": 0.5252104273719554,
+            "target": 0.53,
+            "exposure": 0.7496133632975953,
+            "targetExposure": 0.7496133632975953,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5260152479835054,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        },
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 690168,
+            "decodedImages": 17,
+            "decodeCacheBytes": 47087616,
+            "updates": 2,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 2627.699999999255,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "master",
+            "captures": 5,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath",
+              "master"
+            ],
+            "materials": 284,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 91,
+            "meter": 0.5252104273719554,
+            "target": 0.53,
+            "exposure": 0.7496133632975953,
+            "targetExposure": 0.7496133632975953,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5252430675011,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        }
+      ]
+    },
+    {
+      "family": "b",
+      "room": "second",
+      "samples": [
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 690168,
+            "decodedImages": 20,
+            "decodeCacheBytes": 48267264,
+            "updates": 2,
+            "reflectionBakes": 4,
+            "error": null,
+            "composeMs": 2627.699999999255,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "second",
+            "captures": 6,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath",
+              "master",
+              "second"
+            ],
+            "materials": 284,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 114,
+            "meter": 0.5282571480214316,
+            "target": 0.53,
+            "exposure": 0.8310559643498907,
+            "targetExposure": 0.8310559643498907,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5282324814834872,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        },
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 690168,
+            "decodedImages": 20,
+            "decodeCacheBytes": 48267264,
+            "updates": 2,
+            "reflectionBakes": 4,
+            "error": null,
+            "composeMs": 2627.699999999255,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "second",
+            "captures": 6,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath",
+              "master",
+              "second"
+            ],
+            "materials": 284,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 122,
+            "meter": 0.5282571480214316,
+            "target": 0.53,
+            "exposure": 0.8310559643498907,
+            "targetExposure": 0.8310559643498907,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5282560678282535,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        }
+      ]
+    },
+    {
+      "family": "b",
+      "room": "balcony",
+      "samples": [
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 690168,
+            "decodedImages": 23,
+            "decodeCacheBytes": 49446912,
+            "updates": 2,
+            "reflectionBakes": 5,
+            "error": null,
+            "composeMs": 2627.699999999255,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "balcony",
+            "captures": 7,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath",
+              "master",
+              "second",
+              "balcony"
+            ],
+            "materials": 284,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 145,
+            "meter": 0.5317282976863579,
+            "target": 0.53,
+            "exposure": 0.35354162184848203,
+            "targetExposure": 0.35354162184848203,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5329021358197509,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        },
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 690168,
+            "decodedImages": 23,
+            "decodeCacheBytes": 49446912,
+            "updates": 2,
+            "reflectionBakes": 5,
+            "error": null,
+            "composeMs": 2627.699999999255,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "balcony",
+            "captures": 7,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath",
+              "master",
+              "second",
+              "balcony"
+            ],
+            "materials": 284,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 153,
+            "meter": 0.53171945805911,
+            "target": 0.53,
+            "exposure": 0.35354162184848203,
+            "targetExposure": 0.35354162184848203,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5317767233017712,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        }
+      ]
+    },
+    {
+      "family": "b",
+      "floorSwitches": 32,
+      "rendered": true,
+      "counters": [
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 537
+          },
+          "memory": {
+            "geometries": 483,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 1,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 520
+          },
+          "memory": {
+            "geometries": 475,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 24,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 542
+          },
+          "memory": {
+            "geometries": 479,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 537
+          },
+          "memory": {
+            "geometries": 478,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 537
+          },
+          "memory": {
+            "geometries": 478,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 1,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 520
+          },
+          "memory": {
+            "geometries": 475,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 24,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 542
+          },
+          "memory": {
+            "geometries": 479,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 537
+          },
+          "memory": {
+            "geometries": 478,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 537
+          },
+          "memory": {
+            "geometries": 478,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 1,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 520
+          },
+          "memory": {
+            "geometries": 475,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 24,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 542
+          },
+          "memory": {
+            "geometries": 479,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 537
+          },
+          "memory": {
+            "geometries": 478,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 537
+          },
+          "memory": {
+            "geometries": 478,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 1,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 520
+          },
+          "memory": {
+            "geometries": 475,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 24,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 542
+          },
+          "memory": {
+            "geometries": 479,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 537
+          },
+          "memory": {
+            "geometries": 478,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 537
+          },
+          "memory": {
+            "geometries": 478,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 1,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 520
+          },
+          "memory": {
+            "geometries": 475,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 24,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 542
+          },
+          "memory": {
+            "geometries": 479,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 537
+          },
+          "memory": {
+            "geometries": 478,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 537
+          },
+          "memory": {
+            "geometries": 478,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 1,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 520
+          },
+          "memory": {
+            "geometries": 475,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 24,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 542
+          },
+          "memory": {
+            "geometries": 479,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 537
+          },
+          "memory": {
+            "geometries": 478,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 537
+          },
+          "memory": {
+            "geometries": 478,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 1,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 520
+          },
+          "memory": {
+            "geometries": 475,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 24,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 542
+          },
+          "memory": {
+            "geometries": 479,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 537
+          },
+          "memory": {
+            "geometries": 478,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 537
+          },
+          "memory": {
+            "geometries": 478,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 1,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 520
+          },
+          "memory": {
+            "geometries": 475,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 24,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 542
+          },
+          "memory": {
+            "geometries": 479,
+            "textures": 268
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 196,
+            "drawCalls": 537
+          },
+          "memory": {
+            "geometries": 478,
+            "textures": 268
+          }
+        }
+      ]
+    },
+    {
+      "family": "c",
+      "room": "kitchen",
+      "samples": [
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 53,
+            "furnitureMeshes": 72,
+            "matchedVertices": 659736,
+            "decodedImages": 11,
+            "decodeCacheBytes": 44457984,
+            "updates": 2,
+            "reflectionBakes": 1,
+            "error": null,
+            "composeMs": 87.70000000298023,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "kitchen",
+            "captures": 2,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen"
+            ],
+            "materials": 214,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 24,
+            "meter": 0.5328895748429422,
+            "target": 0.53,
+            "exposure": 1.1276483104278008,
+            "targetExposure": 1.1276483104278008,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5328501189195308,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        },
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 53,
+            "furnitureMeshes": 72,
+            "matchedVertices": 659736,
+            "decodedImages": 11,
+            "decodeCacheBytes": 44457984,
+            "updates": 2,
+            "reflectionBakes": 1,
+            "error": null,
+            "composeMs": 87.70000000298023,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "kitchen",
+            "captures": 2,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen"
+            ],
+            "materials": 214,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 32,
+            "meter": 0.5328895748429422,
+            "target": 0.53,
+            "exposure": 1.1276483104278008,
+            "targetExposure": 1.1276483104278008,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5328878905631793,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        }
+      ]
+    },
+    {
+      "family": "c",
+      "room": "bath",
+      "samples": [
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 53,
+            "furnitureMeshes": 72,
+            "matchedVertices": 659736,
+            "decodedImages": 14,
+            "decodeCacheBytes": 45637632,
+            "updates": 2,
+            "reflectionBakes": 2,
+            "error": null,
+            "composeMs": 87.70000000298023,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "bath",
+            "captures": 3,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath"
+            ],
+            "materials": 214,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 55,
+            "meter": 0.43782535582130105,
+            "target": 0.53,
+            "exposure": 1.7952664367885363,
+            "targetExposure": 1.8,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.43678161715534924,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        },
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 53,
+            "furnitureMeshes": 72,
+            "matchedVertices": 659736,
+            "decodedImages": 14,
+            "decodeCacheBytes": 45637632,
+            "updates": 2,
+            "reflectionBakes": 2,
+            "error": null,
+            "composeMs": 87.70000000298023,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "bath",
+            "captures": 3,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath"
+            ],
+            "materials": 214,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 63,
+            "meter": 0.4385741673460466,
+            "target": 0.53,
+            "exposure": 1.7993278911825403,
+            "targetExposure": 1.8,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.43844027258272994,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        }
+      ]
+    },
+    {
+      "family": "c",
+      "room": "master",
+      "samples": [
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 53,
+            "furnitureMeshes": 72,
+            "matchedVertices": 659736,
+            "decodedImages": 17,
+            "decodeCacheBytes": 46817280,
+            "updates": 2,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 87.70000000298023,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "master",
+            "captures": 4,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath",
+              "master"
+            ],
+            "materials": 214,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 85,
+            "meter": 0.5274776130555264,
+            "target": 0.53,
+            "exposure": 1.234875287736815,
+            "targetExposure": 1.234875287736815,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5276605284408215,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        },
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 53,
+            "furnitureMeshes": 72,
+            "matchedVertices": 659736,
+            "decodedImages": 17,
+            "decodeCacheBytes": 46817280,
+            "updates": 2,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 87.70000000298023,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "master",
+            "captures": 4,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath",
+              "master"
+            ],
+            "materials": 214,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 93,
+            "meter": 0.5274776130555264,
+            "target": 0.53,
+            "exposure": 1.234875287736815,
+            "targetExposure": 1.234875287736815,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5274852232232303,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        }
+      ]
+    },
+    {
+      "family": "c",
+      "room": "second",
+      "samples": [
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 53,
+            "furnitureMeshes": 72,
+            "matchedVertices": 659736,
+            "decodedImages": 20,
+            "decodeCacheBytes": 47996928,
+            "updates": 2,
+            "reflectionBakes": 4,
+            "error": null,
+            "composeMs": 87.70000000298023,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "second",
+            "captures": 5,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath",
+              "master",
+              "second"
+            ],
+            "materials": 214,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 116,
+            "meter": 0.5321854024377273,
+            "target": 0.53,
+            "exposure": 1.0700152851514257,
+            "targetExposure": 1.0700152851514257,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.532227395253111,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        },
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 53,
+            "furnitureMeshes": 72,
+            "matchedVertices": 659736,
+            "decodedImages": 20,
+            "decodeCacheBytes": 47996928,
+            "updates": 2,
+            "reflectionBakes": 4,
+            "error": null,
+            "composeMs": 87.70000000298023,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "second",
+            "captures": 5,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath",
+              "master",
+              "second"
+            ],
+            "materials": 214,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 124,
+            "meter": 0.5321977578637446,
+            "target": 0.53,
+            "exposure": 1.0700152851514257,
+            "targetExposure": 1.0700152851514257,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5321987561664577,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        }
+      ]
+    },
+    {
+      "family": "c",
+      "room": "balcony",
+      "samples": [
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 53,
+            "furnitureMeshes": 72,
+            "matchedVertices": 659736,
+            "decodedImages": 23,
+            "decodeCacheBytes": 49176576,
+            "updates": 2,
+            "reflectionBakes": 5,
+            "error": null,
+            "composeMs": 87.70000000298023,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "balcony",
+            "captures": 6,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath",
+              "master",
+              "second",
+              "balcony"
+            ],
+            "materials": 214,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 147,
+            "meter": 0.5304774441873881,
+            "target": 0.53,
+            "exposure": 0.31108569215299137,
+            "targetExposure": 0.31108569215299137,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5342817384932067,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        },
+        {
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 53,
+            "furnitureMeshes": 72,
+            "matchedVertices": 659736,
+            "decodedImages": 23,
+            "decodeCacheBytes": 49176576,
+            "updates": 2,
+            "reflectionBakes": 5,
+            "error": null,
+            "composeMs": 87.70000000298023,
+            "irradianceBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 2048,
+            "bounces": 4,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "balcony",
+            "captures": 6,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "kitchen",
+              "bath",
+              "master",
+              "second",
+              "balcony"
+            ],
+            "materials": 214,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "status": "settled",
+            "samples": 155,
+            "meter": 0.5305105922559805,
+            "target": 0.53,
+            "exposure": 0.31108569215299137,
+            "targetExposure": 0.31108569215299137,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "filteredMeter": 0.5306469706936281,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          }
+        }
+      ]
+    },
+    {
+      "family": "c",
+      "floorSwitches": 32,
+      "rendered": true,
+      "counters": [
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 423
+          },
+          "memory": {
+            "geometries": 400,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 1,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 405
+          },
+          "memory": {
+            "geometries": 392,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 24,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 427
+          },
+          "memory": {
+            "geometries": 396,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 423
+          },
+          "memory": {
+            "geometries": 395,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 423
+          },
+          "memory": {
+            "geometries": 395,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 1,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 405
+          },
+          "memory": {
+            "geometries": 392,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 24,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 427
+          },
+          "memory": {
+            "geometries": 396,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 423
+          },
+          "memory": {
+            "geometries": 395,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 423
+          },
+          "memory": {
+            "geometries": 395,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 1,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 405
+          },
+          "memory": {
+            "geometries": 392,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 24,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 427
+          },
+          "memory": {
+            "geometries": 396,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 423
+          },
+          "memory": {
+            "geometries": 395,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 423
+          },
+          "memory": {
+            "geometries": 395,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 1,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 405
+          },
+          "memory": {
+            "geometries": 392,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 24,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 427
+          },
+          "memory": {
+            "geometries": 396,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 423
+          },
+          "memory": {
+            "geometries": 395,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 423
+          },
+          "memory": {
+            "geometries": 395,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 1,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 405
+          },
+          "memory": {
+            "geometries": 392,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 24,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 427
+          },
+          "memory": {
+            "geometries": 396,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 423
+          },
+          "memory": {
+            "geometries": 395,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 423
+          },
+          "memory": {
+            "geometries": 395,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 1,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 405
+          },
+          "memory": {
+            "geometries": 392,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 24,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 427
+          },
+          "memory": {
+            "geometries": 396,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 423
+          },
+          "memory": {
+            "geometries": 395,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 423
+          },
+          "memory": {
+            "geometries": 395,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 1,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 405
+          },
+          "memory": {
+            "geometries": 392,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 24,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 427
+          },
+          "memory": {
+            "geometries": 396,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 423
+          },
+          "memory": {
+            "geometries": 395,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 423
+          },
+          "memory": {
+            "geometries": 395,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 1,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 405
+          },
+          "memory": {
+            "geometries": 392,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 24,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 427
+          },
+          "memory": {
+            "geometries": 396,
+            "textures": 211
+          }
+        },
+        {
+          "floor": 18,
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              1920,
+              1350
+            ],
+            "viewport": [
+              1280,
+              900
+            ],
+            "shaderCount": 167,
+            "drawCalls": 423
+          },
+          "memory": {
+            "geometries": 395,
+            "textures": 211
+          }
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "result": "passed"
+}

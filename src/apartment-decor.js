@@ -15,13 +15,37 @@ function createApartmentDecor(options){
  function bounds(node){root.updateMatrixWorld(true);return new THREE.Box3().setFromObject(node).applyMatrix4(root.matrixWorld.clone().invert());}
  function add(id,room,model,rect,angle=0,height=null,y=.0015,blocking=true){
   const g=new THREE.Group();g.name=id;layer(room).add(g);const meshes=assets.add(model,g,n=>material(n,room));if(!meshes)throw Error('Missing furniture '+model);const inner=meshes[0].parent;
-  root.updateMatrixWorld(true);const inv=g.matrixWorld.clone().invert(),box=new THREE.Box3();for(const m of meshes)box.union(new THREE.Box3().setFromObject(m));box.applyMatrix4(inv);const size=box.getSize(new THREE.Vector3()),center=box.getCenter(new THREE.Vector3());inner.position.set(-center.x,-box.min.y,-center.z);inner.rotation.y=angle;g.updateMatrixWorld(true);
-  const rotated=new THREE.Box3().setFromObject(g).applyMatrix4(root.matrixWorld.clone().invert()).getSize(new THREE.Vector3());g.scale.set(rect[2]/rotated.x,height?height/size.y:1,rect[3]/rotated.z);g.position.set(rect[0]+rect[2]/2+ox,y,rect[1]+rect[3]/2+oz);root.updateMatrixWorld(true);
+  inner.rotation.y=angle;root.updateMatrixWorld(true);
+  const box=new THREE.Box3().setFromObject(g).applyMatrix4(root.matrixWorld.clone().invert()),size=box.getSize(new THREE.Vector3()),center=box.getCenter(new THREE.Vector3());
+  // Centre the rotated bounds, so asymmetric backs/handles cannot shift the
+  // authored mounting rectangle after a 90-degree turn.
+  inner.position.set(-center.x,-box.min.y,-center.z);g.scale.set(rect[2]/size.x,height?height/size.y:1,rect[3]/size.z);g.position.set(rect[0]+rect[2]/2+ox,y,rect[1]+rect[3]/2+oz);root.updateMatrixWorld(true);
   const b=bounds(g);items.push({id,room,min:b.min.toArray(),max:b.max.toArray(),blocking});parts+=meshes.length;return g;
  }
  function box(id,room,rect,y,h,name='wood',kind='furniture',blocking=false){const m=new THREE.Mesh(new THREE.BoxGeometry(rect[2],h,rect[3]),material(name,room));m.name=id;m.position.set(ox+rect[0]+rect[2]/2,y+h/2,oz+rect[1]+rect[3]/2);m.castShadow=m.receiveShadow=true;layer(room,kind).add(m);parts++;if(blocking){const b=bounds(m);items.push({id,room,min:b.min.toArray(),max:b.max.toArray(),blocking});}return m;}
  function tv(room,x,z,w,angle){const g=new THREE.Group();layer(room,'wall').add(g);g.position.set(x+ox,.77,z+oz);g.rotation.y=angle;const body=new THREE.Mesh(new THREE.BoxGeometry(w,.7,.045),material('black',room));body.position.y=.35;g.add(body);const screen=new THREE.Mesh(new THREE.BoxGeometry(w-.035,.665,.002),material('smokeGlass',room));screen.position.set(0,.35,.0235);g.add(screen);parts+=2;}
  function shelves(room,x,z,w,d){for(let i=0;i<6;i++)box('rack-shelf-'+i,room,[x,z,w,d],.20+i*.43,.018,'oak');for(const a of [x,x+w-.024])for(const b of [z,z+d-.024])box('rack-post',room,[a,b,.024,.024],.0015,2.43,'steel');}
+ function faucet(x,z,angle){
+  const g=new THREE.Group();g.name='kitchen mixer';g.position.set(x+ox,0,z+oz);g.rotation.y=angle;layer('kitchen').add(g);
+  const put=(geometry,p)=>{const m=new THREE.Mesh(geometry,material('stainless','kitchen'));m.position.set(...p);m.castShadow=m.receiveShadow=true;g.add(m);parts++;return m;};
+  put(new THREE.CylinderGeometry(.024,.024,.04,24),[0,.958,0]);
+  const curve=new THREE.CatmullRomCurve3([[0,.958,0],[0,1.145,0],[0,1.195,.04],[0,1.195,.22],[0,1.16,.265]].map(p=>new THREE.Vector3(...p))),geometry=closeHouseTubeGeometry(new THREE.TubeGeometry(curve,40,.012,12,false));put(geometry,[0,0,0]);
+  put(new THREE.CylinderGeometry(.012,.012,.014,24),[0,1.154,.265]);put(new THREE.BoxGeometry(.04,.012,.016),[.03,1.005,0]);
+ }
+ function hood(x,z,angle){
+  const g=new THREE.Group();g.name='wall mounted extractor hood';g.position.set(x+ox,0,z+oz);g.rotation.y=angle;layer('kitchen','wall').add(g);
+  const put=(p,size,name)=>{const m=new THREE.Mesh(new THREE.BoxGeometry(...size),material(name,'kitchen'));m.position.set(...p);m.castShadow=m.receiveShadow=true;g.add(m);parts++;};
+  put([0,1.69,.205],[.70,.11,.41],'graphite');put([0,1.754,.205],[.70,.018,.41],'steel');put([0,2.12,.09],[.28,.70,.18],'steel');
+  put([0,1.675,.414],[.66,.052,.008],'smokeGlass');put([.23,1.68,.419],[.07,.009,.002],'cream');
+  for(const a of [-.17,.17]){put([a,1.63,.205],[.28,.008,.29],'stainless');for(let i=0;i<7;i++)put([a-.108+i*.036,1.624,.205],[.005,.004,.24],'graphite');}
+ }
+ function hob(x,z,angle){
+  const g=new THREE.Group();g.name='kitchen two burner hob';g.position.set(x+ox,0,z+oz);g.rotation.y=angle;layer('kitchen').add(g);
+  const put=(geometry,p,name)=>{const m=new THREE.Mesh(geometry,material(name,'kitchen'));m.position.set(...p);m.castShadow=m.receiveShadow=true;g.add(m);parts++;return m;};
+  put(new THREE.BoxGeometry(.70,.018,.40),[0,.948,.205],'graphite');
+  for(const cx of [-.18,.18]){const ring=put(new THREE.TorusGeometry(.071,.007,8,40),[cx,.973,.205],'steel');ring.rotation.x=-Math.PI/2;put(new THREE.CylinderGeometry(.04,.04,.012,32),[cx,.966,.205],'black');for(const dz of [-.08,.08])put(new THREE.BoxGeometry(.13,.018,.015),[cx,.965,.205+dz],'steel');}
+  for(const cx of [-.055,.055])put(new THREE.CylinderGeometry(.014,.014,.018,24),[cx,.967,.365],'black');
+ }
  function curtains(room,x,z,span,angle=0){
   const parent=new THREE.Group();parent.position.set(x+ox,0,z+oz);parent.rotation.y=angle;layer(room,'wall').add(parent);
   for(const side of [-1,1]){const nx=32,ny=8,w=.32,h=2.66,t=.002,p=[],uv=[],indices=[],stride=nx+1,face=stride*(ny+1);
@@ -34,29 +58,30 @@ function createApartmentDecor(options){
  }
  function build(){if(built)return;built=true;
   if(apartment.id==='b'){
-   add('living-sofa','living','sofa',[.085,4.55,.847,2.26],Math.PI/2);add('coffee-table','living','coffee',[1.55,5.15,.73,.66]);add('tv-console','living','console',[3.068,5.15,.347,1.45],-Math.PI/2);tv('living',3.24,5.875,1.26,-Math.PI/2);
-   add('dining-table','dining','dining-table',[1.48,3.10,1.05,1.05],0,.75);add('chair-left','dining','chair',[1.78,2.535,.436,.563]);add('chair-right','dining','chair',[1.78,4.23,.436,.563],Math.PI);
-   add('fridge','dining','fridge',[.085,2.45,.707,.62],Math.PI/2);
-   add('kitchen-sink','kitchen','kitchen-north',[1.585,.085,1.16,.665]);add('kitchen-cook','kitchen','kitchen-east',[2.745,.75,.67,1.615],-Math.PI/2,null,.0015);box('hood','kitchen',[2.91,1.35,.50,.70],1.6,.18,'graphite','wall');
-   add('study-desk','study','study-desk',[6.10,1.585,1.38,.73],Math.PI/2);add('study-chair','study','chair',[6.80,2.48,.436,.563],Math.PI);
-   add('bath-shower','bath','shower',[3.585,1.585,.78,.819]);add('toilet','bath','toilet',[4.65,1.585,.394,.736]);add('bath-vanity','bath','vanity',[3.585,2.975,.8,.44],Math.PI,null,.31,false);
+   add('living-sofa','living','sofa',[.085,4.55,.847,2.26],-Math.PI/2);add('coffee-table','living','coffee',[1.55,5.15,.73,.66]);add('tv-console','living','console',[3.068,5.15,.347,1.45],-Math.PI/2);tv('living',3.24,5.875,1.26,-Math.PI/2);
+   add('dining-table','dining','dining-table',[1.48,3.10,1.05,1.05],0,.75);add('chair-left','dining','chair',[1.78,2.535,.436,.563],Math.PI);add('chair-right','dining','chair',[1.78,4.23,.436,.563]);
+   add('fridge','dining','fridge',[.085,2.45,.707,.62],-Math.PI/2);
+   add('kitchen-sink','kitchen','kitchen-north',[1.585,.085,1.16,.665]);add('kitchen-cook','kitchen','kitchen-east',[2.745,.75,.67,1.615],-Math.PI/2,null,.0015);faucet(2.165,.1525,0);hood(3.415,1.95,-Math.PI/2);
+   add('study-desk','study','study-desk',[6.10,1.585,1.38,.73],Math.PI/2);add('study-chair','study','chair',[6.80,2.48,.436,.563]);
+   add('bath-shower','bath','shower',[3.585,1.585,.78,.819]);add('toilet','bath','toilet',[4.65,1.585,.394,.736]);add('bath-vanity','bath','vanity',[3.585,2.975,.8,.44],0,null,.31,false);
    add('master-bed','master','master-bed',[7.495,6.20,2.02,1.58],-Math.PI/2);add('master-wardrobe','master','master-wardrobe',[7.915,4.885,1.6,.634]);box('master-nightstand','master',[9.075,7.82,.44,.42],.0015,.48,'oak', 'furniture',true);
    add('second-bed','second','second-bed',[3.585,5.90,1.94,1.38],Math.PI/2);add('second-wardrobe','second','second-wardrobe',[3.585,4.885,1.5,.584]);box('second-nightstand','second',[3.585,7.32,.40,.40],.0015,.48,'oak','furniture',true);
-   add('balcony-laundry','balcony','laundry-stack',[.085,7.78,.696,.68],Math.PI/2);add('balcony-vanity','balcony','balcony-vanity',[.085,7.27,.567,.5],Math.PI/2);
+   add('balcony-laundry','balcony','laundry-stack',[.085,7.78,.696,.68],-Math.PI/2);add('balcony-vanity','balcony','balcony-vanity',[.085,7.27,.567,.5],-Math.PI/2);
    box('corner-base','kitchen',[2.745,.085,.67,.665],.0015,.9,'oak');box('corner-top','kitchen',[2.745,.085,.67,.665],.9015,.038,'stone');
    shelves('storage',9.285,3.585,.23,1.13);shelves('storage',8.45,3.585,.835,.23);shelves('storage',8.60,4.485,.685,.23);
    curtains('second',4.95,7.67,1.75);curtains('master',8.0,8.37,2.0);
   }else{
-   add('living-sofa','living','sofa',[5.168,3.03,.847,2.26],-Math.PI/2);add('coffee-table','living','coffee',[4.15,4.22,.73,.66]);add('tv-console','dining','console',[1.585,2.70,.347,1.45],Math.PI/2);tv('dining',1.76,3.425,1.26,Math.PI/2);
-   add('dining-table','dining','dining-table',[2.8,3.3,1,1],0,.75);add('chair-left','dining','chair',[3.05,2.65,.436,.563]);add('chair-right','dining','chair',[3.05,4.40,.436,.563],Math.PI);
-   add('kitchen-sink','kitchen','kitchen-north',[2.685,.75,.665,1.12],Math.PI/2);add('kitchen-cook','kitchen','kitchen-east',[3.35,.085,1.165,.665]);box('hood','kitchen',[3.65,.085,.70,.50],1.6,.18,'graphite','wall');add('fridge','kitchen','fridge',[2.685,1.87,.707,.62],Math.PI/2);
-   add('bath-shower','bath','shower',[.085,2.685,.78,.819]);add('toilet','bath','toilet',[.085,3.77,.394,.736]);add('bath-vanity','bath','vanity',[.085,4.78,.44,.8],Math.PI/2,null,.31,false);
+   add('living-sofa','living','sofa',[5.168,2.88,.847,2.26],Math.PI/2);add('coffee-table','living','coffee',[4.15,4.22,.73,.66]);add('tv-console','dining','console',[1.585,2.70,.347,1.45],Math.PI/2);tv('dining',1.76,3.425,1.26,Math.PI/2);
+   add('dining-table','dining','dining-table',[2.8,3.3,1,1],0,.75);add('chair-left','dining','chair',[3.05,2.65,.436,.563],Math.PI);add('chair-right','dining','chair',[3.05,4.40,.436,.563]);
+   add('kitchen-sink','kitchen','kitchen-north',[2.685,.75,.665,1.12],Math.PI/2);add('kitchen-cook','kitchen','kitchen-east',[3.35,.085,1.165,.665]);faucet(2.7525,1.31,Math.PI/2);hood(3.93,.085,0);add('fridge','kitchen','fridge',[2.685,1.87,.707,.62],-Math.PI/2);
+   add('bath-shower','bath','shower',[.085,2.685,.78,.819]);add('toilet','bath','toilet',[.085,3.77,.394,.736]);add('bath-vanity','bath','vanity',[.085,4.78,.44,.8],-Math.PI/2,null,.31,false);
    add('master-bed','master','master-bed',[.085,7.0,2.02,1.50],Math.PI/2);add('master-wardrobe','master','master-wardrobe',[.085,5.785,1.6,.58]);box('master-nightstand','master',[.085,8.54,.40,.35],.0015,.48,'oak','furniture',true);
    add('second-bed','second','second-bed',[3.285,6.70,1.94,1.20],Math.PI/2);add('second-wardrobe','second','second-wardrobe',[3.285,5.785,1.5,.50]);box('second-nightstand','second',[3.285,6.32,.35,.33],.0015,.48,'oak','furniture',true);
-   add('balcony-laundry','balcony','laundry-stack',[5.319,9.10,.696,.68],-Math.PI/2);add('balcony-vanity','balcony','balcony-vanity',[5.448,8.59,.567,.5],-Math.PI/2);
+   add('balcony-laundry','balcony','laundry-stack',[5.319,9.10,.696,.68],Math.PI/2);add('balcony-vanity','balcony','balcony-vanity',[5.448,8.59,.567,.5],Math.PI/2);
    box('corner-base','kitchen',[2.685,.085,.665,.665],.0015,.9,'oak');box('corner-top','kitchen',[2.685,.085,.665,.665],.9015,.038,'stone');
    curtains('master',1.6,8.97,1.95);curtains('second',4.65,8.17,1.9);
   }
+  if(apartment.id==='b')hob(3.415,1.95,-Math.PI/2);else hob(3.93,.085,0);
   // Unit-size and mounting diagnostics are recorded before material merging.
   for(const item of items){const r=rooms.find(r=>r.id===item.room),gaps=[item.min[0]-r.x,r.x+r.w-item.max[0],item.min[2]-r.z,r.z+r.d-item.max[2]];mounting.push({id:item.id,room:item.room,roomBoundaryGaps:gaps});}
   for(const parent of Object.values(layers)){parent.updateMatrixWorld(true);const inv=parent.matrixWorld.clone().invert(),buckets=new Map(),meshes=[];parent.traverse(m=>{if(m.isMesh)meshes.push(m)});
@@ -74,6 +99,6 @@ function createApartmentDecor(options){
 function createApartmentBuildingGhost(options){
  const data=window.HOUSE_APARTMENT,group=new THREE.Group();options.scene.add(group);let floor=18,height=3,total=24;
  const material=new THREE.LineBasicMaterial({color:'#487b83',transparent:true,opacity:.28,depthWrite:false});
- function rebuild(f,h,t){floor=f;height=h;total=t;group.clear();const p=[];for(let level=0;level<=total;level++)for(let i=0;i<data.slab.length;i++){const a=data.slab[i],b=data.slab[(i+1)%data.slab.length],y=(level-floor+1)*height;p.push(a[0]-3.1,y,a[1]-6.25,b[0]-3.1,y,b[1]-6.25);}for(const a of data.slab)p.push(a[0]-3.1,-(floor-1)*height,a[1]-6.25,a[0]-3.1,(total-floor+1)*height,a[1]-6.25);const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));group.add(new THREE.LineSegments(g,material));}
+ function rebuild(f,h,t){floor=f;height=h;total=t;group.traverse(m=>{if(m.geometry)m.geometry.dispose();});group.clear();const p=[];for(let level=0;level<=total;level++)for(let i=0;i<data.slab.length;i++){const a=data.slab[i],b=data.slab[(i+1)%data.slab.length],y=(level-floor+1)*height;p.push(a[0]-3.1,y,a[1]-6.25,b[0]-3.1,y,b[1]-6.25);}for(const a of data.slab)p.push(a[0]-3.1,-(floor-1)*height,a[1]-6.25,a[0]-3.1,(total-floor+1)*height,a[1]-6.25);const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));group.add(new THREE.LineSegments(g,material));}
  return {rebuild,update(mode){group.visible=mode==='orbit'&&document.getElementById('showBuilding').checked},get bounds(){return new THREE.Box3(new THREE.Vector3(-data.width/2,-(floor-1)*height,-data.depth/2),new THREE.Vector3(data.width/2,(total-floor+1)*height,data.depth/2))},get diagnostics(){return {visible:group.visible,floor,storeyHeight:height,totalFloors:total,bottom:-(floor-1)*height,top:(total-floor+1)*height,reference:'本户型叠层示意，楼内位置未经门牌核对'}}};
 }

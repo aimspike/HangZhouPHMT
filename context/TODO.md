@@ -40,6 +40,8 @@
 
 2026-11-26进展：完成白天日光/天光增强、四时段固定曝光与关灯旧反射缓存瞬态修复；新增实际网页光照/曝光对比，镜头高度扩为1.0–1.8米。自动化覆盖桌面、手机/微信UA模拟、缺扩展与Windows WebKit，真机验收仍待完成。太阳方向/时刻/烘焙按用户复核保持，T06继续暂停。专项证据见`validation/daylight-*.json`和`lighting-transitions.json`，效果入口为main的`quality-report/daylight-strength.html`。
 
+2026-12-01—02全面审计：三类户型及镜像逐房间复核，修复下载/后台启动误报及B/C家具正反面、柜体/餐椅/书房椅、厨房细节、门扇视线与贴墙定位问题，更新对应照明/AO/反射。实际图册236张、前后比较10组，记录见[本轮审计](VISUAL_AUDIT_2026-12-01.md)。AUD-09任意门态回退照明的质感差异与真机验收仍保留，T01整体继续进行。
+
 该轮main功能提交`5f3c374`，报告hash修正`87c823b`；公网控件/曝光/高度、1152帧瞬态与184个报告资源均通过，见`validation/daylight-controls-public.json`、`lighting-transitions-public.json`和`daylight-report-public.json`。正式release不推进，T01整体仍待目视和真机验收。
 
 2026-11-26补充：电脑鼠标松开闪光已用实际pointerup/click复现；修正body[data-time]被误当成时段按钮的事件委托。Chrome精细/轻量、缺扩展、WebKit桌面和触屏UA共80组四时段/灯/装修状态保持静态光照、反射、曝光与机位，3342帧记录见`validation/mouse-release-after.json`。时段、灯与门仍正常更新，实际前后证据为`quality-report/mouse-release.html`；此前相机参数直接旋转的检查没有覆盖这一路鼠标事件。

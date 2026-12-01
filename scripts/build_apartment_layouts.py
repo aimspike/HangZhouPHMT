@@ -84,7 +84,7 @@ def generate(key):
             if id=='kitchen':config['angle']=1.5707963267948966 if key=='B' else -1.5707963267948966
             if id=='bath':config['hingeSide']='right';config['angle']=1.5707963267948966
             if id=='storage':config['angle']=-1.5707963267948966
-            if key=='C' and id=='kitchen':config['hingeSide']='left'
+            if key=='C' and id=='kitchen':config['hingeSide']='right';config['angle']=1.5707963267948966
             if id!='entry':config['sideWall']=config['end'] if config['hingeSide']=='right' else config['start']
             doors.append(config)
         target.setdefault('openings',[]).append(opening)
