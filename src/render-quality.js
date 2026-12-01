@@ -3,6 +3,7 @@
 function createHouseRenderQuality(options){
  'use strict';
  const {renderer,scene,rooms,sourceTarget,aaMaterial,mobile}=options;
+ const side=()=>options.sideSign?.()||1;
  const $=id=>document.getElementById(id),gl=renderer.getContext();
  const depthSupported=!!(renderer.capabilities.isWebGL2||renderer.extensions.get('WEBGL_depth_texture'));
  // Mobile/WebView texture precision differs from a desktop with a mobile UA.
@@ -51,9 +52,9 @@ function createHouseRenderQuality(options){
  function register(){scene.traverse(object=>{for(const m of Array.isArray(object.material)?object.material:[object.material]){if(!m?.isMeshStandardMaterial||!m.userData.houseRoom||registered.has(m))continue;registered.add(m);const base=m.onBeforeCompile,key=m.customProgramCacheKey;
    const room=rooms.find(r=>r.id===m.userData.houseRoom);if(!room)continue;m.envMapIntensity=0;
    const bounds={min:new THREE.Vector3(room.x-3.1,.02,room.z-6.25),max:new THREE.Vector3(room.x+room.w-3.1,2.8,room.z+room.d-6.25)},origin=new THREE.Vector3(room.x+room.w/2-3.1,1.45,room.z+room.d/2-6.25);
-   m.userData.houseProbe={bounds,origin};m.onBeforeCompile=shader=>{base.call(m,shader);shader.uniforms.houseProbeMin={value:bounds.min};shader.uniforms.houseProbeMax={value:bounds.max};shader.uniforms.houseProbeOrigin={value:origin};shader.vertexShader='varying vec3 houseReflectionPosition;\n'+shader.vertexShader;shader.vertexShader=shader.vertexShader.replace('#include <project_vertex>','#include <project_vertex>\nhouseReflectionPosition=(modelMatrix*vec4(transformed,1.0)).xyz;');shader.fragmentShader='varying vec3 houseReflectionPosition;uniform vec3 houseProbeMin,houseProbeMax,houseProbeOrigin;\n'+shader.fragmentShader;
+   m.userData.houseProbe={bounds,origin,mirror:{value:1}};m.onBeforeCompile=shader=>{base.call(m,shader);shader.uniforms.houseProbeMirror=m.userData.houseProbe.mirror;shader.uniforms.houseProbeMin={value:bounds.min};shader.uniforms.houseProbeMax={value:bounds.max};shader.uniforms.houseProbeOrigin={value:origin};shader.vertexShader='varying vec3 houseReflectionPosition;\n'+shader.vertexShader;shader.vertexShader=shader.vertexShader.replace('#include <project_vertex>','#include <project_vertex>\nhouseReflectionPosition=(modelMatrix*vec4(transformed,1.0)).xyz;');shader.fragmentShader='varying vec3 houseReflectionPosition;uniform vec3 houseProbeMin,houseProbeMax,houseProbeOrigin;uniform float houseProbeMirror;\n'+shader.fragmentShader;
     let chunk=THREE.ShaderChunk.envmap_physical_pars_fragment;chunk=chunk.replace('reflectVec = inverseTransformDirection( reflectVec, viewMatrix );',`reflectVec = inverseTransformDirection( reflectVec, viewMatrix );
-     vec3 invRay=sign(reflectVec)/max(abs(reflectVec),vec3(.00001));vec3 farPlane=max((houseProbeMax-houseReflectionPosition)*invRay,(houseProbeMin-houseReflectionPosition)*invRay);float distanceToWall=min(min(farPlane.x,farPlane.y),farPlane.z);if(distanceToWall>0.0)reflectVec=houseReflectionPosition+reflectVec*distanceToWall-houseProbeOrigin;`);
+     vec3 invRay=sign(reflectVec)/max(abs(reflectVec),vec3(.00001));vec3 farPlane=max((houseProbeMax-houseReflectionPosition)*invRay,(houseProbeMin-houseReflectionPosition)*invRay);float distanceToWall=min(min(farPlane.x,farPlane.y),farPlane.z);if(distanceToWall>0.0)reflectVec=houseReflectionPosition+reflectVec*distanceToWall-houseProbeOrigin;reflectVec.x*=houseProbeMirror;`);
     shader.fragmentShader=shader.fragmentShader.replace('#include <envmap_physical_pars_fragment>',chunk);
     // The bake/furnishing shader already supplies diffuse GI. Reflection adds specular only.
     shader.fragmentShader=shader.fragmentShader.replace('#include <lights_fragment_end>','#if defined(USE_ENVMAP) && defined(STANDARD)\nif(houseBakedEnabled>0.5)iblIrradiance=vec3(0.0);\n#endif\n#include <lights_fragment_end>');};m.customProgramCacheKey=()=>key.call(m)+'-room-reflection-v14';m.needsUpdate=true;
@@ -63,25 +64,26 @@ function createHouseRenderQuality(options){
   // Blending glass in an RGBE render target corrupts its shared exponent.
   // Capture in linear half float where supported, otherwise bounded linear RGBA8.
   const resolution=mobile?64:128,rt=new THREE.WebGLCubeRenderTarget(resolution,{format:THREE.RGBAFormat,type:hdrSupported?THREE.HalfFloatType:THREE.UnsignedByteType,encoding:THREE.LinearEncoding,generateMipmaps:false,minFilter:THREE.LinearFilter});
-  const cube=new THREE.CubeCamera(.04,1000,rt),origin=new THREE.Vector3(room.x+room.w/2-3.1,1.45,room.z+room.d/2-6.25);cube.position.copy(origin);cube.updateMatrixWorld(true);
+  const cube=new THREE.CubeCamera(.04,1000,rt),origin=new THREE.Vector3(side()*(room.x+room.w/2-3.1),1.45,room.z+room.d/2-6.25);cube.position.copy(origin);cube.updateMatrixWorld(true);
   const saved={target:renderer.getRenderTarget(),tone:renderer.toneMapping,exposure:renderer.toneMappingExposure,shadow:renderer.shadowMap.autoUpdate,background:scene.background,clear:renderer.getClearColor(new THREE.Color()),alpha:renderer.getClearAlpha()},strengths=[];let captured=false;
   for(const m of registered){strengths.push([m,m.envMapIntensity]);m.envMapIntensity=0;}
   try{capturing=true;scene.background=null;renderer.setClearColor(0,0);renderer.toneMapping=THREE.NoToneMapping;renderer.toneMappingExposure=1;options.tickEnvironment(cube);options.captureScene(cube);const filtered=pmrem.fromCubemap(rt.texture);const old=cache.get(room.id);if(old)old.target.dispose();cache.set(room.id,{target:filtered,revision:state.revision});state.captures++;
-   for(const m of registered)if(m.userData.houseRoom===room.id){m.envMap=filtered.texture;m.userData.houseProbe.origin.copy(origin);m.envMapIntensity=m.userData.houseReflectionStrength??1;m.needsUpdate=true;}captured=true;
+   for(const m of registered)if(m.userData.houseRoom===room.id){m.envMap=filtered.texture;m.userData.houseProbe.origin.copy(origin);m.userData.houseProbe.mirror.value=1;m.envMapIntensity=m.userData.houseReflectionStrength??1;m.needsUpdate=true;}captured=true;
   }finally{for(const [m,strength] of strengths)if(!captured||m.userData.houseRoom!==room.id)m.envMapIntensity=strength;scene.background=saved.background;renderer.setClearColor(saved.clear,saved.alpha);renderer.toneMapping=saved.tone;renderer.toneMappingExposure=saved.exposure;renderer.shadowMap.autoUpdate=saved.shadow;renderer.setRenderTarget(saved.target);rt.dispose();capturing=false;}
  }
  const pending=new Set();
  function installStatic(room,texture,revision){
   if(!texture||state.revision!==revision||!options.staticLighting?.active)return;
   const filtered=pmrem.fromEquirectangular(texture),old=cache.get(room.id);if(old)old.target.dispose();cache.set(room.id,{target:filtered,revision:state.revision,source:'Blender Cycles static'});
-  for(const m of registered)if(m.userData.houseRoom===room.id){m.envMap=filtered.texture;m.envMapIntensity=m.userData.houseReflectionStrength??1;m.needsUpdate=true;}state.captures++;state.reflectionSource='Blender Cycles static bases + PMREM';
+  for(const m of registered)if(m.userData.houseRoom===room.id){m.envMap=filtered.texture;m.userData.houseProbe.mirror.value=side();m.envMapIntensity=m.userData.houseReflectionStrength??1;m.needsUpdate=true;}state.captures++;state.reflectionSource='Blender Cycles static bases + PMREM';
  }
  function prepare(camera,mode,ready){
   const enabled=state.effective!=='light'&&mode==='walk';composite.houseAOEnabled.value=enabled&&state.ao&&!options.staticLighting?.active?1:0;
   projection.copy(camera.projectionMatrix);matrixInverse.copy(camera.projectionMatrixInverse);lastMode=mode;
   if(!enabled){for(const m of registered)m.envMapIntensity=0;state.probeRoom=null;return;}
   if(!ready||capturing||performance.now()-dirtyAt<180)return;
-  register();const x=camera.position.x+3.1,z=camera.position.z+6.25,room=rooms.find(r=>x>r.x&&x<r.x+r.w&&z>r.z&&z<r.z+r.d);if(!room)return;state.probeRoom=room.id;
+  register();for(const m of registered){const r=rooms.find(r=>r.id===m.userData.houseRoom),p=m.userData.houseProbe;if(!r||!p)continue;const a=side()*(r.x-3.1),b=side()*(r.x+r.w-3.1);p.bounds.min.x=Math.min(a,b);p.bounds.max.x=Math.max(a,b);p.origin.x=side()*(r.x+r.w/2-3.1);}
+  const x=side()*camera.position.x+3.1,z=camera.position.z+6.25,room=rooms.find(r=>x>r.x&&x<r.x+r.w&&z>r.z&&z<r.z+r.d);if(!room)return;state.probeRoom=room.id;
   for(const m of registered){const current=cache.get(m.userData.houseRoom);m.envMapIntensity=m.envMap&&current?.revision===state.revision?(m.userData.houseReflectionStrength??1):0;}
   const stored=cache.get(room.id);state.probeReady=!!stored&&stored.revision===state.revision;if((!stored||stored.revision!==state.revision)&&!state.reflectionError){try{
    if(options.staticLighting?.active){const revision=state.revision,key=revision+'-'+room.id;if(!pending.has(key)){pending.add(key);options.staticLighting.reflection(room.id).then(texture=>{try{installStatic(room,texture,revision);}catch(error){state.reflectionError=error.message;}finally{pending.delete(key);}}).catch(error=>{pending.delete(key);state.reflectionError=error.message;});}}

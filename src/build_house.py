@@ -51,7 +51,26 @@ if static_data['scriptSha256'] != hashlib.sha256(static_script.read_text(encodin
 for filename,expected_hash in static_data['inputHashes'].items():
     if hashlib.sha256((ROOT/filename).read_text(encoding='utf-8').encode()).hexdigest()!=expected_hash:
         raise RuntimeError(f'Static lighting scene is stale: {filename}; export and rebake')
-html = html.replace('/*__STATIC_LIGHTING_DATA__*/', static_contents)
+east_path=ROOT/'assets/static-bake-east/static-lighting.json'
+east_data=json.loads(east_path.read_text(encoding='utf-8'))
+def source_hash(path):
+    return hashlib.sha256((ROOT/path).read_text(encoding='utf-8').encode()).hexdigest()
+for key,path in [('authoringScriptSha256','scripts/bake_east_lighting.py'),('baseScriptSha256','scripts/bake_static_cycles.py'),('sharedWestPackageSha256','assets/static-bake/static-lighting.json')]:
+    if east_data[key]!=source_hash(path):
+        raise RuntimeError(f'East static lighting is stale: {path}')
+for filename,expected_hash in east_data['inputHashes'].items():
+    if source_hash(filename)!=expected_hash:
+        raise RuntimeError(f'East static scene is stale: {filename}')
+for key in ['rects','charts','atlasSize','doorReference']:
+    if east_data[key]!=static_data[key]:
+        raise RuntimeError(f'East/west canonical bake mismatch: {key}')
+static_data['east']={'layouts':{name:{key:value for key,value in layout.items() if key in ['atlas','vertices','mobileVertices','reflections']} for name,layout in east_data['layouts'].items()}}
+html = html.replace('/*__STATIC_LIGHTING_DATA__*/', json.dumps(static_data,separators=(',',':')))
+east_solar=json.loads((SOURCE/'baked-lighting-east-solar.json').read_text(encoding='utf-8'))
+for filename,expected_hash in east_solar['sourceHashes'].items():
+    if source_hash(filename)!=expected_hash:
+        raise RuntimeError(f'East solar bake is stale: {filename}')
+html = html.replace('/*__EAST_SOLAR__*/', json.dumps(east_solar,separators=(',',':')))
 html = html.replace('/*__BAKED_LIGHTING__*/', (SOURCE/'baked-lighting.json').read_text(encoding='utf-8'))
 for marker, filename in [('REBUILD_MODELS','models.json'),('REBUILD_MATERIALS','material-assets.json')]:
     contents=(ROOT/'assets/rebuild'/filename).read_text(encoding='utf-8')
