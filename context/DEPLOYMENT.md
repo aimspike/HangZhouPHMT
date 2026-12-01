@@ -1,5 +1,13 @@
 # 发布信息
 
+## 全户型与窗改整理图册 main 验证（2026-12-01）
+
+资料提交[`c95d4b5`](https://github.com/aimspike/HangZhouPHMT/commit/c95d4b536ee2466fbcb54a0721afff535bd21859)已由[Actions 46550043904](https://github.com/aimspike/HangZhouPHMT/actions/runs/46550043904)成功部署。新增[全户型图册](https://aimspike.github.io/HangZhouPHMT/preview/main/library/floor-plans/)，覆盖A89边套/B89中间套/C65中间套及左右镜像，原窗/2025公示/两轮综合标注三状态，共18SVG/18PNG/8页PDF/58成员ZIP。统一65-A/65-C，三类扩窗内侧均设900mm内衬墙；2026封窗A方案4、B/C方案2以社区汇总标明，最终范围、审批/竣工节点及A高度尺寸冲突保留待确认。B/C封窗不跨过中间外立面墙体。
+
+新库58资源与本地逐项比对通过（文本统一换行），1280/390/320/740四视口各9组状态切换、镜像SVG/PNG下载、3组原件展开/页码与相互链接正常，无溢出/脚本错误/外部资源请求。旧窗改57资源、基础库46资源及分类/搜索/互链回归通过。本地8页PDF逐页目视、中文提取、18对SVG/PNG、原件哈希及ZIP成员通过。证据`validation/floor-plans-archive.json`、`floor-plans-local/public.json`、`floor-plans-window/base-library-local/public.json`。
+
+源文件、三维布局/模型/门型/朝向与烘焙不改，`build_house.py`重构建后应用Git内容一致。公开桌面与390微信UA模拟219张烘焙、13PBR、屋顶0缺口、建筑快照、付款码和无外部请求通过；不是实机验证。公开main应用规范化SHA256 `4f882126f562574e4e668767047934ac247f632307d40d49fbc9353add63bcbe`与Pages装配一致，见`floor-plans-viewer-public.json`、`floor-plans-deployment.json`。本轮仅main，release仍`640878b81259a5eceeb9f7caa5a9b27c6b33ae07`，feature仍`2bbbfe1c13700cc27f86f6b1c363ddb5d8dd25e4`；后续证据提交不改变已验证资料与应用。
+
 ## 小区/街道地面深度争夺修复（2026-11-30）
 
 功能提交[`e474524`](https://github.com/aimspike/HangZhouPHMT/commit/e47452499ae681053ae28513a09ef1e424453c31)已部署[main测试页](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)。道路纹理地面与旧2km底板原来只差5cm，24位深度缓冲和移动视角下已复现穿出。环境开启时停用旧底板，外围改为四块相邻环带，与680×520纹理区域共享边界；关闭环境或平面模式才恢复旧底板。没有改曝光、深度测试或用polygonOffset掩盖重叠。

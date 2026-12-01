@@ -10,6 +10,8 @@ A=89㎡边套、B=89㎡中间套；2025的65-A与2026的65-C/销售C统一归C�
 
 本地`floor-plans-archive.json`校验5原件、18SVG/18PNG、8页PDF中文提取、58个ZIP成员及源文件/应用/模型/烘焙保持；逐页渲染目视复核完成。`floor-plans-local.json`58个下载/预览资源及1280/390/320/740视口各9组版本切换、镜像下载、3组原图展开/链接无溢出/JS错误/外部请求；旧两资料库103资源及分类/搜索/互链回归在`floor-plans-window/base-library-local.json`。`floor-plans-viewer-local.json`桌面与手机微信UA模拟219图/13PBR/屋顶0缺口/建筑快照/付款码保持，`build_house.py`重建无Git内容差异，Pages8项装配通过。模拟非真机；公开部署待本轮推送后补记，仅main。
 
+资料提交`c95d4b536ee2466fbcb54a0721afff535bd21859`的Actions 46550043904成功，公开`/preview/main/library/floor-plans/`58资源及四种视口切换/下载/原图展开通过。旧两库103资源与分类/搜索/互链同时通过；公开应用PC/390微信UA模拟219/13PBR/屋顶0缺口/建筑快照无外部请求、付款码保持。main公开应用规范化SHA256 `4f882126f562574e4e668767047934ac247f632307d40d49fbc9353add63bcbe`与本地Pages装配一致。证据`floor-plans-public.json`、`floor-plans-window/base-library-public.json`、`floor-plans-viewer-public.json`、`floor-plans-deployment.json`。release仍640878b、feature仍2bbbfe1；后续证据提交不改变已验资料或应用。
+
 ## 客厅落地窗变更资料专题（2026-11-30）
 
 按用户要求查找曾修改的客厅落地窗方案并入库。干净main按git-sync-before-feature快进同步后，从phmt.site公开门户取得2025年8月25日开发商署名公示的5张全文截图、15页《外立面优化提升方案》、1页未填确认书及6页公证指引，另取8月23日汇总票数图和2026年13页阳台/设备平台封窗选项。共6组/10个公开源文件/41页或张；`references/phmt/window-change-2025/`为源，`docs/library/window-change-2025/`为公开副本。`build_window_change_catalog.py`生成41张预览、45页带书签专题册、ZIP、CSV与哈希目录；旧19份/24页基础册保持独立，L03从未核验线索更新为已归档并链接专题。
