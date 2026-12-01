@@ -8,6 +8,8 @@
 
 当前入口接入README、资料总目录及既有三资料库；旧综合图册作为历史资料不覆盖，原PDF/方案/审批状态边界保留。无私人合同或未脱敏文件输入，付款码保持。本轮不修改src/plan-layout.json、3D几何/门型/家具/朝向/应用HTML或烘焙，无需重烘焙；仅main不推进release。验证入口`validation/verify_room_plans.py`、`verify-room-plans.cjs`，证据`room-plans-*.json`。
 
+资料提交`455f45b6f9efc98fc4da47bf6296bb720858aaa4`已部署main。新图册146个下载/预览资源、历史图册58、基础库46、窗改库57，合计307资源公开内容与本地匹配；1280/390/320/740视口31空间/8筛选图向状态与全部下载链接通过，68张SVG文字在图面内，38页PDF无溢出且有38书签。全38页渲染目视复核及源尺寸链/正交墙线/无W06输入/开放围护/无净尺寸推定验证通过。桌面及390微信UA本地viewer219图/13PBR/屋顶0缺口、建筑快照/付款码保持，Pages8项通过。证据`room-plans-public.json`、`room-plans-history/base/window-public.json`、`room-plans-archive.json`、`room-plans-viewer-local.json`及`room-plans-deployment.json`。release640878b、feature2bbbfe1保持。后续记录提交不改变已验应用或图纸内容。
+
 ## 全户型与窗改整理（2026-12-01）
 
 用户要求按现有资料重新整理所有户型，重点关注窗改。干净main已按git-sync-before-feature成功快进同步。逐页目视核对H01/H02/H03、W01第1/8/9/10页及W06全部13页；`references/phmt/floor-plans/`为新资料示意源与产物，`docs/library/floor-plans/`为公开副本。`plans.json`为W01图面像素坐标，明确非米制实测布局；正交线位/门洞仅作资料示意，不替换`src/plan-layout.json`。`build_floor_plan_catalog.py`校验5个原件哈希、裁图、生成目录/打印页/18张SVG；`export-floor-plans.cjs`用Chromium导出8页PDF/18张PNG，再`--finalize`产ZIP与哈希。左右镜像不翻转文字，三资料状态可切换且下载随之更新。
