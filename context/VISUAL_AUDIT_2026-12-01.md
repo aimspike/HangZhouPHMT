@@ -1,6 +1,6 @@
 # 三户型启动与效果审计 · 2026-12-01
 
-状态：本地修复与最终复核完成，main公开部署验收待补记。审计于2026-12-01开始，最终复核跨至2026-12-02。
+状态：修复、效果审计与main公开部署验收完成。审计于2026-12-01开始，最终复核及公开验收于2026-12-02完成。
 
 [完整在线图册与修复前后对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/audit-20261201/) · [报告HTML](../docs/quality-report/audit-20261201/index.html) · [逐帧数据](../docs/quality-report/audit-20261201/audit-data.json)
 
@@ -45,4 +45,18 @@ AUD-09：任意改门态、自定义材质后不能继续使用默认状态的�
 
 原A建筑/家具和全部烘焙不改；B/C改变的家装重新导出和生成照明/AO/反射。C在后续仅修改B分支时重新独立导出全场景，bare/a/a-mobile逐项完全相等后同步公共源hash，生产构建继续严格校验输入，并未放宽过期数据门禁。Blender母版只保留work，中间文件及.local不发布。
 
-仅推main，不自动发布release。公开验收完成后追加提交、实际三套HTML装配hash和报告资源复核结果。
+## main公开验收
+
+修复与报告提交[51a20cb336c1cfa3f1f33d849d4e8a74bd6a886b](https://github.com/aimspike/HangZhouPHMT/commit/51a20cb336c1cfa3f1f33d849d4e8a74bd6a886b)已推送并部署。实际公开三套HTML与Pages装配后本地内容逐字节相等：
+
+| 文档 | 公开字节数 | SHA256 |
+| --- | --- | --- |
+| A | 57,945,225 | cf8d241ce8d203ec3bbb921a31ca4f5919f63ccc34e74182a241316631600f5f |
+| B | 58,714,303 | 45ca9768be7aafc16c6cc2529dad0f26c1db676579eae9aa284c02090e4297d4 |
+| C | 50,820,599 | 4d5fd7fa78e2db98199a47fde9674987438292dedee44bb7f211dbfd99fb7332 |
+
+证据：[visual-audit-deployment.json](../validation/visual-audit-deployment.json)。公开PC与390手机/微信UA模拟共六个页面、48种显式灯态以及18个曝光稳定室内机位通过，全部烘焙/PBR加载、0屋顶缺口、门闭合/家具避让、建筑快照相等、0存储写入、0外部依赖请求；见[visual-audit-public.json](../validation/visual-audit-public.json)。原来打开的in-app东边套标签页已实际reload并确认三维、室内黄昏画面恢复，保留为可继续浏览的页面。
+
+公开报告1280/390/320/740四宽度，各60筛选组与236图片加载/排版通过；250资源逐字节/hash相等、链接有效，见[visual-audit-report-public.json](../validation/visual-audit-report-public.json)。初次单图CDN503经有限重试恢复，最终完整检查通过。GitHub Actions公开API403限流，部署确认采用实际deployment.json、HTML和报告文件内容比对。
+
+仅main更新；release仍640878b81259a5eceeb9f7caa5a9b27c6b33ae07、feature/render-quality仍2bbbfe1c13700cc27f86f6b1c363ddb5d8dd25e4，公开元数据已核对。本次后续证据提交不改变已验应用、烘焙或报告画布。

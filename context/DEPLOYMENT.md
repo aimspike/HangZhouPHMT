@@ -374,3 +374,12 @@ T06为待开始，保存/账号同步重新设计与恢复需用户新要求。r
 ## 2026-12-01 · 89A默认1栋1801与楼层界面精简
 
 功能提交`8582e171bca17e0df929c2996855ecb67f3cfee4`已部署main。公开HTML规范化SHA256 `bdc1ba19e4cb47f6733fbf22ebbe72878e546e06e205f7e2fbdcf6c80f4c4b0a`与本地Pages装配一致。公开桌面/手机验证默认1栋1801、四栋切换/楼层端点/总层数固定、删除层高/总层数/资料/旧越界提示、4组历史记录只读恢复、building链接及非法回退、12层替身配置、219图/13PBR/屋顶0缺口/0写入/0外部请求通过，见`residence-controls-public.json`与`residence-deployment.json`。release640878b及feature2bbbfe1与对应Git内容一致、保持未发布。证据提交不改变已验应用，手机/微信UA仍为模拟。
+
+
+## 2026-12-02 · 三户型启动与效果审计公开验收
+
+功能与报告提交`51a20cb336c1cfa3f1f33d849d4e8a74bd6a886b`已部署main。三套公开HTML与Pages装配结果逐字节一致，SHA256分别为A`cf8d241ce8d203ec3bbb921a31ca4f5919f63ccc34e74182a241316631600f5f`、B`45ca9768be7aafc16c6cc2529dad0f26c1db676579eae9aa284c02090e4297d4`、C`4d5fd7fa78e2db98199a47fde9674987438292dedee44bb7f211dbfd99fb7332`。公开PC/390手机模拟六页48灯态、18个曝光稳定机位、完整纹理/屋顶/门/家具/建筑快照/0写入/0外部请求通过；原in-app东边套标签页实际reload后，三维与室内正常。
+
+[完整效果报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/audit-20261201/)含236张实际画布及10组前后比较，公开四宽度各60筛选组/236图片、250资源逐字节匹配与链接检查通过。单图CDN503有限重试后恢复；Actions API403限流，以实际部署内容核验。证据为`validation/visual-audit-deployment.json`、`visual-audit-public.json`、`visual-audit-report-public.json`；完整问题/边界见[审计记录](VISUAL_AUDIT_2026-12-01.md)。任意门态兼容照明质感差异、真机验收及首次大文件下载成本保持明示。
+
+仅main，release仍640878b81259a5eceeb9f7caa5a9b27c6b33ae07、feature仍2bbbfe1c13700cc27f86f6b1c363ddb5d8dd25e4，公开元数据未变。后续证据提交不改变已验证应用、烘焙与报告画布。

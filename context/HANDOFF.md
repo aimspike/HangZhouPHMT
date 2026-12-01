@@ -6,7 +6,7 @@
 
 效果审计修正B/C沙发/冰箱/洗烘柜/洗手柜正反面、餐椅和B书房椅；补龙头/灶盘/烟管/滤网/烟机控制条，B烟机与灶具移至侧窗外实墙段。公共家具定位先转向再以实际包围盒居中，C沙发北移15cm，恢复连续通路；C厨房原门洞保持、换另一边向内打开。重算B/C及镜像对应Cycles照明/AO/反射，建筑bake-source未改，C回退manifest按门配置同步。楼层重建释放旧线几何，避免切层累积。
 
-报告脚本`build_visual_audit_report.py`生成`docs/quality-report/audit-20261201/`；图册由`audit-visual-20261201.cjs`采集真实WebGL画布，照明/反射与自适应曝光均稳定后拍摄，不通过后期调亮。保留8类修复和AUD-09门态兼容照明质感差异，不称任意门态同样精细。详细验证/公开验收以`VISUAL_AUDIT_2026-12-01.md`最终记录为准。仅main，release未发布。
+报告脚本`build_visual_audit_report.py`生成`docs/quality-report/audit-20261201/`；图册由`audit-visual-20261201.cjs`采集真实WebGL画布，照明/反射与自适应曝光均稳定后拍摄，不通过后期调亮。保留8类修复和AUD-09门态兼容照明质感差异，不称任意门态同样精细。详细验证/公开验收以`VISUAL_AUDIT_2026-12-01.md`最终记录为准。仅main，release未发布。 功能51a20cb已部署，三HTML与Pages装配逐字节一致；公开六页48灯态、18个稳定曝光机位和报告四宽度/250资源通过。见visual-audit-deployment/public/report-public证据。
 
 ## 89B / 65C独立户型与镜像（2026-12-01）
 
