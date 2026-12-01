@@ -106,7 +106,7 @@ body[data-mode=walk] .brand,body[data-mode=walk] .selection{background:#ffffffeb
  <div class="range-block"><div class="range-head"><label for="daylightGain">室内日照强度</label><output id="daylightGainValue">170%</output></div><input id="daylightGain" type="range" min="0.5" max="3" step="0.1" value="1.7" aria-label="室内日照强度"></div><div class="range-block"><div class="range-head"><label for="skyGain">室内天光强度</label><output id="skyGainValue">140%</output></div><input id="skyGain" type="range" min="0.3" max="3" step="0.1" value="1.4" aria-label="室内天光强度"></div><p class="finish-note">阳光与天空漫射分别计算，清晨、正午、黄昏各有离线数据；阴影内保留从窗户进入的天光，白天已增强，正午最强。</p>
  <label class="control">周边景观<input id="showContext" type="checkbox" checked></label><label class="control">天空云层<input id="showClouds" type="checkbox" checked></label>
  <div class="divider"></div><div class="section-title"><span>建模尺寸</span><span>估算高度</span></div>
- <div class="heights"><span>层高</span><span>2.80 m</span><span>门洞高度</span><span>2.10 m</span><span>普通窗台 / 客厅内衬墙</span><span>0.90 m</span></div><div class="height-note">客厅侧窗按2025方案：外侧玻璃落地，内侧保留900mm高内衬墙。生活阳台与设备平台暂不封窗。窗框分格、墙厚与安装节点为建模近似，非实测竣工图。</div>
+ <div class="heights"><span>层高</span><span>2.80 m</span><span>门洞高度</span><span>2.10 m</span><span>普通窗台 / 客厅内衬墙</span><span>0.90 m</span></div><div class="height-note">客厅侧窗按指定2025立面：宽幅通高玻璃＋窄列上下分格，内侧900mm高衬墙保留；当前为原图左右镜像。生活阳台与设备平台暂不封窗。未标注的净宽、完整窗高及节点厚度为近似值。</div>
 </aside>
 <div id="sheetBackdrop" class="sheet-backdrop" hidden></div>
 <div id="appreciationDialog" class="appreciation-overlay" hidden>
@@ -261,7 +261,8 @@ function wall(x1,z1,x2,z2,t=.16,openings=[],height=2.96,guard=false){if(x1!==x2&
   const part=(u,lo,hi,width,thickness,material,role)=>{const mesh=archBox(alongX?start+u:x1+offset,alongX?z1+offset:start+u,alongX?width:thickness,alongX?thickness:width,lo,hi,material);if(config.id)Object.assign(mesh.userData,{windowId:config.id,windowRole:role});return mesh;};
   part((a+b)/2,bottom,top,span,.025,glassMat,'exterior-glass');
   for(const ratio of config.mullions||[0,.5,1]){const u=config.id?(ratio===0?a+.0175:ratio===1?b-.0175:a+ratio*span):a+ratio*span;part(u,bottom,top,.035,depth,trimMat,'vertical-frame');}
-  for(const y of [bottom,...(config.transoms||[]),top])part((a+b)/2,config.id?Math.max(bottom,y-.025):y-.025,config.id?Math.min(top,y+.025):y+.025,span,depth,trimMat,'horizontal-frame');
+  const rails=[{height:bottom,from:0,to:1},...(config.transoms||[]).map(t=>typeof t==='number'?{height:t,from:0,to:1}:t),{height:top,from:0,to:1}];
+  for(const rail of rails){const y=rail.height,from=a+rail.from*span,to=a+rail.to*span;part((from+to)/2,config.id?Math.max(bottom,y-.025):y-.025,config.id?Math.min(top,y+.025):y+.025,to-from,depth,trimMat,'horizontal-frame');}
  }
 }
 const win=(a,b)=>({a,b,kind:'window'}),door=(a,b)=>({a,b,kind:'door'}),slide=(a,b)=>({a,b,kind:'sliding'});

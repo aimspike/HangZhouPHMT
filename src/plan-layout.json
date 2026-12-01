@@ -1,10 +1,10 @@
 {
-  "version": 12,
+  "version": 13,
   "units": "metres",
   "defaultDoorType": "hinged",
   "source": "references/apartment-original.jpg",
   "note": "标注尺寸来自照片；未标尺寸、门窗净宽及墙厚为近似值。bearing仅转录原图实黑区域，不代替结构图。",
-  "windowScheme": {"id":"external-window-2025","source":"references/phmt/window-change-2025/files/W01-facade-window-optimization-20250825.pdf","page":8,"type":"89-A","scope":"仅客厅东西向侧窗改为外立面落地窗，内侧保留900mm高内衬墙；生活阳台、南北设备平台不封窗。","status":"按用户选择展示2025公示方案，非竣工节点认定；窗顶、框分格、内衬墙厚及玻璃安装位置为建模近似值。"},
+  "windowScheme": {"id":"external-window-2025","source":"references/phmt/window-change-2025/window-change-dossier.pdf","page":12,"attachmentSource":"references/phmt/window-change-2025/files/W01-facade-window-optimization-20250825.pdf","attachmentPage":8,"figure":"二、外窗：89方边套户型，客厅900mm高窗台窗户变更为落地窗 / 调整后立面","type":"89-A","scope":"客厅一块宽幅通高玻璃＋一列窄窗，900mm处横档仅在窄列；内侧保留900mm高内衬墙；生活阳台、南北设备平台不封窗。","orientation":"PDF东边套外侧正视为左宽右窄；当前西边套镜像后外侧正视为左窄右宽，窄列在北端。","status":"分格拓扑按指定立面；宽窄比例约2:1按图面近似，窗净宽/完整窗高/节点厚度未标注，沿用近似值；非竣工节点认定。"},
   "walls": [
     {"id":"north-platform","a":[1.7,0],"b":[4.3,0],"t":0.065,"height":0.95,"guard":true},
     {"id":"kitchen-north","a":[4.3,0],"b":[6.2,0],"t":0.16,"openings":[{"a":0.47,"b":1.42,"kind":"window"}]},
@@ -14,7 +14,7 @@
     {"id":"balcony-east-post","a":[6.2,11],"b":[6.2,11.35],"t":0.18},
     {"id":"balcony-east","a":[6.2,11.35],"b":[6.2,12.5],"t":0.18,"height":2.96,"role":"solid-wall","note":"用户确认：阳台东侧为全高实墙，与东侧墙端接齐"},
     {"id":"living-north","a":[0,2.9],"b":[1.7,2.9],"t":0.18,"openings":[{"a":0.45,"b":1.25,"kind":"window"}]},
-    {"id":"west","a":[0,2.9],"b":[0,11.8],"t":0.18,"openings":[{"a":0.6,"b":2.95,"kind":"window","id":"living-window-2025","scheme":"floor-to-ceiling-2025","bottom":0.05,"top":2.3,"exteriorSide":-1,"lining":{"height":0.9,"thickness":0.12},"frameDepth":0.05,"mullions":[0,0.3333333333333333,0.6666666666666666,1],"transoms":[0.9],"note":"W01第8页：外窗向下扩展，内侧仍设900mm高内衬墙；窗宽/窗顶/分格/墙厚沿用或近似，非厂家深化。"},{"a":3.69,"b":4.37,"kind":"window"}]},
+    {"id":"west","a":[0,2.9],"b":[0,11.8],"t":0.18,"openings":[{"a":0.6,"b":2.95,"kind":"window","id":"living-window-2025","scheme":"floor-to-ceiling-2025","bottom":0.05,"top":2.3,"exteriorSide":-1,"lining":{"height":0.9,"thickness":0.12},"frameDepth":0.05,"mullions":[0,0.3333333333333333,1],"transoms":[{"height":0.9,"from":0,"to":0.3333333333333333}],"facadePattern":"wide-full-height-pane+narrow-stacked-column","narrowSide":"north","note":"指定专题册第12页（W01第8页）调整后立面：宽幅玻璃无中间竖框/横档，窄列900mm标高上下分格；当前为原图镜像。净宽、窗顶及节点厚度未标尺寸，沿用近似值。"},{"a":3.69,"b":4.37,"kind":"window"}]},
     {"id":"south-platform-west","a":[0,11.8],"b":[0,12.5],"t":0.08,"height":0.95,"guard":true},
     {"id":"south-guard","a":[0,12.5],"b":[6.2,12.5],"t":0.08,"height":0.95,"guard":true},
     {"id":"study-north","a":[1.7,0.7],"b":[4.3,0.7],"t":0.18,"openings":[{"a":0.47,"b":1.96,"kind":"window"}]},

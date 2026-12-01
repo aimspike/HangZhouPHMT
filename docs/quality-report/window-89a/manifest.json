@@ -1,8 +1,10 @@
 {
   "date": "2026-12-01",
-  "source": "W01第8页，2025外立面优化方案",
-  "scope": "89A客厅侧窗：外玻璃下延，内侧900mm衬墙保留；不采用阳台/设备平台封窗",
-  "baseline": "c3361b3062a74474cd2b9116e907764fd42de030",
+  "source": "用户指定window-change-dossier.pdf第12页，调整后立面（W01第8页）",
+  "sourcePdfSha256": "239c1c410e46b258ab9d74d9f7d8bfcef9990230d2b69e8232d69909da340388",
+  "sourceImage": "IM63.jpg",
+  "scope": "按图纠正分格：宽幅通高玻璃＋窄列上下分格；当前西边套为原图镜像。内侧900mm衬墙保留，不采用阳台/设备平台封窗",
+  "baseline": "6d0a2e352dc1ba34c739c12a4a223dfd9064b674",
   "capture": "Actual WebGL1 canvas, same camera position/yaw/pitch/FOV/exposure per comparison; no exposure postprocessing",
   "camera": {
     "exterior": {
@@ -27,21 +29,22 @@
     }
   },
   "images": {
-    "before-mobile-exterior-night.webp": "e0431b8955f78df6c09164d2a5981970d9a5fe15839181da76b15375b76f8bdf",
-    "before-mobile-exterior-noon.webp": "1ce901c7efc1d3901159366666dea74c27f7d8129141f4aea06449083f5b916d",
-    "before-mobile-interior-night.webp": "1318209d2eb5fee0524ceeec12b9273b8c36a84ea98ea148f5ee0ed5c6aefd25",
-    "before-mobile-interior-noon.webp": "6db6c82abad7a5356bb95bd37fabd69f140d37e900d535fab673d8206765b305",
-    "before-pc-exterior-night.webp": "22ab393f5800cb12397645b915d9b0a54a6f282144cc6a8d32d345496d83ff07",
-    "before-pc-exterior-noon.webp": "bf26f7dd2b62cce16fcfd28886579201fec25c0fe59c962e5167b29825911d05",
-    "before-pc-interior-night.webp": "2fae0271f5e30b843b576858538ddd3f9b3d01b1b7407490b5376c0076609dc0",
-    "before-pc-interior-noon.webp": "1c18a9c7b3bee0937c4602b845206b08ca14bf9ea1cbed4a3a82f7d3ac675fd9",
-    "after-mobile-exterior-night.webp": "81a3b5467cd3c555855126152de605a3c536ee43b657795210c06c3758ba46f3",
-    "after-mobile-exterior-noon.webp": "d107723a4ebcf411365bbd0c6036911914167eb72b8f9c2f0fbd1f0d5fc54610",
-    "after-mobile-interior-night.webp": "958e825948f72be1e8f6a474820bd3cfe72f672c825b4dbb17a1551f569bff54",
-    "after-mobile-interior-noon.webp": "50fac3e5c92e72e5219816485f011979a55d27a2017806e6cb77fdf4adb80270",
-    "after-pc-exterior-night.webp": "e3c7dbecc2ef8ed1bd9ae9b0d3d5ea2d9c675184e23698f6507a7c1a9146e11b",
-    "after-pc-exterior-noon.webp": "fb944f17e21cfedcad5d544d3153f4aeaa4a67a9b39c88442b187235563cc588",
-    "after-pc-interior-night.webp": "0c0b8c05823a23c095b880e63b55a9b52e116615f00bdc17367153c608e1d997",
-    "after-pc-interior-noon.webp": "0d9f09a2952c259ec6cbcb975b432c93c7f89fd8762bc34ea49878b34eea1128"
+    "before-mobile-exterior-night.webp": "81a3b5467cd3c555855126152de605a3c536ee43b657795210c06c3758ba46f3",
+    "before-mobile-exterior-noon.webp": "d107723a4ebcf411365bbd0c6036911914167eb72b8f9c2f0fbd1f0d5fc54610",
+    "before-mobile-interior-night.webp": "db7b4e3900ab6ccc7cb8f65a353e63575019e6c1f4c00e6a455fc6ebd16f614e",
+    "before-mobile-interior-noon.webp": "d79d8bcea94e62c1da852da1fdf6c093e2847237c018e31efdf5c15f2295459c",
+    "before-pc-exterior-night.webp": "57ca7d5f97f1eb4d598444a61c90ba27c63c7978352dbe00d154d0bfdbc35372",
+    "before-pc-exterior-noon.webp": "18bdcc9def87b5785f00ff39e09f6330e06d925e1cbc06cca42519144e2e261c",
+    "before-pc-interior-night.webp": "64a0f126561ddd6d989944058b11ba33e8bd862cc1cc802505519df3523ea290",
+    "before-pc-interior-noon.webp": "26d8eb70dd339b1371efe12b6edd56930e03d7dbc23f63a5100f8d61f5350e72",
+    "after-mobile-exterior-night.webp": "3f9baafa772a1acc1d3a5d3f2b249e52c985adfdd1565d670faefbdbce132d77",
+    "after-mobile-exterior-noon.webp": "daee083a746f5dc74600e2c896605d7598ecb680d75297973c3008c67816866e",
+    "after-mobile-interior-night.webp": "47599e50fbe369933335fd57794a9af1b13c10ad7eb636e5242e54b9301d3771",
+    "after-mobile-interior-noon.webp": "6102aafb66d0f287dbc3f879981095b5dfe612393a17e612c4912da3f8d01d1a",
+    "after-pc-exterior-night.webp": "3d8d3eeab95f361b3e96fd3a0a4282959c9bdba69acbadd222e442ae22e001cb",
+    "after-pc-exterior-noon.webp": "483b5fa262b234ebb96c55ed6271918558b6cbfe7128db9d33bcd97d7e4a6d41",
+    "after-pc-interior-night.webp": "3b480fc06c17c7ff15f56393776e3fbc29636476f8790da20fff6cf950cd2b1c",
+    "after-pc-interior-noon.webp": "99c9bc48940cc0cdddd93d026b3a2471e1051ef9128727c1686358457ff88665",
+    "source-after-facade.webp": "38fa6e6e7bf44c046745a5942ce82fef8cba268cfde73f2673556851c4a20195"
   }
 }

@@ -10,7 +10,7 @@ V16.1 家装 A 重建及接缝修复已合入 `main`，同时保留阳台顶板�
 
 主干最新细节修正：[入户门框、米白冰箱、厨房油烟机与窗帘前后对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/room-refinements.html)。包含桌面/手机视口的昼夜实际网页截图，建筑墙线、原始门洞与阳台烘焙保持。
 
-89A客厅外窗已按2025修改方案整合到三维与[复原平面图](plans/restored-floor-plan.svg)：外侧玻璃向近地面下延，内侧保留900mm高实体衬墙，窗台收口与独立外框同步。生活阳台、南北设备平台暂不封窗；原窗洞位置/宽度、其他窗、门洞/墙线和太阳时刻/曝光保持。[室外/室内、桌面/手机昼夜前后对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/window-89a.html)。窗顶、框分格、衬墙厚及安装位置为建模近似；不当作竣工节点。几何修改已重新导出快照并全量烘焙。
+89A客厅外窗按用户指定专题册第12页（W01第8页）的“调整后立面”修正为**一块宽幅通高玻璃＋一列窄窗上下分格**；已纠正上一版三等分及整宽横档。当前西边套为原图镜像，外侧正视左窄右宽，900mm处横框仅在北端窄列，宽玻璃没有中间框；内侧900mm高衬墙及窗台保留。生活阳台、南北设备平台暂不封窗，原洞口位置/宽度和其他门窗/墙线保持。[原始立面、镜像对应及实际前后对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/window-89a.html) · [复原平面图](plans/restored-floor-plan.svg)。约2:1宽窄比例来自图面近似，未标净宽/完整窗高/节点厚度仍是估算，非竣工节点；几何与照明/AO/反射同步重生成。
 
 最新调整：[家具接缝、阳台洗烘洗漱角与窗玻璃反射对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/compact.html)。包含18类双档模型装配检查、贴墙/落地与昼夜实际网页画布。
 
@@ -74,7 +74,7 @@ GitHub 优先展示所浏览分支的 `.github/README.md`；仓库根首页采�
 | [src/building-profile.json](src/building-profile.json) | 四幢地上24层、官方来源与默认 / 历史楼层边界 |
 | [src/wall_junctions.py](src/wall_junctions.py) | 网页与矢量图共用的 11 处直角补片 |
 | [src/roof_geometry.py](src/roof_geometry.py) | 从网页导出的屋顶轮廓生成烘焙遮挡体与贴图范围，含阳台顶板 |
-| [src/bake-source.json](src/bake-source.json) | 建筑烘焙几何快照，当前 135 mesh、屋顶 id 132；219张回退纹理 |
+| [src/bake-source.json](src/bake-source.json) | 建筑烘焙几何快照，当前 134 mesh、屋顶 id 131；219张回退纹理 |
 | [src/build_house.py](src/build_house.py) | 将代码、依赖、图片及 219 张烘焙纹理内嵌到单 HTML |
 | [docs/index.html](docs/index.html) | 已构建的自包含网页与 Pages 入口 |
 | [plans/](plans/) | 复原 SVG / PDF / PNG 平面图 |

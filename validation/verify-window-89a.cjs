@@ -20,13 +20,22 @@ const set=(p,id,value)=>p.locator('#'+id).evaluate((e,v)=>{if(e.type==='checkbox
   assert(await page.locator('#sidebar').evaluate(e=>e.hidden));assert.equal(await page.evaluate(()=>houseViewer.daylight),'night');
   assert.equal(await page.evaluate(()=>JSON.stringify(houseBakeSource())),JSON.stringify(source));assert.deepEqual(await page.evaluate(()=>houseViewer.planLayout),layout);
   const geometry=await page.evaluate(()=>houseViewer.windowScheme),parts=geometry.parts;
-  assert.equal(geometry.source.page,8);assert.equal(geometry.platformEnclosures,false);
-  assert.equal(parts.length,9);const lining=parts.find(p=>p.role==='interior-lining'),glass=parts.find(p=>p.role==='exterior-glass');
+  assert.equal(geometry.source.page,12);assert.equal(geometry.source.attachmentPage,8);assert.equal(geometry.platformEnclosures,false);
+  assert.equal(parts.length,8);const lining=parts.find(p=>p.role==='interior-lining'),glass=parts.find(p=>p.role==='exterior-glass');
   close(lining.lo,0);close(lining.hi,.9);close(glass.lo,.05);close(glass.hi,2.3);close(lining.size[0],.12);close(lining.position[0],.03);close(glass.position[0],-.065);close(glass.size[2],2.35);
   const liningEdge=lining.position[0]-lining.size[0]/2;
   for(const part of parts.filter(p=>p.role!=='interior-lining'))assert(part.position[0]+part.size[0]/2<liningEdge,'exterior profile does not penetrate lining');
   for(const part of parts.filter(p=>p.role.includes('frame'))){assert(part.position[2]-part.size[2]/2>=3.5-1e-6&&part.position[2]+part.size[2]/2<=5.85+1e-6,'frame inside opening: no coplanar facade overlap');assert(part.lo>=.05&&part.hi<=2.3,'frame inside sill/head');}
-  assert.equal(parts.filter(p=>p.role==='vertical-frame').length,4);assert.equal(parts.filter(p=>p.role==='horizontal-frame').length,3);
+  const verticals=parts.filter(p=>p.role==='vertical-frame'),rails=parts.filter(p=>p.role==='horizontal-frame');
+  assert.equal(verticals.length,3);assert.equal(rails.length,3);
+  // The dossier p12 after-elevation has a wide uninterrupted pane and a narrow
+  // stacked column. Current west-facing layout mirrors the source east facade.
+  const north=3.5,south=5.85,split=north+(south-north)/3;
+  close(verticals.sort((a,b)=>a.position[2]-b.position[2])[1].position[2],split);
+  const middle=rails.find(p=>p.lo>.1&&p.hi<2.2);assert(middle);
+  close(middle.position[1],.9);close(middle.size[2],(south-north)/3);
+  assert(middle.position[2]+middle.size[2]/2<=split+1e-6,'900mm rail only in north narrow column');
+  assert(!verticals.some(p=>p.position[2]>split+.03&&p.position[2]<south-.03),'wide pane has no intermediate vertical frame');
   const states=[];
   for(const room of ['living','bath','master','second','balcony']){
    await page.evaluate(room=>houseViewer.captureView(room),room);await settle(page);

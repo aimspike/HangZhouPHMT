@@ -29,9 +29,9 @@ def check():
     roof=next(m for m in source['meshes'] if m['roof'])
     old_roof=next(m for m in old_source['meshes'] if m['roof'])
     assert {k:v for k,v in roof.items() if k!='id'}=={k:v for k,v in old_roof.items() if k!='id'}
-    assert len(source['meshes'])==135 and roof['id']==132
+    assert len(source['meshes'])==134 and roof['id']==131
     maps=json.loads((ROOT/'src/baked-lighting.json').read_text(encoding='utf-8'))
-    assert len(maps['maps'])==73 and next(m for m in maps['maps'] if m['roof'])['id']==132
+    assert len(maps['maps'])==73 and next(m for m in maps['maps'] if m['roof'])['id']==131
     assert all(all(k in m for k in ['image','sunImage','sunBounceImage']) for m in maps['maps'])
     assert maps['skyBake']['storage']=='lamp atlas R; original G/B preserved'
     static=json.loads((ROOT/'assets/static-bake/static-lighting.json').read_text(encoding='utf-8'))
@@ -41,7 +41,10 @@ def check():
     for name,h in static['inputHashes'].items():assert hashlib.sha256((ROOT/name).read_text(encoding='utf-8').encode()).hexdigest()==h,name
     assert static['samples']==2048 and static['furnitureSamples']==1024
     assert hashlib.sha256((ROOT/'src/solar-presets.json').read_text(encoding='utf-8').encode()).hexdigest()==hashlib.sha256(subprocess.check_output(['git','show',BASE+':src/solar-presets.json'],cwd=ROOT)).hexdigest()
-    result={'date':'2026-12-01','result':'passed','sourcePage':8,'modifiedOpening':'west/living-window-2025','architectureMeshes':135,'roofId':132,'lightingTextures':219,'staticStates':16,'liningHeightMetres':.9,'exteriorGlassBottomMetres':.05,'platformEnclosures':False,'doorsRoomsFootprintRoofOutlineSolarPresetsUnchanged':True,'otherWallOpeningsUnchanged':True,'dimensionsAreApproximateExceptSpecifiedLiningHeight':True}
+    window=next(w for w in layout['walls'] if w['id']=='west')['openings'][0]
+    assert window['mullions']==[0,1/3,1]
+    assert window['transoms']==[{'height':.9,'from':0,'to':1/3}]
+    result={'date':'2026-12-01','result':'passed','sourceDossierPage':12,'sourceAttachmentPage':8,'modifiedOpening':'west/living-window-2025','facadePattern':'wide uninterrupted pane + north narrow column split at 900mm; mirrored from source east facade','widePaneIntermediateFrames':0,'architectureMeshes':134,'roofId':131,'lightingTextures':219,'staticStates':16,'liningHeightMetres':.9,'exteriorGlassBottomMetres':.05,'platformEnclosures':False,'doorsRoomsFootprintRoofOutlineSolarPresetsUnchanged':True,'otherWallOpeningsUnchanged':True,'dimensionsAreApproximateExceptSpecifiedLiningHeight':True}
     (ROOT/'validation/window-89a-data.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(result))
 
