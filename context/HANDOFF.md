@@ -9,6 +9,8 @@
 验证：`verify-building-height.cjs`更新为residence-controls，覆盖5视口/引擎、四栋切换、楼层端点、4组历史记录、4种building链接/非法回退和12层替身配置（证明按栋取值并夹紧所在楼层）；0写入/0外部请求、219图/13PBR、屋顶0缺口、建筑快照一致、自适应曝光正常。`residence-render-quality.json`3环境HDR/depth缺失和昼夜回退、单HTML离线通过。`residence-environment.json`桌面/手机/WebKit三环境小区/阳台/四时段/四栋定位/楼层和环境开关通过，Pages8项及124图完整性通过。规范化HTML46,698,357字节，SHA256 `5596ee8bbc940004e03c2c6062b533e177bfb50994359c5836c4b2278ff0b399`。公开验证待本轮提交后补记；只推main。
 
 
+功能提交`8582e171bca17e0df929c2996855ecb67f3cfee4`已部署main。公开HTML规范化SHA256 `bdc1ba19e4cb47f6733fbf22ebbe72878e546e06e205f7e2fbdcf6c80f4c4b0a`与本地Pages装配一致。公开桌面/手机验证默认1栋1801、四栋切换/楼层端点/总层数固定、删除层高/总层数/资料/旧越界提示、4组历史记录只读恢复、building链接及非法回退、12层替身配置、219图/13PBR/屋顶0缺口/0写入/0外部请求通过，见`residence-controls-public.json`与`residence-deployment.json`。release640878b及feature2bbbfe1与对应Git内容一致、保持未发布。证据提交不改变已验应用，手机/微信UA仍为模拟。
+
 ## 三户型资料复审与开发商门窗核对（2026-12-01）
 
 开始于干净main `71f8802`，按git-sync-before-feature成功`pull --ff-only`。逐项核对W01第8/9/10页及H01-H03，建立`references/phmt/plan-review-20261201/`和相同公开副本`docs/library/plan-review-20261201/`。共45页PDF：27页审核内容＋完整W01原始15页＋3销售图；34书签、18组1600×1100 SVG/PNG、38项门窗/洞口CSV、审核数据/来源hash和完整ZIP。使用公开原件，无私人合同照片，付款赞赏码保持。

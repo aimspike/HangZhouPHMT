@@ -358,3 +358,8 @@ T06为待开始，保存/账号同步重新设计与恢复需用户新要求。r
 ## 2026-12-01 · 自适应曝光、天空与照明接缝
 
 功能提交`4ba5c3f503e1970976fa7f139a1157dd2ba6638f`已部署main。公开HTML规范化SHA256 `9cc655d40b59fa47975058a3344947d0dfd17e866db5bc2f1194b28eb3a00f8f`与本地Pages装配一致（46,700,148字节）。公开Chrome桌面/手机16灯态、卧室/客厅切换、鼠标拖放/缓存、逐帧EV、三模式/旋转、219图/13PBR/0写入/0外部请求通过；公开对比页1280/390各102组及208资源按二进制或LF规则匹配。证据`adaptive-exposure-public-pc/mobile.json`、`atmosphere-report-public.json`、`atmosphere-deployment.json`。release仍640878b、正式HTML哈希3e0c591f…，feature仍2bbbfe1、HTML哈希bc53f107…，均逐字节匹配对应Git，未正式发布。后续证据提交不改变已验应用、烘焙或画布；真机微信未验证。
+
+
+## 2026-12-01 · 89A默认1栋1801与楼层界面精简
+
+功能提交`8582e171bca17e0df929c2996855ecb67f3cfee4`已部署main。公开HTML规范化SHA256 `bdc1ba19e4cb47f6733fbf22ebbe72878e546e06e205f7e2fbdcf6c80f4c4b0a`与本地Pages装配一致。公开桌面/手机验证默认1栋1801、四栋切换/楼层端点/总层数固定、删除层高/总层数/资料/旧越界提示、4组历史记录只读恢复、building链接及非法回退、12层替身配置、219图/13PBR/屋顶0缺口/0写入/0外部请求通过，见`residence-controls-public.json`与`residence-deployment.json`。release640878b及feature2bbbfe1与对应Git内容一致、保持未发布。证据提交不改变已验应用，手机/微信UA仍为模拟。
