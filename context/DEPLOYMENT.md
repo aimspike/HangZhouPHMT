@@ -353,3 +353,8 @@ release仍`7b53b23568d18550822fbf98fb5f42e5cda60487`，正式HTML哈希仍5057ce
 公开Chrome桌面、手机微信UA、旧游客/旧账号模拟记录与Windows WebKit均通过：入口完全移除，显示本次浏览说明；原记录只读恢复，新灯强/画质/时段修改和online/focus/pagehide事件不写入、不联网，刷新恢复原记录，三视图/屋顶/建筑快照/手机旋转及通用截图正常。无JS/Shader错误或外部资源请求。证据`validation/storage-suspended-public.json`、`storage-suspended-deployment.json`；只使用隔离的模拟缓存，未接触用户实际账号。后续证据提交不改应用。
 
 T06为待开始，保存/账号同步重新设计与恢复需用户新要求。release仍7b53b23568d18550822fbf98fb5f42e5cda60487，正式HTML hash5057ce9c…，feature历史预览保持。未正式发布，手机为模拟。
+
+
+## 2026-12-01 · 自适应曝光、天空与照明接缝
+
+功能提交`4ba5c3f503e1970976fa7f139a1157dd2ba6638f`已部署main。公开HTML规范化SHA256 `9cc655d40b59fa47975058a3344947d0dfd17e866db5bc2f1194b28eb3a00f8f`与本地Pages装配一致（46,700,148字节）。公开Chrome桌面/手机16灯态、卧室/客厅切换、鼠标拖放/缓存、逐帧EV、三模式/旋转、219图/13PBR/0写入/0外部请求通过；公开对比页1280/390各102组及208资源按二进制或LF规则匹配。证据`adaptive-exposure-public-pc/mobile.json`、`atmosphere-report-public.json`、`atmosphere-deployment.json`。release仍640878b、正式HTML哈希3e0c591f…，feature仍2bbbfe1、HTML哈希bc53f107…，均逐字节匹配对应Git，未正式发布。后续证据提交不改变已验应用、烘焙或画布；真机微信未验证。
