@@ -8,7 +8,9 @@
 
 本地数据/固定照明16状态及16位编码通过；4视口各8灯态、窗宽窄分格/局部横框/900mm衬墙/平台开放、门扫掠闭合/家具通行/屋顶0缺口/0写入通过。PC、390手机、缺HDR-depth、Windows WebKit共64固定状态，画质回退、单HTML离线、850份家具闭合拓扑及Pages8项通过；模拟不能称真机验证。证据为`window-89a-data/local/static/render-quality/offline.json`、`static-bake-data.json`与`rebuild-topology.json`。
 
-`quality-report/window-89a.html`已改为本轮纠错对比，直接展示指定原图与镜像，16张前后实际WebGL画布以6d0a2e3错误分格为基线，PC/手机、室内/室外、正午关灯/夜晚开灯，同机位与曝光，无后期调亮。17资源hash、1280/390各8切换与链接通过，见`window-89a-report-local.json`。最终复原图和外窗画面已目视。构建规范化41647082字节，SHA256 `b56f4b090d84c6bdbad7f8510f2a32b7aff9e5189fe33dc75e528fc260b7973a`。本轮仅推main，公开验证待推送后补记；release与feature保持。以下上一版记录保留历史语境，不代表本轮正确分格。
+`quality-report/window-89a.html`已改为本轮纠错对比，直接展示指定原图与镜像，16张前后实际WebGL画布以6d0a2e3错误分格为基线，PC/手机、室内/室外、正午关灯/夜晚开灯，同机位与曝光，无后期调亮。17资源hash、1280/390各8切换与链接通过，见`window-89a-report-local.json`。最终复原图和外窗画面已目视。构建规范化41647082字节，SHA256 `b56f4b090d84c6bdbad7f8510f2a32b7aff9e5189fe33dc75e528fc260b7973a`。本轮仅推main，公开验证结果见下；release与feature保持。以下上一版记录保留历史语境，不代表本轮正确分格。
+
+纠正提交`41684d025c662d0351a23e2c3f9e9aa1235eea58`已推送并公开部署main。`window-89a-public.json`确认公开1280/390/320/740四视口各8昼夜灯态、宽玻璃无中间框/北端窄列局部横框、900mm衬墙/平台未封、219图/13PBR/屋顶/门/家具/0写入通过，无页面错误或外部依赖请求。`window-89a-report-public.json`17资源hash、1280/390各8选择及链接通过。`window-89a-deployment.json`确认公开应用规范化SHA256 `17864d7a039cab7553870efb4f31a29d1aa9d6727b231491c18a917d525e0157`与本地Pages装配一致，复原SVG/PDF/PNG公开内容相同；release仍640878b、feature仍2bbbfe1。随后证据提交仅更新验证记录，不改应用、图纸或烘焙。
 
 ## 89A客厅落地窗方案整合到三维（2026-12-01）
 
