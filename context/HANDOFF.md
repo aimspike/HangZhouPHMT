@@ -1,5 +1,17 @@
 # Codex 续接上下文
 
+## 89B / 65C独立户型与镜像（2026-12-01）
+
+接89A东边套638a286后，按用户追加要求完成89B和65C。`scripts/build_apartment_layouts.py`将复审数据W01第9/10页按外侧尺寸链的锚点校准为米制，独立配置在`src/apartments/{b,c}`，保留墙横平竖直及未标尺寸的估算性质。B为9.6×8.6m、13空间/7门，C为6.1×9.9m、10空间/5门；B129mesh/72组216回退图，C94mesh/53组159图。B/C卧室扩窗保留原900mm内衬墙，C立面两片通高玻璃，B宽幅＋窄列分格；未来阳台/设备台封窗不采用。实黑矩形按x1/y1/x2/y2转录且全部confirmedBearing:false，非结构认定。
+
+`apartment-decor.js`按两套房间独立布置同一Blender资产，闭合台面转角、洗烘洗漱柜、卫浴/衣柜/床头贴墙；桌面/手机资产双LOD保持。门体同interior.js，未更改原A门。源描线重叠合并、门开向和30mm未标净宽估算校正；实际逐门25步扫掠、闭合、家具、80mm网格连续漫游与屋顶覆盖通过。B/C使用原图与东西镜像选项，世界太阳不镜像。楼内中心与周边仅示意，不编造新户号；A西默认1栋1801保留。
+
+每户型单HTML自包含（A57.94MB/B58.47MB/C50.43MB），设置切户型导航到`docs/apartments/b/`或`c/`。B/C不读用A的旧房间/门/楼层配置，账号/保存仍暂停且0写入；Pages装配为嵌套户型文档同步隔离preview存储前缀。生产构建检查各包独立manifest/inputHashes/authoring及chart一致。脚本`bake_apartment_lighting.py`依次灯/太阳/天光与独立镜像太阳，`bake_apartment_cycles.py`用APARTMENT_FAMILY=b/c与APARTMENT_EAST=0/1生成包；actual scene通过export_static_bake_scene.cjs的STATIC_OUTPUT隔离导出。预览构建`--preview-apartments`仅写work中新户型，生产必须完整数据。原西A烘焙不改。
+
+B/C分别134+78、104+60张Cycles基础图，2048建筑/1024家具/256AO，镜像共享对称天光/灯/AO，仅太阳/反射独立；B427面/C313面，4px gutter，四包编码后13320边缘检查通过。实黑转录修正后重新导出bare/A高/手机场景逐字段完全一致（非物理标记不进烘焙），因此仅刷新该非几何plan哈希，见apartment-bearing-scene.json；未跳过生产校验。
+
+验证：apartment-geometry.json、apartment-families.json、apartment-fallback.json、apartment-offline.json、apartment-mirror-regression.json、apartment-residence-regression.json、apartment-render-quality.json；Pages10项、原850模型拓扑通过。手机/微信UA/WebKit均模拟，实际真机未验。main公开部署结果见本轮后续记录，release不发布。
+
 ## 89A东边套镜像（2026-12-01）
 
 在main 6472c3a干净同步后实现89A东边套，设置可切西/东，`?side=east&decor=a`直接打开。root镜像同时覆盖建筑、家具、门扇、房间选择与碰撞，相机/房间反射及所在楼栋外壳同步。世界小区、太阳和天空保持原朝向，东侧搬到楼体东端；canonical UV2/134mesh/roof131及原西219图保持。东侧太阳独立以canonical -sun.x计算，新增146张回退太阳/反弹纹理和72张Cycles太阳/反射基底；共享对称天空/灯/AO，构建强制检查hash和chart一致。东侧地址仅显示楼栋/楼层，未假设具体户号；西默认1栋1801。

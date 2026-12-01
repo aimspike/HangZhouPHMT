@@ -47,3 +47,5 @@
 - 2026-12-01用户改为自适应曝光，覆盖此前固定曝光要求。`src/auto-exposure.js`按实际画面中间调平滑测光，等烘焙/反射稳定后参与；不得在灯开关、房间切换或鼠标松开事件中跳设曝光。四时段旧值只作室内初始值。固定烘焙现在按433个面单独排图、4px gutter及texel中心UV，保留原uv2供回退；修改映射需同步离线/运行时并检查`verify-lightmap-charts.py`。
 
 - 2026-12-01楼栋默认按用户要求为1栋1801，可选1—4栋。楼栋总层数由`building-profile.json`逐栋固定并与室外楼体共用，不恢复总层数/层高控件或来源/历史越界提示。旧totalFloors/storeyHeight忽略，旧floorLevel限制到所选楼栋有效范围（覆盖原超24层兼容规则）；原缓存数据只读保留。
+
+- A东西镜像按root x翻转，世界太阳不翻转。B/C独立数据在src/apartments/{b,c}，家具在apartment-decor.js；build_house.py同时生成docs/apartments/b、c自包含页面，不能用A缩放冒充。B/C用export_apartment_sources.cjs导建筑、export_static_bake_scene.cjs的STATIC_OUTPUT隔离导全场景，bake_apartment_lighting.py依次灯/太阳/天光及镜像太阳，bake_apartment_cycles.py按APARTMENT_FAMILY及APARTMENT_EAST生成独立包。B/C原方案内衬墙保留，平台未来封窗不采用；楼内位置/门牌未经确认只作示意，不覆盖A西1栋1801。

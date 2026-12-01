@@ -1,7 +1,7 @@
 // Export actual high/mobile assembled geometry, never a hand-approximated room.
 const fs=require('fs'),path=require('path'),zlib=require('zlib'),{chromium}=require(process.env.PLAYWRIGHT_MODULE);
 const base=process.env.HOUSE_URL||'http://127.0.0.1:8879/docs/';
-const root=path.resolve(__dirname,'..'),out=path.join(root,'assets/static-bake');fs.mkdirSync(out,{recursive:true});
+const root=path.resolve(__dirname,'..'),out=path.join(root,process.env.STATIC_OUTPUT||'assets/static-bake');fs.mkdirSync(out,{recursive:true});
 (async()=>{const b=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,args:['--enable-unsafe-swiftshader']});try{
 const result={version:1,layouts:{},scope:'Actual full-height WebGL scene; default hinged room doors open, entry closed; original source snapshot unchanged'};
 for(const mobile of [false,true]){const ctx=await b.newContext({viewport:{width:mobile?390:1280,height:mobile?844:900},...(mobile?{isMobile:true,hasTouch:true}:{})});await ctx.route(base+'*',async route=>{const r=await route.fetch();await route.fulfill({response:r,body:(await r.text()).replace('window.houseViewer={','window.__bakeScene={root,bakeMeshes,rooms,lamps,decor,finishes,setMode};window.houseViewer={')});});const p=await ctx.newPage();await p.goto(base);await p.waitForFunction(()=>houseBoot.ready&&houseViewer.bakedMaps[0]>0&&houseViewer.bakedMaps[0]===houseViewer.bakedMaps[1]);

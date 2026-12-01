@@ -38,6 +38,9 @@ def assemble_site(release_root, main_root, output, release_sha, main_sha, featur
             raise ValueError('Deployment metadata requires full Git commit SHAs')
 
     previews = [(docs, slug, branch, commit, preview_document(docs, slug, slug)) for docs, slug, branch, commit in entries]
+    apartment_previews = {slug: {p.parent.relative_to(docs): preview_document(p.parent, slug, slug)
+                                for p in (docs / 'apartments').glob('*/index.html')}
+                          for docs, slug, _, _, _ in previews}
 
     # copytree refuses an existing output: never clean or overwrite a source tree.
     shutil.copytree(release_docs, output)
@@ -46,6 +49,8 @@ def assemble_site(release_root, main_root, output, release_sha, main_sha, featur
         preview = output / 'preview' / slug
         shutil.copytree(docs, preview)
         (preview / 'index.html').write_text(html, encoding='utf-8', newline='\n')
+        for relative, document in apartment_previews[slug].items():
+            (preview / relative / 'index.html').write_text(document, encoding='utf-8', newline='\n')
         destinations.append((preview, branch, commit))
     (output / '.nojekyll').touch()
     for destination, branch, commit in destinations:

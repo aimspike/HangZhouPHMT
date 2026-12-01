@@ -57,6 +57,26 @@ class PagesAssemblyTests(unittest.TestCase):
         self.assertEqual((second_output / 'index.html').read_bytes(), stable)
         self.assertIn('next feature', (second_output / 'preview/main/index.html').read_text(encoding='utf-8'))
 
+    def test_apartment_documents_share_preview_isolation(self):
+        for name in ['b', 'c']:
+            folder = self.main / 'docs/apartments' / name
+            folder.mkdir(parents=True)
+            (folder / 'index.html').write_bytes((self.main / 'docs/index.html').read_bytes())
+        self.assemble()
+        for name in ['b', 'c']:
+            html = (self.output / 'preview/main/apartments' / name / 'index.html').read_text(encoding='utf-8')
+            self.assertIn('house89a.preview.main.settings.v1.', html)
+            self.assertIn('[main 测试]', html)
+        self.assertEqual((self.output / 'index.html').read_bytes(), (self.release / 'docs/index.html').read_bytes())
+
+    def test_invalid_apartment_marker_fails_before_output(self):
+        folder = self.main / 'docs/apartments/b'
+        folder.mkdir(parents=True)
+        (folder / 'index.html').write_text('<head><title>bad apartment</title></head>')
+        with self.assertRaises(ValueError):
+            self.assemble()
+        self.assertFalse(self.output.exists())
+
     def test_missing_release_fails_without_publishing_main_as_stable(self):
         (self.release / 'docs/index.html').unlink()
         with self.assertRaises(ValueError):

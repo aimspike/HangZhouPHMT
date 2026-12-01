@@ -37,7 +37,7 @@ html = html.replace('/*__SITE_ENVIRONMENT__*/', json.dumps(site_environment, ens
 html = html.replace('/*__SITE_CONTEXT__*/', (SOURCE/'site-context.js').read_text(encoding='utf-8'))
 html = html.replace('/*__FALLBACK_PLAN__*/', (ROOT/'plans/restored-floor-plan.svg').read_text(encoding='utf-8'))
 html = html.replace('/*__APPRECIATION_IMAGE__*/', 'data:image/png;base64,' + base64.b64encode((ROOT/'assets/wechat-appreciation.png').read_bytes()).decode('ascii'))
-for marker, filename in [('THREE','three.min.js'),('ORBIT','OrbitControls.js'),('LUCIDE','lucide-lite.js'),('FXAA','FXAAShader.js'),('REBUILD_ASSETS','asset-rebuild.js'),('RENDER_QUALITY','render-quality.js'),('STATIC_LIGHTING','static-lighting.js'),('AUTO_EXPOSURE','auto-exposure.js'),('ENVIRONMENT','environment.js'),('INTERIOR','interior.js'),('DECOR_PRESET_A','decor-preset-a.js'),('SETTINGS_STORAGE','settings-storage.js'),('APPRECIATION','appreciation.js')]:
+for marker, filename in [('THREE','three.min.js'),('ORBIT','OrbitControls.js'),('LUCIDE','lucide-lite.js'),('FXAA','FXAAShader.js'),('REBUILD_ASSETS','asset-rebuild.js'),('RENDER_QUALITY','render-quality.js'),('STATIC_LIGHTING','static-lighting.js'),('AUTO_EXPOSURE','auto-exposure.js'),('ENVIRONMENT','environment.js'),('INTERIOR','interior.js'),('DECOR_PRESET_A','decor-preset-a.js'),('APARTMENT_DECOR','apartment-decor.js'),('SETTINGS_STORAGE','settings-storage.js'),('APPRECIATION','appreciation.js')]:
     html = html.replace('/*__'+marker+'__*/', (SOURCE/filename).read_text(encoding='utf-8').replace('</script', '<' + chr(92) + '/script'))
 html = html.replace('/*__SITE__*/', (SOURCE/'solar-presets.json').read_text(encoding='utf-8'))
 html = html.replace('/*__PLAN_LAYOUT__*/', (SOURCE/'plan-layout.json').read_text(encoding='utf-8'))
@@ -87,3 +87,7 @@ if '/*__' in html:
 for extension in ['svg','pdf','png']:
     shutil.copy2(ROOT/('plans/restored-floor-plan.'+extension), OUTPUT/'plans'/('restored-floor-plan.'+extension))
 print(f'Built {OUTPUT / "index.html"} ({len(html.encode("utf-8")):,} bytes)')
+
+from apartment_build import write_variants
+import sys
+write_variants(html,preview="--preview-apartments" in sys.argv)

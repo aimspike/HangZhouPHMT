@@ -44,6 +44,16 @@ V16.1 家装 A 重建及接缝修复已合入 `main`，同时保留阳台顶板�
 
 地面闪烁修复：[地面重叠诊断与前后比较](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/ground-flicker.html)。停用道路下方仅差5cm的旧大型底板，外围改为相邻环带拼接，保留关闭环境/平面模式的底板回退；桌面、手机与WebKit的144个诊断视角未再测到旧底板穿出。
 
+
+现已接入三类户型及东西镜像：**89A 边套、89B 中间套、65C 中间套**，通过设置中的“户型”和朝向切换。
+
+- [89A 东边套](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a&side=east)
+- [89B 中间套](https://aimspike.github.io/HangZhouPHMT/preview/main/apartments/b/?decor=a)
+- [65C 中间套](https://aimspike.github.io/HangZhouPHMT/preview/main/apartments/c/?decor=a)
+- [新增户型实际 WebGL 画面与依据](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/apartments/)
+
+B/C 分别按 W01 第9/10页及复审数据校准，独立墙线、门窗、家具、碰撞和烘焙；2025卧室改窗保留900mm内衬墙，不采用未来封窗。每套仍是独立自包含HTML，切换会打开对应文档。图面未标注线位/节点为估算，楼内定位为示意，门牌尚未核实；西A默认1栋1801保持。
+
 ## 文档分工与任务入口
 
 | 文档 | 用途 |
