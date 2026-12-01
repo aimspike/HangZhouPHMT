@@ -1,5 +1,14 @@
 # Codex 续接上下文
 
+## 默认1栋1801与固定楼栋层数（2026-12-01）
+
+用户要求89A可选楼栋，默认1栋1801；随后明确总层数按楼栋固定、不显示/不可编辑，去掉每层层高、层高模型值说明、最高层资料来源和“已恢复历史自定义楼层”提示。本轮使用git-sync-before-feature检查并pull --ff-only，本地/远程一致。另一个“资料收集整理”任务在同目录工作，其资料/图册文件保持，期间该任务独立提交5c6a798，本轮延续此main，不重复提交它的资料。
+
+`site-environment.json`默认1，`building-profile.json`默认楼栋1/18层/01户。界面提供1—4栋和所在楼层，当前地址在设置/时段栏显示，默认“89A · 1栋1801”。总层数逐栋读profile，构建时将同一层数传给室外场景；当前1—4栋均24层。移除totalFloors/storeyValue/buildingSourceNote/floorCompatibilityNote等DOM和ARIA旧引用，取消totalFloors恢复及restoreFloorLimits，保留固定3m内部模型值。历史floorLevel限到所选栋范围，历史totalFloors/storeyHeight不参与渲染，原记录和其他设置只读恢复保持。01户对应西端模型仍为展示定位，不当作竣工户号测绘。墙/窗/室内几何、太阳和全部烘焙未改，无需重烘焙。
+
+验证：`verify-building-height.cjs`更新为residence-controls，覆盖5视口/引擎、四栋切换、楼层端点、4组历史记录、4种building链接/非法回退和12层替身配置（证明按栋取值并夹紧所在楼层）；0写入/0外部请求、219图/13PBR、屋顶0缺口、建筑快照一致、自适应曝光正常。`residence-render-quality.json`3环境HDR/depth缺失和昼夜回退、单HTML离线通过。`residence-environment.json`桌面/手机/WebKit三环境小区/阳台/四时段/四栋定位/楼层和环境开关通过，Pages8项及124图完整性通过。规范化HTML46,698,357字节，SHA256 `5596ee8bbc940004e03c2c6062b533e177bfb50994359c5836c4b2278ff0b399`。公开验证待本轮提交后补记；只推main。
+
+
 ## 三户型资料复审与开发商门窗核对（2026-12-01）
 
 开始于干净main `71f8802`，按git-sync-before-feature成功`pull --ff-only`。逐项核对W01第8/9/10页及H01-H03，建立`references/phmt/plan-review-20261201/`和相同公开副本`docs/library/plan-review-20261201/`。共45页PDF：27页审核内容＋完整W01原始15页＋3销售图；34书签、18组1600×1100 SVG/PNG、38项门窗/洞口CSV、审核数据/来源hash和完整ZIP。使用公开原件，无私人合同照片，付款赞赏码保持。

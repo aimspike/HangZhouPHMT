@@ -10,7 +10,7 @@
     "origin": "site centre; translated to selected building's west-end A apartment",
     "accuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates"
   },
-  "defaultBuilding": "3",
+  "defaultBuilding": "1",
   "locationConfirmed": false,
   "plot": {
     "bounds": [
@@ -865,10 +865,17 @@
     "E03的面积及层数与官方资料冲突，未采用"
   ],
   "limitations": [
-    "89-A楼号尚待用户确认，默认3号楼西端仅为可切换定位",
+    "用户指定默认1栋1801，可切换1—4栋；01户与西端模型的对应仍为展示定位，非竣工户号测绘",
     "楼体轮廓沿用用户整层示意，间距以总平关系及标注近似重建",
     "周边建筑没有完整竣工立面，高度和窗格为概化",
     "园林、车辆、街灯及天空远景为程序化表现",
     "保留既有室内太阳位置、固定漫反射及AO烘焙，不将新环境当作已重算的日照遮挡分析"
-  ]
+  ],
+  "defaultResidence": {
+    "building": "1",
+    "floor": 18,
+    "unit": "01",
+    "apartment": "1801",
+    "basis": "user-selected default on 2026-12-01; west-end placement remains a model assumption"
+  }
 }

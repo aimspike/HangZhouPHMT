@@ -40,7 +40,7 @@ V16.1 家装 A 重建及接缝修复已合入 `main`，同时保留阳台顶板�
 
 楼层资料更新（2026-11-30）：G01官方竣工总平图（2026-10-28）中1—4号楼均标“砼24”，采用**地上最高24层**；平台21—25层保留为差异记录。透明楼栋默认总层数由26改为24，新浏览的楼层上限为24，保留18层 / 3m默认值及既有自定义楼层只读恢复。层数采用官方依据，轮廓、邻户内部与层高仍有示意内容；详见[楼层复核资料](references/phmt/README.md)与[统一配置](src/building-profile.json)。
 
-新增小区与周边环境：[实际网页展示及阳台前后比较](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/environment.html)。四幢24层住宅、中央活动空间、诚业南路/创智街、西侧公租房和相邻街区接入三维场景，城市与山体远景接入昼夜天空球。主画面提供“小区总览”，设置中可切换1—4号楼西端定位；89-A所属楼号未确认时暂按3号楼。来源、估算与当前照明边界见[环境建模说明](context/SITE_ENVIRONMENT.md)。
+新增小区与周边环境：[实际网页展示及阳台前后比较](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/environment.html)。四幢24层住宅、中央活动空间、诚业南路/创智街、西侧公租房和相邻街区接入三维场景，城市与山体远景接入昼夜天空球。主画面提供“小区总览”，设置中可切换1—4号楼西端定位；89A按用户指定默认1栋1801，可选1—4栋；总层数随楼栋固定，设置仅保留所在楼层和楼栋选择，旧层高/总层数说明已移除。来源、估算与当前照明边界见[环境建模说明](context/SITE_ENVIRONMENT.md)。
 
 地面闪烁修复：[地面重叠诊断与前后比较](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/ground-flicker.html)。停用道路下方仅差5cm的旧大型底板，外围改为相邻环带拼接，保留关闭环境/平面模式的底板回退；桌面、手机与WebKit的144个诊断视角未再测到旧底板穿出。
 

@@ -33,8 +33,8 @@
   "defaultFloor": 18,
   "defaultStoreyHeight": 3,
   "evidence": "official_asbuilt_plan",
-  "currentBuilding": null,
-  "caveat": "1—4号楼地上24层按官方竣工总平；层高固定为项目3.00m模型值，现有资料未直接标注标准层高；室内净高2.80m为既有模型值。89-A所属楼号、轮廓及邻户内部仍含示意。",
+  "currentBuilding": "1",
+  "caveat": "1—4号楼地上24层按官方竣工总平；层高3.00m和净高2.80m为项目模型值。用户指定默认1栋1801；楼体轮廓、01户对应的西端位置及邻户内部仍含示意。",
   "conflicts": [
     {
       "sourceIds": [
@@ -72,5 +72,8 @@
     "clearHeight": 2.8,
     "clearHeightStatus": "existing interior model value; not floor-to-floor height",
     "legacyPolicy": "ignore old storeyHeight controls in rendering; preserve stored payload read-only"
-  }
+  },
+  "defaultUnit": "01",
+  "totalFloorsFixed": true,
+  "legacyFloorPolicy": "clamp restored floorLevel to selected building; ignore historical totalFloors/storeyHeight; stored payload remains read-only"
 }

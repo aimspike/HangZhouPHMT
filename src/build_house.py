@@ -4,7 +4,6 @@ import shutil
 import json
 import base64
 import hashlib
-from html import escape
 from wall_junctions import junction_fills
 
 SOURCE = Path(__file__).resolve().parent
@@ -19,11 +18,18 @@ if (building_profile['floorRange'][-1] != building_profile['maxFloors']
     raise ValueError('Building floor range and maximum must agree')
 html = html.replace('/*__BUILDING_PROFILE__*/', json.dumps(building_profile, ensure_ascii=False).replace('</', '<\\/'))
 html = html.replace('/*__MAX_FLOORS__*/', str(building_profile['maxFloors']))
-html = html.replace('/*__BUILDING_COUNT__*/', str(building_profile['buildingCount']))
-html = html.replace('/*__BUILDING_CHECKED_ON__*/', escape(building_profile['checkedOn']))
-building_sources = ' · '.join(f'<a href="{escape(s["url"], quote=True)}" target="_blank" rel="noopener noreferrer">{escape(s["title"])}</a>' for s in building_profile['sources'])
-html = html.replace('/*__BUILDING_SOURCES__*/', building_sources)
 site_environment = json.loads((SOURCE/'site-environment.json').read_text(encoding='utf-8'))
+floor_counts = {b['id']: b['floors'] for b in building_profile['buildings']}
+if set(floor_counts) != {b['id'] for b in site_environment['buildings']}:
+    raise ValueError('Building profile and site environment must contain the same buildings')
+for building in site_environment['buildings']:
+    building['floors'] = floor_counts[building['id']]
+if (site_environment['defaultBuilding'] != building_profile['currentBuilding']
+        or site_environment['defaultResidence']['building'] != site_environment['defaultBuilding']
+        or site_environment['defaultResidence']['floor'] != building_profile['defaultFloor']
+        or site_environment['defaultResidence']['unit'] != building_profile['defaultUnit']
+        or site_environment['defaultResidence']['apartment'] != f"{building_profile['defaultFloor']:02d}{building_profile['defaultUnit']}"):
+    raise ValueError('Default building, floor and unit must agree')
 for item in site_environment['sources']:
     if hashlib.sha256((ROOT/item['file']).read_bytes()).hexdigest() != item['sha256']:
         raise ValueError(f'Environment reference changed: {item["id"]}')
