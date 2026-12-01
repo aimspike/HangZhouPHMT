@@ -106,7 +106,7 @@ body[data-mode=walk] .brand,body[data-mode=walk] .selection{background:#ffffffeb
  <div class="range-block"><div class="range-head"><label for="daylightGain">室内日照强度</label><output id="daylightGainValue">170%</output></div><input id="daylightGain" type="range" min="0.5" max="3" step="0.1" value="1.7" aria-label="室内日照强度"></div><div class="range-block"><div class="range-head"><label for="skyGain">室内天光强度</label><output id="skyGainValue">140%</output></div><input id="skyGain" type="range" min="0.3" max="3" step="0.1" value="1.4" aria-label="室内天光强度"></div><p class="finish-note">阳光与天空漫射分别计算，清晨、正午、黄昏各有离线数据；阴影内保留从窗户进入的天光，白天已增强，正午最强。</p>
  <label class="control">周边景观<input id="showContext" type="checkbox" checked></label><label class="control">天空云层<input id="showClouds" type="checkbox" checked></label>
  <div class="divider"></div><div class="section-title"><span>建模尺寸</span><span>估算高度</span></div>
- <div class="heights"><span>层高</span><span>2.80 m</span><span>门洞高度</span><span>2.10 m</span><span>普通窗台 / 客厅内衬墙</span><span>0.90 m</span></div><div class="height-note">客厅侧窗按指定2025立面：宽幅通高玻璃＋窄列上下分格，内侧900mm高衬墙保留；当前为原图左右镜像。生活阳台与设备平台暂不封窗。未标注的净宽、完整窗高及节点厚度为近似值。</div>
+ <div class="heights"><span>层高</span><span>2.80 m</span><span>门洞高度</span><span>2.10 m</span><span>普通窗台</span><span>0.90 m</span></div><div class="height-note">客厅侧窗按指定2025立面：宽幅通高玻璃＋窄列上下分格，客厅窗下墙及窗台已拆除，室内通高；当前为原图左右镜像。生活阳台与设备平台暂不封窗。未标注的净宽、完整窗高及节点厚度为近似值。</div>
 </aside>
 <div id="sheetBackdrop" class="sheet-backdrop" hidden></div>
 <div id="appreciationDialog" class="appreciation-overlay" hidden>
@@ -245,13 +245,13 @@ function wall(x1,z1,x2,z2,t=.16,openings=[],height=2.96,guard=false){if(x1!==x2&
   segment(previous,op.a);
   if(op.kind==='window'){
    if(op.scheme==='floor-to-ceiling-2025'){
-    // Exterior glazing and interior lining are separate, non-overlapping layers.
-    // Only the 900 mm lining height is specified by the consultation drawing.
+    // Current 89A user revision removes the former sill wall; glazing stays full height.
     const side=op.exteriorSide,depth=op.frameDepth,offset=side*(t-depth)/2,lining=op.lining;
-    const panel=segment(op.a,op.b,0,lining.height,lining.thickness,-side*(t-lining.thickness)/2);
-    Object.assign(panel.userData,{windowId:op.id,windowRole:'interior-lining'});
+    if(lining){const panel=segment(op.a,op.b,0,lining.height,lining.thickness,-side*(t-lining.thickness)/2);Object.assign(panel.userData,{windowId:op.id,windowRole:'interior-lining'});}
     segment(op.a,op.b,op.top,height);
     glazing(op.a,op.b,op.bottom,op.top,{offset,depth,mullions:op.mullions,transoms:op.transoms,id:op.id});
+    const center=start+(op.a+op.b)/2,x=alongX?center:x1+offset,z=alongX?z1+offset:center,w=alongX?op.b-op.a:depth,d=alongX?depth:op.b-op.a;
+    colliders.push({minX:x-w/2,maxX:x+w/2,minZ:z-d/2,maxZ:z+d/2});
    }else{segment(op.a,op.b,0,.9);segment(op.a,op.b,2.3,height);glazing(op.a,op.b,.9,2.3);}
   }else if(op.kind==='sliding'){segment(op.a,op.b,2.1,height);glazing(op.a,op.b,.05,2.1);}else segment(op.a,op.b,2.1,height);
   previous=op.b;

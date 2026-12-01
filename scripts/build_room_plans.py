@@ -125,7 +125,7 @@ def floor(d, p, box, mirror=False, selected=None, focus=None, labels=True, mini=
         if not mini:
             for u in [a, b]:
                 d.line((u[0]-nx*3.8, u[1]-ny*3.8), (u[0]+nx*3.8, u[1]+ny*3.8), color, 1)
-        if window['changed'] and not mini:
+        if window['changed'] and not mini and not window.get('lining_removed'):
             # A lining band drawn in plan is symbolic, never a measured thickness.
             if p['id'] == 'A':
                 inset = (-9 if not mirror else 9, 0)
@@ -205,7 +205,7 @@ def whole_plan(p, mirror=False):
             d.text(1075,y,'扩窗',11,COLORS['change'],anchor='end')
     y = max(495, 188+len(p['rooms'])*27)
     d.text(764,y,'读图说明',16,weight=700)
-    y = d.wrap(764,y+27,'橙色三线：公示落地窗；内侧橙色虚线：900mm高内衬墙的符号，厚度不按比例。',size=13)
+    y = d.wrap(764,y+27,('橙色三线：客厅落地窗；拆除窗下墙和内衬墙，室内玻璃通至近地面。' if p['id']=='A' else '橙色三线：公示落地窗；内侧橙色虚线：900mm高内衬墙的符号，厚度不按比例。'),size=13)
     y = d.wrap(764,y+8,'蓝色三线：原图既有窗。灰色虚线：开放阳台/设备平台围护。',size=13)
     d.wrap(764,y+8,'原图尺寸链为外侧分段标注，不能当作各房间净尺寸。门洞位置沿图示，不承诺门型或净宽。',size=13)
     d.text(100, 757, f'依据：W01第{p["source_page"]}页；变更范围：{p["change_room"]}。镜像不代表楼号或门牌已确认。',12)
@@ -233,7 +233,7 @@ def room_plan(p, room, mirror=False):
     y=d.wrap(764,y+16,'绿色虚框仅表示本房间观察区；相邻墙、窗、门洞保留在局部图中，不据色块推算净面积。',size=13)
     y=d.wrap(764,y+12,'原图未标室内净尺寸、窗洞净宽和墙厚，分房间图不新增尺寸数字。',size=13)
     if room['changed']:
-        d.wrap(764,y+12,'该窗在立面向下扩展，平面洞口位置不凭空拓宽；内衬墙高900mm，完整窗高与分格待节点图。',size=13,color=COLORS['change'])
+        d.wrap(764,y+12,('原900mm窗下墙/内衬墙及窗台已拆除，改通高落地玻璃；宽幅玻璃＋窄列上下分格。' if p['id']=='A' else '该窗在立面向下扩展，平面洞口位置不凭空拓宽；内衬墙高900mm，完整窗高与分格待节点图。'),size=13,color=COLORS['change'])
     d.text(45,745,f'来源定位：W01第{p["source_page"]}页 · {code}。虚线开放围护不代表封窗。',12)
     return d.end()
 
@@ -283,22 +283,22 @@ def build():
         target=LIB/'evidence'/f'{p["id"]}-W01-page{p["source_page"]}.webp'
         target.parent.mkdir(exist_ok=True)
         shutil.copyfile(source_path,target)
-        evidences.append(f'<section class="sheet evidence-sheet"><div class="print-header"><span>W01第{p["source_page"]}页</span><h2>{p["id"]} · 外窗变更前后原图</h2></div><img src="evidence/{target.name}" alt="W01原件摘录"/><p>原件摘录保持原图标注。公示说明内侧设置900mm高内衬墙，最终以规划批复意见为准。图中2025外窗调整不包含阳台或设备平台封窗。</p></section>')
+        evidences.append(f'<section class="sheet evidence-sheet"><div class="print-header"><span>W01第{p["source_page"]}页</span><h2>{p["id"]} · 外窗变更前后原图</h2></div><img src="evidence/{target.name}" alt="W01原件摘录"/><p>原件摘录保持原图标注。A客厅派生图按用户最新修订拆除窗下墙；原文内衬墙说明仍可在此核对。图中2025外窗调整不包含阳台或设备平台封窗。</p></section>')
     template=(ROOT/'scripts/room_plans.template.html').read_text(encoding='utf-8')
     text=template.replace('@@FAMILIES@@',''.join(cards)).replace('@@ROWS@@',''.join(family_rows))
     write(LIB/'index.html',text)
     css=text.split('<style>')[1].split('</style>')[0]
-    cover=f'''<section class="sheet cover"><span class="eyebrow">PHMT / 2025 WINDOW PROPOSAL / 2026.12.01</span><h1>全户型与分房间重绘图册</h1><p class="lead">A、B、C三类户型 · 31个房间/开放空间 · 38页</p><table><thead><tr><th>户型</th><th>销售图口径</th><th>本次落地窗位置</th><th>分房间图</th><th>来源</th></tr></thead><tbody>{''.join(family_rows)}</tbody></table><div class="cover-cols"><div><h2>本次采用</h2><p>仅采用2025年外窗公示方案。A调整东西向客厅，B/C调整南向主卧（避难间）。内侧均保留900mm高内衬墙；平面不凭空扩宽洞口。</p><h2>开放空间</h2><p>生活阳台、北/南设备平台按原图围护保持开放。不增加封窗线、不采用封窗样式和尺寸。它们仍有独立空间图，便于核对边界。</p></div><div><h2>尺寸与图向</h2><p>外侧尺寸链按原图转录，单位mm；内部墙线、门洞和未标尺寸为近似描图，不是实测净尺寸。左右镜像SVG/PNG单独提供，文字正读。</p><h2>读图与状态</h2><p>整套图后依次列出所有房间图；末3页为W01第8/9/10页原件摘录。原方案最终以规划批复意见为准，当前不是竣工图或施工图。</p></div></div><footer>来源：开发商署名公示附件的社区转载W01；未取得批准图及最终窗节点。图面版权归原权利人。</footer></section>'''
+    cover=f'''<section class="sheet cover"><span class="eyebrow">PHMT / 2025 WINDOW PROPOSAL / 2026.12.01</span><h1>全户型与分房间重绘图册</h1><p class="lead">A、B、C三类户型 · 31个房间/开放空间 · 38页</p><table><thead><tr><th>户型</th><th>销售图口径</th><th>本次落地窗位置</th><th>分房间图</th><th>来源</th></tr></thead><tbody>{''.join(family_rows)}</tbody></table><div class="cover-cols"><div><h2>本次采用</h2><p>仅采用2025年外窗公示方案。A调整东西向客厅，B/C调整南向主卧（避难间）。A客厅按用户最新修订拆除窗下墙和内衬墙，改完整落地窗；B/C保留原资料表达。</p><h2>开放空间</h2><p>生活阳台、北/南设备平台按原图围护保持开放。不增加封窗线、不采用封窗样式和尺寸。它们仍有独立空间图，便于核对边界。</p></div><div><h2>尺寸与图向</h2><p>外侧尺寸链按原图转录，单位mm；内部墙线、门洞和未标尺寸为近似描图，不是实测净尺寸。左右镜像SVG/PNG单独提供，文字正读。</p><h2>读图与状态</h2><p>整套图后依次列出所有房间图；末3页为W01第8/9/10页原件摘录。原方案最终以规划批复意见为准，当前不是竣工图或施工图。</p></div></div><footer>来源：开发商署名公示附件的社区转载W01；未取得批准图及最终窗节点。图面版权归原权利人。</footer></section>'''
     write(LIB/'booklet.html','<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>璞荟铭庭2025落地窗全房间重绘</title><style>'+css+'</style></head><body class="booklet">'+cover+''.join(sheets)+''.join(evidences)+'</body></html>')
     lines=['# 2025落地窗方案 · 全户型与分房间重绘','', '[图文目录](index.html) · [38页全房间图册](room-plans.pdf) · [SVG/PNG与来源包](room-plans-reviewed.zip) · [重绘数据](layout.json) · [图纸及来源目录](manifest.json)','', '2026-12-01按用户要求重绘。仅采用2025落地窗方案，暂不纳入设备平台或生活阳台封窗。三类户型、31个房间/开放空间、两种左右图向，共68张SVG和68张PNG。','', '| 户型 | 房间/空间数 | 落地窗位置 | 原件定位 |','| --- | --- | --- | --- |']
     for p in data['plans']:
-        lines.append(f'| {p["id"]} · {p["family"]} | {len(p["rooms"])} | {p["change_room"]}，内侧900mm内衬墙 | [W01第{p["source_page"]}页]({BASE}#page={p["source_page"]}) |')
+        lines.append(f'| {p["id"]} · {p["family"]} | {len(p["rooms"])} | {p["change_room"]}，{'拆除窗下墙改落地窗' if p['id']=='A' else '内侧900mm内衬墙'} | [W01第{p["source_page"]}页]({BASE}#page={p["source_page"]}) |')
     for p in data['plans']:
         lines+=['',f'## {p["id"]} · {p["family"]}','',f'[整套SVG](assets/{p["id"]}-whole-source.svg) · [整套PNG](assets/{p["id"]}-whole-source.png) · [镜像SVG](assets/{p["id"]}-whole-mirror.svg)','']
         lines += [f'- {room["number"]} [{room["name"]}](assets/{room["id"]}-source.svg)：{room["note"]}' for room in p['rooms']]
     lines+=['','## 绘图规则与修正','']+['- '+x for x in data['review_corrections']]
-    lines+=['','外侧尺寸链按W01转录；内部线位按原图近似描图，房间色块和绿色观察区不代表精确面积。橙色三线表示变更外窗，内侧橙色虚线表示900mm内衬墙（厚度不按比例）；蓝色表示既有窗，灰色虚线表示开放围护。未画明确门扇的开口不自行确定门型。','', '## 来源及边界','', f'[W01公示转载页]({source["source_url"]})；公开源文件SHA256 `{file["sha256"]}`。仅使用已复核公开材料，无私人合同或W06封窗几何输入。','']+['- '+x for x in data['limitations']]
-    lines+=['','## 重建','', '1. `python scripts/build_room_plans.py`','2. `node scripts/export-room-plans.cjs`','3. `python scripts/build_room_plans.py --finalize`','4. `python validation/verify_room_plans.py` 与 `node validation/verify-room-plans.cjs`','', '本轮为二维资料重绘，不覆盖三维浏览的墙线、门型、家具或烘焙。']
+    lines+=['','外侧尺寸链按W01转录；内部线位按原图近似描图，房间色块和绿色观察区不代表精确面积。橙色三线表示变更外窗；A客厅拆除窗下墙，不绘内衬墙；B/C内侧橙色虚线仍表示原资料900mm内衬墙（厚度不按比例）；蓝色表示既有窗，灰色虚线表示开放围护。未画明确门扇的开口不自行确定门型。','', '## 来源及边界','', f'[W01公示转载页]({source["source_url"]})；公开源文件SHA256 `{file["sha256"]}`。仅使用已复核公开材料，无私人合同或W06封窗几何输入。','']+['- '+x for x in data['limitations']]
+    lines+=['','## 重建','', '1. `python scripts/build_room_plans.py`','2. `node scripts/export-room-plans.cjs`','3. `python scripts/build_room_plans.py --finalize`','4. `python validation/verify_room_plans.py` 与 `node validation/verify-room-plans.cjs`','', 'A客厅拆墙落地窗已同步当前三维模型与烘焙，其余房间沿原图。']
     write(LIB/'README.md','\n'.join(lines)+'\n')
     print(json.dumps(data['counts']))
 

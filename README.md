@@ -6,11 +6,11 @@ V16.1 家装 A 重建及接缝修复已合入 `main`，同时保留阳台顶板�
 
 **[仓库展示首页](.github/README.md)** · [正式在线体验](https://aimspike.github.io/HangZhouPHMT/) · [main 开发测试版](https://aimspike.github.io/HangZhouPHMT/preview/main/)
 
-**当前二维图纸：[2025落地窗全房间重绘](references/phmt/room-plans-2025/README.md) · [在线图文目录](https://aimspike.github.io/HangZhouPHMT/preview/main/library/room-plans-2025/) · [38页PDF](references/phmt/room-plans-2025/room-plans.pdf)**。A/B/C三类整套及31个房间/开放空间，68组SVG/PNG含镜像。按本轮要求暂不采用设备平台和生活阳台封窗，保留2025外窗内侧900mm内衬墙；外侧尺寸链转录原图，室内线位为近似描图，非实测净尺寸或施工图。
+**当前二维图纸：[2025落地窗全房间重绘](references/phmt/room-plans-2025/README.md) · [在线图文目录](https://aimspike.github.io/HangZhouPHMT/preview/main/library/room-plans-2025/) · [38页PDF](references/phmt/room-plans-2025/room-plans.pdf)**。A/B/C三类整套及31个房间/开放空间，68组SVG/PNG含镜像。按本轮要求暂不采用设备平台和生活阳台封窗，A客厅按最新用户修订拆除窗下墙和内衬墙，B/C原资料表达保持；外侧尺寸链转录原图，室内线位为近似描图，非实测净尺寸或施工图。
 
 主干最新细节修正：[入户门框、米白冰箱、厨房油烟机与窗帘前后对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/room-refinements.html)。包含桌面/手机视口的昼夜实际网页截图，建筑墙线、原始门洞与阳台烘焙保持。
 
-89A客厅外窗按用户指定专题册第12页（W01第8页）的“调整后立面”修正为**一块宽幅通高玻璃＋一列窄窗上下分格**；已纠正上一版三等分及整宽横档。当前西边套为原图镜像，外侧正视左窄右宽，900mm处横框仅在北端窄列，宽玻璃没有中间框；内侧900mm高衬墙及窗台保留。生活阳台、南北设备平台暂不封窗，原洞口位置/宽度和其他门窗/墙线保持。[原始立面、镜像对应及实际前后对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/window-89a.html) · [复原平面图](plans/restored-floor-plan.svg)。约2:1宽窄比例来自图面近似，未标净宽/完整窗高/节点厚度仍是估算，非竣工节点；几何与照明/AO/反射同步重生成。
+89A客厅外窗按用户指定专题册第12页（W01第8页）的“调整后立面”修正为**一块宽幅通高玻璃＋一列窄窗上下分格**；已纠正上一版三等分及整宽横档。当前西边套为原图镜像，外侧正视左窄右宽，900mm处横框仅在北端窄列，宽玻璃没有中间框；按用户最新要求拆除客厅900mm窗下墙、内衬墙及木窗台，室内下部可透过玻璃看到室外。生活阳台、南北设备平台暂不封窗，原洞口位置/宽度和其他门窗/墙线保持。[原始立面、镜像对应及实际前后对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/window-89a.html) · [复原平面图](plans/restored-floor-plan.svg)。约2:1宽窄比例来自图面近似，未标净宽/完整窗高/节点厚度仍是估算，非竣工节点；几何与照明/AO/反射同步重生成。
 
 最新调整：[家具接缝、阳台洗烘洗漱角与窗玻璃反射对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/compact.html)。包含18类双档模型装配检查、贴墙/落地与昼夜实际网页画布。
 

@@ -6,7 +6,7 @@
 
 | 户型 | 房间/空间数 | 落地窗位置 | 原件定位 |
 | --- | --- | --- | --- |
-| A · 89㎡边套 | 11 | 东西向客厅，内侧900mm内衬墙 | [W01第8页](../window-change-2025/files/W01-facade-window-optimization-20250825.pdf#page=8) |
+| A · 89㎡边套 | 11 | 东西向客厅，拆除窗下墙改落地窗 | [W01第8页](../window-change-2025/files/W01-facade-window-optimization-20250825.pdf#page=8) |
 | B · 89㎡中间套 | 11 | 南向卧室（主卧/避难间），内侧900mm内衬墙 | [W01第9页](../window-change-2025/files/W01-facade-window-optimization-20250825.pdf#page=9) |
 | C · 65㎡中间套 | 9 | 南向卧室（主卧/避难间），内侧900mm内衬墙 | [W01第10页](../window-change-2025/files/W01-facade-window-optimization-20250825.pdf#page=10) |
 
@@ -18,7 +18,7 @@
 - A02 [书房（避难间）](assets/A-study-source.svg)：沿用W01平面线位，本房间未新增落地窗。
 - A03 [北设备平台](assets/A-north-platform-source.svg)：维持原开放状态和围护边界，本次不新增封窗。
 - A04 [餐厅](assets/A-dining-source.svg)：沿用W01平面线位，本房间未新增落地窗。客餐厅为连通空间，分区色块不表示新增隔墙。
-- A05 [客厅](assets/A-living-source.svg)：本房间为2025落地窗改动位置；保留900mm高内衬墙。
+- A05 [客厅](assets/A-living-source.svg)：本房间按最新用户修订拆除窗下墙、内衬墙和窗台，改为完整落地窗。
 - A06 [储藏间](assets/A-storage-source.svg)：沿用W01平面线位，本房间未新增落地窗。
 - A07 [卫生间](assets/A-bath-source.svg)：沿用W01平面线位，本房间未新增落地窗。
 - A08 [次卧](assets/A-second-source.svg)：沿用W01平面线位，本房间未新增落地窗。
@@ -62,12 +62,13 @@
 - 厨房与书房/设备平台相邻的实际窗单独补画；B卫生间与书房北窗按中间墙柱分开。
 - 阳台和设备平台外缘为开放围护，用围护符号，不用普通窗符号。
 
-外侧尺寸链按W01转录；内部线位按原图近似描图，房间色块和绿色观察区不代表精确面积。橙色三线表示变更外窗，内侧橙色虚线表示900mm内衬墙（厚度不按比例）；蓝色表示既有窗，灰色虚线表示开放围护。未画明确门扇的开口不自行确定门型。
+外侧尺寸链按W01转录；内部线位按原图近似描图，房间色块和绿色观察区不代表精确面积。橙色三线表示变更外窗；A客厅拆除窗下墙，不绘内衬墙；B/C内侧橙色虚线仍表示原资料900mm内衬墙（厚度不按比例）；蓝色表示既有窗，灰色虚线表示开放围护。未画明确门扇的开口不自行确定门型。
 
 ## 来源及边界
 
 [W01公示转载页](https://phmt.site/forum.php?mod=viewthread&tid=36&from=portal)；公开源文件SHA256 `7d50a07924a160c129edeb8ce7333119c4e6f4c8d1d731cc4aeaddd20138a634`。仅使用已复核公开材料，无私人合同或W06封窗几何输入。
 
+- A客厅当前拆墙落地窗为用户最新修订；原件内衬墙文字保留在原件摘录中，派生图已更新。
 - 未取得正式变更批准图、最终外窗节点与竣工测量。
 - 900mm只表示内衬墙高度；内衬墙厚度、窗顶高度、窗分格未在此重绘中推定。
 - 外侧尺寸链不能直接当作房间净宽；不从墙厚或黑色填充判断承重性质。
@@ -80,4 +81,4 @@
 3. `python scripts/build_room_plans.py --finalize`
 4. `python validation/verify_room_plans.py` 与 `node validation/verify-room-plans.cjs`
 
-本轮为二维资料重绘，不覆盖三维浏览的墙线、门型、家具或烘焙。
+A客厅拆墙落地窗已同步当前三维模型与烘焙，其余房间沿原图。

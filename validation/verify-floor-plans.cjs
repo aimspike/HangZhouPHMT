@@ -31,6 +31,8 @@ const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
   page.on('request',r=>{if(new URL(r.url()).origin!==base.origin)external.push(r.url())});
   await page.goto(base.href);await page.waitForFunction(()=>[...document.images].every(i=>i.complete&&i.naturalWidth));
   assert.equal(await page.locator('.plan-card').count(),3);
+  assert.equal(await page.locator('#A [data-stage=notice]').getAttribute('aria-pressed'),'true');
+  assert((await page.locator('#A .stage-caption').textContent()).includes('拆除900mm窗下墙'));
   for(const id of ['A','B','C']){
    const card=page.locator('#'+id);
    for(const stage of ['original','notice','combined']){

@@ -7,7 +7,7 @@ from pypdf import PdfReader
 import io
 
 ROOT=Path(__file__).resolve().parents[1]
-WORK=ROOT/'work/window-89a-correction'
+WORK=ROOT/'work/window-89a-open'
 OUT=ROOT/'docs/quality-report/window-89a'
 OUT.mkdir(parents=True,exist_ok=True)
 assets={}
@@ -24,7 +24,7 @@ with Image.open(io.BytesIO(source.data)) as image:
     assert image.size==(613,445)
     image.save(OUT/'source-after-facade.webp','WEBP',quality=98,method=6)
 assets['source-after-facade.webp']=hashlib.sha256((OUT/'source-after-facade.webp').read_bytes()).hexdigest()
-data={'date':'2026-12-01','source':'用户指定window-change-dossier.pdf第12页，调整后立面（W01第8页）','sourcePdfSha256':hashlib.sha256(pdf.read_bytes()).hexdigest(),'sourceImage':source.name,'scope':'按图纠正分格：宽幅通高玻璃＋窄列上下分格；当前西边套为原图镜像。内侧900mm衬墙保留，不采用阳台/设备平台封窗','baseline':'6d0a2e352dc1ba34c739c12a4a223dfd9064b674','capture':'Actual WebGL1 canvas, same camera position/yaw/pitch/FOV/exposure per comparison; no exposure postprocessing','camera':{'exterior':{'positionLocal':[-2.9,1.5,4.65],'yaw':-1.5707963267948966,'pitch':-.08,'fov':58},'interior':{'positionLocal':[2.35,1.5,4.65],'yaw':1.5707963267948966,'pitch':-.08,'fov':78}},'images':assets}
+data={'date':'2026-12-01','source':'用户指定window-change-dossier.pdf第12页，调整后立面（W01第8页）','sourcePdfSha256':hashlib.sha256(pdf.read_bytes()).hexdigest(),'sourceImage':source.name,'scope':'按用户最新要求拆除A客厅900mm窗下墙、内衬墙与木窗台，玻璃通至近地面；宽玻璃＋窄列上下分格，当前西边套镜像；阳台/设备平台不封窗','authority':'2026-12-01 explicit user revision; original PDF remains unchanged','baseline':'bd789d642820e3c6de6e7ccb06df1fdbf28b968d','capture':'Actual WebGL1 canvas, same camera position/yaw/pitch/FOV/exposure per comparison; no exposure postprocessing','camera':{'exterior':{'positionLocal':[-2.9,1.5,4.65],'yaw':-1.5707963267948966,'pitch':-.08,'fov':58},'interior':{'positionLocal':[2.35,1.5,4.65],'yaw':1.5707963267948966,'pitch':-.08,'fov':78}},'images':assets}
 (OUT/'manifest.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 html='''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>89A客厅落地窗 · 修改前后</title><style>
 *{box-sizing:border-box}body{margin:0;background:#f1f5f2;color:#24434a;font-family:"Microsoft YaHei",sans-serif;line-height:1.8}header{padding:30px max(18px,calc((100% - 1380px)/2));background:#193e47;color:white}h1{font-size:29px;margin:5px 0 14px}header p{max-width:1050px;color:#dce9e8}main{max-width:1420px;margin:auto;padding:22px 20px 45px}a{color:#16737b;overflow-wrap:anywhere}.links{display:flex;gap:12px 24px;flex-wrap:wrap}.notice{border-left:4px solid #2b8580;padding:16px 20px;background:#e3eeea;margin:20px 0}.controls{display:flex;gap:20px;flex-wrap:wrap;margin:24px 0}label{display:flex;align-items:center;gap:10px;font-size:14px}select{font:inherit;padding:8px 10px;background:white;border:1px solid #b2cac3;border-radius:6px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}figure{margin:0;border:1px solid #ceddd8;background:white;border-radius:8px;overflow:hidden}figcaption{padding:11px 16px;font-size:14px}img{width:100%;height:520px;object-fit:contain;background:#e3eae5;display:block}p.note{font-size:13px;color:#55717a}table{border-collapse:collapse;width:100%;font-size:14px;background:white}th,td{padding:12px;border-bottom:1px solid #d8e4dd;text-align:left;vertical-align:top}th{background:#e3eee7}h2{font-size:21px;margin-top:30px}footer{font-size:12px;color:#58717a;margin-top:25px}a:focus-visible,select:focus-visible{outline:3px solid #cd923a}@media(max-width:650px){h1{font-size:25px}.pair{grid-template-columns:1fr}main{padding:17px 12px}header{padding:24px 18px}img{height:auto;max-height:700px}.controls{gap:10px}label{width:100%;justify-content:space-between}select{max-width:70%}td,th{font-size:12px;padding:9px}}
@@ -40,5 +40,16 @@ html=html.replace('窗宽和窗顶沿用现有近似值，框分格、120mm衬�
 html=html.replace('<a href="../library/window-change-2025/files/W01-facade-window-optimization-20250825.pdf#page=8">查看修改方案第8页</a>','<a href="../library/window-change-2025/window-change-dossier.pdf#page=12">打开指定PDF第12页</a>')
 evidence='<h2>指定PDF的调整后立面与镜像对应</h2><div class="pair"><figure><img src="window-89a/source-after-facade.webp" alt="专题册第12页调整后立面原图"><figcaption>原图东边套外侧：左宽右窄，窄列上下分格。保留完整三层立面摘图。</figcaption></figure><figure><img style="transform:scaleX(-1)" src="window-89a/source-after-facade.webp" alt="原图左右镜像以对应当前西边套"><figcaption>仅左右镜像以对照当前西边套：左窄右宽。相邻卫生间小窗也换到右侧。</figcaption></figure></div>'
 html=html.replace('<div class="controls">',evidence+'<div class="controls">',1)
+
+# The latest user revision removes the former sill wall as well as its plan symbol.
+import re
+html=re.sub(r'<h1>.*?</h1>', '<h1>89A客厅：拆除窗下墙，改为完整落地窗</h1>', html, count=1)
+html=re.sub(r'(<header>.*?</h1>)<p>.*?</p>', r'\1<p>已按最新要求拆除客厅900mm窗下墙、内衬墙和木窗台。室内下部现在可以透过玻璃看到室外；保留宽幅玻璃＋窄列上下分格，阳台与设备平台继续开放。</p>', html, count=1, flags=re.S)
+html=re.sub(r'<div class="notice">.*?</div>', '<div class="notice">本次同步移除实体矮墙、木窗台、平面矮墙填色与内衬墙符号。独立SVG/PNG、8页和38页图册及下载ZIP与三维同步。当前A拆墙方案按用户最新要求更新；原始资料保留归档。未标净宽、完整窗高及安装节点沿用近似值。</div>', html, count=1)
+html=html.replace('上版错误分格 · 三等分＋整宽横档','修改前 · 矮墙与木窗台遮挡玻璃下部').replace('按图修正 · 宽玻璃＋窄列上下分格（镜像方向）','修改后 · 窗下墙及窗台已拆除，完整落地玻璃')
+html=re.sub(r'<tr><td>900mm内衬墙</td><td>.*?</td></tr>', '<tr><td>窗下墙和窗台</td><td>移除原900mm窗下墙、内衬墙与木窗台，玻璃通至近地面；窄列900mm横框保留。</td></tr><tr><td>图纸</td><td>A客厅及镜像均去掉矮墙符号，改为落地窗；原窗资料仍可切换对照。</td></tr>', html)
+html=html.replace('室内画面反映衬墙遮挡。','室内画面可检查玻璃下部已无遮挡。')
+html=html.replace('<nav class="links">','<nav class="links"><a href="../library/floor-plans/#A">打开更新的户型图册</a>')
+
 (ROOT/'docs/quality-report/window-89a.html').write_text(html,encoding='utf-8',newline='\n')
 print(json.dumps({'images':len(assets),'report':'docs/quality-report/window-89a.html'}))

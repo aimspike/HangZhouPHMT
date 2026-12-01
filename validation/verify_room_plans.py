@@ -22,6 +22,8 @@ def sha(p):
 def check():
     data=json.loads((LIB/'manifest.json').read_text(encoding='utf-8'))
     assert [p['id'] for p in data['plans']]==['A','B','C']
+    baseline=json.loads(subprocess.check_output(['git','show','bd789d642820e3c6de6e7ccb06df1fdbf28b968d:references/phmt/room-plans-2025/manifest.json'],cwd=ROOT))
+    assert data['plans'][1:]==baseline['plans'][1:], 'B/C drawing data unchanged'
     assert [len(p['rooms']) for p in data['plans']]==[11,11,9]
     assert len(data['sources'])==1 and data['sources'][0]['id']=='W01'
     for source in data['sources']:
@@ -36,7 +38,7 @@ def check():
                 assert sum(p['dimensions'][side])==p['depth_mm']
         changed += [r['id'] for r in p['rooms'] if r['changed']]
         assert len([w for w in p['windows'] if w['changed']])==1
-        assert all(w['sill_mm']==900 for w in p['windows'] if w['changed'])
+        assert all(w['sill_mm']==(0 if p['id']=='A' else 900) for w in p['windows'] if w['changed'])
         assert {r['key'] for r in p['rooms'] if r['openExterior']}=={'north-platform','south-platform','balcony'}
         for seg in p['walls']+p['guards']+[[w['a'],w['b']] for w in p['windows']]:
             a,b=seg
@@ -61,6 +63,8 @@ def check():
         assert svg.findall('.//s:path[@data-changed="true"]',NS)
         assert svg.findall('.//s:path[@data-guard="open"]',NS)
         assert not svg.findall('.//*[@data-enclosure]')
+        lining=svg.findall('.//*[@data-lining-height-mm]',NS)
+        assert bool(lining)==(e['plan']!='A'),'A sill lining removed; B/C source expression retained'
         if e['room']:
             assert svg.findall('.//s:rect[@data-highlight="approximate-zone"]',NS)
         with Image.open(LIB/e['png']) as image:
@@ -85,17 +89,17 @@ def check():
             rel=name.removeprefix('room-plans-2025/')
             assert z.read(name)==(LIB/rel).read_bytes()
             assert not any(x in name for x in ['.local','W06','apartment-original','work/'])
-    protected=['src','assets','plans','docs/index.html','references/phmt/drawings/files','references/phmt/window-change-2025/files']
+    protected=['references/phmt/drawings/files','references/phmt/window-change-2025/files','references/phmt/window-change-2025/window-change-dossier.pdf']
     assert not subprocess.check_output(['git','diff','HEAD','--name-only','--',*protected],cwd=ROOT).strip()
     policy=json.loads((ROOT/'scripts/privacy-blocked-paths.json').read_text(encoding='utf-8'))
     assert all(not (ROOT/n).exists() for n in policy['paths'])
     assert sha(ROOT/policy['allowedAccountImage'])==policy['allowedAccountImageSha256']
     report={'date':'2026-12-01','result':'passed','families':3,'spaces':31,'spacesPerFamily':[11,11,9],
             'wholePlanOrientations':6,'svg':68,'png':68,'pdfPages':38,'pdfBookmarks':38,'zipMembers':146,'hashedResources':145,
-            'changedRooms':changed,'liningHeightMm':900,'source':'W01 pages 1/8/9/10','W06GeometryImported':False,
+            'changedRooms':changed,'liningHeightMmByFamily':{'A':0,'B':900,'C':900},'source':'W01 pages 1/8/9/10','W06GeometryImported':False,
             'openBalconyAndEquipmentPlatformsPreserved':True,'doubleLineWallsNotMisreadAsWindows':True,
             'dimensionChainsMatchSourceTotals':True,'roomNetDimensionsInferred':False,
-            'sourceFilesAppGeometryModelsBakesUnchanged':True,'appreciationQrUnchanged':True,
+            'sourceFilesUnchanged':True,'aSillWallRemoved':True,'aRevisionSyncedToViewer':True,'appreciationQrUnchanged':True,
             'limitation':'External source dimensions; interior tracing approximate; approval and as-built window nodes absent.'}
     (ROOT/'validation/room-plans-archive.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(report))

@@ -300,7 +300,7 @@ function createHouseDecor(options) {
   // hidden lengths; it never changes structural geometry or collision walls.
   const trimRoom=(x,z)=>rooms.find(r=>!['balcony','equipment1','equipment2'].includes(r.id)&&x>r.x+.001&&x<r.x+r.w-.001&&z>r.z+.001&&z<r.z+r.d-.001);
   for(const wall of options.planLayout.walls){if(wall.guard)continue;const along=wall.a[1]===wall.b[1],length=along?wall.b[0]-wall.a[0]:wall.b[1]-wall.a[1];
-    for(const side of [-1,1]){let start=null,lastRoom=null;const n=Math.ceil(length/.04);for(let i=0;i<=n;i++){const distance=i*length/n,x=wall.a[0]+(along?distance:side*(wall.t/2+.006)),z=wall.a[1]+(along?side*(wall.t/2+.006):distance),r=trimRoom(x,z),opening=(wall.openings||[]).some(o=>o.kind!=='window'&&distance>o.a-.025&&distance<o.b+.025),behind=blockers.some(b=>x>b.minX-.018&&x<b.maxX+.018&&z>b.minZ-.018&&z<b.maxZ+.018),valid=i<n&&r&&!opening&&!behind;
+    for(const side of [-1,1]){let start=null,lastRoom=null;const n=Math.ceil(length/.04);for(let i=0;i<=n;i++){const distance=i*length/n,x=wall.a[0]+(along?distance:side*(wall.t/2+.006)),z=wall.a[1]+(along?side*(wall.t/2+.006):distance),r=trimRoom(x,z),opening=(wall.openings||[]).some(o=>(o.kind!=='window'||o.scheme==='floor-to-ceiling-2025'&&!o.lining)&&distance>o.a-.025&&distance<o.b+.025),behind=blockers.some(b=>x>b.minX-.018&&x<b.maxX+.018&&z>b.minZ-.018&&z<b.maxZ+.018),valid=i<n&&r&&!opening&&!behind;
       if(start!==null&&(!valid||r!==lastRoom)){const mid=(start+distance)/2,span=distance-start;if(span>.06){const cx=wall.a[0]+(along?mid:side*(wall.t/2+.006)),cz=wall.a[1]+(along?side*(wall.t/2+.006):mid);box(lastRoom.id,cx,.036,cz,along?span:.014,.072,along?.014:span,lastRoom.id==='bath'?'stone':'oak','wall');}start=null;}
     if(valid&&start===null){start=distance;lastRoom=r;}
    }}
@@ -308,7 +308,8 @@ function createHouseDecor(options) {
   // Separate finish layer: visible interior aluminium profiles and timber sill.
   for(const wall of options.planLayout.walls)for(const opening of wall.openings||[]){if(opening.kind!=='window')continue;const along=wall.a[1]===wall.b[1],mid=(opening.a+opening.b)/2,span=opening.b-opening.a;
    if(opening.scheme==='floor-to-ceiling-2025'){
-    // Cap the retained lining; the actual outer aluminium frame owns the glazing.
+    // A full-height window has no sill wall or decorative cap.
+    if(!opening.lining)continue;
     const side=-opening.exteriorSide,depth=opening.lining.thickness+.02,offset=side*(wall.t-opening.lining.thickness)/2;
     const x=wall.a[0]+(along?mid:offset),z=wall.a[1]+(along?offset:mid),r=trimRoom(x+side*(along?0:.1),z+side*(along?.1:0));
     if(r)box(r.id,x,opening.lining.height+.0125,z,along?span:depth,.025,along?depth:span,'oak','wall');

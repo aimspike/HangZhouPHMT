@@ -20,6 +20,11 @@ def digest(blob):
 def check():
     data=json.loads((LIB/'manifest.json').read_text(encoding='utf-8'))
     assert [p['id'] for p in data['plans']]==['A','B','C']
+    baseline=json.loads(subprocess.check_output(['git','show','bd789d642820e3c6de6e7ccb06df1fdbf28b968d:references/phmt/floor-plans/manifest.json'],cwd=ROOT))
+    assert data['plans'][1:]==baseline['plans'][1:], 'B/C drawing data unchanged'
+    for orientation in ['source','mirror']:
+        current=(LIB/f'assets/A-notice-{orientation}.svg').read_text(encoding='utf-8')
+        assert '拆除窗下墙' in current and '仍设900mm高内衬墙' not in current
     assert len(data['sources'])==5
     for source in data['sources']:
         assert digest((ROOT/source['repo_path']).read_bytes())==source['sha256']
@@ -54,9 +59,8 @@ def check():
             rel=name.removeprefix('floor-plans/')
             assert z.read(name)==(LIB/rel).read_bytes()
             assert not any(v in name for v in ['.local/','work/','apartment-original'])
-    # Original application, source documents, models and baked lighting must be untouched.
-    protected=['src','assets','plans','docs/index.html',
-               'references/phmt/drawings/files','references/phmt/window-change-2025/files']
+    # Original archived sources remain intact while the A user revision updates the viewer.
+    protected=['references/phmt/drawings/files','references/phmt/window-change-2025/files','references/phmt/window-change-2025/window-change-dossier.pdf']
     assert not subprocess.check_output(['git','diff','HEAD','--name-only','--',*protected],cwd=ROOT).strip()
     policy=json.loads((ROOT/'scripts/privacy-blocked-paths.json').read_text(encoding='utf-8'))
     assert all(not (ROOT/p).exists() for p in policy['paths'])
@@ -64,7 +68,7 @@ def check():
             'orientationsPerPlan':2,'evidenceStatesPerPlan':3,'svg':18,'png':18,
             'pdfPages':8,'zipMembers':58,'hashedResources':57,
             'allWallsOrthogonal':True,'pdfChineseTextExtracted':True,
-            'sourceFilesAppGeometryModelsBakesUnchanged':True,
+            'sourceFilesUnchanged':True,'aSillWallRemoved':True,'aRevisionSyncedToViewer':True,
             'privateBlockedFilesAbsent':True,'sourcePdf':data['sources'][3]['repo_path'],
             'windowNoticePages':[8,9,10],'enclosureScopePages':[2,6,10],
             'limitation':'Diagram pixels, not surveyed model coordinates; scope/approval/as-built nodes and A height conflict remain open.'}
