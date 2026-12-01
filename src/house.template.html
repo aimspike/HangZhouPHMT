@@ -106,7 +106,7 @@ body[data-mode=walk] .brand,body[data-mode=walk] .selection{background:#ffffffeb
  <div class="range-block"><div class="range-head"><label for="daylightGain">室内日照强度</label><output id="daylightGainValue">170%</output></div><input id="daylightGain" type="range" min="0.5" max="3" step="0.1" value="1.7" aria-label="室内日照强度"></div><div class="range-block"><div class="range-head"><label for="skyGain">室内天光强度</label><output id="skyGainValue">140%</output></div><input id="skyGain" type="range" min="0.3" max="3" step="0.1" value="1.4" aria-label="室内天光强度"></div><p class="finish-note">阳光与天空漫射分别计算，清晨、正午、黄昏各有离线数据；阴影内保留从窗户进入的天光，白天已增强，正午最强。</p>
  <label class="control">周边景观<input id="showContext" type="checkbox" checked></label><label class="control">天空云层<input id="showClouds" type="checkbox" checked></label>
  <div class="divider"></div><div class="section-title"><span>建模尺寸</span><span>估算高度</span></div>
- <div class="heights"><span>层高</span><span>2.80 m</span><span>门洞高度</span><span>2.10 m</span><span>窗台高度</span><span>0.90 m</span></div><div class="height-note">平面尺寸取自原图，竖向尺寸为估算。</div>
+ <div class="heights"><span>层高</span><span>2.80 m</span><span>门洞高度</span><span>2.10 m</span><span>普通窗台 / 客厅内衬墙</span><span>0.90 m</span></div><div class="height-note">客厅侧窗按2025方案：外侧玻璃落地，内侧保留900mm高内衬墙。生活阳台与设备平台暂不封窗。窗框分格、墙厚与安装节点为建模近似，非实测竣工图。</div>
 </aside>
 <div id="sheetBackdrop" class="sheet-backdrop" hidden></div>
 <div id="appreciationDialog" class="appreciation-overlay" hidden>
@@ -239,9 +239,30 @@ room('master','主卧',0,8.2,3.2,3.6,wood,'#b9ad89');room('second','次卧',3.2,
 room('balcony','阳台',3.2,11,3,1.5,outdoor,'#91aaa8','南偏西10° · 方位角190°');room('equipment1','设备平台',0,11.8,3.2,.7,outdoor,'#91aaa8');room('equipment2','设备平台',1.7,0,2.6,.7,outdoor,'#91aaa8');
 // Fill corridor corners so the floor has no artificial gaps.
 box(floors,2.3,-.016,7.6,1,.035,1.2,wood).userData.floorFill=true;box(floors,4,-.016,7.9,.8,.035,.6,wood).userData.floorFill=true;
-function wall(x1,z1,x2,z2,t=.16,openings=[],height=2.96,guard=false){if(x1!==x2&&z1!==z2)throw Error('墙体必须正交');const alongX=z1===z2;const start=alongX?Math.min(x1,x2):Math.min(z1,z2);const length=Math.abs(alongX?x2-x1:z2-z1);let previous=0;function segment(a,b,lo=0,hi=height){if(b-a<.001||hi-lo<.001)return;const mid=start+(a+b)/2;const x=alongX?mid:x1,z=alongX?z1:mid,w=alongX?b-a:t,d=alongX?t:b-a;const mesh=archBox(x,z,w,d,lo,hi);mesh.userData.guard=guard;if(guard)guardMeshes.push(mesh);if(lo<1.8&&hi>0)colliders.push({minX:x-w/2,maxX:x+w/2,minZ:z-d/2,maxZ:z+d/2});}
- for(const op of openings.sort((a,b)=>a.a-b.a)){segment(previous,op.a);if(op.kind==='window'){segment(op.a,op.b,0,.9);segment(op.a,op.b,2.3,height);glazing(op.a,op.b,.9,2.3);}else if(op.kind==='sliding'){segment(op.a,op.b,2.1,height);glazing(op.a,op.b,.05,2.1);}else{segment(op.a,op.b,2.1,height);}previous=op.b;}segment(previous,length);
- function glazing(a,b,bottom,top){const mid=start+(a+b)/2,span=b-a;archBox(alongX?mid:x1,alongX?z1:mid,alongX?span:.025,alongX?.025:span,bottom,top,glassMat);for(const pos of [a,b,(a+b)/2])archBox(alongX?start+pos:x1,alongX?z1:start+pos,alongX?.035:.065,alongX?.065:.035,bottom,top,trimMat);for(const y of [bottom,top])archBox(alongX?mid:x1,alongX?z1:mid,alongX?span:.065,alongX?.065:span,y-.025,y+.025,trimMat);}
+function wall(x1,z1,x2,z2,t=.16,openings=[],height=2.96,guard=false){if(x1!==x2&&z1!==z2)throw Error('墙体必须正交');const alongX=z1===z2;const start=alongX?Math.min(x1,x2):Math.min(z1,z2);const length=Math.abs(alongX?x2-x1:z2-z1);let previous=0;
+ function segment(a,b,lo=0,hi=height,thickness=t,offset=0){if(b-a<.001||hi-lo<.001)return;const mid=start+(a+b)/2;const x=alongX?mid:x1+offset,z=alongX?z1+offset:mid,w=alongX?b-a:thickness,d=alongX?thickness:b-a;const mesh=archBox(x,z,w,d,lo,hi);mesh.userData.guard=guard;if(guard)guardMeshes.push(mesh);if(lo<1.8&&hi>0)colliders.push({minX:x-w/2,maxX:x+w/2,minZ:z-d/2,maxZ:z+d/2});return mesh;}
+ for(const op of openings.sort((a,b)=>a.a-b.a)){
+  segment(previous,op.a);
+  if(op.kind==='window'){
+   if(op.scheme==='floor-to-ceiling-2025'){
+    // Exterior glazing and interior lining are separate, non-overlapping layers.
+    // Only the 900 mm lining height is specified by the consultation drawing.
+    const side=op.exteriorSide,depth=op.frameDepth,offset=side*(t-depth)/2,lining=op.lining;
+    const panel=segment(op.a,op.b,0,lining.height,lining.thickness,-side*(t-lining.thickness)/2);
+    Object.assign(panel.userData,{windowId:op.id,windowRole:'interior-lining'});
+    segment(op.a,op.b,op.top,height);
+    glazing(op.a,op.b,op.bottom,op.top,{offset,depth,mullions:op.mullions,transoms:op.transoms,id:op.id});
+   }else{segment(op.a,op.b,0,.9);segment(op.a,op.b,2.3,height);glazing(op.a,op.b,.9,2.3);}
+  }else if(op.kind==='sliding'){segment(op.a,op.b,2.1,height);glazing(op.a,op.b,.05,2.1);}else segment(op.a,op.b,2.1,height);
+  previous=op.b;
+ }segment(previous,length);
+ function glazing(a,b,bottom,top,config={}){
+  const mid=start+(a+b)/2,span=b-a,offset=config.offset||0,depth=config.depth||.065;
+  const part=(u,lo,hi,width,thickness,material,role)=>{const mesh=archBox(alongX?start+u:x1+offset,alongX?z1+offset:start+u,alongX?width:thickness,alongX?thickness:width,lo,hi,material);if(config.id)Object.assign(mesh.userData,{windowId:config.id,windowRole:role});return mesh;};
+  part((a+b)/2,bottom,top,span,.025,glassMat,'exterior-glass');
+  for(const ratio of config.mullions||[0,.5,1]){const u=config.id?(ratio===0?a+.0175:ratio===1?b-.0175:a+ratio*span):a+ratio*span;part(u,bottom,top,.035,depth,trimMat,'vertical-frame');}
+  for(const y of [bottom,...(config.transoms||[]),top])part((a+b)/2,config.id?Math.max(bottom,y-.025):y-.025,config.id?Math.min(top,y+.025):y+.025,span,depth,trimMat,'horizontal-frame');
+ }
 }
 const win=(a,b)=>({a,b,kind:'window'}),door=(a,b)=>({a,b,kind:'door'}),slide=(a,b)=>({a,b,kind:'sliding'});
 // The vector plan, model openings and door assemblies share this measured layout.
@@ -406,6 +427,7 @@ Object.defineProperty(window.houseViewer,'naturalLightCalibration',{get:()=>({ti
 Object.defineProperty(window.houseViewer,'lightingCalibration',{get:()=>({fixtureGain:interiorLighting.fixtureGain,exposurePresets:{...interiorLighting.exposures},exposurePolicy:'fixed per time; shared by lights on and off',time:daylight,userLampMultiplier:lightPower,effectiveLampPower:bakedUniforms.lampPower.value,exposure:renderer.toneMappingExposure})});
 Object.defineProperty(window.houseViewer,'wallJunctions',{get:()=>({count:junctionMeshes.length,fills:window.HOUSE_WALL_JUNCTIONS})});
 Object.defineProperty(window.houseViewer,'balconyWalls',{get:()=>architecturalMeshes.filter(m=>['platform-divider','balcony-east-post','balcony-east'].includes(m.userData.wallId)).map(m=>({id:m.userData.wallId,height:m.userData.hi,guard:!!m.userData.guard,visibleHeight:m.visible?(m.userData.hi-m.userData.lo)*m.scale.y:0,thickness:planLayout.walls.find(w=>w.id===m.userData.wallId).t}))});
+Object.defineProperty(window.houseViewer,'windowScheme',{get:()=>({source:planLayout.windowScheme,parts:architecturalMeshes.filter(m=>m.userData.windowId).map(m=>({id:m.userData.windowId,role:m.userData.windowRole,bakeId:m.userData.bakeId,position:[m.position.x,(m.userData.lo+m.userData.hi)/2,m.position.z],size:bakeSourceSnapshot.meshes[m.userData.bakeId].box,lo:m.userData.lo,hi:m.userData.hi})),platformEnclosures:false})});
 if(new URLSearchParams(location.search).get('decor')==='a' && decor.read().preset!=='a'){$('decorPreset').value='a';$('decorPreset').dispatchEvent(new Event('change',{bubbles:true}));}
 const appreciation=createHouseAppreciation({onOpen(){clearMovement();pointerStart=null;},isBusy(){return !!(pointerStart||drag||touchState||moveState.size||keyState.size||!$('sidebar').hidden||$('snapshot').style.display==='flex'||window.houseBoot.failed);}});if(!mobileVerification)appreciation.start();
 Object.defineProperty(window.houseViewer,'appreciation',{get:()=>appreciation.diagnostics});

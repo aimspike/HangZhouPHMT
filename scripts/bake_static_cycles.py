@@ -69,7 +69,7 @@ def scene_setup(layout):
         if is_arch:
             # Roof upper/side UVs overlap the underside; only underside receives.
             keep=np.ones(len(idx),dtype=bool)
-            if o['bakeId']==130:keep=norm[idx].mean(axis=1)[:,1]<-.5
+            if any(m['id']==o['bakeId'] and m['roof'] for m in data['snapshot']['meshes']):keep=norm[idx].mean(axis=1)[:,1]<-.5
             if o['bakeId'] is not None and o['bakeId']<14:keep=norm[idx].mean(axis=1)[:,1]>.5
             receiver_idx=idx[keep]
             # Other roof/floor faces remain as occluders in a separate object.

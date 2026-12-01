@@ -13,6 +13,8 @@
 
 默认参考为入户门关闭、6扇房门平开且打开。改变门型/开关/透明、墙顶地材质或隐藏天花板后使用原有实时/旧烘焙路径，避免固定阴影与反射错位；不会覆盖用户设置。AO 只对已含遮挡的漫反射轻量使用，建筑 AO 主要约束环境高光，避免将接触遮蔽反复叠黑。
 
+2026-12-01：89A客厅侧窗按W01第8页改为外侧落地玻璃及内侧900mm高衬墙；阳台/设备平台不封窗。新建筑快照135mesh、屋顶id132，回退仍73组/219图。完整导出实际毛坯/A及手机场景并全量重算124张固定照明/AO/反射，不复用旧反射。屋顶接收面识别从固定130改为读取快照roof标记，保证新增窗框后仍只烘焙屋顶内侧。其他门窗位置、太阳方向/时刻与四时段曝光保持；120mm衬墙厚及窗框尺寸为近似表达。
+
 重新生成：启动本地8879服务，运行导出脚本，再执行 `blender --background --factory-startup --python scripts/bake_static_cycles.py`，最后运行 `python src/build_house.py`。导出、烘焙和资源检查中间文件在 `work/static-bake/`。`STATIC_REUSE_REFLECTIONS=1` 仅供同一导出场景、反射配置未改时复用已有反射PNG；正式默认运行全量重生成。
 
 验证范围与实际对比见 `validation/verify-static-bake-data.cjs`、`verify-static-lighting.cjs` 和 `docs/quality-report/static-lighting.html`。手机视口/微信UA与Windows WebKit均为模拟，没有真机微信结论。烘焙单位为网页视觉标定，不能作为实际灯具照度或施工方案。

@@ -1,5 +1,17 @@
 # Codex 续接上下文
 
+## 89A客厅落地窗方案整合到三维（2026-12-01）
+
+用户要求按提供的落地窗修改方案修正89A，明确设备台和生活阳台封窗是未来可能方案，暂不考虑。干净main c3361b3经git-sync-before-feature快进同步后，按W01第8页只改`west`墙第一扇客厅窗：外玻璃从近地面0.05至原窗顶2.30m，内侧保留0.90m高实体衬墙；3列框/0.9m横档参考立面近似表达。窗宽2.35m、洞口z=3.50–5.85m不变，普通窗/门洞/墙线/尺寸链/朝向/太阳预设保持。120mm衬墙厚、50mm外框深和近地面/窗顶位置均为建模假设，不称已取得竣工节点。生活阳台、南北平台保留开放围护，阳台已确认全高侧墙/屋顶/顶灯保持。
+
+`src/plan-layout.json`v12记录windowScheme出处/节点假设；模板按opening元数据分层生成衬墙、玻璃和框，边竖框与顶横框限制在洞口内，避免外墙共面闪纹。`interior.js`平面符号区分内衬墙/外玻璃；`decor-preset-a.js`只为保留衬墙作木窗台帽，移除该窗旧内层重复框；材质clone shader钩子和uv2沿用。`redraw_plan.py`同步SVG/PDF/PNG及内衬墙标注，未来封窗不添加。
+
+几何新快照135mesh、roof132，仍73组219回退图；通过浏览器houseBakeSource导出，依次完整bake_lighting/bake_sun(solar+sky)。实际high/mobile毛坯/A导出后全量Cycles2048/家具1024/AO256重算124图，不复用反射。`bake_static_cycles.py`屋顶接收面用snapshot的roof标记替代硬编码130。导出预览仅work/window-89a/bootstrap，生产构建过期保护未放宽。最终验证与main公开部署待本轮补记，release不推进。
+
+最终Cycles248.9秒，high/mobile家具独立149722/112727样本；完整219回退图及124固定照明/AO/反射校验通过。最终生产71个可见建筑接收体的uv2与实际导出逐项一致（两块重复floorFill本来隐藏），灯光/太阳/天光顺序生成，G/B夜灯保留。`window-89a-data/local.json`确认只改west第一窗、平台未封、900mm衬墙及外框分离/不跨洞口、4视口/32状态/屋顶0缺口、门扫掠/闭合/家具通行/0写入；`window-89a-static.json`PC/390手机/缺HDR-depth/Windows WebKit共64固定状态及自定义门/材质/顶回退通过。`window-89a-render-quality.json`画质、昼夜与扩展回退通过，`window-89a-offline.json`单HTML离线通过，Pages8项通过。均为模拟，不称真机。
+
+`scripts/compose_window_89a_report.py`发布`quality-report/window-89a.html`，16张前后实际WebGL画布同机位/曝光，无后期调亮；室外/室内、桌面/手机、正午关灯/夜晚开灯组合。`window-89a-report-local.json`16图hash、1280/390各8选择和链接通过。旧窗框在外墙面共面条纹已在本轮修复并全量重新烘焙；最终普通截图目视确认。构建规范化SHA256 `da4dbbdec488d7ffc3196e10780e94b1d0e45a4015d650bfe48b6762c1dfff4d`，41642881字节；待推main并补公开验证。
+
 ## 2025落地窗全房间重绘，暂不封阳台/设备平台（2026-12-01）
 
 用户进一步要求按落地窗方案重绘所有房间，并明确先忽略设备平台、生活阳台封窗。干净main按git-sync-before-feature成功快进同步99012f9后，在`references/phmt/room-plans-2025/`新增当前交付，公开副本`docs/library/room-plans-2025/`。`layout.json`为本轮二维绘图源：外侧分段尺寸转录W01（A6200×12500、B9600×8600、C6100×9900mm），内部线位按W01近似描图并明确不作房间净尺寸。`build_room_plans.py`生成A/B/C整套图、31个房间/开放空间局部及整套位置小图，原图方向/左右镜像共68SVG；`export-room-plans.cjs`导出68PNG和38页PDF，finalize加入38书签并打包/校验公开副本。

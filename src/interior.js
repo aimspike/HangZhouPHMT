@@ -43,11 +43,21 @@ function createRoomFinishes(options){
 function createPlanGlazing(options){
  const group=new THREE.Group();options.root.add(group);
  const white=new THREE.MeshBasicMaterial({color:'#f5f7f5',toneMapped:false});white.color.convertSRGBToLinear();
+ const liningFill=new THREE.MeshBasicMaterial({color:'#dce4df',toneMapped:false});liningFill.color.convertSRGBToLinear();
  const ink=new THREE.LineBasicMaterial({color:'#536d68',toneMapped:false});ink.color.convertSRGBToLinear();
  for(const w of options.walls)for(const op of w.openings||[]){
   if(op.kind!=='window'&&op.kind!=='sliding')continue;
   const along=w.a[1]===w.b[1],mid=(op.a+op.b)/2,length=op.b-op.a,t=w.t;
   const fill=new THREE.Mesh(new THREE.BoxGeometry(along?length:t+.004,.004,along?t+.004:length),white);fill.position.set(w.a[0]+(along?mid:0),.196,w.a[1]+(along?0:mid));group.add(fill);
+  if(op.scheme==='floor-to-ceiling-2025'){
+   const side=op.exteriorSide,offset=side*(t-op.frameDepth)/2,inner=-side*(t-op.lining.thickness)/2;
+   const panel=new THREE.Mesh(new THREE.BoxGeometry(along?length:op.lining.thickness,.004,along?op.lining.thickness:length),liningFill);panel.position.set(w.a[0]+(along?mid:inner),.203,w.a[1]+(along?inner:mid));group.add(panel);
+   const p=(u,v)=>new THREE.Vector3(w.a[0]+(along?u:v),.208,w.a[1]+(along?v:u)),points=[];
+   for(const d of [-op.frameDepth/2,op.frameDepth/2])points.push(p(op.a,offset+d),p(op.b,offset+d));
+   for(const ratio of op.mullions)points.push(p(op.a+ratio*length,offset-op.frameDepth/2),p(op.a+ratio*length,offset+op.frameDepth/2));
+   for(const d of [-op.lining.thickness/2,op.lining.thickness/2])points.push(p(op.a,inner+d),p(op.b,inner+d));
+   group.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(points),ink));continue;
+  }
   const points=[],p=(u,v)=>new THREE.Vector3(w.a[0]+(along?u:-v),.201,w.a[1]+(along?v:u));
   for(const v of [-t/2,-t/6,t/6,t/2])points.push(p(op.a,v),p(op.b,v));
   for(const u of [op.a,op.b])points.push(p(u,-t/2),p(u,t/2));

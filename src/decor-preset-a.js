@@ -307,6 +307,13 @@ function createHouseDecor(options) {
   }
   // Separate finish layer: visible interior aluminium profiles and timber sill.
   for(const wall of options.planLayout.walls)for(const opening of wall.openings||[]){if(opening.kind!=='window')continue;const along=wall.a[1]===wall.b[1],mid=(opening.a+opening.b)/2,span=opening.b-opening.a;
+   if(opening.scheme==='floor-to-ceiling-2025'){
+    // Cap the retained lining; the actual outer aluminium frame owns the glazing.
+    const side=-opening.exteriorSide,depth=opening.lining.thickness+.02,offset=side*(wall.t-opening.lining.thickness)/2;
+    const x=wall.a[0]+(along?mid:offset),z=wall.a[1]+(along?offset:mid),r=trimRoom(x+side*(along?0:.1),z+side*(along?.1:0));
+    if(r)box(r.id,x,opening.lining.height+.0125,z,along?span:depth,.025,along?depth:span,'oak','wall');
+    continue;
+   }
    for(const side of [-1,1]){const x=wall.a[0]+(along?mid:side*(wall.t/2+.018)),z=wall.a[1]+(along?side*(wall.t/2+.018):mid),r=trimRoom(x,z);if(!r)continue;
     box(r.id,x,.905,z,along?span:.065,.025,along?.065:span,r.id==='bath'?'stone':'oak','wall');
     for(const height of [.93,2.27])box(r.id,x,height,z,along?span:.025,.025,along?.025:span,'black','wall');

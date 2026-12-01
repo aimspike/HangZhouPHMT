@@ -98,7 +98,7 @@ def vdim(ys,values,x):
 
 group('heading')
 text(W/2,73,'89-A 户型平面图',29)
-text(W/2,108,'照片复原 · 矢量重绘',14,'#626a70')
+text(W/2,108,'照片复原 · 2025客厅外窗修正 · 阳台 / 设备平台暂不封窗',14,'#626a70')
 end()
 
 layout=json.loads((ROOT/'src/plan-layout.json').read_text(encoding='utf-8'))
@@ -142,7 +142,18 @@ group('windows-and-platforms')
 for w in layout['walls']:
     for op in w.get('openings',[]):
         if op['kind'] in ['window','sliding']:
-            a,b=model_segment(w,op['a'],op['b']);window(*a,*b,w['t']*1000)
+            a,b=model_segment(w,op['a'],op['b'])
+            if op.get('scheme')=='floor-to-ceiling-2025':
+                along=w['a'][1]==w['b'][1];side=op['exteriorSide']
+                offset=side*(w['t']-op['frameDepth'])/2*1000
+                inner=-side*(w['t']-op['lining']['thickness'])/2*1000
+                move=lambda p,d:(p[0]+(0 if along else d),p[1]+(d if along else 0))
+                ia,ib=move(a,inner),move(b,inner)
+                mp([ia,ib],op['lining']['thickness']*1000,None,'#cbd7d0')
+                window(*move(a,offset),*move(b,offset),op['frameDepth']*1000)
+                # The lining remains inside the full-height facade glazing.
+                x,y=xy(500,3490);line(x-35,y,x+10,y,1,'#a96b2d');text(x+15,y-4,'客厅外窗',12,'#a96b2d',anchor='start');text(x+15,y+15,'内衬墙高900',11,'#626a70',anchor='start')
+            else:window(*a,*b,w['t']*1000)
 # Two low equipment areas and the kitchen service shaft shown in the photograph.
 ml(3150,0,3150,700,26)
 mp([(1810,630),(1810,160),(3060,160)],18)
@@ -207,7 +218,7 @@ line(122,1426,149,1426,7,'#b4513f')
 text(162,1431,'承重墙标记：按原图实黑区域转录，结构性质以正式结构图为准。',13,'#626a70',anchor='start')
 text(120,1460,'尺寸单位：mm；标注数字按原图转录，门窗净宽及墙厚为近似值。',13,'#626a70',anchor='start')
 text(120,1487,'门扇按当前网页默认补充：全部入户与房间门窄边全包平开，卧室贴墙开启。',13,'#626a70',anchor='start')
-text(120,1514,'阳台东、西侧均为全高实墙 · 图纸与网页共用墙线 / 门洞数据 · 仅供空间浏览。',12,'#626a70',anchor='start')
+text(120,1514,'客厅外窗按2025公示，内侧900mm衬墙保留；阳台 / 设备平台不封窗；节点尺寸为近似。',12,'#626a70',anchor='start')
 end()
 svg.append('</svg>')
 (OUT/'restored-floor-plan.svg').write_text('\n'.join(svg),encoding='utf-8')
