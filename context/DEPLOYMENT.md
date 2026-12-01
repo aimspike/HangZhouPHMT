@@ -1,5 +1,17 @@
 # 发布信息
 
+## 89A拆除窗下墙、完整落地窗及图纸同步 main 验证（2026-12-01）
+
+功能提交[`2cbe0b3`](https://github.com/aimspike/HangZhouPHMT/commit/2cbe0b35cf27df65ff810024edef595af5534114)已部署[main三维](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)。用户最新明确要求拆除墙面改落地窗并修改图纸，本轮以此覆盖此前保留900mm内衬墙的模型表达；89A客厅窗下墙/内衬墙、木窗台及悬空踢脚线已删除，玻璃通至近地面。宽幅玻璃＋北端窄列上下分格、当前西边套镜像、横向洞口及其他墙门保持，阳台/南北平台继续开放。原始PDF不改，B/C图纸数据与bd789d6逐项一致。
+
+[户型图册](https://aimspike.github.io/HangZhouPHMT/preview/main/library/floor-plans/#A)的A默认显示“当前落地窗修订”，当前图及镜像清除原窗下墙粗线；[全房间图册](https://aimspike.github.io/HangZhouPHMT/preview/main/library/room-plans-2025/#A)的A整套与房间图去掉内衬墙符号，三维对应复原平面同步。18＋68SVG/PNG、8＋38页PDF及ZIP均重新生成，原件/历史资料继续可追溯。全46页PDF渲染目视，38书签、无溢出、哈希和ZIP一致通过。公开两库58＋146资源共204项与本地匹配，4视口版本/镜像/房间筛选及下载/链接通过，证据`floor-plans-public.json`、`room-plans-public.json`及对应archive/local记录。
+
+浏览器导出新建筑133mesh/roof130，完整重算72组216回退图；实际毛坯/A桌面手机场景全量Cycles重算124张固定照明/AO/反射，最终250.0秒，家具high/mobile独立149722/112727样本，70个可见建筑uv2与导出一致。四时段曝光、太阳方向/时刻、存储暂停规则保持。本地4视口各28条真实场景射线零窗下墙/窗台/踢脚线遮挡，玻璃碰撞正常；4环境64固定状态、画质与HDR-depth回退、单HTML离线、屋顶0缺口/门扫掠闭合/家具通行/0写入、850份家具拓扑和Pages8项通过。手机/微信UA及Windows WebKit为模拟。
+
+[实际前后对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/window-89a.html)以bd789d6保留矮墙版本为基线，16张同机位/曝光WebGL画布＋原立面摘图。公开17资源hash与1280/390各8选择/链接通过；公开应用4视口共112条无遮挡射线、216图/13PBR、32昼夜灯态及门/家具/屋顶/0写入通过，无页面错误或外部依赖请求。公开应用规范化SHA256 `c9d2cf1e66d35263a80b1be9d4639d84a4df8b59e028be5314e7c3739416822b`与本地Pages装配一致，复原SVG/PDF/PNG公开内容匹配。证据`window-89a-public.json`、`window-89a-report-public.json`、`window-89a-deployment.json`。
+
+仅推main，release保持`640878b81259a5eceeb9f7caa5a9b27c6b33ae07`，feature保持`2bbbfe1c13700cc27f86f6b1c363ddb5d8dd25e4`。后续证据提交不改已验应用、图纸或烘焙。以下保留矮墙条目已被本轮用户最新要求覆盖。
+
 ## 89A窗按指定PDF调整后立面纠错 main 验证（2026-12-01）
 
 纠正提交[`41684d0`](https://github.com/aimspike/HangZhouPHMT/commit/41684d025c662d0351a23e2c3f9e9aa1235eea58)已部署[main家装A](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)。以用户指定专题册第12页/W01第8页“外窗：89方边套户型，客厅900mm高窗台窗户变更为落地窗”的调整后立面为准，纠正上一版三等分及整宽横框，改为一块宽幅通高玻璃＋窄列上下分格，900mm横框仅在窄列；当前西边套镜像外侧正视左窄右宽。同页要求的900mm高内衬墙保留，生活阳台和南北设备平台不封窗。约2:1宽窄比例和未标窗净宽/完整窗高/节点厚度明确为近似，不冒称施工图。

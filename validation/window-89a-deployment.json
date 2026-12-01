@@ -1,13 +1,13 @@
 {
   "date": "2026-12-01",
   "result": "passed",
-  "materialCommit": "41684d025c662d0351a23e2c3f9e9aa1235eea58",
+  "materialCommit": "2cbe0b35cf27df65ff810024edef595af5534114",
   "url": "https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a",
   "reportUrl": "https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/window-89a.html",
   "deployment": [
     {
       "branch": "main",
-      "commit": "41684d025c662d0351a23e2c3f9e9aa1235eea58"
+      "commit": "2cbe0b35cf27df65ff810024edef595af5534114"
     },
     {
       "branch": "release",
@@ -18,7 +18,7 @@
       "commit": "2bbbfe1c13700cc27f86f6b1c363ddb5d8dd25e4"
     }
   ],
-  "publicApplicationNormalizedSha256": "17864d7a039cab7553870efb4f31a29d1aa9d6727b231491c18a917d525e0157",
+  "publicApplicationNormalizedSha256": "c9d2cf1e66d35263a80b1be9d4639d84a4df8b59e028be5314e7c3739416822b",
   "publicApplicationMatchesLocalPagesAssembly": true,
   "restoredPlanResources": [
     "plans/restored-floor-plan.svg",
@@ -28,11 +28,30 @@
   "platformEnclosures": false,
   "windowSource": "window-change-dossier.pdf p12 / W01 p8 after-elevation",
   "sourceReview": "validation/window-89a-source-review.json",
-  "facadePattern": "one wide uninterrupted pane + narrow stacked column; mirrored west facade",
-  "liningHeightMetres": 0.9,
+  "facadePattern": "full-height unobstructed glazing; sill/lining wall, cap and skirting removed; wide pane + narrow stacked column",
+  "sillWallRemoved": true,
+  "sillAndSkirtingRemoved": true,
   "widePaneIntermediateFrames": 0,
   "releaseAndFeatureUnchanged": true,
-  "lightingTextures": 219,
-  "architectureMeshes": 134,
-  "roofId": 131
+  "lightingTextures": 216,
+  "architectureMeshes": 133,
+  "roofId": 130,
+  "drawingLibraries": {
+    "floor-plans": {
+      "result": "passed",
+      "publicResourcesMatchedLocal": 58,
+      "viewports": 4,
+      "evidence": "validation/floor-plans-public.json",
+      "assetsSha256Manifest": "c900e73d278cb29a6d772134af3ba1bf570a306ab3c14b8e6984bfad1a0f4e11"
+    },
+    "room-plans-2025": {
+      "result": "passed",
+      "publicResourcesMatchedLocal": 146,
+      "viewports": 4,
+      "evidence": "validation/room-plans-public.json",
+      "assetsSha256Manifest": "593aa799c0495faa38556a6df4df0bb7b7355fb26fcdf86acb094726084c8d54"
+    }
+  },
+  "publicOpeningRays": 112,
+  "publicOpeningOpaqueHits": 0
 }
