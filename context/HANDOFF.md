@@ -8,7 +8,7 @@
 
 本次纠正C餐厅北窗为C-W03，左纵向链2600/3100/3500/700；右链5700/2700/1500独立保留。原图与销售C镜像差异写明，不能未经门牌核对套用。资料站tid11/13/14返回未登录无权限，附件未取得。旧floor-plans/room-plans图册不重写历史几何，4库入口、README及ZIP/hash同步指向本次复审。`refresh_plan_review_navigation.py`只更新导航和包装；4套原builder/template保留入口。未修改src、原始文件、3D、plans或烘焙。
 
-重建：`python scripts/build_plan_review.py` → `node scripts/export-plan-review.cjs` → `python scripts/build_plan_review.py --finalize`。原图嵌图在SVG中内嵌dataURI，避免SVG作为HTML img时外部子资源被浏览器抑制导致PDF丢原图。验收脚本`verify_plan_review.py`核对源hash、45页/18附录、PDF原件流与嵌图、门窗/结构ID、正交/尺寸链、镜像、ZIP、公开副本、旧库导航及应用未改；`verify-plan-review.cjs`检查4视口/18SVG/打印页/资源及目录入口。本地最终验证通过：45页PDF全部渲染目视、34书签、18附录页及6页嵌入原图，70资源hash/71个ZIP成员；3类38门窗/31实黑组，4视口1280/390/320/740、27打印页无溢出、18SVG文字边界、48个相对目标与4历史库入口均通过，无页面错误和外部依赖请求。Pages装配8项通过；未改应用/几何/烘焙/赞赏码。证据`plan-review-archive.json`、`plan-review-local.json`。公开部署待功能提交后验证。
+重建：`python scripts/build_plan_review.py` → `node scripts/export-plan-review.cjs` → `python scripts/build_plan_review.py --finalize`。原图嵌图在SVG中内嵌dataURI，避免SVG作为HTML img时外部子资源被浏览器抑制导致PDF丢原图。验收脚本`verify_plan_review.py`核对源hash、45页/18附录、PDF原件流与嵌图、门窗/结构ID、正交/尺寸链、镜像、ZIP、公开副本、旧库导航及应用未改；`verify-plan-review.cjs`检查4视口/18SVG/打印页/资源及目录入口。本地最终验证通过：45页PDF全部渲染目视、34书签、18附录页及6页嵌入原图，70资源hash/71个ZIP成员；3类38门窗/31实黑组，4视口1280/390/320/740、27打印页无溢出、18SVG文字边界、48个相对目标与4历史库入口均通过，无页面错误和外部依赖请求。Pages装配8项通过；未改应用/几何/烘焙/赞赏码。证据`plan-review-archive.json`、`plan-review-local.json`。功能提交`5c6a7982bbaab57f8789086e9240f50a922bc960`已部署main，公开72资源逐项匹配、4视口图片/48相对目标/移动排版及18SVG/27打印页通过，4历史库入口与更新后的4个ZIP二进制hash匹配，无页面错误或外部依赖请求。证据`plan-review-public.json`、`plan-review-deployment.json`；正式release未发布。工作区同时有其他会话的三维/居住参数修改，未纳入本次资料提交，保留其现场。后续验证记录提交不改变报告与资料。
 
 
 ## 自适应曝光、晨昏天空与台盆/窗边烘焙接缝（2026-12-01）
