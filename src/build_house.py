@@ -11,6 +11,7 @@ ROOT = SOURCE.parent
 OUTPUT = ROOT / 'docs'
 OUTPUT.mkdir(exist_ok=True)
 html = (SOURCE / 'house.template.html').read_text(encoding='utf-8')
+html = html.replace('/*__STARTUP__*/', (SOURCE/'startup.js').read_text(encoding='utf-8'))
 building_profile = json.loads((SOURCE/'building-profile.json').read_text(encoding='utf-8'))
 if (building_profile['floorRange'][-1] != building_profile['maxFloors']
         or len(building_profile['buildings']) != building_profile['buildingCount']

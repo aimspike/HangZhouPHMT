@@ -1,0 +1,87 @@
+{
+  "scope": "Actual streamed HTML paused for 18 seconds between shell and embedded resources; real Chrome WebGL",
+  "cases": [
+    {
+      "version": "old",
+      "during": {
+        "boot": {
+          "ready": false,
+          "failed": true
+        },
+        "error": "flex",
+        "text": "正在构建模型…",
+        "state": "loading"
+      },
+      "after": {
+        "boot": {
+          "ready": true,
+          "failed": true
+        },
+        "error": "none",
+        "maps": [
+          365,
+          365
+        ]
+      }
+    },
+    {
+      "version": "fixed",
+      "during": {
+        "boot": {
+          "ready": false,
+          "failed": false,
+          "stage": "download",
+          "documentReady": false,
+          "activeMs": 0,
+          "slow": true,
+          "error": null
+        },
+        "error": "none",
+        "text": "正在加载户型与内嵌资源，请稍候…",
+        "state": "loading"
+      },
+      "after": {
+        "boot": {
+          "ready": true,
+          "failed": false,
+          "stage": "ready",
+          "documentReady": true,
+          "activeMs": 0,
+          "slow": true,
+          "error": null
+        },
+        "error": "none",
+        "maps": [
+          365,
+          365
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "background": {
+    "resumed": true,
+    "boot": {
+      "ready": true,
+      "failed": false,
+      "stage": "ready",
+      "documentReady": true,
+      "activeMs": 0,
+      "slow": false,
+      "error": null
+    }
+  },
+  "unsupported": {
+    "error": "三维视图启动失败：当前网页环境未提供 WebGL，请通过网页链接或系统浏览器打开。",
+    "boot": {
+      "ready": false,
+      "failed": true,
+      "stage": "failed",
+      "documentReady": true,
+      "activeMs": 0,
+      "slow": false,
+      "error": "三维视图启动失败：当前网页环境未提供 WebGL，请通过网页链接或系统浏览器打开。"
+    }
+  },
+  "result": "passed"
+}
