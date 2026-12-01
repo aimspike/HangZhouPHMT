@@ -45,6 +45,8 @@
 
 想体验最近的调整，可以[打开新版预览](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)。预览与正式入口的既有设置相互隔离。正式版与预览目前均暂停保存与账号同步，新调整仅本次浏览生效。
 
+想比较不同户型和窗改，可以[打开全户型整理图册（main）](https://aimspike.github.io/HangZhouPHMT/preview/main/library/floor-plans/)。A/B/C各有原窗、公示与综合标注、左右镜像和原图对照，可下载8页PDF及独立SVG/PNG；2025外窗扩展保留900mm内衬墙，2026阳台封窗另列。
+
 ## 遇到显示问题，再来这里
 
 如果墙面或天花板出现奇怪条纹，在出现问题的手机浏览器或微信里打开[本机显示检测](https://aimspike.github.io/HangZhouPHMT/?verify=mobile)，按[这份说明](../context/MOBILE_VERIFICATION.md)查看画面并导出报告。

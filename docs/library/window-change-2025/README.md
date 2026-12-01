@@ -2,6 +2,8 @@
 
 [图文目录与逐页预览](index.html) · [45页专题资料册](window-change-dossier.pdf) · [全部公开资料ZIP](window-change-reviewed.zip) · [来源清单](manifest.json) · [CSV目录](sources.csv)
 
+**新增：[全户型与窗改整理图册](../floor-plans/README.md)**：A/B/C统一命名、原窗/公示/封窗范围与镜像对照。
+
 **采集及隐私复核：2026-11-30。** 6组资料，10个公开源文件，合计41页/张；加4页说明与目录形成45页专题册。
 
 ## 找到的变更

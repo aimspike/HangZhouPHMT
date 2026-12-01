@@ -2,6 +2,8 @@
 
 [图文目录](index.html) · [24页脱敏合订册](catalog-redacted.pdf) · [公开资料与目录ZIP](phmt-drawings-redacted.zip) · [CSV目录](sources.csv) · [详细来源及SHA256](manifest.json)
 
+**新增：[全户型与窗改整理图册](../floor-plans/README.md)**：A/B/C统一命名、原窗/公示/封窗范围与镜像对照。
+
 **采集：2026-11-26；入库及隐私复核：2026-11-30。** 共19份公开资料（G01/G04为脱敏副本），4份PDF共6页、15张图片；保留G/H/P/E/R/N编号。
 
 G01为官方盖章竣工总平（1:500）；H01-H03为A89/B89/C65销售户型；P03为早期小区总平；E02为楼栋与户型分布示意。

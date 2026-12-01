@@ -6,6 +6,8 @@
 
 ## 建筑与户型资料册
 
+**[全户型与窗改整理图册](phmt/floor-plans/README.md)** · [图文对照](phmt/floor-plans/index.html) · [8页PDF](phmt/floor-plans/floor-plans.pdf) · [18张SVG与18张PNG下载包](phmt/floor-plans/floor-plans-reviewed.zip) · [在线浏览（main）](https://aimspike.github.io/HangZhouPHMT/preview/main/library/floor-plans/)。2026-12-01按现有资料整理A/B/C与左右镜像；原窗、2025公示、2026封窗分层，统一65-A/65-C命名，保留900mm内衬墙、范围待定和原标尺寸冲突。
+
 **[19份资料目录与原件](phmt/drawings/README.md)** · [图文浏览](phmt/drawings/index.html) · [24页合订册](phmt/drawings/catalog-redacted.pdf) · [全部下载](phmt/drawings/phmt-drawings-redacted.zip) · [在线浏览（main）](https://aimspike.github.io/HangZhouPHMT/preview/main/library/phmt-drawings/)
 
 2026-11-26收集，2026-11-30经用户确认全部入库；4份PDF（共6页）和15张图片，原编号保留。

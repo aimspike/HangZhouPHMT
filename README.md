@@ -175,6 +175,8 @@ python src/build_house.py
 
 ## 资料与边界
 
+**新增：[全户型与窗改整理](references/phmt/floor-plans/README.md) · [在线图册（main）](https://aimspike.github.io/HangZhouPHMT/preview/main/library/floor-plans/) · [8页PDF](references/phmt/floor-plans/floor-plans.pdf)**。A/B/C统一命名，三类户型各有原窗、2025外窗公示和两轮综合标注版，并提供左右镜像、18张SVG/PNG及原图定位。2025的65-A与2026的C为同一65㎡户型族；所有扩窗保留900mm内衬墙。2026封窗样式A选4、B/C选2，最终封闭范围及A立面高度冲突仍待确认。
+
 资料已完成[隐私复核与处理](context/PRIVACY_REVIEW.md)：早期合同性质原照移出公开库，G01/G04及其预览、资料册和ZIP提供脱敏版；赞赏付款码保留。
 
 新增：[客厅落地窗变更专题](references/phmt/window-change-2025/README.md) · [在线图文目录](https://aimspike.github.io/HangZhouPHMT/preview/main/library/window-change-2025/)。已取得2025年8月25日公示转载、15页优化方案与配套资料，方案第8页记载89㎡边套客厅900mm窗台窗改落地窗，内侧仍设置900mm高内衬墙；45页专题册及独立ZIP已入库。2026年阳台/设备平台封窗独立标注，尚缺规划批复及最终竣工节点。
