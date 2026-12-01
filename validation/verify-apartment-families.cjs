@@ -2,7 +2,7 @@ const fs=require('fs'),assert=require('assert/strict'),crypto=require('crypto'),
 const base=process.env.HOUSE_URL||'http://127.0.0.1:8887/docs/',out=process.env.APARTMENT_CAPTURES||'work/apartments-final';fs.mkdirSync(out,{recursive:true});
 const report={url:base,scope:'Actual WebGL1, phone/WeChat UA and Windows WebKit simulated',cases:[],errors:[],external:[]};
 const set=(p,id,v)=>p.locator('#'+id).evaluate((e,v)=>{e[e.type==='checkbox'?'checked':'value']=v;e.dispatchEvent(new Event(e.type==='checkbox'||e.tagName==='SELECT'?'change':'input',{bubbles:true}))},v);
-const ready=async p=>{await p.waitForFunction(()=>houseBoot.ready&&houseViewer.bakedMaps[0]>0&&houseViewer.bakedMaps[0]===houseViewer.bakedMaps[1]&&houseViewer.rebuiltAssets.texturesReady===houseViewer.rebuiltAssets.texturesExpected);};
+const ready=async p=>{await p.waitForFunction(()=>window.houseBoot?.ready&&window.houseViewer&&houseViewer.bakedMaps[0]>0&&houseViewer.bakedMaps[0]===houseViewer.bakedMaps[1]&&houseViewer.rebuiltAssets.texturesReady===houseViewer.rebuiltAssets.texturesExpected);};
 const settle=async p=>p.waitForFunction(()=>houseViewer.staticLighting.enabled&&(houseViewer.renderQuality.effective==='light'||houseViewer.renderQuality.probeReady));
 (async()=>{try{for(const spec of [{id:'pc',width:1280,height:900},{id:'mobile',width:390,height:844,mobile:true},{id:'compact',width:320,height:740,mobile:true},{id:'webkit',width:390,height:844,mobile:true,webkit:true},{id:'fallback',width:740,height:360,mobile:true,fallback:true}].filter(s=>!process.env.APARTMENT_SPECS||process.env.APARTMENT_SPECS.split(',').includes(s.id))){
  const b=await(spec.webkit?webkit:chromium).launch(spec.webkit?{headless:true}:{headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',args:['--enable-unsafe-swiftshader']});try{
@@ -31,7 +31,7 @@ const settle=async p=>p.waitForFunction(()=>houseViewer.staticLighting.enabled&&
   for(const building of ['1','4']){await set(p,'siteBuilding',building);assert.equal(await p.evaluate(()=>houseViewer.environment.selectedBuilding),building);assert.equal(await p.evaluate(()=>houseViewer.building.totalFloors),24);}
   assert.equal(await p.evaluate(()=>__writes),0);assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));assert.equal(await p.locator('#settingsStorage').count(),0);
   // Navigation must retain the chosen decor, mirror and building without storage.
-  await set(p,'apartmentFamily',family==='b'?'c':'a');await ready(p);assert.equal(await p.locator('#apartmentFamily').inputValue(),family==='b'?'c':'a');assert.equal(await p.locator('#apartmentSide').inputValue(),'east');
+  await set(p,'apartmentFamily',family==='b'?'c':'a');await p.waitForURL(family==='b'?'**/apartments/c/**':url=>!url.pathname.includes('/apartments/'));await ready(p);assert.equal(await p.locator('#apartmentFamily').inputValue(),family==='b'?'c':'a');assert.equal(await p.locator('#apartmentSide').inputValue(),'east');
   c.navigation=true;report.cases.push(c);console.log(spec.id,family,'passed');await ctx.close();
  }
  }finally{await b.close()}
