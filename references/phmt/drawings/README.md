@@ -1,5 +1,7 @@
 # 璞荟铭庭建筑与户型资料目录
 
+**当前重绘：[2025落地窗全房间图册](../room-plans-2025/README.md)**：仅2025外窗方案，A/B/C全套及31个房间图；生活阳台、设备平台暂不封窗。
+
 [图文目录](index.html) · [24页脱敏合订册](catalog-redacted.pdf) · [公开资料与目录ZIP](phmt-drawings-redacted.zip) · [CSV目录](sources.csv) · [详细来源及SHA256](manifest.json)
 
 **新增：[全户型与窗改整理图册](../floor-plans/README.md)**：A/B/C统一命名、原窗/公示/封窗范围与镜像对照。

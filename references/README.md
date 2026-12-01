@@ -1,5 +1,7 @@
 # 项目资料目录
 
+**当前重绘：[2025落地窗全房间图册](phmt/room-plans-2025/README.md)** · [图文目录](phmt/room-plans-2025/index.html) · [38页PDF](phmt/room-plans-2025/room-plans.pdf) · [全部SVG/PNG](phmt/room-plans-2025/room-plans-reviewed.zip)。A/B/C全套、31个房间/开放空间，暂不纳入设备平台/生活阳台封窗，2025改窗保留900mm内衬墙。
+
 建筑与户型原图、小区公开资料和装修参考统一从本目录查找。原始资料、程序复原图和实际网页截图分别标注，引用时保留来源及版本。
 
 **[2026-11-30隐私检查与处理清单](../context/PRIVACY_REVIEW.md)**：合同性质原照已撤下，G01/G04仅提供脱敏副本；赞赏付款码按用户要求保留。

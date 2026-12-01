@@ -1,5 +1,7 @@
 # 璞荟铭庭客厅落地窗与外立面优化变更专题
 
+**当前重绘：[2025落地窗全房间图册](../room-plans-2025/README.md)**：仅2025外窗方案，A/B/C全套及31个房间图；生活阳台、设备平台暂不封窗。
+
 [图文目录与逐页预览](index.html) · [45页专题资料册](window-change-dossier.pdf) · [全部公开资料ZIP](window-change-reviewed.zip) · [来源清单](manifest.json) · [CSV目录](sources.csv)
 
 **新增：[全户型与窗改整理图册](../floor-plans/README.md)**：A/B/C统一命名、原窗/公示/封窗范围与镜像对照。

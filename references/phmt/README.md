@@ -1,5 +1,7 @@
 # 杭州 · 璞荟铭庭资料
 
+**当前重绘：[2025落地窗全房间图册](room-plans-2025/README.md)** · [在线目录](https://aimspike.github.io/HangZhouPHMT/preview/main/library/room-plans-2025/)。A/B/C完整户型与31个房间/开放空间，38页PDF、68组SVG/PNG（含镜像），暂不采用阳台或设备平台封窗方案。
+
 [返回项目首页](../../README.md) · [在线户型浏览](https://aimspike.github.io/HangZhouPHMT/) · [来源索引 JSON](sources.json) · [来源摘记](source-notes.md)
 
 **新增：[建筑与户型资料目录（19份原件）](drawings/README.md) · [图文浏览](drawings/index.html) · [24页合订册](drawings/catalog-redacted.pdf) · [完整下载](drawings/phmt-drawings-redacted.zip) · [项目资料总目录](../README.md)**

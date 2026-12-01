@@ -1,5 +1,13 @@
 # Codex 续接上下文
 
+## 2025落地窗全房间重绘，暂不封阳台/设备平台（2026-12-01）
+
+用户进一步要求按落地窗方案重绘所有房间，并明确先忽略设备平台、生活阳台封窗。干净main按git-sync-before-feature成功快进同步99012f9后，在`references/phmt/room-plans-2025/`新增当前交付，公开副本`docs/library/room-plans-2025/`。`layout.json`为本轮二维绘图源：外侧分段尺寸转录W01（A6200×12500、B9600×8600、C6100×9900mm），内部线位按W01近似描图并明确不作房间净尺寸。`build_room_plans.py`生成A/B/C整套图、31个房间/开放空间局部及整套位置小图，原图方向/左右镜像共68SVG；`export-room-plans.cjs`导出68PNG和38页PDF，finalize加入38书签并打包/校验公开副本。
+
+只输入W01第1/8/9/10页，不采用W06封窗方案/样式/尺寸。A客厅、B/C主卧外窗为2025变更，内侧900mm高内衬墙以符号标记，厚度不推定；阳台及北/南设备平台为原开放围护，独立图仅表达范围，未加封窗。修正旧概览把空心双线墙误当窗、把阳台外缘误当窗等问题，补出A书房北窗、B厨房及卫生间/书房分开的北窗、C厨房侧窗。A阳台两侧全高实墙与原有确认保持。分房间色块/绿色虚框仅观察区，不用于面积或墙线推定；未标完整门型不补造厂家配置。
+
+当前入口接入README、资料总目录及既有三资料库；旧综合图册作为历史资料不覆盖，原PDF/方案/审批状态边界保留。无私人合同或未脱敏文件输入，付款码保持。本轮不修改src/plan-layout.json、3D几何/门型/家具/朝向/应用HTML或烘焙，无需重烘焙；仅main不推进release。验证入口`validation/verify_room_plans.py`、`verify-room-plans.cjs`，证据`room-plans-*.json`。
+
 ## 全户型与窗改整理（2026-12-01）
 
 用户要求按现有资料重新整理所有户型，重点关注窗改。干净main已按git-sync-before-feature成功快进同步。逐页目视核对H01/H02/H03、W01第1/8/9/10页及W06全部13页；`references/phmt/floor-plans/`为新资料示意源与产物，`docs/library/floor-plans/`为公开副本。`plans.json`为W01图面像素坐标，明确非米制实测布局；正交线位/门洞仅作资料示意，不替换`src/plan-layout.json`。`build_floor_plan_catalog.py`校验5个原件哈希、裁图、生成目录/打印页/18张SVG；`export-floor-plans.cjs`用Chromium导出8页PDF/18张PNG，再`--finalize`产ZIP与哈希。左右镜像不翻转文字，三资料状态可切换且下载随之更新。
