@@ -1,5 +1,15 @@
 # 发布信息
 
+## 89A客厅2025落地窗模型修正 main 验证（2026-12-01）
+
+功能提交[`d874654`](https://github.com/aimspike/HangZhouPHMT/commit/d8746548f4107edc937cd9ca16213137fb6ee535)已部署[main家装A](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)。按W01第8页将客厅侧窗改为外侧落地玻璃、内侧900mm高实体衬墙；生活阳台/南北设备平台不封窗，原洞口位置/宽度及其他墙线门窗保持。外框边缘限制在洞口内，避免与外墙共面闪纹。窗框分格、墙厚/安装位置及窗顶为近似表达，不当作竣工节点。
+
+新建筑快照135mesh/roof132，完整重算73组219张灯光/太阳/天光回退图，按真实毛坯/A桌面手机场景全量Cycles重算124张固定照明/AO/反射；16状态、16位编码、旧门/材质/顶回退规则、太阳时刻/方向与四时段曝光保持。本地4环境64固定状态、4视口32昼夜灯态/屋顶0缺口/门扫掠闭合/家具通行/0写入、画质与HDR-depth缺失回退、单HTML离线、850份家具拓扑、Pages8项通过。证据`validation/window-89a-data.json`、`window-89a-local/static/render-quality/offline.json`及`static-bake-data.json`。
+
+[实际前后对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/window-89a.html)含室外/室内、桌面/390手机模拟、正午关灯/夜晚开灯16张实际WebGL画布，同机位/FOV/曝光，无后期调亮。公开16图hash、1280/390各8切换及链接通过；公开应用1280/390/320/740各8灯态、窗体分层/无跨洞共面、219/13PBR/屋顶/门/家具/无写入或外部请求通过。手机/微信UA/WebKit均为模拟。公开应用规范化SHA256 `da9edb58022d701b5c9d6b1343fbbeb889827e64a2df3d50a2403efb1f29a367`与本地Pages装配一致，公开复原SVG/PDF/PNG匹配，见`window-89a-public.json`、`window-89a-report-public.json`和`window-89a-deployment.json`。
+
+仅推main；release仍`640878b81259a5eceeb9f7caa5a9b27c6b33ae07`，feature仍`2bbbfe1c13700cc27f86f6b1c363ddb5d8dd25e4`。后续证据提交不改变已验证应用或烘焙。
+
 ## 全户型与窗改整理图册 main 验证（2026-12-01）
 
 资料提交[`c95d4b5`](https://github.com/aimspike/HangZhouPHMT/commit/c95d4b536ee2466fbcb54a0721afff535bd21859)已由[Actions 46550043904](https://github.com/aimspike/HangZhouPHMT/actions/runs/46550043904)成功部署。新增[全户型图册](https://aimspike.github.io/HangZhouPHMT/preview/main/library/floor-plans/)，覆盖A89边套/B89中间套/C65中间套及左右镜像，原窗/2025公示/两轮综合标注三状态，共18SVG/18PNG/8页PDF/58成员ZIP。统一65-A/65-C，三类扩窗内侧均设900mm内衬墙；2026封窗A方案4、B/C方案2以社区汇总标明，最终范围、审批/竣工节点及A高度尺寸冲突保留待确认。B/C封窗不跨过中间外立面墙体。

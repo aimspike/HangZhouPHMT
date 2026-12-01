@@ -12,6 +12,8 @@
 
 `scripts/compose_window_89a_report.py`发布`quality-report/window-89a.html`，16张前后实际WebGL画布同机位/曝光，无后期调亮；室外/室内、桌面/手机、正午关灯/夜晚开灯组合。`window-89a-report-local.json`16图hash、1280/390各8选择和链接通过。旧窗框在外墙面共面条纹已在本轮修复并全量重新烘焙；最终普通截图目视确认。构建规范化SHA256 `da4dbbdec488d7ffc3196e10780e94b1d0e45a4015d650bfe48b6762c1dfff4d`，41642881字节；待推main并补公开验证。
 
+功能提交`d8746548f4107edc937cd9ca16213137fb6ee535`已部署main。`window-89a-public.json`公开1280/390/320/740各8昼夜灯态及窗体分层/无共面跨洞、219/13PBR/屋顶/门/家具/0写入/无JS错误和外部依赖请求通过。`window-89a-report-public.json`16图hash、双宽各8组合/链接通过。`window-89a-deployment.json`main公开规范化应用SHA256 `da9edb58022d701b5c9d6b1343fbbeb889827e64a2df3d50a2403efb1f29a367`与Pages装配一致，复原SVG/PDF/PNG公开内容与本地相同；release640878b及feature2bbbfe1保持。后续证据提交只改记录，不改已验应用/几何/烘焙。
+
 ## 2025落地窗全房间重绘，暂不封阳台/设备平台（2026-12-01）
 
 用户进一步要求按落地窗方案重绘所有房间，并明确先忽略设备平台、生活阳台封窗。干净main按git-sync-before-feature成功快进同步99012f9后，在`references/phmt/room-plans-2025/`新增当前交付，公开副本`docs/library/room-plans-2025/`。`layout.json`为本轮二维绘图源：外侧分段尺寸转录W01（A6200×12500、B9600×8600、C6100×9900mm），内部线位按W01近似描图并明确不作房间净尺寸。`build_room_plans.py`生成A/B/C整套图、31个房间/开放空间局部及整套位置小图，原图方向/左右镜像共68SVG；`export-room-plans.cjs`导出68PNG和38页PDF，finalize加入38书签并打包/校验公开副本。
