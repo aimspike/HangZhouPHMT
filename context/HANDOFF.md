@@ -10,7 +10,9 @@
 
 B/C分别134+78、104+60张Cycles基础图，2048建筑/1024家具/256AO，镜像共享对称天光/灯/AO，仅太阳/反射独立；B427面/C313面，4px gutter，四包编码后13320边缘检查通过。实黑转录修正后重新导出bare/A高/手机场景逐字段完全一致（非物理标记不进烘焙），因此仅刷新该非几何plan哈希，见apartment-bearing-scene.json；未跳过生产校验。
 
-验证：apartment-geometry.json、apartment-families.json、apartment-fallback.json、apartment-offline.json、apartment-mirror-regression.json、apartment-residence-regression.json、apartment-render-quality.json；Pages10项、原850模型拓扑通过。手机/微信UA/WebKit均模拟，实际真机未验。main公开部署结果见本轮后续记录，release不发布。
+验证：apartment-geometry.json、apartment-families.json、apartment-fallback.json、apartment-offline.json、apartment-mirror-regression.json、apartment-residence-regression.json、apartment-render-quality.json；Pages10项、原850模型拓扑通过。手机/微信UA/WebKit均模拟，实际真机未验。
+功能提交ee29902已部署main。公开三套HTML规范化内容与本地Pages装配逐字一致（A57,941,244/B58,471,526/C50,431,698字节），报告9资源匹配；桌面/390手机模拟两户型128灯态、室内机位/门/屋顶/原图镜像/跨户型跳转全部通过，0页面或shader错误/0外部依赖请求/0保存写入。见validation/apartment-families-public.json、apartment-deployment.json。首次公开检查的测试脚本在导航未加载完成时访问houseBoot，已修正等待URL和启动对象就绪，完整重跑exit0。release640878b实际内容与Git一致，feature2bbbfe1保持；后续证据提交不改变已验应用。手机/微信UA/WebKit为模拟，非物理真机。
+
 
 ## 89A东边套镜像（2026-12-01）
 

@@ -1,5 +1,16 @@
 # 发布信息
 
+## 三类户型与镜像 main 验证（2026-12-01）
+
+638a286完成89A东边套，ee29902完成89B/65C独立模型、家具、灯/太阳/天光/AO/反射及镜像和户型切换。已部署 `/preview/main/`、`/preview/main/apartments/b/`、`/preview/main/apartments/c/`，各为独立自包含HTML。B/C按W01第9/10页、外侧尺寸链校准，未标线位/门窗节点和楼内定位保持估算；900mm内衬墙保留，平台/生活阳台未来封窗不采用。默认A西1栋1801保留，新户型不编造门牌。保存账号继续暂停，Pages嵌套文档存储前缀隔离。
+
+本地Chrome桌面/390/320/Windows WebKit和HDR/depth/ANGLE缺失共320灯态，闭合/扫掠/家具/连续漫游/屋顶、离线单HTML、A回归、850模型拓扑与Pages10项通过。B/C427/313面，四包4px编码gutter13320边缘验证通过。
+
+功能提交ee29902已部署main。公开三套HTML规范化内容与本地Pages装配逐字一致（A57,941,244/B58,471,526/C50,431,698字节），报告9资源匹配；桌面/390手机模拟两户型128灯态、室内机位/门/屋顶/原图镜像/跨户型跳转全部通过，0页面或shader错误/0外部依赖请求/0保存写入。见validation/apartment-families-public.json、apartment-deployment.json。首次公开检查的测试脚本在导航未加载完成时访问houseBoot，已修正等待URL和启动对象就绪，完整重跑exit0。release640878b实际内容与Git一致，feature2bbbfe1保持；后续证据提交不改变已验应用。手机/微信UA/WebKit为模拟，非物理真机。
+
+公开HTML SHA256：A ed12deca5b0cfcdefc12fe19e4ce260539885648258714d6cdad734cb8d4d5a3，B 5c7a15c92fe89682e38c7e52fe7422b5e748d3d98197ed6419329a43ec7b5dca，C 076285045365dd5ac713733ea7371a68e816aba96c2fc8e0340bb3a71a5a1fbf。
+
+
 ## 89A窗高、窗边齐平地坪与固定层高 main 验证（2026-12-01）
 
 功能提交[`de0ab34`](https://github.com/aimspike/HangZhouPHMT/commit/de0ab34b39fb16179f08076b23a0b70048954f6a)已部署[main三维](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)。按指定专题册第12页三层调整后立面的相对比例，将旧2.30m窗顶校准为约2.20m，原平面洞口/宽窄分格保持。底框由+0.05m下沉至-0.0235m，25mm下框顶与地板+0.0015m齐平，新增40mm宽living地板回口填至框内侧，消除原水平空隙与48.5mm竖向透空。回口使用同一房间地板材质、连续世界木纹UV及独立uv2，完整参与灯光/日光/天光和Cycles烘焙；未恢复已拆除的窗下墙、木窗台或跨洞踢脚线。
