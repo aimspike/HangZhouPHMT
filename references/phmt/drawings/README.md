@@ -1,5 +1,7 @@
 # 璞荟铭庭建筑与户型资料目录
 
+**最新复审：[三户型图纸与建筑交付核对](../plan-review-20261201/README.md)**：含原件、审核平面、结构待核标记及各向立面。C餐厅北窗和2600/3100/3500/700左纵链以复审图为准；本目录原图册保留作历史对照。
+
 **当前重绘：[2025落地窗全房间图册](../room-plans-2025/README.md)**：仅2025外窗方案，A/B/C全套及31个房间图；生活阳台、设备平台暂不封窗。
 
 [图文目录](index.html) · [24页脱敏合订册](catalog-redacted.pdf) · [公开资料与目录ZIP](phmt-drawings-redacted.zip) · [CSV目录](sources.csv) · [详细来源及SHA256](manifest.json)

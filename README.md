@@ -1,12 +1,14 @@
 # HangZhouPHMT · 项目说明与制作规范
 
+**当前图纸复审：[三户型图纸与建筑交付核对报告](references/phmt/plan-review-20261201/README.md)** · [在线报告](https://aimspike.github.io/HangZhouPHMT/preview/main/library/plan-review-20261201/) · [45页PDF](references/phmt/plan-review-20261201/plan-review.pdf)。含原始资料、审核平面及镜像、实黑结构待核图、四向外立面、改窗前后图和38项门窗/洞口清单。C餐厅北窗及左纵链2600/3100/3500/700以本次复审为准；承重性质与开发商交付规格待正式结构图、门窗表和合同确认。
+
 璞荟铭庭 89-A 户型的平面图复原与单文件 3D 浏览项目。main 当前版本 V16.2，运行时使用 WebGL1、实时烘焙照明与分房间场景反射。
 
 V16.1 家装 A 重建及接缝修复已合入 `main`，同时保留阳台顶板、顶灯和配套烘焙，后续在主干开发。[main 家装 A 测试页](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a) · [PC / 手机效果报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/) · [重建与验收状态](context/ASSET_REBUILD.md)。工业级整体效果和真机微信仍待验收；正式版继续使用 release。
 
 **[仓库展示首页](.github/README.md)** · [正式在线体验](https://aimspike.github.io/HangZhouPHMT/) · [main 开发测试版](https://aimspike.github.io/HangZhouPHMT/preview/main/)
 
-**当前二维图纸：[2025落地窗全房间重绘](references/phmt/room-plans-2025/README.md) · [在线图文目录](https://aimspike.github.io/HangZhouPHMT/preview/main/library/room-plans-2025/) · [38页PDF](references/phmt/room-plans-2025/room-plans.pdf)**。A/B/C三类整套及31个房间/开放空间，68组SVG/PNG含镜像。按本轮要求暂不采用设备平台和生活阳台封窗，A客厅按最新用户修订拆除窗下墙和内衬墙，B/C原资料表达保持；外侧尺寸链转录原图，室内线位为近似描图，非实测净尺寸或施工图。
+**此前全房间图册：[2025落地窗全房间重绘](references/phmt/room-plans-2025/README.md) · [在线图文目录](https://aimspike.github.io/HangZhouPHMT/preview/main/library/room-plans-2025/) · [38页PDF](references/phmt/room-plans-2025/room-plans.pdf)**。A/B/C三类整套及31个房间/开放空间，68组SVG/PNG含镜像。按本轮要求暂不采用设备平台和生活阳台封窗，A客厅按最新用户修订拆除窗下墙和内衬墙，B/C原资料表达保持；外侧尺寸链转录原图，室内线位为近似描图，非实测净尺寸或施工图。
 
 主干最新细节修正：[入户门框、米白冰箱、厨房油烟机与窗帘前后对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/room-refinements.html)。包含桌面/手机视口的昼夜实际网页截图，建筑墙线、原始门洞与阳台烘焙保持。
 

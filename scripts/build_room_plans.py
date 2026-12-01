@@ -12,6 +12,7 @@ import math
 from pathlib import Path
 import shutil
 import zipfile
+from refresh_plan_review_navigation import audit_readme
 
 ROOT = Path(__file__).resolve().parents[1]
 LIB = ROOT / 'references/phmt/room-plans-2025'
@@ -299,7 +300,7 @@ def build():
     lines+=['','## 绘图规则与修正','']+['- '+x for x in data['review_corrections']]
     lines+=['','外侧尺寸链按W01转录；内部线位按原图近似描图，房间色块和绿色观察区不代表精确面积。橙色三线表示变更外窗；A客厅拆除窗下墙，不绘内衬墙；B/C内侧橙色虚线仍表示原资料900mm内衬墙（厚度不按比例）；蓝色表示既有窗，灰色虚线表示开放围护。未画明确门扇的开口不自行确定门型。','', '## 来源及边界','', f'[W01公示转载页]({source["source_url"]})；公开源文件SHA256 `{file["sha256"]}`。仅使用已复核公开材料，无私人合同或W06封窗几何输入。','']+['- '+x for x in data['limitations']]
     lines+=['','## 重建','', '1. `python scripts/build_room_plans.py`','2. `node scripts/export-room-plans.cjs`','3. `python scripts/build_room_plans.py --finalize`','4. `python validation/verify_room_plans.py` 与 `node validation/verify-room-plans.cjs`','', 'A客厅拆墙落地窗已同步当前三维模型与烘焙，其余房间沿原图。']
-    write(LIB/'README.md','\n'.join(lines)+'\n')
+    write(LIB/'README.md',audit_readme('\n'.join(lines)+'\n'))
     print(json.dumps(data['counts']))
 
 

@@ -1,5 +1,7 @@
 # 璞荟铭庭客厅落地窗与外立面优化变更专题
 
+**最新复审：[三户型图纸与建筑交付核对](../plan-review-20261201/README.md)**：含原件、审核平面、结构待核标记及各向立面。C餐厅北窗和2600/3100/3500/700左纵链以复审图为准；本目录原图册保留作历史对照。
+
 **当前重绘：[2025落地窗全房间图册](../room-plans-2025/README.md)**：仅2025外窗方案，A/B/C全套及31个房间图；生活阳台、设备平台暂不封窗。
 
 [图文目录与逐页预览](index.html) · [45页专题资料册](window-change-dossier.pdf) · [全部公开资料ZIP](window-change-reviewed.zip) · [来源清单](manifest.json) · [CSV目录](sources.csv)

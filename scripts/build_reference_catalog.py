@@ -13,6 +13,7 @@ from pathlib import Path
 import shutil
 import subprocess
 import zipfile
+from refresh_plan_review_navigation import audit_readme
 
 from PIL import Image
 from pypdf import PdfReader
@@ -244,7 +245,7 @@ def build():
         '以下为2026-11-26保留的入口；L03于2026-11-30补齐到独立专题，其余缺件按当前状态说明。专题不计入原19份资料；访问权限和页面内容可能变化。', '']
     lines += [f"- **{lead['id']} [{lead['title']}]({lead['url']})**：{lead['status']}。{lead['use']}" for lead in data['leads']]
     lines[2:2] = ['**当前重绘：[2025落地窗全房间图册](../room-plans-2025/README.md)**：仅2025外窗方案，A/B/C全套及31个房间图；生活阳台、设备平台暂不封窗。', '']
-    write_text(LIB / 'README.md', '\n'.join(lines) + '\n')
+    write_text(LIB / 'README.md', audit_readme('\n'.join(lines) + '\n'))
     package_files = ['README.md', 'manifest.json', 'sources.csv', 'index.html', 'catalog-redacted.pdf']
     package_files += [item['file'] for item in items]
     package_files += [p for item in items for p in source_pages(item)]

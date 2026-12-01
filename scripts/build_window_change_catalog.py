@@ -12,6 +12,7 @@ from pathlib import Path
 import shutil
 import subprocess
 import zipfile
+from refresh_plan_review_navigation import audit_readme
 
 from PIL import Image
 from pypdf import PdfReader, PdfWriter
@@ -243,7 +244,7 @@ def build_text(data):
               '- 票数和会谈消息为社区记录，未取得完整公证书和主管部门批准文件。图片与源文件版权归原权利人。',
               '- 本轮为资料入库，不据公示图直接认定房屋实际窗墙节点。', '']
     lines[2:2] = ['**当前重绘：[2025落地窗全房间图册](../room-plans-2025/README.md)**：仅2025外窗方案，A/B/C全套及31个房间图；生活阳台、设备平台暂不封窗。', '']
-    write(LIB / 'README.md', '\n'.join(lines))
+    write(LIB / 'README.md', audit_readme('\n'.join(lines)))
     with (LIB / 'sources.csv').open('w', newline='', encoding='utf-8-sig') as output:
         columns = ['id', 'title', 'kind', 'published', 'source_url', 'file', 'pages', 'bytes',
                    'sha256', 'source_sha256', 'privacy', 'booklet_pages']

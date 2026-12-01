@@ -11,6 +11,7 @@ from pathlib import Path
 import shutil
 import subprocess
 import zipfile
+from refresh_plan_review_navigation import audit_readme
 
 from PIL import Image
 
@@ -164,7 +165,7 @@ def build():
     lines += [f'- {s["id"]}：[{s["level"]}]({s["source_url"]})；[公开原件]({s["href"]})；SHA256 `{s["sha256"]}`。' for s in sources]
     lines += ['', '## 重建','','1. `python scripts/build_floor_plan_catalog.py` 校验归档原件并生成示意、裁图、目录与打印页。','2. `node scripts/export-floor-plans.cjs` 从浏览器输出PDF、18张PNG。','3. `python scripts/build_floor_plan_catalog.py --finalize` 建立哈希、ZIP、公开副本。','4. `node validation/verify-floor-plans.cjs` 检查桌面/移动版切换、下载资源、来源页定位及无外部请求。','','待补正式变更批准图、竣工节点/实测尺寸、封窗最终范围及深化图、楼层/门牌对应、A方案4高度冲突。版权归原权利人。']
     lines[2:2] = ['**当前重绘：[2025落地窗全房间图册](../room-plans-2025/README.md)**：仅2025外窗方案，A/B/C全套及31个房间图；生活阳台、设备平台暂不封窗。', '']
-    write(LIB/'README.md','\n'.join(lines)+'\n')
+    write(LIB/'README.md',audit_readme('\n'.join(lines)+'\n'))
 
 
 def finalize():

@@ -1,6 +1,8 @@
 # 项目资料目录
 
-**当前重绘：[2025落地窗全房间图册](phmt/room-plans-2025/README.md)** · [图文目录](phmt/room-plans-2025/index.html) · [38页PDF](phmt/room-plans-2025/room-plans.pdf) · [全部SVG/PNG](phmt/room-plans-2025/room-plans-reviewed.zip)。A/B/C全套、31个房间/开放空间，暂不纳入设备平台/生活阳台封窗，2025改窗保留900mm内衬墙。
+**当前图纸复审：[三户型图纸与建筑交付核对报告](phmt/plan-review-20261201/README.md)** · [在线报告](https://aimspike.github.io/HangZhouPHMT/preview/main/library/plan-review-20261201/) · [45页PDF](phmt/plan-review-20261201/plan-review.pdf)。含原始资料、审核平面及镜像、实黑结构待核图、四向外立面、改窗前后图和38项门窗/洞口清单。C餐厅北窗及左纵链2600/3100/3500/700以本次复审为准；承重性质与开发商交付规格待正式结构图、门窗表和合同确认。
+
+**此前全房间图册：[2025落地窗全房间图册](phmt/room-plans-2025/README.md)** · [图文目录](phmt/room-plans-2025/index.html) · [38页PDF](phmt/room-plans-2025/room-plans.pdf) · [全部SVG/PNG](phmt/room-plans-2025/room-plans-reviewed.zip)。A/B/C全套、31个房间/开放空间，暂不纳入设备平台/生活阳台封窗，A已按用户修订去墙，B/C保留原资料内衬墙；C最新修正见上方复审。
 
 建筑与户型原图、小区公开资料和装修参考统一从本目录查找。原始资料、程序复原图和实际网页截图分别标注，引用时保留来源及版本。
 
