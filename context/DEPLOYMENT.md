@@ -1,5 +1,19 @@
 # 发布信息
 
+## 89A窗高、窗边齐平地坪与固定层高 main 验证（2026-12-01）
+
+功能提交[`de0ab34`](https://github.com/aimspike/HangZhouPHMT/commit/de0ab34b39fb16179f08076b23a0b70048954f6a)已部署[main三维](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)。按指定专题册第12页三层调整后立面的相对比例，将旧2.30m窗顶校准为约2.20m，原平面洞口/宽窄分格保持。底框由+0.05m下沉至-0.0235m，25mm下框顶与地板+0.0015m齐平，新增40mm宽living地板回口填至框内侧，消除原水平空隙与48.5mm竖向透空。回口使用同一房间地板材质、连续世界木纹UV及独立uv2，完整参与灯光/日光/天光和Cycles烘焙；未恢复已拆除的窗下墙、木窗台或跨洞踢脚线。
+
+现有G01总平能确认24层及女儿墙/楼梯间标高，W01调整后立面未标完整窗高；未找到标准层高直接标注。层高固定沿用3.00m项目模型值，室内净高2.80m单列；图面约107—108px窗高/148—149px层间比例约0.725，仅作为窗顶约2.20m的近似校准。页面移除层高滑块，旧storeyHeight不参与当前渲染，原存储记录不改写。资料证据见`validation/window-height-source-review.json`，未把女儿墙总高除24或平面2900mm当作层高。原公开PDF和B/C数据保持。
+
+新建筑134mesh/roof131，回口接收体120；完整重算73组219回退图，实际毛坯/A双档场景全量Cycles243.7秒重算124照明/AO/反射图，家具high/mobile149722/112727样本。生产71个可见建筑uv2与导出完全一致。太阳方向/时刻、曝光及存储暂停保持。当前平面SVG/PDF/PNG与两套图册A注记/镜像/下载同步，8＋38页PDF渲染目视、204资源/ZIP/hash/书签和4视口交互通过。
+
+本地4视口各30地板射线无空洞、主地板/回口/下框顶齐平、木纹连续；4视口32灯态、5环境固定层高与4组历史设置只读恢复、PC/手机/缺HDR-depth/WebKit共64固定状态、画质回退、单HTML离线、门/家具/屋顶0缺口/0写入与Pages8项通过。公开[前后对比页](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/window-89a.html)以a293e60为基线，新增“窗框与地板近景”，24张同机位/曝光WebGL图加原立面共25资源hash、1280/390各12组合与链接通过。手机/微信UA及Windows WebKit为模拟。
+
+公开应用规范化SHA256 `452f9cf9a98b46ec442fd1810b325ade735140864f8606901f186e6eb32641be`与本地Pages装配一致，复原SVG/PDF/PNG及两套图册204资源匹配。`window-89a-public.json`4视口地坪共120采样零空洞、下框齐平/木纹连续/固定3m、219图/13PBR/32灯态/门/家具/屋顶/0写入通过；证据`window-89a-deployment.json`、`window-89a-report-public.json`与`floor-plans/room-plans-public.json`。`building-height-public.json`公开5环境与4组历史恢复专项通过，固定层高3.00m、旧3.5m不参与渲染、原记录只读保持；测试清理逻辑在关闭页面前注销提示框处理器，重跑正常退出。
+
+仅main，release保持640878b、feature保持2bbbfe1。后续证据提交不改变已验应用、图纸或烘焙。以下旧可调层高、2.30m窗顶与悬空下框记录由本轮覆盖。
+
 ## 89A拆除窗下墙、完整落地窗及图纸同步 main 验证（2026-12-01）
 
 功能提交[`2cbe0b3`](https://github.com/aimspike/HangZhouPHMT/commit/2cbe0b35cf27df65ff810024edef595af5534114)已部署[main三维](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)。用户最新明确要求拆除墙面改落地窗并修改图纸，本轮以此覆盖此前保留900mm内衬墙的模型表达；89A客厅窗下墙/内衬墙、木窗台及悬空踢脚线已删除，玻璃通至近地面。宽幅玻璃＋北端窄列上下分格、当前西边套镜像、横向洞口及其他墙门保持，阳台/南北平台继续开放。原始PDF不改，B/C图纸数据与bd789d6逐项一致。
