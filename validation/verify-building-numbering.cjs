@@ -10,6 +10,9 @@ const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
  assert.equal(review.officialDoorplateMappingConfirmed,false);
  assert.deepEqual(review.adoptedNorthRowWestToEast,['2','1']);assert.deepEqual(review.adoptedSouthRowWestToEast,['3','4']);
  assert.equal(review.mapping.filter(r=>r.confidence==='user-confirmed').length,1);
+ assert.equal(review.mapping.find(r=>r.finalId==='1').confidence,'user-confirmed');
+ const expected={'1':[28,-34,'4'],'2':[-28,-34,'3'],'3':[-28,34,'2'],'4':[28,34,'1']};
+ for(const b of source.buildings){assert.deepEqual([...b.position,b.engineeringId],expected[b.id]);assert.deepEqual(review.mapping.find(r=>r.finalId===b.id).position,b.position)}
  assert.equal(JSON.parse(fs.readFileSync('validation/building-number-review.json')).result,'superseded-for-final-numbering');
  for(const s of review.sources)assert.equal(hash(fs.readFileSync('references/phmt/building-number-20261202/'+s.file)),s.sha256);
  const protectedPaths=['assets','plans','src/plan-layout.json','src/bake-source.json','src/baked-lighting.json','src/baked-lighting-east-solar.json','src/apartments','src/interior.js','src/apartment-decor.js','src/decor-preset-a.js','references/phmt/drawings/files','references/phmt/window-change-2025/files'];
