@@ -1,5 +1,7 @@
 # 项目工作指引
 
+- 2026-12-02用户移除“楼层与透明楼栋”：不得恢复楼栋/楼层/透明结构控件或透明线框。保留默认18层、兼容building链接的实际环境背景及整栋/小区取景，`createHouseBuildingBounds`只返回范围不生成场景对象；旧floorLevel/showBuilding不恢复，原缓存只读。房间选择为设置首区，按当前rooms除equipment生成（A10/B11/C8），包含玄关/过道，点击后相机须在对应房间内可通行处；户型/朝向独立保留。验证`verify-room-navigation.cjs`，此前交互楼层专项按已移除状态判断。
+
 - B/C所在楼栋外壳由`building_envelope.py`从同一米制plan生成，运行时`building-envelope.js`按原图/镜像整体配准；勿恢复通用楼体中心或重复窗贴图。当前层仅省略真实单元，邻户随剖切；共墙按实际共享区间裁除，A北侧露出段保留，公共板不重叠、只沿外露边收口。公共核心/邻户拼接和楼号门牌对应仍为示意。仅环境外壳变化不改室内bake-source；验证`verify_middle_envelope_sources.py`、`verify-middle-envelope.cjs`与离线回归，实际WebGL图见`quality-report/middle-envelope/`。B/C环境预算120k三角形/200对象，不套用旧A60k上限。
 
 每次开始新功能、修复或其他代码修改前，先使用 `$git-sync-before-feature` Skill 检查工作区，并在工作区干净、分支及 upstream 正确时执行 `git pull --ff-only`；同步成功后再修改文件。同一任务内连续编辑无需重复拉取。若 Skill 尚不可用，也必须遵循此规则；本地有改动、分支分叉或同步失败时保留现场，说明阻碍并先解决同步问题，不自动 stash、rebase、丢弃改动或强推。

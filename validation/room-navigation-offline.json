@@ -1,0 +1,1138 @@
+{
+  "scope": "Actual self-contained file:// documents with HTTP/HTTPS requests blocked; Chrome desktop and phone simulation.",
+  "cases": [
+    {
+      "family": "a",
+      "mobile": false,
+      "boot": {
+        "ready": true,
+        "failed": false,
+        "stage": "ready",
+        "documentReady": true,
+        "activeMs": 0,
+        "slow": false,
+        "error": null
+      },
+      "maps": [
+        365,
+        365
+      ],
+      "quality": {
+        "quality": "auto",
+        "effective": "high",
+        "ao": true,
+        "probeRoom": "living",
+        "captures": 1,
+        "revision": 22,
+        "reflectionError": null,
+        "reflectionSource": "Blender Cycles static bases + PMREM",
+        "probeReady": true,
+        "hdrSupported": true,
+        "depthSupported": true,
+        "screenAOAllowed": true,
+        "aoPolicy": "highp-screen-depth",
+        "depthTextureAttached": true,
+        "shaderPrecision": "highp",
+        "aoSize": [
+          1344,
+          945
+        ],
+        "samples": 20,
+        "probeResolution": 128,
+        "cachedRooms": [
+          "living"
+        ],
+        "materials": 310,
+        "mode": "walk",
+        "activeAO": "Cycles baked AO",
+        "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+        "pathTracing": false
+      },
+      "static": {
+        "enabled": true,
+        "ready": true,
+        "layout": "a",
+        "time": "night",
+        "side": "east",
+        "reason": "matched fixed state",
+        "atlasSize": 1024,
+        "states": 16,
+        "architectureMeshes": 73,
+        "furnitureMeshes": 136,
+        "matchedVertices": 882516,
+        "decodedImages": 8,
+        "decodeCacheBytes": 44544000,
+        "updates": 2,
+        "reflectionBakes": 1,
+        "error": null,
+        "composeMs": 2336.2999999970198,
+        "irradianceBits": 16,
+        "atlasTextureSize": [
+          1024,
+          2048
+        ],
+        "engine": "Blender 5.3 / Cycles OptiX offline bake",
+        "samples": 2048,
+        "bounces": 4,
+        "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+        "runtimePathTracing": false
+      },
+      "roof": {
+        "gaps": 0,
+        "examples": []
+      },
+      "doors": [
+        {
+          "id": "entry",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "study",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "kitchen",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "bath",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "storage",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "master",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "second",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        }
+      ],
+      "furniture": [
+        {
+          "door": "entry",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "study",
+          "type": "sliding",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "study",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "kitchen",
+          "type": "sliding",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "kitchen",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "bath",
+          "type": "sliding",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "bath",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "storage",
+          "type": "sliding",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "storage",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "master",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "second",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        }
+      ],
+      "storage": {
+        "enabled": false,
+        "suspended": true,
+        "preview": false,
+        "restoredExisting": false,
+        "restoredFrom": "defaults",
+        "localAvailable": true,
+        "cloudConfigured": false,
+        "signedIn": false,
+        "pending": false,
+        "revision": 0,
+        "conflict": false
+      }
+    },
+    {
+      "family": "a",
+      "mobile": true,
+      "boot": {
+        "ready": true,
+        "failed": false,
+        "stage": "ready",
+        "documentReady": true,
+        "activeMs": 0,
+        "slow": false,
+        "error": null
+      },
+      "maps": [
+        365,
+        365
+      ],
+      "quality": {
+        "quality": "auto",
+        "effective": "balanced",
+        "ao": false,
+        "probeRoom": "living",
+        "captures": 1,
+        "revision": 22,
+        "reflectionError": null,
+        "reflectionSource": "Blender Cycles static bases + PMREM",
+        "probeReady": true,
+        "hdrSupported": true,
+        "depthSupported": true,
+        "screenAOAllowed": false,
+        "aoPolicy": "mobile-baked-shadows",
+        "depthTextureAttached": false,
+        "shaderPrecision": "highp",
+        "aoSize": [
+          293,
+          633
+        ],
+        "samples": 12,
+        "probeResolution": 64,
+        "cachedRooms": [
+          "living"
+        ],
+        "materials": 310,
+        "mode": "walk",
+        "activeAO": "Cycles baked AO",
+        "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+        "pathTracing": false
+      },
+      "static": {
+        "enabled": true,
+        "ready": true,
+        "layout": "a",
+        "time": "night",
+        "side": "east",
+        "reason": "matched fixed state",
+        "atlasSize": 1024,
+        "states": 16,
+        "architectureMeshes": 73,
+        "furnitureMeshes": 136,
+        "matchedVertices": 660546,
+        "decodedImages": 8,
+        "decodeCacheBytes": 43216896,
+        "updates": 2,
+        "reflectionBakes": 1,
+        "error": null,
+        "composeMs": 260.70000000298023,
+        "irradianceBits": 16,
+        "atlasTextureSize": [
+          1024,
+          2048
+        ],
+        "engine": "Blender 5.3 / Cycles OptiX offline bake",
+        "samples": 2048,
+        "bounces": 4,
+        "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+        "runtimePathTracing": false
+      },
+      "roof": {
+        "gaps": 0,
+        "examples": []
+      },
+      "doors": [
+        {
+          "id": "entry",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "study",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "kitchen",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "bath",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "storage",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "master",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "second",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        }
+      ],
+      "furniture": [
+        {
+          "door": "entry",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "study",
+          "type": "sliding",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "study",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "kitchen",
+          "type": "sliding",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "kitchen",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "bath",
+          "type": "sliding",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "bath",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "storage",
+          "type": "sliding",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "storage",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "master",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "second",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        }
+      ],
+      "storage": {
+        "enabled": false,
+        "suspended": true,
+        "preview": false,
+        "restoredExisting": false,
+        "restoredFrom": "defaults",
+        "localAvailable": true,
+        "cloudConfigured": false,
+        "signedIn": false,
+        "pending": false,
+        "revision": 0,
+        "conflict": false
+      }
+    },
+    {
+      "family": "b",
+      "mobile": false,
+      "boot": {
+        "ready": true,
+        "failed": false,
+        "stage": "ready",
+        "documentReady": true,
+        "activeMs": 0,
+        "slow": false,
+        "error": null
+      },
+      "maps": [
+        360,
+        360
+      ],
+      "quality": {
+        "quality": "auto",
+        "effective": "high",
+        "ao": true,
+        "probeRoom": "living",
+        "captures": 1,
+        "revision": 5,
+        "reflectionError": null,
+        "reflectionSource": "Blender Cycles static bases + PMREM",
+        "probeReady": true,
+        "hdrSupported": true,
+        "depthSupported": true,
+        "screenAOAllowed": true,
+        "aoPolicy": "highp-screen-depth",
+        "depthTextureAttached": true,
+        "shaderPrecision": "highp",
+        "aoSize": [
+          1344,
+          945
+        ],
+        "samples": 20,
+        "probeResolution": 128,
+        "cachedRooms": [
+          "living"
+        ],
+        "materials": 284,
+        "mode": "walk",
+        "activeAO": "Cycles baked AO",
+        "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+        "pathTracing": false
+      },
+      "static": {
+        "enabled": true,
+        "ready": true,
+        "layout": "a",
+        "time": "night",
+        "side": "east",
+        "reason": "matched fixed state",
+        "atlasSize": 1024,
+        "states": 16,
+        "architectureMeshes": 72,
+        "furnitureMeshes": 80,
+        "matchedVertices": 690168,
+        "decodedImages": 8,
+        "decodeCacheBytes": 42885120,
+        "updates": 2,
+        "reflectionBakes": 1,
+        "error": null,
+        "composeMs": 516,
+        "irradianceBits": 16,
+        "atlasTextureSize": [
+          1024,
+          2048
+        ],
+        "engine": "Blender 5.3 / Cycles OptiX offline bake",
+        "samples": 2048,
+        "bounces": 4,
+        "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+        "runtimePathTracing": false
+      },
+      "roof": {
+        "gaps": 0,
+        "examples": []
+      },
+      "doors": [
+        {
+          "id": "entry",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "kitchen",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "bath",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "study",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "storage",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "second",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "master",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        }
+      ],
+      "furniture": [
+        {
+          "door": "entry",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "kitchen",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "bath",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "study",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "storage",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "second",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "master",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        }
+      ],
+      "storage": {
+        "enabled": false,
+        "suspended": true,
+        "preview": false,
+        "restoredExisting": false,
+        "restoredFrom": "defaults",
+        "localAvailable": true,
+        "cloudConfigured": false,
+        "signedIn": false,
+        "pending": false,
+        "revision": 0,
+        "conflict": false
+      }
+    },
+    {
+      "family": "b",
+      "mobile": true,
+      "boot": {
+        "ready": true,
+        "failed": false,
+        "stage": "ready",
+        "documentReady": true,
+        "activeMs": 0,
+        "slow": false,
+        "error": null
+      },
+      "maps": [
+        360,
+        360
+      ],
+      "quality": {
+        "quality": "auto",
+        "effective": "balanced",
+        "ao": false,
+        "probeRoom": "living",
+        "captures": 1,
+        "revision": 5,
+        "reflectionError": null,
+        "reflectionSource": "Blender Cycles static bases + PMREM",
+        "probeReady": true,
+        "hdrSupported": true,
+        "depthSupported": true,
+        "screenAOAllowed": false,
+        "aoPolicy": "mobile-baked-shadows",
+        "depthTextureAttached": false,
+        "shaderPrecision": "highp",
+        "aoSize": [
+          293,
+          633
+        ],
+        "samples": 12,
+        "probeResolution": 64,
+        "cachedRooms": [
+          "living"
+        ],
+        "materials": 284,
+        "mode": "walk",
+        "activeAO": "Cycles baked AO",
+        "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+        "pathTracing": false
+      },
+      "static": {
+        "enabled": true,
+        "ready": true,
+        "layout": "a",
+        "time": "night",
+        "side": "east",
+        "reason": "matched fixed state",
+        "atlasSize": 1024,
+        "states": 16,
+        "architectureMeshes": 72,
+        "furnitureMeshes": 80,
+        "matchedVertices": 535986,
+        "decodedImages": 8,
+        "decodeCacheBytes": 41963520,
+        "updates": 2,
+        "reflectionBakes": 1,
+        "error": null,
+        "composeMs": 192.70000000298023,
+        "irradianceBits": 16,
+        "atlasTextureSize": [
+          1024,
+          2048
+        ],
+        "engine": "Blender 5.3 / Cycles OptiX offline bake",
+        "samples": 2048,
+        "bounces": 4,
+        "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+        "runtimePathTracing": false
+      },
+      "roof": {
+        "gaps": 0,
+        "examples": []
+      },
+      "doors": [
+        {
+          "id": "entry",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "kitchen",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "bath",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "study",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "storage",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "second",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "master",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        }
+      ],
+      "furniture": [
+        {
+          "door": "entry",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "kitchen",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "bath",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "study",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "storage",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "second",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "master",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        }
+      ],
+      "storage": {
+        "enabled": false,
+        "suspended": true,
+        "preview": false,
+        "restoredExisting": false,
+        "restoredFrom": "defaults",
+        "localAvailable": true,
+        "cloudConfigured": false,
+        "signedIn": false,
+        "pending": false,
+        "revision": 0,
+        "conflict": false
+      }
+    },
+    {
+      "family": "c",
+      "mobile": false,
+      "boot": {
+        "ready": true,
+        "failed": false,
+        "stage": "ready",
+        "documentReady": true,
+        "activeMs": 0,
+        "slow": false,
+        "error": null
+      },
+      "maps": [
+        265,
+        265
+      ],
+      "quality": {
+        "quality": "auto",
+        "effective": "high",
+        "ao": true,
+        "probeRoom": "living",
+        "captures": 1,
+        "revision": 5,
+        "reflectionError": null,
+        "reflectionSource": "Blender Cycles static bases + PMREM",
+        "probeReady": true,
+        "hdrSupported": true,
+        "depthSupported": true,
+        "screenAOAllowed": true,
+        "aoPolicy": "highp-screen-depth",
+        "depthTextureAttached": true,
+        "shaderPrecision": "highp",
+        "aoSize": [
+          1344,
+          945
+        ],
+        "samples": 20,
+        "probeResolution": 128,
+        "cachedRooms": [
+          "living"
+        ],
+        "materials": 214,
+        "mode": "walk",
+        "activeAO": "Cycles baked AO",
+        "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+        "pathTracing": false
+      },
+      "static": {
+        "enabled": true,
+        "ready": true,
+        "layout": "a",
+        "time": "night",
+        "side": "east",
+        "reason": "matched fixed state",
+        "atlasSize": 1024,
+        "states": 16,
+        "architectureMeshes": 53,
+        "furnitureMeshes": 72,
+        "matchedVertices": 659736,
+        "decodedImages": 8,
+        "decodeCacheBytes": 42682368,
+        "updates": 2,
+        "reflectionBakes": 1,
+        "error": null,
+        "composeMs": 300.5,
+        "irradianceBits": 16,
+        "atlasTextureSize": [
+          1024,
+          2048
+        ],
+        "engine": "Blender 5.3 / Cycles OptiX offline bake",
+        "samples": 2048,
+        "bounces": 4,
+        "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+        "runtimePathTracing": false
+      },
+      "roof": {
+        "gaps": 0,
+        "examples": []
+      },
+      "doors": [
+        {
+          "id": "entry",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "kitchen",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "bath",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "master",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "second",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        }
+      ],
+      "furniture": [
+        {
+          "door": "entry",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "kitchen",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "bath",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "master",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "second",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        }
+      ],
+      "storage": {
+        "enabled": false,
+        "suspended": true,
+        "preview": false,
+        "restoredExisting": false,
+        "restoredFrom": "defaults",
+        "localAvailable": true,
+        "cloudConfigured": false,
+        "signedIn": false,
+        "pending": false,
+        "revision": 0,
+        "conflict": false
+      }
+    },
+    {
+      "family": "c",
+      "mobile": true,
+      "boot": {
+        "ready": true,
+        "failed": false,
+        "stage": "ready",
+        "documentReady": true,
+        "activeMs": 0,
+        "slow": false,
+        "error": null
+      },
+      "maps": [
+        265,
+        265
+      ],
+      "quality": {
+        "quality": "auto",
+        "effective": "balanced",
+        "ao": false,
+        "probeRoom": "living",
+        "captures": 1,
+        "revision": 5,
+        "reflectionError": null,
+        "reflectionSource": "Blender Cycles static bases + PMREM",
+        "probeReady": true,
+        "hdrSupported": true,
+        "depthSupported": true,
+        "screenAOAllowed": false,
+        "aoPolicy": "mobile-baked-shadows",
+        "depthTextureAttached": false,
+        "shaderPrecision": "highp",
+        "aoSize": [
+          293,
+          633
+        ],
+        "samples": 12,
+        "probeResolution": 64,
+        "cachedRooms": [
+          "living"
+        ],
+        "materials": 214,
+        "mode": "walk",
+        "activeAO": "Cycles baked AO",
+        "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+        "pathTracing": false
+      },
+      "static": {
+        "enabled": true,
+        "ready": true,
+        "layout": "a",
+        "time": "night",
+        "side": "east",
+        "reason": "matched fixed state",
+        "atlasSize": 1024,
+        "states": 16,
+        "architectureMeshes": 53,
+        "furnitureMeshes": 72,
+        "matchedVertices": 514296,
+        "decodedImages": 8,
+        "decodeCacheBytes": 41816064,
+        "updates": 2,
+        "reflectionBakes": 1,
+        "error": null,
+        "composeMs": 178.79999999701977,
+        "irradianceBits": 16,
+        "atlasTextureSize": [
+          1024,
+          2048
+        ],
+        "engine": "Blender 5.3 / Cycles OptiX offline bake",
+        "samples": 2048,
+        "bounces": 4,
+        "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+        "runtimePathTracing": false
+      },
+      "roof": {
+        "gaps": 0,
+        "examples": []
+      },
+      "doors": [
+        {
+          "id": "entry",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "kitchen",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "bath",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "master",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "second",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        }
+      ],
+      "furniture": [
+        {
+          "door": "entry",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "kitchen",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "bath",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "master",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        },
+        {
+          "door": "second",
+          "type": "hinged",
+          "steps": 25,
+          "collisions": []
+        }
+      ],
+      "storage": {
+        "enabled": false,
+        "suspended": true,
+        "preview": false,
+        "restoredExisting": false,
+        "restoredFrom": "defaults",
+        "localAvailable": true,
+        "cloudConfigured": false,
+        "signedIn": false,
+        "pending": false,
+        "revision": 0,
+        "conflict": false
+      }
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "result": "passed"
+}

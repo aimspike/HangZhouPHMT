@@ -56,7 +56,6 @@ def write_variants(base,preview=False):
         html=assign(html,'HOUSE_SITE_ENVIRONMENT',environment)
         html=html.replace((ROOT/'plans/restored-floor-plan.svg').read_text(encoding='utf-8'),floor_svg(config,layout))
         html=html.replace('89-A',config['label']).replace('6.20 × 12.50 m',f'{config["width"]:.2f} × {config["depth"]:.2f} m')
-        html=html.replace('const building=createBuildingGhost(','const building=createRegisteredBuildingGhost(')
         # A building inspection needs the actual selected facade at full
         # height. The normal apartment view retains the user's section height.
         replacements={

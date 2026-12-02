@@ -18,7 +18,6 @@ if (building_profile['floorRange'][-1] != building_profile['maxFloors']
         or max(b['floors'] for b in building_profile['buildings']) != building_profile['maxFloors']):
     raise ValueError('Building floor range and maximum must agree')
 html = html.replace('/*__BUILDING_PROFILE__*/', json.dumps(building_profile, ensure_ascii=False).replace('</', '<\\/'))
-html = html.replace('/*__MAX_FLOORS__*/', str(building_profile['maxFloors']))
 site_environment = json.loads((SOURCE/'site-environment.json').read_text(encoding='utf-8'))
 floor_counts = {b['id']: b['floors'] for b in building_profile['buildings']}
 if set(floor_counts) != {b['id'] for b in site_environment['buildings']}:

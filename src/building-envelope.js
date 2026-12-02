@@ -46,16 +46,9 @@ function createHouseApartmentEnvelope({profile,parent,floors,storey,floor,boxes,
  return {upper,current,section,total:floors*storey,diagnostics:{family:profile.family,width:profile.width,activeCentre:profile.activeCentre,registration:'south-aligned metric unit; mirrored as one registered building',selectedFloorOmitted:true,unitBounds,openings,sourceHashes:profile.sourceHashes,placementConfirmed:false}};
 }
 
-function createRegisteredBuildingGhost(options){
- const profile=window.HOUSE_SITE_ENVIRONMENT.hostEnvelope,group=new THREE.Group();options.scene.add(group);
- const material=new THREE.LineBasicMaterial({color:'#487b83',transparent:true,opacity:.28,depthWrite:false}),activeMaterial=new THREE.LineBasicMaterial({color:'#d49c35',transparent:true,opacity:.9,depthWrite:false});let floor=18,height=3,total=24;
- const points=profile.footprint.map(([x,z])=>[x-profile.activeCentre[0],z-profile.activeCentre[1]]);
- const active=profile.units.find(u=>u.id===profile.activeUnit),kit=profile.kits[active.family],unit=kit.slab.map(([x,z])=>[active.origin[0]+x-profile.activeCentre[0],active.origin[1]+z-profile.activeCentre[1]]);
- function rebuild(f,h,n){floor=f;height=h;total=n;group.traverse(m=>m.geometry?.dispose());group.clear();const p=[],highlight=[],bottom=-(f-1)*h,top=n*h+bottom;
-  for(let level=0;level<=n;level++){const y=bottom+level*h;for(let i=0;i<points.length;i++){const a=points[i],b=points[(i+1)%points.length];p.push(a[0],y,a[1],b[0],y,b[1]);}}
-  for(const a of points)p.push(a[0],bottom,a[1],a[0],top,a[1]);
-  for(let i=0;i<unit.length;i++){const a=unit[i],b=unit[(i+1)%unit.length];highlight.push(a[0],-.20,a[1],b[0],-.20,b[1]);}
-  for(const [list,mat] of [[p,material],[highlight,activeMaterial]]){const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(list,3));group.add(new THREE.LineSegments(g,mat));}
- }
- return {rebuild,update(mode){group.visible=mode==='orbit'&&document.getElementById('showBuilding').checked;},get bounds(){return new THREE.Box3(new THREE.Vector3(Math.min(...points.map(p=>p[0]))-.2,-(floor-1)*height,Math.min(...points.map(p=>p[1]))-.2),new THREE.Vector3(Math.max(...points.map(p=>p[0]))+.2,(total-floor+1)*height,Math.max(...points.map(p=>p[1]))+.2));},get diagnostics(){return {visible:group.visible,floor,storeyHeight:height,totalFloors:total,footprint:profile.footprint,activeCentre:profile.activeCentre,apartmentLocation:profile.activeUnit,reference:profile.basis,bottom:-(floor-1)*height,top:(total-floor+1)*height};}};
+// Registered bounds only: no floor lines, transparent shell or scene objects.
+function createHouseBuildingBounds(data){
+ const profile=data.hostEnvelope,centre=profile?.activeCentre||data.apartmentCentre,points=(profile?.footprint||data.footprint).map(([x,z])=>[x-centre[0],z-centre[1]]);
+ let floor=18,height=3,total=24;
+ return {rebuild(f,h,n){floor=f;height=h;total=n;},update(){},get bounds(){return new THREE.Box3(new THREE.Vector3(Math.min(...points.map(p=>p[0]))-.2,-(floor-1)*height,Math.min(...points.map(p=>p[1]))-.2),new THREE.Vector3(Math.max(...points.map(p=>p[0]))+.2,(total-floor+1)*height,Math.max(...points.map(p=>p[1]))+.2));},get diagnostics(){return {visible:false,enabled:false,floor,storeyHeight:height,totalFloors:total,bottom:-(floor-1)*height,top:(total-floor+1)*height,footprint:profile?.footprint||data.footprint};}};
 }
