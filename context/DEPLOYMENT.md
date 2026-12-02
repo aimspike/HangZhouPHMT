@@ -434,3 +434,6 @@ T06为待开始，保存/账号同步重新设计与恢复需用户新要求。r
 [实际三维前后比较](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/orbit-exposure.html)共24张WebGL画布/12对，公开四宽度1280/390/320/740各12组切换，26资源逐字节与hash一致，见`orbit-report-public.json`。原in-app标签页当前为65C原图3栋，已实际reload确认三维夜景开灯及室内常亮；没有强行改回历史B网址。原建筑/家具与全部离线烘焙不改，保存/账号同步继续暂停，模拟不称真机验收。
 
 release仍640878b81259a5eceeb9f7caa5a9b27c6b33ae07，历史feature仍2bbbfe1c13700cc27f86f6b1c363ddb5d8dd25e4，公开元数据一致。本次后续证据提交不改已验应用、报告或烘焙。
+
+
+楼号修订公开验收：功能提交2078e71d5d9132ecd700141d3c2384d10767aa65已部署main。公开三应用入口与1514项runtime共115100838字节全部匹配；新编号资料库9资源（含3张原下载图和ZIP）逐字节匹配；当前图册83资源、21页/18图、417项目录/38来源、4宽/67PDF来源注释与原件页码入口通过；8组桌面/390手机真实WebGL位置、A/B/C、24层、夜晚常亮及0保存写入通过。正式release仍640878b81259a5eceeb9f7caa5a9b27c6b33ae07。证据validation/building-numbering-{public,deployment,archive-public}.json及current-atlas-public.json。手机为浏览器模拟，后三栋仍是图面配准暂定，不因程序验证通过而升级为正式门牌核准。

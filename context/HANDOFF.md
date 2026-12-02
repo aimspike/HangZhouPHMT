@@ -863,3 +863,6 @@ T06为待开始，保存/账号同步重新设计与恢复需用户新要求。r
 
 
 楼号修订本地验收：417资料、38来源、67PDF链接、21页/18图已渲染查看；四宽目录与图册、8组实际WebGL位置/家庭/无写入、1514资源及Pages11项通过。新增references/phmt/building-number-20261202/，正式release保持；原G01/P03及室内资产/烘焙不变。需以NUM-01边界解释后三栋暂定关系，勿再次把旧passed当最终门牌证据。
+
+
+楼号修订公开验收：功能提交2078e71d5d9132ecd700141d3c2384d10767aa65已部署main。公开三应用入口与1514项runtime共115100838字节全部匹配；新编号资料库9资源（含3张原下载图和ZIP）逐字节匹配；当前图册83资源、21页/18图、417项目录/38来源、4宽/67PDF来源注释与原件页码入口通过；8组桌面/390手机真实WebGL位置、A/B/C、24层、夜晚常亮及0保存写入通过。正式release仍640878b81259a5eceeb9f7caa5a9b27c6b33ae07。证据validation/building-numbering-{public,deployment,archive-public}.json及current-atlas-public.json。手机为浏览器模拟，后三栋仍是图面配准暂定，不因程序验证通过而升级为正式门牌核准。

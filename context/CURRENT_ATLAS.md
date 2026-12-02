@@ -22,3 +22,6 @@
 本地验证：`verify_current_atlas.py`通过当前三类源数据相等、外侧尺寸链、正交、六向平面、所有门/窗/实黑、21页无栅格原图、34来源及60PDF注释、408条全覆盖、77资源hash/78ZIP成员、5旧库与ZIP、隐私阻止清单和赞赏码。`verify-current-atlas.cjs`通过1280/390/320/740四宽、21打印页无溢出、18SVG文字边界、60相对目标、34来源页、原件页码、目录搜索筛选、0外部依赖请求/0页面错误。21页最终PDF均渲染目视，Pages装配11项通过。手机视口是浏览器模拟。证据`validation/current-atlas-{archive,local}.json`；公开7ca8ecb已验证：79资源与本地逐项匹配，4视口/21打印页/18SVG、34来源页及页码链接、408项目录搜索筛选、60相对目标通过；5个旧库更新后的目录与ZIP均匹配。证据`validation/current-atlas-public.json`、`validation/current-atlas-deployment.json`。正式release未发布；后续文档证据提交不改变图册资源。
 
 本轮修订验证：21页PDF逐页渲染目视，417资料/38来源/67PDF来源注释、81资源hash及82ZIP成员、五旧库包装与四宽检查通过；新楼号档案含3张原下载图与独立ZIP。8组PC/390手机实际WebGL检查1—4栋位置、A/B/C、24层、默认18层、夜晚常亮、屋顶0缺口及0保存写入通过；原件、室内建筑和烘焙相对9030436完全不变。合并最新家具显隐/紧凑入口修复后，资源1514项115100838字节、Pages11项通过。见validation/building-numbering-local.json。
+
+
+楼号修订公开验收：功能提交2078e71d5d9132ecd700141d3c2384d10767aa65已部署main。公开三应用入口与1514项runtime共115100838字节全部匹配；新编号资料库9资源（含3张原下载图和ZIP）逐字节匹配；当前图册83资源、21页/18图、417项目录/38来源、4宽/67PDF来源注释与原件页码入口通过；8组桌面/390手机真实WebGL位置、A/B/C、24层、夜晚常亮及0保存写入通过。正式release仍640878b81259a5eceeb9f7caa5a9b27c6b33ae07。证据validation/building-numbering-{public,deployment,archive-public}.json及current-atlas-public.json。手机为浏览器模拟，后三栋仍是图面配准暂定，不因程序验证通过而升级为正式门牌核准。
