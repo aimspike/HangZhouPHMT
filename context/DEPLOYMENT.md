@@ -1,5 +1,13 @@
 # 发布信息
 
+## AUD-09兼容照明与移动镜头 main 验证（2026-12-02）
+
+功能`48cb2b3`及报告换行hash修正`9b109b0504f3c50522fb23b7d4806a339b5856f0`已部署main。兼容照明修正实际分房间clone仍读黑色占位的问题，失配时保留Cycles天空/灯光间接基底、当前门段日光遮挡及场景反射；加载整组提交、过时请求不覆盖当前状态。仍明确标记compatible而非固定匹配，不改变原模型/烘焙/曝光范围/灯倍率，默认三套夜晚同机位/.85曝光/固定天空时间像素差0。
+
+公开三应用入口按Pages装配逐字节一致，唯一新common、worker/inventory及[P1修复与移动证据报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/p1-lighting-motion/)80文件全部匹配。1542未改资源inventory与已验141c9eb基线一致，未重复下载原图/模型。公开PC/手机三户型×两镜像×正午/夜晚合法灯态108门/顶面/墙材回退状态、B20实际移动场景1133渲染帧、报告1280/390/320/740四宽三对比与8选帧控件通过，0页面错误/站外依赖。证据`compatible-deployment.json`、`compatible-lighting-public.json`、`camera-motion-public.json`/gzip原始采样与`compatible-report-public.json`。
+
+本地504回退状态、236移动场景15358帧（包含全部29实际房间）、144地面深度视角0穿出、594慢包/交错帧、64家具显隐状态、缓存/已访问离线、三套standalone和Pages11项通过。手机/WebKit/缺扩展均为模拟，任意材质多次反弹仍近似，真机/持续性能未验。TODO仅关闭AUD-09，AUD-10—12继续P2。编码传输量测明确关闭SW/HTTP缓存：B夜晚室内冷开8402544字节、首次改门1269788字节；另起SW上下文54 runtime请求均命中独立缓存，Page CDP不能观测worker自行请求的HTML，热导航总字节如实留空，不将0观察值当实际0网络。见`compatible-network-public.json`。release保持`640878b81259a5eceeb9f7caa5a9b27c6b33ae07`，后续证据提交不改已验应用/报告。
+
 ## 资源传输v2与制作标准 main 验证（2026-12-02）
 
 功能7afd0f6652c182a8f0426dfb447a97c12ade675d已部署main，Actions46876610645成功。已授权合并保留本地床头验证、远程家具显隐/紧凑地址与楼号/图册校正。在线版manifest v2采用家具索引差分、原量化模型内置zlib、选择性PNG无损传输、兼容光照256KiB通道包；原模型/PNG通道值/UV与烘焙保持。相同common跨户型同URL，metadata/引擎/common并取、索引与模型并取；首次HTML不重复下载，缓存180MiB/2048条近似LRU/核心代码优先。RESOURCE_STANDARD.md及AGENTS/README/CI检查固化后续标准，pako2.1.0同站提供并保留许可。

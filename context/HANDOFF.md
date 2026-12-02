@@ -8,6 +8,8 @@
 
 本地12环境/户型组合共504回退状态通过；实际拖动/松手/平移120总览与兼容场景7241帧，逐29房间PC/手机×昼夜镜像116组8117帧，合计236组15358帧，室内松手均亮变化最大0.00996/255。110组房间确有平移，6组因墙/家具碰撞保留旋转与松手检查；未把受阻位置强行穿墙。地面四环境144深度视角0穿出/重复覆盖；慢包与交错请求594帧，最大曝光步0.000906EV。家具显隐64组、缓存/已访问离线、三套standalone、1543资源/原40模型往返和Pages11项通过；报告1280/390/320/740四宽、3对比和8选帧控件通过。移动原始采样gzip无损存validation/camera-{motion,room-motion}-samples.json.gz，主JSON为摘要。WebKit颜色输入需按type属性发input（平台可能呈现text），早期测试超时为事件类型错误，修正后504组完整通过。公开验收待本轮push后继续。
 
+公开验收完成：功能48cb2b3，报告换行hash修正9b109b0504f3c50522fb23b7d4806a339b5856f0已部署main。3应用入口/共用common/worker/inventory及80报告文件匹配；1542未改资源inventory沿用141c9eb已验基线，未重复全量下载。公开PC/手机三户型108回退状态、B20移动场景1133帧、报告四宽全部通过，0页面错误/站外请求。网络量测分开记录：SW禁用/HTTP缓存禁用的B夜晚室内冷开8402544编码字节、首次改门1269788字节；另起SW上下文54个runtime请求均命中独立缓存，Page CDP看不到worker网络优先HTML传输，因此不报告热导航总字节为0。证据compatible-{deployment,lighting-public,network-public,report-public}.json与camera-motion-public{,-samples.json.gz}。TODO中AUD-09已关闭；AUD-10—12仍P2，T01整体和真机验收继续。release仍640878b。后续记录提交不改变应用或报告字节。
+
 ## 当前版本效果审计（2026-12-02，只记录问题）
 
 main `05ab15e`不可变快照及对应公开三入口审计确认4项未解决：AUD-09/旧VIS-04改门回退后持续大面积发黑（P1），AUD-10横屏小区按钮遮住＋且误操作（P2），AUD-11小区稳定夜景过暗（P2），AUD-12已知65C次卧南侧0.485m紧凑通道转独立布局待办（P2）。均已加入[TODO](TODO.md)，复现/验收/边界见[本轮记录](VISUAL_AUDIT_2026-12-02.md)及[在线报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/audit-20261202/)。
