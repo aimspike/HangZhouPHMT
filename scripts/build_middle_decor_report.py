@@ -20,14 +20,15 @@ body = ['''<!doctype html><html lang="zh-CN"><meta charset="utf-8">
 <main><p class="tag">2026-12-02 · main 开发测试 · 实际 WebGL 画布</p>
 <h1>中间套家装 A：让家具让出通路，让门打开后靠墙</h1>
 <p>按现有 89B、65C 墙线和门洞重新整理家具。餐区靠边布置、床头与柜背贴墙，逐扇检查门扇、把手、墙体和家具的开关扫掠。新布局的照明、AO 与房间反射已重新烘焙，原图方向及镜像分别验证。</p>
+<p><strong>床头修订：</strong>床头靠实墙，并与卧室门打开后停靠的墙面分开。89B 主卧床头改靠东墙、次卧改靠西墙；65C 次卧改靠西墙，主卧原西墙方向保持。床头柜随床移动。朝向为原图方向，镜像整体翻转。</p>
 <nav><a href="../../apartments/b/?decor=a">打开 89B</a><a href="../../apartments/c/?decor=a">打开 65C</a><a href="#b">89B 方案</a><a href="#c">65C 方案</a><a href="#doors">门的停靠</a><a href="#validation">验证范围</a></nav>
 <p class="note">这里的宽度均为项目模型尺寸，不是实测或施工净尺寸；卧室局部通道仍受原户型限制。正式 release 保持原版本。</p>''']
 
 for family, title, text in [
     ('b', '89B · 餐区靠西，客餐厅向过道通畅',
-     '西墙设置卡座与 1.20 × 0.75 米餐桌，外侧两把餐椅；冰箱靠餐区东北侧，玄关下游留通道。客厅沙发靠西墙、电视柜靠东墙，小茶几偏向沙发侧。书房桌贴东墙，椅子朝桌；主卧床头靠西墙、次卧床头靠东墙，衣柜贴北侧或东北墙。'),
+     '西墙设置卡座与 1.20 × 0.75 米餐桌，外侧两把餐椅；冰箱靠餐区东北侧，玄关下游留通道。客厅沙发靠西墙、电视柜靠东墙，小茶几偏向沙发侧。书房桌贴东墙，椅子朝桌；主卧床头靠东墙、次卧床头靠西墙，分别避开卧室门停靠的西墙和东墙，衣柜贴北侧或东北墙。'),
     ('c', '65C · 紧凑餐区，释放客厅中央',
-     '北侧卡座配 1.10 × 0.65 米餐桌与一把活动椅，东墙双人沙发保留中央走道。居中茶几改为沙发南端靠墙边几。主卧保留 1.50 米双人床；次卧采用 0.90 米单人床，衣柜深度 0.50 米，给入口、床侧和阳台方向留空间。卫生间台盆柜向北收拢，避开门扇。')]:
+     '北侧卡座配 1.10 × 0.65 米餐桌与一把活动椅，东墙双人沙发保留中央走道。居中茶几改为沙发南端靠墙边几。主卧保留 1.50 米双人床；次卧采用 0.90 米单人床，衣柜深度 0.50 米。两间床头均靠西侧实墙，门在东侧停靠，给入口、床侧和阳台方向留空间。卫生间台盆柜向北收拢，避开门扇。')]:
     body.append(f'<section id="{family}"><h2>{title}</h2><p>{text}</p>')
     body.append('<p class="note">前后比较采用同一相机位置、朝向、FOV 和曝光；曝光仅在比较图中冻结，网页继续使用自适应曝光。画布直接导出，无后期调亮。旧版基线 e90273c。</p>')
     for record in [r for r in captures['records'] if r['family'] == family]:
@@ -41,6 +42,21 @@ for family, title, text in [
                 figure(f'{family}-mobile.webp', '390 × 844 手机模拟 · 均衡画质 · 夜晚') + '</div>')
     page = '09' if family == 'b' else '10'
     body.append(f'<details><summary>核对 W01 原图第 {int(page)} 页</summary><img loading="lazy" src="../../library/plan-review-20261201/images/W01-page-{page}.png" alt="W01 原始平面及窗改立面"></details></section>')
+
+body.append('<section id="headboards"><h2>床头贴墙与开门方向复核</h2><p>直接测量软包床头背面的模型顶点，核对实墙内表面；同时检查该墙不是门洞所在墙，也不是门打开后停靠的墙。高精度和手机两档、原图与镜像都检查，避免只凭整张床的包围框判断床头。</p><div class="table"><table><thead><tr><th>户型 / 房间</th><th>床头墙</th><th>开门停靠墙</th><th>软包背面间隙</th></tr></thead><tbody>')
+for family in ('b', 'c'):
+    case = next(c for c in checks['cases'] if c['spec'] == 'pc' and c['family'] == family and c['side'] == 'west')
+    for h in case['headboards']:
+        room = '主卧' if h['id'] == 'master-bed' else '次卧'
+        side = '东' if h['headboard']['direction'][0] > 0 else '西'
+        body.append(f'<tr><td>{"89B" if family == "b" else "65C"} / {room}</td><td>{side}侧实墙</td><td>{"西" if side == "东" else "东"}侧墙</td><td>{abs(h["gap"])*1000:.2f} mm</td></tr>')
+body.append('</tbody></table></div><p class="note">约 0.2 mm 间隙来自模型软包曲面与量化顶点；实际包围边已贴墙。89A 原有主卧西墙、次卧东墙的床头与中间门侧分开，本轮保持。</p></section>')
+if captures.get('headboardRecords'):
+    body.append('<section><h2>本次床头方向修正 · 与上一轮直接比较</h2><p>基线为上一轮 d56452a，同机位、同曝光比较；床头柜随床移动，开门方案保持。</p>')
+    for r in captures['headboardRecords']:
+        label = ('89B' if r['family'] == 'b' else '65C') + ' · ' + names[r['room']]
+        body.append(f'<h3>{label}</h3><div class="pair">'+figure(r['before'], label+' · 上轮床头与开门同侧')+figure(r['after'], label+' · 床头改贴对侧实墙')+'</div>')
+    body.append('</section>')
 
 body.append('''<section><h2>通路尺寸与使用边界</h2><div class="table"><table><thead><tr><th>位置</th><th>89B</th><th>65C</th></tr></thead><tbody>
 <tr><td>餐区到主要通路</td><td>餐椅东侧约 1.35 m</td><td>餐桌至沙发约 1.17 m</td></tr>
