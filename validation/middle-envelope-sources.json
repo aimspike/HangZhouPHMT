@@ -1,0 +1,79 @@
+{
+  "result": "passed",
+  "basis": "W01 pages 9 / 10 dimensions and openings, whole-floor sketch order. Core and building-family allocation are schematic.",
+  "families": [
+    {
+      "family": "b",
+      "width": 31.6,
+      "apartmentDimensions": [
+        9.6,
+        8.6
+      ],
+      "activeCentre": [
+        11.0,
+        8.2
+      ],
+      "openings": [
+        "B-W02",
+        "B-W03",
+        "B-W04",
+        "B-W06",
+        "B-W01",
+        "B-W05",
+        "B-D08"
+      ],
+      "nonoverlappingSlabCells": 84,
+      "sourceHashes": {
+        "src/plan-layout.json": "5995d31fb9d89892b6adbb9e680217bd1e74fec5527f18a349c18f2381361347",
+        "src/apartments/b/plan-layout.json": "cd45e2f43156e393c03953149923cde1b864521cbd81eb3a155c7c50a834683a",
+        "src/apartments/b/apartment.json": "98ce19cd9a0305a799b35e216281062b0084fa21f81f49872641c284da698222",
+        "references/whole-building-reference.png": "92099f1fb3e2f4584070d6e33949397d4c1764f3fee2d66cc38a592e57366915",
+        "references/phmt/window-change-2025/files/W01-facade-window-optimization-20250825.pdf": "7d50a07924a160c129edeb8ce7333119c4e6f4c8d1d731cc4aeaddd20138a634"
+      }
+    },
+    {
+      "family": "c",
+      "width": 24.6,
+      "apartmentDimensions": [
+        6.1,
+        9.9
+      ],
+      "activeCentre": [
+        9.25,
+        7.55
+      ],
+      "openings": [
+        "C-W02",
+        "C-W03",
+        "C-W01",
+        "C-W04",
+        "C-D06"
+      ],
+      "nonoverlappingSlabCells": 84,
+      "sourceHashes": {
+        "src/plan-layout.json": "5995d31fb9d89892b6adbb9e680217bd1e74fec5527f18a349c18f2381361347",
+        "src/apartments/c/plan-layout.json": "b85d1628b891ecd18446493cbe8259c982d97368a68fa15269d6c64b34f08540",
+        "src/apartments/c/apartment.json": "345c4684fcd69f071bd8fcce15f95f13bc2d930d33a2397f076462b5e6610e45",
+        "references/whole-building-reference.png": "92099f1fb3e2f4584070d6e33949397d4c1764f3fee2d66cc38a592e57366915",
+        "references/phmt/window-change-2025/files/W01-facade-window-optimization-20250825.pdf": "7d50a07924a160c129edeb8ce7333119c4e6f4c8d1d731cc4aeaddd20138a634"
+      }
+    }
+  ],
+  "protectedInteriorPathsUnchanged": [
+    "src/bake-source.json",
+    "src/baked-lighting.json",
+    "src/baked-east-solar.json",
+    "src/plan-layout.json",
+    "src/apartments/b",
+    "src/apartments/c",
+    "src/interior.js",
+    "src/apartment-decor.js",
+    "assets/static-bake",
+    "assets/static-bake-east",
+    "assets/static-bake-b",
+    "assets/static-bake-b-east",
+    "assets/static-bake-c",
+    "assets/static-bake-c-east",
+    "assets/rebuild"
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "scope": "Read-only renderer instrumentation for outdoor geometry / texture budget; not physical phone performance",
+  "cases": [
+    {
+      "mobile": false,
+      "before": {
+        "triangles": 34004,
+        "drawObjects": 178,
+        "estimatedTextureBytes": 75497472,
+        "textures": [
+          [
+            512,
+            1024,
+            true
+          ],
+          [
+            512,
+            1024,
+            true
+          ],
+          [
+            512,
+            1024,
+            true
+          ],
+          [
+            512,
+            1024,
+            true
+          ],
+          [
+            512,
+            1024,
+            true
+          ],
+          [
+            512,
+            1024,
+            true
+          ],
+          [
+            2048,
+            2048,
+            true
+          ],
+          [
+            2048,
+            2048,
+            true
+          ],
+          [
+            512,
+            1024,
+            true
+          ],
+          [
+            512,
+            1024,
+            true
+          ],
+          [
+            2048,
+            512,
+            false
+          ],
+          [
+            2048,
+            512,
+            false
+          ]
+        ],
+        "rendererMemory": {
+          "geometries": 481,
+          "textures": 218
+        }
+      },
+      "after": {
+        "triangles": 34004,
+        "drawObjects": 178,
+        "estimatedTextureBytes": 75497472,
+        "textures": [
+          [
+            512,
+            1024,
+            true
+          ],
+          [
+            512,
+            1024,
+            true
+          ],
+          [
+            512,
+            1024,
+            true
+          ],
+          [
+            512,
+            1024,
+            true
+          ],
+          [
+            512,
+            1024,
+            true
+          ],
+          [
+            512,
+            1024,
+            true
+          ],
+          [
+            2048,
+            2048,
+            true
+          ],
+          [
+            2048,
+            2048,
+            true
+          ],
+          [
+            512,
+            1024,
+            true
+          ],
+          [
+            512,
+            1024,
+            true
+          ],
+          [
+            2048,
+            512,
+            false
+          ],
+          [
+            2048,
+            512,
+            false
+          ]
+        ],
+        "rendererMemory": {
+          "geometries": 481,
+          "textures": 218
+        }
+      },
+      "geometryBudget": 60000,
+      "textureBudgetMiB": 85,
+      "geometryStable": true
+    },
+    {
+      "mobile": true,
+      "before": {
+        "triangles": 19184,
+        "drawObjects": 178,
+        "estimatedTextureBytes": 18874368,
+        "textures": [
+          [
+            256,
+            512,
+            true
+          ],
+          [
+            256,
+            512,
+            true
+          ],
+          [
+            256,
+            512,
+            true
+          ],
+          [
+            256,
+            512,
+            true
+          ],
+          [
+            256,
+            512,
+            true
+          ],
+          [
+            256,
+            512,
+            true
+          ],
+          [
+            1024,
+            1024,
+            true
+          ],
+          [
+            1024,
+            1024,
+            true
+          ],
+          [
+            256,
+            512,
+            true
+          ],
+          [
+            256,
+            512,
+            true
+          ],
+          [
+            1024,
+            256,
+            false
+          ],
+          [
+            1024,
+            256,
+            false
+          ]
+        ],
+        "rendererMemory": {
+          "geometries": 456,
+          "textures": 216
+        }
+      },
+      "after": {
+        "triangles": 19184,
+        "drawObjects": 178,
+        "estimatedTextureBytes": 18874368,
+        "textures": [
+          [
+            256,
+            512,
+            true
+          ],
+          [
+            256,
+            512,
+            true
+          ],
+          [
+            256,
+            512,
+            true
+          ],
+          [
+            256,
+            512,
+            true
+          ],
+          [
+            256,
+            512,
+            true
+          ],
+          [
+            256,
+            512,
+            true
+          ],
+          [
+            1024,
+            1024,
+            true
+          ],
+          [
+            1024,
+            1024,
+            true
+          ],
+          [
+            256,
+            512,
+            true
+          ],
+          [
+            256,
+            512,
+            true
+          ],
+          [
+            1024,
+            256,
+            false
+          ],
+          [
+            1024,
+            256,
+            false
+          ]
+        ],
+        "rendererMemory": {
+          "geometries": 456,
+          "textures": 216
+        }
+      },
+      "geometryBudget": 60000,
+      "textureBudgetMiB": 22,
+      "geometryStable": true
+    }
+  ],
+  "errors": [],
+  "result": "passed"
+}

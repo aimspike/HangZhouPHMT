@@ -1,5 +1,7 @@
 # 项目工作指引
 
+- B/C所在楼栋外壳由`building_envelope.py`从同一米制plan生成，运行时`building-envelope.js`按原图/镜像整体配准；勿恢复通用楼体中心或重复窗贴图。当前层仅省略真实单元，邻户随剖切；共墙按实际共享区间裁除，A北侧露出段保留，公共板不重叠、只沿外露边收口。公共核心/邻户拼接和楼号门牌对应仍为示意。仅环境外壳变化不改室内bake-source；验证`verify_middle_envelope_sources.py`、`verify-middle-envelope.cjs`与离线回归，实际WebGL图见`quality-report/middle-envelope/`。B/C环境预算120k三角形/200对象，不套用旧A60k上限。
+
 每次开始新功能、修复或其他代码修改前，先使用 `$git-sync-before-feature` Skill 检查工作区，并在工作区干净、分支及 upstream 正确时执行 `git pull --ff-only`；同步成功后再修改文件。同一任务内连续编辑无需重复拉取。若 Skill 尚不可用，也必须遵循此规则；本地有改动、分支分叉或同步失败时保留现场，说明阻碍并先解决同步问题，不自动 stash、rebase、丢弃改动或强推。
 
 先阅读 `context/HANDOFF.md`、`context/REQUIREMENTS.md` 和 `README.md`。

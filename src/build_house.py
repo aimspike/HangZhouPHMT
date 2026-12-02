@@ -35,7 +35,7 @@ for item in site_environment['sources']:
     if hashlib.sha256((ROOT/item['file']).read_bytes()).hexdigest() != item['sha256']:
         raise ValueError(f'Environment reference changed: {item["id"]}')
 html = html.replace('/*__SITE_ENVIRONMENT__*/', json.dumps(site_environment, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
-html = html.replace('/*__SITE_CONTEXT__*/', (SOURCE/'site-context.js').read_text(encoding='utf-8'))
+html = html.replace('/*__SITE_CONTEXT__*/', (SOURCE/'building-envelope.js').read_text(encoding='utf-8')+'\n'+(SOURCE/'site-context.js').read_text(encoding='utf-8'))
 html = html.replace('/*__FALLBACK_PLAN__*/', (ROOT/'plans/restored-floor-plan.svg').read_text(encoding='utf-8'))
 html = html.replace('/*__APPRECIATION_IMAGE__*/', 'data:image/png;base64,' + base64.b64encode((ROOT/'assets/wechat-appreciation.png').read_bytes()).decode('ascii'))
 for marker, filename in [('THREE','three.min.js'),('ORBIT','OrbitControls.js'),('LUCIDE','lucide-lite.js'),('FXAA','FXAAShader.js'),('REBUILD_ASSETS','asset-rebuild.js'),('RENDER_QUALITY','render-quality.js'),('STATIC_LIGHTING','static-lighting.js'),('AUTO_EXPOSURE','auto-exposure.js'),('ENVIRONMENT','environment.js'),('INTERIOR','interior.js'),('DECOR_PRESET_A','decor-preset-a.js'),('APARTMENT_DECOR','apartment-decor.js'),('SETTINGS_STORAGE','settings-storage.js'),('APPRECIATION','appreciation.js')]:

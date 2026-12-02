@@ -1,0 +1,83 @@
+{
+  "cases": 10,
+  "comparisons": 288,
+  "comparison": {
+    "baseline": "ba58538",
+    "exposure": 0.6,
+    "cases": [
+      {
+        "family": "b",
+        "views": [
+          {
+            "version": "before",
+            "file": "pc-b-before-compare.webp",
+            "camera": [
+              8.023309917236116,
+              13.331046964181363,
+              13.506365225454065
+            ],
+            "fov": 43,
+            "exposure": 0.6
+          },
+          {
+            "version": "after",
+            "file": "pc-b-after-compare.webp",
+            "camera": [
+              8.023309917236116,
+              13.331046964181363,
+              13.506365225454065
+            ],
+            "fov": 43,
+            "exposure": 0.6
+          }
+        ]
+      },
+      {
+        "family": "c",
+        "views": [
+          {
+            "version": "before",
+            "file": "pc-c-before-compare.webp",
+            "camera": [
+              7.43145524803564,
+              12.249774010834335,
+              12.3681831692993
+            ],
+            "fov": 43,
+            "exposure": 0.6
+          },
+          {
+            "version": "after",
+            "file": "pc-c-after-compare.webp",
+            "camera": [
+              7.43145524803564,
+              12.249774010834335,
+              12.3681831692993
+            ],
+            "fov": 43,
+            "exposure": 0.6
+          }
+        ]
+      }
+    ],
+    "result": "passed"
+  },
+  "resources": [
+    "pc-b-before-compare.webp",
+    "pc-b-after-compare.webp",
+    "pc-b-west-building.webp",
+    "pc-b-east-building.webp",
+    "pc-b-east-floor.webp",
+    "mobile-b-west-floor.webp",
+    "mobile-b-east-building.webp",
+    "pc-b-west-balcony.webp",
+    "pc-c-before-compare.webp",
+    "pc-c-after-compare.webp",
+    "pc-c-west-building.webp",
+    "pc-c-east-building.webp",
+    "pc-c-east-floor.webp",
+    "mobile-c-west-floor.webp",
+    "mobile-c-east-building.webp",
+    "pc-c-west-balcony.webp"
+  ]
+}

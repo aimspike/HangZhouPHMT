@@ -2,6 +2,7 @@
 from pathlib import Path
 import json,re,hashlib,sys
 from wall_junctions import junction_fills
+from building_envelope import profile as envelope_profile
 ROOT=Path(__file__).resolve().parents[1]
 def sha(p):return hashlib.sha256((ROOT/p).read_text(encoding='utf-8').encode()).hexdigest()
 def assign(html,name,value):
@@ -49,11 +50,26 @@ def write_variants(base,preview=False):
                 m.setdefault('sunImage',m['image']);m.setdefault('sunBounceImage',m['image'])
         html=base
         for name,data in [('HOUSE_APARTMENT',config),('HOUSE_PLAN_LAYOUT',layout),('HOUSE_WALL_JUNCTIONS',junction_fills(layout)),('HOUSE_BAKED_LIGHTING',baked),('HOUSE_EAST_SOLAR',east),('HOUSE_STATIC_LIGHTING',static)]:html=assign(html,name,data)
-        environment=json.loads((ROOT/'src/site-environment.json').read_text(encoding='utf-8'));environment.update(middleApartment=True,apartmentCentre=environment['footprintCentre'],locationConfirmed=False)
+        environment=json.loads((ROOT/'src/site-environment.json').read_text(encoding='utf-8'))
+        envelope=envelope_profile(family)
+        environment.update(middleApartment=True,hostEnvelope=envelope,genericFootprint=environment['footprint'],genericFootprintCentre=environment['footprintCentre'],apartmentCentre=envelope['activeCentre'],footprintCentre=envelope['centre'],footprint=envelope['footprint'],locationConfirmed=False)
         html=assign(html,'HOUSE_SITE_ENVIRONMENT',environment)
         html=html.replace((ROOT/'plans/restored-floor-plan.svg').read_text(encoding='utf-8'),floor_svg(config,layout))
         html=html.replace('89-A',config['label']).replace('6.20 × 12.50 m',f'{config["width"]:.2f} × {config["depth"]:.2f} m')
-        html=html.replace('const building=createBuildingGhost(','const building=createApartmentBuildingGhost(')
+        html=html.replace('const building=createBuildingGhost(','const building=createRegisteredBuildingGhost(')
+        # A building inspection needs the actual selected facade at full
+        # height. The normal apartment view retains the user's section height.
+        replacements={
+            "const h=mode==='walk'?2.96:mode==='plan'?.18:cut;":"const h=mode==='walk'||buildingWide?2.96:mode==='plan'?.18:cut;",
+            "guard&&mode==='orbit'?Math.min(h,.38):h":"guard&&mode==='orbit'&&!buildingWide?Math.min(h,.38):h",
+            "function fitBuilding(){":"function fitBuilding(){updateCut();",
+            "function fitOverview(){":"function fitOverview(){updateCut();",
+            "environment.setOverview('apartment');setSelection(r);":"environment.setOverview('apartment');updateCut();setSelection(r);",
+            "cut=+e.target.value;updateCut();":"cut=+e.target.value;updateCut();environment.setOverview(buildingWide?'building':'apartment');",
+        }
+        for before,after in replacements.items():
+            if html.count(before)!=1:raise RuntimeError('Missing B/C envelope view integration: '+before)
+            html=html.replace(before,after)
         html=html.replace('restore(payload){const legacyBare=', 'restore(payload){if(apartment)return;const legacyBare=')
         destination=ROOT/f'work/apartment-preview/{family}' if preview else ROOT/f'docs/apartments/{family}';destination.mkdir(parents=True,exist_ok=True)
         (destination/'index.html').write_text(html,encoding='utf-8');(destination/'plans').mkdir(exist_ok=True);(destination/'plans/restored-floor-plan.svg').write_text(floor_svg(config,layout),encoding='utf-8')

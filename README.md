@@ -1,5 +1,7 @@
 # HangZhouPHMT · 项目说明与制作规范
 
+**B/C 中间套与整栋外表面对齐（2026-12-02）：[原图、配准示意与实际画面对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/middle-envelope/)**。89B / 65C 沿各自南侧轮廓定位，所选楼栋上下层外墙使用对应米制窗洞与阳台，整栋线框、邻户剖切和镜像同步；公共核心与具体楼号 / 门牌关系仍为示意。室内模型与全部烘焙资产保持，继续夜晚常亮和自适应曝光；只更新 main。
+
 **启动与效果审计（2026-12-01）：[完整在线报告与逐房间图册](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/audit-20261201/) · [问题、修复及验证记录](context/VISUAL_AUDIT_2026-12-01.md)**。修复大文件下载/后台等待期间的启动误报，复查三类户型及镜像；纠正B/C家具正反面、柜背外露、椅子朝向、厨房五金和C厨房开向，重新生成对应照明/AO/反射。任意改门态后的兼容照明仍与默认固定烘焙有质感差别，真机微信尚未验收。
 
 **当前图纸复审：[三户型图纸与建筑交付核对报告](references/phmt/plan-review-20261201/README.md)** · [在线报告](https://aimspike.github.io/HangZhouPHMT/preview/main/library/plan-review-20261201/) · [45页PDF](references/phmt/plan-review-20261201/plan-review.pdf)。含原始资料、审核平面及镜像、实黑结构待核图、四向外立面、改窗前后图和38项门窗/洞口清单。C餐厅北窗及左纵链2600/3100/3500/700以本次复审为准；承重性质与开发商交付规格待正式结构图、门窗表和合同确认。
