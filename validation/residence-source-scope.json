@@ -1,0 +1,41 @@
+{
+  "result": "passed",
+  "baseline": "29e9feb",
+  "protectedSourcePaths": [
+    "src/plan-layout.json",
+    "src/bake-source.json",
+    "src/baked-lighting.json",
+    "src/baked-lighting-east-solar.json",
+    "src/interior.js",
+    "src/decor-preset-a.js",
+    "assets/rebuild/models.json",
+    "assets/rebuild/material-assets.json",
+    "src/apartments/b/apartment.json",
+    "src/apartments/b/plan-layout.json",
+    "src/apartments/b/bake-source.json",
+    "src/apartments/b/baked-lighting.json",
+    "src/apartments/b/baked-east-solar.json",
+    "src/apartments/b/bake-manifest.json",
+    "src/apartments/c/apartment.json",
+    "src/apartments/c/plan-layout.json",
+    "src/apartments/c/bake-source.json",
+    "src/apartments/c/baked-lighting.json",
+    "src/apartments/c/baked-east-solar.json",
+    "src/apartments/c/bake-manifest.json"
+  ],
+  "unchangedAssets": {
+    "static-bake": 129,
+    "static-bake-east": 73,
+    "static-bake-c": 106,
+    "static-bake-c-east": 61
+  },
+  "BArchitectureAndBareSceneExactlyUnchanged": true,
+  "BChangedDecorRooms": [
+    "dining"
+  ],
+  "BWestEastBareLightingPayloadsExactlyUnchanged": true,
+  "COnlyInputSourceHashRefreshed": true,
+  "catalogueCount": 368,
+  "areaScope": "16 floor-18 source samples; other floors explicitly show an approximate same-column reference",
+  "orientation": "provisional model registration, not a confirmed numbered geographic standard-floor plan"
+}

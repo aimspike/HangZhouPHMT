@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "checkedOn": "2026-12-02",
+  "residentialFloors": [2, 24],
+  "units": ["01", "02", "03", "04"],
+  "count": 368,
+  "areaSampleFloor": 18,
+  "buildings": {
+    "1": {"middleFamily": "c", "areaSamples": [89.51, 66.56, 66.56, 89.51]},
+    "2": {"middleFamily": "b", "areaSamples": [89.50, 88.91, 88.91, 89.50]},
+    "3": {"middleFamily": "b", "areaSamples": [89.45, 88.86, 88.86, 89.45]},
+    "4": {"middleFamily": "c", "areaSamples": [89.30, 66.40, 66.40, 89.30]}
+  },
+  "evidence": {
+    "addresses": "TMSF visible sales grid: each building has 201–2404, four residential columns, 23 floors; 4×23×4=368, matching the notarial notice. First-floor non-standard entries excluded.",
+    "areas": "The sixteen 18th-floor room popovers were read by building and full address; other floors display an explicitly approximate reference area, not an individually verified measurement.",
+    "families": "Model correspondence inferred by the W01 edge/middle plans and the sales grid's outer 89sqm / inner 66sqm or 89sqm columns. A/B/C are project model names, not TMSF labels.",
+    "orientation": "01 west / 04 east and 02 west-middle / 03 east-middle are provisional model registration, anchored by the user's 1-1801 west-A default. A numbered geographic standard-floor plan is still missing.",
+    "unitField": "TMSF groups 1、2 and 3、4 under a property-building record, but popover addresses distinguish physical buildings; its internal '0' is not a verified numbered entrance unit."
+  },
+  "sources": [
+    {"id": "R01", "title": "透明售房网：1、2幢销控表", "url": "https://www.tmsf.com/newhouse/property_33_2629010860_control.htm?presellid=2628372407&buildingid=2628372771"},
+    {"id": "R02", "title": "透明售房网：3、4幢销控表", "url": "https://www.tmsf.com/newhouse/property_33_2629010860_control.htm?presellid=2628372407&buildingid=2628372408"},
+    {"id": "W01", "title": "2025外立面优化方案，第8—11页", "file": "references/phmt/window-change-2025/files/W01-facade-window-optimization-20250825.pdf"},
+    {"id": "S2", "title": "国立公证处：368套公开销售公告", "url": "https://www.hz-notary.com/lottery/detail_content?lotteryContent.id=5273cf95c5d84933990d8bc3f41161a4"}
+  ]
+}

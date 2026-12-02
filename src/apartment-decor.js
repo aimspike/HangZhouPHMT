@@ -72,7 +72,10 @@ function createApartmentDecor(options){
  function build(){if(built)return;built=true;
   if(apartment.id==='b'){
    add('living-sofa','living','sofa',[.085,4.65,.847,2.10],-Math.PI/2);add('coffee-table','living','coffee',[1.35,5.35,.60,.55]);add('tv-console','living','console',[3.068,5.20,.347,1.40],-Math.PI/2);tv('living',3.24,5.90,1.26,-Math.PI/2);
-   bench('dining',.085,2.90,.47,1.40,'west');add('dining-table','dining','dining-table',[.65,3.00,.75,1.20],0,.75);add('chair-left','dining','chair',[1.50,3.15,.563,.436],Math.PI/2);add('chair-right','dining','chair',[1.50,3.75,.563,.436],Math.PI/2);
+   // Keep the hall's full axis open. A two-seat breakfast booth against the
+   // kitchen's south wall also leaves the cross-route to the bedrooms open;
+   // loose chairs here would occupy that turn even with a clear east aisle.
+   bench('dining',1.55,2.535,1.10,.42);add('dining-table','dining','dining-table',[1.55,3.02,1.10,.65],Math.PI/2,.75);
    add('fridge','dining','fridge',[2.708,2.535,.707,.62],Math.PI);
    add('kitchen-sink','kitchen','kitchen-north',[1.585,.085,1.16,.665]);add('kitchen-cook','kitchen','kitchen-east',[2.745,.75,.67,1.615],-Math.PI/2,null,.0015);faucet(2.165,.1525,0);hood(3.415,1.95,-Math.PI/2);
    add('study-desk','study','study-desk',[7.285,1.80,.73,1.38],-Math.PI/2);add('study-chair','study','chair',[6.62,2.20,.563,.436],-Math.PI/2);

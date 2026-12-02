@@ -6,6 +6,7 @@ import base64
 import hashlib
 from wall_junctions import junction_fills
 from split_resources import publish,finish
+from building_envelope import profile as envelope_profile
 
 SOURCE = Path(__file__).resolve().parent
 ROOT = SOURCE.parent
@@ -19,7 +20,11 @@ if (building_profile['floorRange'][-1] != building_profile['maxFloors']
         or max(b['floors'] for b in building_profile['buildings']) != building_profile['maxFloors']):
     raise ValueError('Building floor range and maximum must agree')
 html = html.replace('/*__BUILDING_PROFILE__*/', json.dumps(building_profile, ensure_ascii=False).replace('</', '<\\/'))
+catalogue=json.loads((SOURCE/'residence-catalogue.json').read_text(encoding='utf-8'))
+html=html.replace('/*__RESIDENCE_CATALOGUE__*/',json.dumps(catalogue,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
 site_environment = json.loads((SOURCE/'site-environment.json').read_text(encoding='utf-8'))
+site_environment['residenceEnvelopes']={family:envelope_profile(family) for family in ['b','c']}
+site_environment['hostEnvelope']={**site_environment['residenceEnvelopes']['c'],'activeUnit':'a-west','activeCentre':[3.1,6.25]}
 floor_counts = {b['id']: b['floors'] for b in building_profile['buildings']}
 if set(floor_counts) != {b['id'] for b in site_environment['buildings']}:
     raise ValueError('Building profile and site environment must contain the same buildings')
