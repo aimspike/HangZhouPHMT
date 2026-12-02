@@ -46,6 +46,12 @@ body[data-mode=walk] .brand,body[data-mode=walk] .selection{background:#ffffffeb
 .bearing-legend{position:fixed;left:24px;bottom:64px;display:flex;align-items:center;gap:7px;padding:7px 10px;background:#ffffffed;border:1px solid #e1dfd8;border-radius:4px;font-size:10px;color:#704f43;z-index:3;pointer-events:none}.bearing-legend span{width:18px;height:6px;background:#b4513f}.bearing-legend[hidden]{display:none}@media(max-width:760px),(pointer:coarse){.bearing-legend{left:14px;bottom:calc(69px + var(--safe-bottom));font-size:9px;padding:6px 8px}}@media(max-height:520px) and (orientation:landscape){.bearing-legend{bottom:19px;left:12px}}
 @media(max-width:760px),(pointer:coarse){body[data-mode=plan] .selection,body[data-mode=plan] .status{display:none}body[data-mode=plan] .bearing-legend{bottom:calc(22px + var(--safe-bottom))}body[data-mode=plan] .bottombar{justify-content:flex-end}}
 </style>
+<style>
+.residence-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:2px 0 6px}
+.residence-field{display:grid;gap:4px;min-width:0;margin:0;font-size:11px;color:#738078}
+.residence-fields .finish-room{min-width:0;min-height:36px;margin:0;padding:5px 6px}
+@media(max-width:760px),(pointer:coarse){.residence-fields .finish-room{min-height:40px}}
+</style>
 </head>
 <body data-mode="orbit">
 <main id="viewport" aria-label="89-A 三维户型模型"><div class="loading" id="loading">正在构建模型…</div></main>
@@ -66,9 +72,11 @@ body[data-mode=walk] .brand,body[data-mode=walk] .selection{background:#ffffffeb
  <section id="roomSelection" aria-labelledby="roomSelectionTitle"><div class="section-title"><span id="roomSelectionTitle">房间选择</span><span id="roomFamilyLabel">89-A</span></div><div class="rooms" id="rooms" role="group" aria-label="当前户型房间"></div></section>
  <div class="divider"></div>
  <details class="panel-section" id="residenceSelection" open><summary>房屋选择</summary>
- <label class="edit-room-label" for="residenceBuilding">楼号</label><select id="residenceBuilding" class="finish-room" aria-label="楼号"></select>
- <label class="edit-room-label" for="residenceFloor">楼层</label><select id="residenceFloor" class="finish-room" aria-label="楼层"></select>
- <label class="edit-room-label" for="residenceUnit">户号</label><select id="residenceUnit" class="finish-room" aria-label="户号"></select>
+ <div class="residence-fields" role="group" aria-label="房屋地址">
+ <label class="residence-field" for="residenceBuilding"><span>楼号</span><select id="residenceBuilding" class="finish-room" aria-label="楼号"></select></label>
+ <label class="residence-field" for="residenceFloor"><span>楼层</span><select id="residenceFloor" class="finish-room" aria-label="楼层"></select></label>
+ <label class="residence-field" for="residenceUnit"><span>户号</span><select id="residenceUnit" class="finish-room" aria-label="户号"></select></label>
+ </div>
  <p class="finish-note" id="residenceDescription" aria-live="polite"></p>
  <p class="finish-note" id="residenceEvidence">住宅户号据公开销控表；模型按面积与户型图匹配。户号列的东西位置暂定，待带户号标准层图复核。</p>
  <div hidden><label for="apartmentFamily">内部户型</label><select id="apartmentFamily"><option value="a">A</option><option value="b">B</option><option value="c">C</option></select><label for="apartmentSide" id="apartmentSideLabel">内部朝向</label><select id="apartmentSide"><option value="west">西边套</option><option value="east">东边套</option></select></div></details>

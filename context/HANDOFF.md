@@ -2,6 +2,11 @@
 
 2026-12-02楼号纠正：当前采用北排西2东1、南排西3东4；1号楼东北靠诚业南路由用户确认，2/3/4按销售鸟瞰相邻关系暂定配准，未获正式门牌对照。G01/P03只提供工程号，不直接作为最终楼号；原图保留，旧复核结论撤销最终门牌用途。见[编号核对与原图问题](../references/phmt/building-number-20261202/README.md)。三维环境同步位置，室内/烘焙保持。
 
+当前补充（2026-12-02）：房屋选择区已收紧为楼号/楼层/户号三列，桌面36px、触屏40px点击高度，房间仍置顶。“显示家具”原来错误选择bare光照，与家装A墙面材质不匹配后退出固定烘焙；现改为按decorPreset选照明，显隐不重组atlas或固定反射，动态回退反射仍更新。墙线/家具/原照明资产不改、不重烘焙。本地及公开验收结果见本轮visibility/compact记录，当前任务在work/residence-selector连续编辑，勿改原main分叉。
+
+本地三户型×PC/390手机/WebKit/缺扩展12组，共112显隐状态/1344帧、隐藏时84灯态、真实毛坯/家装切换及自定义材质回退通过。固定曝光的天花均亮变化最大1.20%（家具/实时阴影像素允许改变），atlas/反射revision/光功率/材质/请求数保持；真实自适应曝光另验13帧/组，最大单帧0.00155EV。房屋三列13视口/户型检查通过，桌面高度208→91px、手机220→95px。B桌面/手机按需/热缓存/已访问离线、1514资源完整性、原模型烘焙未改、Pages11项通过。证据`furniture-visibility-lighting.json`、`furniture-visibility-resource-{loading,packages}.json`、`residence-compact-local.json`。手机/WebKit/缺扩展均为模拟。
+
+功能561e1ed已部署并公开复验：3个应用入口、worker/inventory和3个新bundle一致，1511未改资源沿用先前完整验收的hash。公开PC/390手机A/B/C共64显隐状态768帧、42灯态、材质回退/预设切换/曝光、用户3-402原URL36帧通过；房屋选择13组通过，证据`furniture-visibility-{deployment,lighting-public,user-url}.json`和`residence-compact-public.json`。release640878b保持，后续记录提交不改应用。
 
 功能726fba7b276eb336b320c4bc05664170946955f0已部署main（Actions46860776880）；公开三个应用入口按Pages隔离装配比对一致，1514个runtime资源115096770字节全量hash匹配，worker/inventory一致。公开PC/390手机共32组楼栋×户号切换通过，真实户号与模型/镜像/环境高度联动、跨页装修/时段/白天灯态/视图保留、夜晚常亮与无写入通过。报告43文件（42图）逐字节匹配，1280/390/320/740四宽各16组对比切换和8光照图通过。证据residence-{deployment,selector-public,report-public}.json。release仍640878b81259a5eceeb9f7caa5a9b27c6b33ae07。户号地理朝向仍暂定，面积精确记录限18层16样本，其他层为明确标注的同列参考。
 
