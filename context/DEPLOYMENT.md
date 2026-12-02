@@ -465,3 +465,5 @@ release仍640878b81259a5eceeb9f7caa5a9b27c6b33ae07，历史feature仍2bbbfe1c137
 公开验收：dfbf4f506046b9c9ef0a6a76270d6b02a9bc8d76已部署main。104资源逐项匹配，21页/18图、417资料/38来源、6CAD下载、四宽与来源入口通过；18图实际字体无互撞、无覆盖图像/墙门/楼栋、无越图框。13原JPEG字节不变。公开三应用入口按Pages隔离装配比对一致；release640878b保持。证据atlas-drafting-{public,deployment}.json及current-atlas-public.json。后续证据提交不改图册或应用。
 
 公开验收：报告提交af2df5f合并远程图册更新后，以8e320d308c47ab999119396c143fcee2ca04a1a2部署main，[Actions 46890554098](https://github.com/aimspike/HangZhouPHMT/actions/runs/46890554098)成功。在线报告443个内容文件及manifest与本地逐项匹配；1440/390/320/740四视口各6组昼夜户型对比、六类筛选、翻页及图片通过，0页面错误/横向溢出。公开三应用入口按Pages装配与审计基线一致，release仍640878b。证据validation/effect-audit-20261202-{report-local,report-public,deployment}.json。后续此证据提交不改变应用或报告内容。
+
+公开准备报告验收：d0d026aa50f33aa584a638441c3a7ca0dbd328af由Actions46910888948成功部署main，3个报告文件与本地hash一致，1440/390/320/740四宽无溢出，三项未解决事项/证据和看房链接正常。公开main metadata为d0d026a，正式release仍640878b。证据validation/release-preparation-20261202-{local,public,deployment,candidate}.json。此后验收记录提交不改候选应用或准备报告内容。

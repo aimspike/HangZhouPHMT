@@ -36,3 +36,5 @@
 ## 后续执行顺序
 
 处理剩余发布问题 → 固定新的候选SHA → 按受影响范围重验并核公开 → 制作最终视频/六宫格与变更说明 → 获得正式发布指令后快进release → 核对根站/预览两份metadata、全部当前资源及分享链接。回退参考为当前正式release `640878b81259a5eceeb9f7caa5a9b27c6b33ae07`；这里只记录，不执行回退或强推。
+
+公开准备报告验收：d0d026aa50f33aa584a638441c3a7ca0dbd328af由Actions46910888948成功部署main，3个报告文件与本地hash一致，1440/390/320/740四宽无溢出，三项未解决事项/证据和看房链接正常。公开main metadata为d0d026a，正式release仍640878b。证据validation/release-preparation-20261202-{local,public,deployment,candidate}.json。此后验收记录提交不改候选应用或准备报告内容。
