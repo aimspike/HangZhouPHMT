@@ -1,5 +1,9 @@
 # HangZhouPHMT · 项目说明与制作规范
 
+后续资源制作和发布统一遵循[网页资源标准](context/RESOURCE_STANDARD.md)：当前状态按需下载、hash缓存复用、显式版本编码、索引差分、选择性PNG无损压缩与兼容光照分包。每轮变更须量测实际传输，并核对原数值、相同机位画面、失败回退和公开部署。
+
+[第二轮资源优化实测与标准](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/resource-optimization/)：在第一轮按需拆分基础上，继续减少首开字节和改门回退请求；原模型、光照和几何数据保持。CI发布前检查版本化资源格式、引用完整、量化数组/光照索引往返及公共代码跨户型复用。
+
 最新开发：房屋入口采用楼号、楼层、户号，默认1-1801；89B餐区移至厨房南墙双人卡座，玄关通道让出。户表/模型匹配与待核朝向边界见[依据说明](context/RESIDENCE_CATALOGUE.md)，[实际前后画面报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/residence-dining/)。
 
 
@@ -108,8 +112,8 @@ GitHub 优先展示所浏览分支的 `.github/README.md`；仓库根首页采�
 | [src/wall_junctions.py](src/wall_junctions.py) | 网页与矢量图共用的 11 处直角补片 |
 | [src/roof_geometry.py](src/roof_geometry.py) | 从网页导出的屋顶轮廓生成烘焙遮挡体与贴图范围，含阳台顶板 |
 | [src/bake-source.json](src/bake-source.json) | 建筑烘焙几何快照，当前 134 mesh、屋顶 id 131；219张回退纹理 |
-| [src/build_house.py](src/build_house.py) | 将代码、依赖、图片及 219 张烘焙纹理内嵌到单 HTML |
-| [docs/index.html](docs/index.html) | 已构建的自包含网页与 Pages 入口 |
+| [src/build_house.py](src/build_house.py) | 校验模型/烘焙，生成轻量入口和按需hash资源；可额外导出单HTML |
+| [docs/index.html](docs/index.html) | Pages轻量入口，资源由同站runtime按需提供 |
 | [plans/](plans/) | 复原 SVG / PDF / PNG 平面图 |
 | [references/](references/) | 原始图纸、装修参考与可追溯小区资料 |
 | [assets/](assets/) | 处理后的公开图片、实际场景截图与宣传成品 |
@@ -122,7 +126,7 @@ GitHub 优先展示所浏览分支的 `.github/README.md`；仓库根首页采�
 
 ## 本地构建与预览
 
-Python 3.10+ 可直接构建 HTML，无需安装额外 Python 依赖：
+Python 3.10+ 与 Pillow 用于构建及PNG数值无损比较（仅开发依赖，不进入网页）：
 
 ```sh
 python src/build_house.py

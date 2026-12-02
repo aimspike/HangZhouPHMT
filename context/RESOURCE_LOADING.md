@@ -1,5 +1,7 @@
 # 按需资源与独立缓存
 
+长期制作和验收规范见[RESOURCE_STANDARD.md](RESOURCE_STANDARD.md)，覆盖下文初版实现。当前manifest v2：原量化模型用`model-bytes-v1`传输，家具索引用`delta-int32-v1`，兼容光照在需要时取`image-pack-v1`通道分包；均在加载层还原原数据。PNG在构建传输层逐文件选择更小的无损版本，原烘焙文件不变。metadata/引擎/common并行获取、按顺序执行，索引与模型并取。三户型common复用同一URL，首次记住页面直接传已有HTML，不再补下载。缓存更新为180MiB/2048条、最近使用与核心代码优先，支持`.bin`包。冷/热/像素与公开传输以本轮`resource-optimization`证据为准。
+
 2026-12-02用户要求拆分资源、按当前需要下载、独立缓存，以降低网页打开时下载压力。该要求覆盖此前单HTML自包含；运行资源仍全部同站提供，无CDN。保存/账号仍`enabled:false`，CacheStorage仅存网页资产，不存用户会话或设置。
 
 `python src/build_house.py`仍先校验原始烘焙、模型和纹理输入hash。`split_resources.py`从完整构建数据抽出相同内容，输出A/B/C轻量HTML和`docs/runtime/{kind}-{sha256前20位}.{ext}`。图片从base64恢复原PNG字节，模型保留原量化数组；三套户型共用相同引擎、普通逻辑、模型和贴图。构建索引`docs/resource-inventory.json`包含完整SHA256/体积，发布时与HTML及worker一起拷贝；禁止只发布入口HTML。`--standalone`额外在`work/resource-build/`生成单文件，供归档/效果比较，不把它发到站点。

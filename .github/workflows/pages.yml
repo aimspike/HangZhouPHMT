@@ -43,6 +43,8 @@ jobs:
           persist-credentials: false
       - name: Validate site assembly
         run: python3 -m unittest discover -s main/validation -p test_pages_assembly.py -v
+      - name: Validate versioned resource contracts
+        run: python3 main/validation/verify_resource_packages.py --content-only
       - name: Assemble release and previews
         env:
           HAS_QUALITY_FEATURE: ${{ steps.feature.outputs.exists }}

@@ -1,5 +1,7 @@
 # 项目工作指引
 
+- 2026-12-02资源优化长期标准：后续网页、户型、家装和资源制作必须遵循`context/RESOURCE_STANDARD.md`。传输层采用显式版本、家具索引差分、选择性PNG像素无损重压缩、模型原字节传输及兼容光照按通道合包；引擎/metadata并取、模型/索引并取，相同公共代码跨户型同URL。验证真实公开编码/下载量、完整hash、冷/热/断网/失败和同机位像素，不改原模型/烘焙数值，不恢复账号设置保存。该标准覆盖下方历史单HTML限制。
+
 - 2026-12-02显示家具与光照：`showFurniture`仅控制家具显隐，固定照明/AO/反射按`decorPreset`选择，隐藏家装A不能切到毛坯烘焙。固定态显隐不重组光照atlas或重载反射；门/材质/顶面变化仍按原规则回退，动态反射仍更新。房屋选择楼号/楼层/户号同排三列，桌面点击高度36px、触屏40px，房间选择保持首区。验证`verify-furniture-visibility-lighting.cjs`；纯渲染/UI不重烘焙。
 
 - 本轮真实地址联动后A也采用同源四户外壳，环境约89k/74k（桌面/手机），B约95k/81k，C约89k/75k；新的共用外壳上限120k三角形/200对象覆盖A/B/C，替代A旧通用外壳60k限制。实测对象/几何与缺ANGLE合并回退须验；真机帧率/发热未验，不能由预算通过代称。
@@ -25,7 +27,7 @@
 先阅读 `context/HANDOFF.md`、`context/REQUIREMENTS.md` 和 `README.md`。
 
 - `src/house.template.html` 为主模板，`src/interior.js` 管理分房间材质、门与整栋透明结构；`src/environment.js` 管理室外环境。
-- `python src/build_house.py` 生成 `docs/index.html`，最终页面必须保持单 HTML、自包含、无 CDN、无外部资源请求。
+- `python src/build_house.py` 生成 `docs/index.html` 与同站按需hash资源，在线版无CDN/站外运行请求；`--standalone`额外导出work中的离线单HTML。依照`context/RESOURCE_STANDARD.md`验证传输与画面。
 - 编辑源码后重新构建。不要只改生成的 HTML。
 - 用户要求：每次修改完成后，进行对应验证，提交 Git 并推送到 GitHub。`main` 为开发分支，展示页变更需同步更新 `docs/index.html` 并检查 `https://aimspike.github.io/HangZhouPHMT/preview/main/` 测试部署；`release` 为正式发布分支，正式网址始终使用它的 `docs/` 内容。常规开发只推送 `main`，用户要求正式发布时才将已验证的 `main` 合入 `release`，不要自动将每次开发改动发布到正式版。发布流程见 `context/DEPLOYMENT.md`。
 - 所有墙体必须横平竖直；照片的斜线是纸面褶皱。

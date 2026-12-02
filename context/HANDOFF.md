@@ -1,5 +1,11 @@
 # Codex 续接上下文
 
+## 第二轮资源传输优化与长期标准（2026-12-02）
+
+用户要求实施资源分类报告建议并作为后续制作标准。先获用户授权保留历史merge本地床头验证与远程main，解决DEPLOYMENT文档冲突。`split_resources.py`保留原烘焙/模型输入，家具索引delta-int32、量化模型PHMTZP1内置zlib、PNG逐图选择更小像素无损版本、兼容回退按基础/侧太阳/反弹256KiB左右分包；loader在纹理创建前还原原PNG URL，UV/纹理参数不变。引擎/common/metadata并取、模型/索引并取；common统一暂停设置导出文件名以复用URL。首次HTML直接交worker缓存，去重复下载；资源缓存180MiB/2048条、批次近似LRU/核心代码优先。pako2.1.0随同站common提供，不依赖CDN/DecompressionStream/服务器bin gzip，许可保留。
+
+40模型LOD原量化字节、6份家具光照索引往返一致；1411个原PNG像素字节一致，传输选择合计省约5.04MB全状态数据。原几何/门/家具/烘焙未改，无需重烘焙。`RESOURCE_STANDARD.md`约束后续制作，AGENTS/README/RESOURCE_LOADING链接，Pages CI增加资源格式/引用/数组往返/公共代码复用检查。验证与实际字节见`resource-optimization.json`，同机位/曝光/天空时间24画布对比，最严格结果逐项保留；模拟不称真机。报告`quality-report/resource-optimization/`。仅main，公开部署完成后补证据，release保持。
+
 当前补充（2026-12-02）：房屋选择区已收紧为楼号/楼层/户号三列，桌面36px、触屏40px点击高度，房间仍置顶。“显示家具”原来错误选择bare光照，与家装A墙面材质不匹配后退出固定烘焙；现改为按decorPreset选照明，显隐不重组atlas或固定反射，动态回退反射仍更新。墙线/家具/原照明资产不改、不重烘焙。本地及公开验收结果见本轮visibility/compact记录，当前任务在work/residence-selector连续编辑，勿改原main分叉。
 
 本地三户型×PC/390手机/WebKit/缺扩展12组，共112显隐状态/1344帧、隐藏时84灯态、真实毛坯/家装切换及自定义材质回退通过。固定曝光的天花均亮变化最大1.20%（家具/实时阴影像素允许改变），atlas/反射revision/光功率/材质/请求数保持；真实自适应曝光另验13帧/组，最大单帧0.00155EV。房屋三列13视口/户型检查通过，桌面高度208→91px、手机220→95px。B桌面/手机按需/热缓存/已访问离线、1514资源完整性、原模型烘焙未改、Pages11项通过。证据`furniture-visibility-lighting.json`、`furniture-visibility-resource-{loading,packages}.json`、`residence-compact-local.json`。手机/WebKit/缺扩展均为模拟。
