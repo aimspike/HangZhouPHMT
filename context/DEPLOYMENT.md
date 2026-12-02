@@ -383,3 +383,12 @@ T06为待开始，保存/账号同步重新设计与恢复需用户新要求。r
 [完整效果报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/audit-20261201/)含236张实际画布及10组前后比较，公开四宽度各60筛选组/236图片、250资源逐字节匹配与链接检查通过。单图CDN503有限重试后恢复；Actions API403限流，以实际部署内容核验。证据为`validation/visual-audit-deployment.json`、`visual-audit-public.json`、`visual-audit-report-public.json`；完整问题/边界见[审计记录](VISUAL_AUDIT_2026-12-01.md)。任意门态兼容照明质感差异、真机验收及首次大文件下载成本保持明示。
 
 仅main，release仍640878b81259a5eceeb9f7caa5a9b27c6b33ae07、feature仍2bbbfe1c13700cc27f86f6b1c363ddb5d8dd25e4，公开元数据未变。后续证据提交不改变已验证应用、烘焙与报告画布。
+
+
+## 2026-12-02 · 三维自动曝光与夜晚常亮公开验证
+
+功能提交`4a089ef5f40e6228bfdb7e0655a3afbfbe799602`已部署main。三维/室内夜晚常亮、禁用关灯；白天手动灯态保留；三维按当前户型投影范围平滑测光，整栋/小区全景测光，二维固定曝光。三套公开HTML与本地Pages装配逐字节一致，见`validation/orbit-deployment.json`。公开Chrome桌面/390手机模拟的A/B/C六页启动、三维/室内互切、夜晚锁定、白天手动、测光/静态照明、全部纹理、屋顶/建筑快照/0写入/0外部请求通过，见`orbit-public.json`。
+
+[实际三维前后比较](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/orbit-exposure.html)共24张WebGL画布/12对，公开四宽度1280/390/320/740各12组切换，26资源逐字节与hash一致，见`orbit-report-public.json`。原in-app标签页当前为65C原图3栋，已实际reload确认三维夜景开灯及室内常亮；没有强行改回历史B网址。原建筑/家具与全部离线烘焙不改，保存/账号同步继续暂停，模拟不称真机验收。
+
+release仍640878b81259a5eceeb9f7caa5a9b27c6b33ae07，历史feature仍2bbbfe1c13700cc27f86f6b1c363ddb5d8dd25e4，公开元数据一致。本次后续证据提交不改已验应用、报告或烘焙。

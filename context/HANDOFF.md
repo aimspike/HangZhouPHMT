@@ -6,7 +6,7 @@
 
 auto-exposure.configure增加mode；三维中间调目标.46、夜晚曝光.30–1.55、正午.30–1.60、晨昏.30–2.40，室内仍.53及原范围。普通三维按当前户型八角点投影范围测光，整栋/小区用全景测光，避免周边楼体压暗当前房间。三维/室内均active，互切不跳设曝光；模式加入稳定签名、保留450ms照明就绪等待和.42/.65 EV每秒限速。二维仍.87。夜晚updateLighting统一checked/disabled，“常亮”及说明；白天解锁手动开关。旧night/off仅显示开灯不改缓存，恢复顺序先选已保存时段再分发控件事件，防止默认night把旧白天off误改为on。主界面灯状态三维也显示；楼栋/小区按钮下移，避免与新状态重叠。
 
-实际WebGL验证verify-orbit-exposure覆盖三户型×桌面/390手机/WebKit/缺扩展12环境，21362帧最大相邻EV步长0.02535；四时段、夜晚禁用/拒绝旧change、白天手动/模式房间切换、两镜像、屋顶/建筑快照与0写入/0外部请求通过。verify-night-controls用有效schema缓存验证night/off与noon/off、morning/on只读恢复，320竖屏/740横屏无遮挡与键盘、整栋/小区测光通过。原室内曝光/画质/HDR/depth兼容、单HTML及主界面灯控回归见orbit-*.json与night-controls.json。报告quality-report/orbit-exposure.html为24张实际画布、12对同机位夜晚/正午比较，三套户型与桌面/手机均含，修复后曝光稳定，无后期调亮。模拟不代表真机；保存账号仍暂停，正式release不推进。公开验收待提交后补记。
+实际WebGL验证verify-orbit-exposure覆盖三户型×桌面/390手机/WebKit/缺扩展12环境，21362帧最大相邻EV步长0.02535；四时段、夜晚禁用/拒绝旧change、白天手动/模式房间切换、两镜像、屋顶/建筑快照与0写入/0外部请求通过。verify-night-controls用有效schema缓存验证night/off与noon/off、morning/on只读恢复，320竖屏/740横屏无遮挡与键盘、整栋/小区测光通过。原室内曝光/画质/HDR/depth兼容、单HTML及主界面灯控回归见orbit-*.json与night-controls.json。报告quality-report/orbit-exposure.html为24张实际画布、12对同机位夜晚/正午比较，三套户型与桌面/手机均含，修复后曝光稳定，无后期调亮。模拟不代表真机；保存账号仍暂停，正式release不推进。功能4a089ef已部署main，三套HTML与Pages装配逐字节一致；公开PC/390手机A/B/C六页夜晚锁定、白天手动、三维/室内互切、曝光/烘焙/纹理/屋顶/快照/0写入/0外部请求通过，报告四宽度12对/26资源一致，见orbit-deployment/public/report-public.json。原in-app当前C户型已实际reload确认常亮及夜景。
 
 ## 先预设方案、后自定义编辑（2026-12-02）
 
