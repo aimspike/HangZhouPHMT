@@ -6,7 +6,11 @@
  $('sidebar').hidden=true;$('settings').setAttribute('aria-expanded','false');
  var boot=window.houseBoot={ready:false,failed:false,stage:'download',documentReady:false,activeMs:0,slow:false,error:null};
  function loading(text){if(!boot.ready&&!boot.failed){$('loading').style.display='block';$('loading').textContent=text;}}
- boot.phase=function(stage){boot.stage=stage;active=0;last=performance.now();loading(stage==='download'?'正在加载户型与内嵌资源…':stage==='scene'?'正在构建三维模型…':'正在准备首帧画面…');};
+ boot.phase=function(stage){boot.stage=stage;active=0;last=performance.now();loading(stage==='download'||stage==='resources'?'正在加载当前户型资源…':stage==='scene'?'正在构建三维模型…':'正在准备首帧画面…');};
+ boot.resourceProgress=function(state){if(!boot.ready&&boot.stage==='resources')loading('正在加载当前所需资源 · '+state.completed+' 项完成'+(state.pending?'，请稍候…':''));};
+ boot.resourceLoading=function(text){$('loading').style.display='block';$('loading').textContent=text;};
+ boot.resourceDone=function(){if(boot.ready&&!boot.failed)$('loading').style.display='none';};
+ boot.resourceError=function(text){window.showHouseError(text);};
  boot.complete=function(){if(boot.failed)return;boot.ready=true;boot.stage='ready';boot.activeMs=active;$('loading').style.display='none';$('error').style.display='none';};
  boot.recover=function(){boot.failed=false;boot.error=null;boot.stage=boot.ready?'ready':'first-frame';active=0;last=performance.now();$('error').style.display='none';};
  window.showHouseError=function(message){boot.failed=true;boot.stage='failed';boot.error=message;$('loading').style.display='none';$('error').style.display='flex';$('errorText').textContent=message;};
@@ -20,7 +24,8 @@
   if(boot.ready||boot.failed){clearInterval(timer);return;}
   // Streaming HTML can spend minutes between the shell and the main script.
   // Do not start a graphics watchdog until parsing is complete and visible.
-  if(document.readyState==='loading'){boot.stage='download';boot.slow=true;loading('正在加载户型与内嵌资源，请稍候…');return;}
+  if(document.readyState==='loading'){boot.stage='download';boot.slow=true;loading('正在加载户型页面，请稍候…');return;}
+  if(boot.stage==='resources'&&window.houseResources?.diagnostics.pending){active=0;return;}
   if(document.hidden)return;
   active+=dt;boot.activeMs=active;
   if(active>15000){boot.slow=true;loading('三维画面准备中，首次打开可能需要更长时间…');}

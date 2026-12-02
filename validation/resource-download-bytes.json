@@ -1,0 +1,73 @@
+{
+  "baseline": "e90273c",
+  "encoding": "gzip for HTML/JS/JSON, original PNG bytes; server-side sent-byte log, HTTP cache disabled",
+  "cases": [
+    {
+      "family": "a",
+      "old-a": {
+        "wireBytes": 36892128,
+        "uncompressedBytes": 57956452,
+        "requests": 1
+      },
+      "new-bare": {
+        "wireBytes": 4186824,
+        "uncompressedBytes": 5196790,
+        "requests": 20,
+        "repeatWireBytes": 51279,
+        "repeatRuntimeRequests": 0
+      },
+      "new-a": {
+        "wireBytes": 9047411,
+        "uncompressedBytes": 15818144,
+        "requests": 44,
+        "repeatWireBytes": 51279,
+        "repeatRuntimeRequests": 0
+      }
+    },
+    {
+      "family": "b",
+      "old-a": {
+        "wireBytes": 38327663,
+        "uncompressedBytes": 58736279,
+        "requests": 1
+      },
+      "new-bare": {
+        "wireBytes": 4673295,
+        "uncompressedBytes": 5635093,
+        "requests": 20,
+        "repeatWireBytes": 44059,
+        "repeatRuntimeRequests": 0
+      },
+      "new-a": {
+        "wireBytes": 8785495,
+        "uncompressedBytes": 14672078,
+        "requests": 42,
+        "repeatWireBytes": 44059,
+        "repeatRuntimeRequests": 0
+      }
+    },
+    {
+      "family": "c",
+      "old-a": {
+        "wireBytes": 32495879,
+        "uncompressedBytes": 50842576,
+        "requests": 1
+      },
+      "new-bare": {
+        "wireBytes": 3744221,
+        "uncompressedBytes": 4680280,
+        "requests": 20,
+        "repeatWireBytes": 43820,
+        "repeatRuntimeRequests": 0
+      },
+      "new-a": {
+        "wireBytes": 7630893,
+        "uncompressedBytes": 13185616,
+        "requests": 40,
+        "repeatWireBytes": 43820,
+        "repeatRuntimeRequests": 0
+      }
+    }
+  ],
+  "result": "passed"
+}

@@ -1,5 +1,19 @@
 # Codex 续接上下文
 
+## 拆分资源与按需缓存（2026-12-02）
+
+用户明确要求拆分资源＋按当前需要下载＋独立缓存，覆盖旧单HTML规则。开始main干净并成功pull --ff-only。`split_resources.py`在原构建校验后将内嵌数据转为内容hash独立文件，`docs/runtime/`共享引擎/common、40个原模型LOD、去重原PNG和各户型metadata；PNG逐字节/模型量化数据不改。A/B/C shell约174/137/135KB，资源完整索引`docs/resource-inventory.json`。`--standalone`只额外输出work/resource-build便于比对，站点不发布大单文件。
+
+`resource-loader.js`同站4并发JSON/代码队列，先注册scope内worker后加载小metadata/engine/common；当前家装A才加载当前设备LOD模型和对应家具索引（B不含未用sideboard/pendant，C另不含study-desk），毛坯不取模型。动态切家装捕获UI事件，完成后才建家具，异常保留毛坯和可重试入口。初始缓存A装修只读识别guest/account，settings-storage仍enabled:false。PBR仍按material使用时TextureLoader取图，初始毛坯跳过暂存默认木材贴图；图、模型、家具索引未动原源。
+
+`static-lighting.js`按非零天空/太阳/灯权重取PNG，夜间不取日光，关灯不取灯基底；反射进室内按当前房间单独取。固定默认态不用219/216/159兼容图；改门/材质/隐藏顶后`houseFallbackLighting`延迟取当前侧/昼夜所需兼容图，旧固定光照等待新图完成再切回退，曝光等待loading状态。uv2映射保留。所有canonical烘焙、室内几何/门/家具/太阳不改。
+
+`resource-sw.js`按部署路径隔离CacheStorage：只缓存实际请求的hash资源（180MiB/420条近似FIFO，12个新请求后维护），不预缓存全站；命中cache-first，不受HTML更新影响。页面network-first带8秒限时、失败回退已访问页缓存；首次控制后单独记住小HTML，离线不检查worker更新。缓存quota/拒绝回退network，失败响应不缓存；gzip响应重新封装时移除encoding/length防重复解压。main worker scope不碰release/feature。未访问状态离线无保证，Windows WebKit offline transport有internal error，测试只认其在线缓存和渲染。
+
+本地验证资源包1513文件/约115.4MB（全站所有状态总量，不是首开量）、40个模型LOD原字节及所有烘焙输入保持。PC/390、740缺ANGLE-HDR-depth、WebKit、禁用Service Worker的A/B/C均检查当前包、LOD、两镜像/昼夜、房间反射、兼容图延迟、缓存及屋顶/快照/0写入/0站外依赖；WebKit不断言Playwright的fromServiceWorker标记，仅核CacheStorage内容，离线导航internal error如实列未验。缓存拒绝/503/16秒延迟/家具重试、guest/account保存只读、房间导航PC/手机6页232次点击和Pages11项通过。三套当前构建嵌入版vs分包同机位/曝光画布像素差0。光照换状态保留上个已完成atlas，数据到齐才切换，测光期间等待，不显示空兼容黑图。
+
+实测基线e90273c，gzip本地HTTP服务器发送字节（普通HTTP cache禁用、worker保留）：A旧36.89MB→家装9.05MB/毛坯4.19MB，B38.33→8.79/4.67，C32.50→7.63/3.74；家装降75.5/77.1/76.5%。二次访问约51.3/44.1/43.8KB，runtime网络请求0。用于量测的8888审计server/日志在work；不把字节等同固定秒数或真机性能。报告`quality-report/resource-loading/`四视口及5资源匹配；公开验收待提交后补记。
+
 ## 房间选择置顶、移除楼层与透明楼栋（2026-12-02）
 
 用户要求房间选择放最顶、按实际房间选择，去掉“楼层与透明楼栋”。开始main干净，按git-sync-before-feature成功pull --ff-only。设置标题后首区为房间选择，直接用各户型rooms除equipment生成：A10/B11/C8，补回A过道、B/C玄关和B过道；设备平台不作为房间入口。按钮增加aria-pressed，选房间同步材质编辑房间和选中状态。户型/朝向独立保留在下一节。

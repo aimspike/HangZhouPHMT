@@ -3,6 +3,7 @@ from pathlib import Path
 import json,re,hashlib,sys
 from wall_junctions import junction_fills
 from building_envelope import profile as envelope_profile
+from split_resources import publish
 ROOT=Path(__file__).resolve().parents[1]
 def sha(p):return hashlib.sha256((ROOT/p).read_text(encoding='utf-8').encode()).hexdigest()
 def assign(html,name,value):
@@ -71,5 +72,6 @@ def write_variants(base,preview=False):
             html=html.replace(before,after)
         html=html.replace('restore(payload){const legacyBare=', 'restore(payload){if(apartment)return;const legacyBare=')
         destination=ROOT/f'work/apartment-preview/{family}' if preview else ROOT/f'docs/apartments/{family}';destination.mkdir(parents=True,exist_ok=True)
-        (destination/'index.html').write_text(html,encoding='utf-8');(destination/'plans').mkdir(exist_ok=True);(destination/'plans/restored-floor-plan.svg').write_text(floor_svg(config,layout),encoding='utf-8')
-        print(f'Built {family} ({len(html.encode()):,} bytes)'+(' preview' if preview else ''))
+        if '--standalone' in sys.argv:(ROOT/f'work/resource-build/{family}-standalone.html').write_text(html,encoding='utf-8')
+        (destination/'index.html').write_text(html if preview else publish(html,family),encoding='utf-8',newline='\n');(destination/'plans').mkdir(exist_ok=True);(destination/'plans/restored-floor-plan.svg').write_text(floor_svg(config,layout),encoding='utf-8')
+        print(f'Built {family} ({(destination/"index.html").stat().st_size:,} byte shell)'+(' preview' if preview else ''))

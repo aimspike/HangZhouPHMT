@@ -5,6 +5,7 @@ import json
 import base64
 import hashlib
 from wall_junctions import junction_fills
+from split_resources import publish,finish
 
 SOURCE = Path(__file__).resolve().parent
 ROOT = SOURCE.parent
@@ -81,13 +82,17 @@ for marker, filename in [('REBUILD_MODELS','models.json'),('REBUILD_MATERIALS','
 html = html.replace('/*__MOBILE_CHECK__*/', (SOURCE/'mobile-check.js').read_text(encoding='utf-8').replace('</script', '<' + chr(92) + '/script'))
 if '/*__' in html:
     raise RuntimeError('Unresolved template marker')
-(OUTPUT/'index.html').write_text(html, encoding='utf-8')
+(ROOT/'work/resource-build').mkdir(parents=True,exist_ok=True)
+if '--standalone' in __import__('sys').argv:
+    (ROOT/'work/resource-build/89a-standalone.html').write_text(html,encoding='utf-8')
+(OUTPUT/'index.html').write_text(publish(html), encoding='utf-8',newline='\n')
 (OUTPUT/'.nojekyll').touch()
 (OUTPUT/'plans').mkdir(exist_ok=True)
 for extension in ['svg','pdf','png']:
     shutil.copy2(ROOT/('plans/restored-floor-plan.'+extension), OUTPUT/'plans'/('restored-floor-plan.'+extension))
-print(f'Built {OUTPUT / "index.html"} ({len(html.encode("utf-8")):,} bytes)')
+print(f'Built {OUTPUT / "index.html"} ({(OUTPUT/"index.html").stat().st_size:,} byte shell)')
 
 from apartment_build import write_variants
 import sys
 write_variants(html,preview="--preview-apartments" in sys.argv)
+finish()

@@ -69,6 +69,21 @@ class PagesAssemblyTests(unittest.TestCase):
             self.assertIn('[main 测试]', html)
         self.assertEqual((self.output / 'index.html').read_bytes(), (self.release / 'docs/index.html').read_bytes())
 
+    def test_split_resources_remain_inside_the_preview(self):
+        runtime=self.main/'docs/runtime';runtime.mkdir()
+        (runtime/'engine-01234567890123456789.js').write_text('shared engine',encoding='utf-8')
+        (self.main/'docs/resource-sw.js').write_text('same-scope worker',encoding='utf-8')
+        html=self.main/'docs/index.html';html.write_text(html.read_text()+"<script>const resourceRoot='./runtime/';</script>",encoding='utf-8')
+        folder=self.main/'docs/apartments/b';folder.mkdir(parents=True)
+        (folder/'index.html').write_text(html.read_text().replace("'./runtime/'","'../../runtime/'"),encoding='utf-8')
+        self.assemble()
+        preview=self.output/'preview/main'
+        self.assertEqual((preview/'runtime/engine-01234567890123456789.js').read_bytes(),(runtime/'engine-01234567890123456789.js').read_bytes())
+        self.assertIn("'../../runtime/'",(preview/'apartments/b/index.html').read_text())
+        self.assertFalse((self.output/'runtime').exists())
+        self.assertFalse((self.output/'resource-sw.js').exists())
+        self.assertEqual((preview/'resource-sw.js').read_text(),'same-scope worker')
+
     def test_invalid_apartment_marker_fails_before_output(self):
         folder = self.main / 'docs/apartments/b'
         folder.mkdir(parents=True)
