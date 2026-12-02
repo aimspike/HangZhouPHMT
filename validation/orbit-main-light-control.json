@@ -1,0 +1,1495 @@
+{
+  "url": "http://127.0.0.1:8887/docs/",
+  "scope": "Actual main-interface checkbox and time buttons; real WebGL1 desktop and simulated touch/WeChat/WebKit",
+  "cases": [
+    {
+      "id": "pc",
+      "width": 1280,
+      "height": 900,
+      "states": [
+        {
+          "time": "morning",
+          "auto": {
+            "time": "morning",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "morning",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.0923787598847805
+            },
+            "updates": 3,
+            "revision": 27
+          },
+          "manual": {
+            "time": "morning",
+            "on": true,
+            "label": "已开",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "morning",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.0923787598847805
+            },
+            "updates": 4,
+            "revision": 30
+          },
+          "reset": {
+            "time": "morning",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "morning",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.0923787598847805
+            },
+            "updates": 5,
+            "revision": 32
+          }
+        },
+        {
+          "time": "noon",
+          "auto": {
+            "time": "noon",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "noon",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.1491360045492465
+            },
+            "updates": 6,
+            "revision": 34
+          },
+          "manual": {
+            "time": "noon",
+            "on": true,
+            "label": "已开",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "noon",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.1491360045492465
+            },
+            "updates": 7,
+            "revision": 37
+          },
+          "reset": {
+            "time": "noon",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "noon",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.1491360045492465
+            },
+            "updates": 8,
+            "revision": 39
+          }
+        },
+        {
+          "time": "dusk",
+          "auto": {
+            "time": "dusk",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "dusk",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.1140152199283608
+            },
+            "updates": 9,
+            "revision": 41
+          },
+          "manual": {
+            "time": "dusk",
+            "on": true,
+            "label": "已开",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "dusk",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.1140152199283608
+            },
+            "updates": 10,
+            "revision": 44
+          },
+          "reset": {
+            "time": "dusk",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "dusk",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.1140152199283608
+            },
+            "updates": 11,
+            "revision": 46
+          }
+        },
+        {
+          "time": "night",
+          "auto": {
+            "time": "night",
+            "on": true,
+            "label": "常亮",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "night",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.1750082963620647
+            },
+            "updates": 12,
+            "revision": 48
+          },
+          "lockedOn": true
+        }
+      ],
+      "crossTimeReset": true,
+      "manualChoiceRetainedAcrossRoomsAndModes": true,
+      "keyboardToggle": true,
+      "layout": {
+        "box": {
+          "x": 1120,
+          "y": 160,
+          "width": 136,
+          "height": 40
+        },
+        "covered": false,
+        "overflow": false
+      },
+      "snapshotMatches": true
+    },
+    {
+      "id": "mobile",
+      "width": 390,
+      "height": 844,
+      "mobile": true,
+      "states": [
+        {
+          "time": "morning",
+          "auto": {
+            "time": "morning",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "morning",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.0817766371817155
+            },
+            "updates": 3,
+            "revision": 27
+          },
+          "manual": {
+            "time": "morning",
+            "on": true,
+            "label": "已开",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "morning",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.0817766371817155
+            },
+            "updates": 4,
+            "revision": 30
+          },
+          "reset": {
+            "time": "morning",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "morning",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.0817766371817155
+            },
+            "updates": 5,
+            "revision": 32
+          }
+        },
+        {
+          "time": "noon",
+          "auto": {
+            "time": "noon",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "noon",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.0817766371817155
+            },
+            "updates": 6,
+            "revision": 34
+          },
+          "manual": {
+            "time": "noon",
+            "on": true,
+            "label": "已开",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "noon",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.0817766371817155
+            },
+            "updates": 7,
+            "revision": 37
+          },
+          "reset": {
+            "time": "noon",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "noon",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.0817766371817155
+            },
+            "updates": 8,
+            "revision": 39
+          }
+        },
+        {
+          "time": "dusk",
+          "auto": {
+            "time": "dusk",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "dusk",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.0817766371817155
+            },
+            "updates": 9,
+            "revision": 41
+          },
+          "manual": {
+            "time": "dusk",
+            "on": true,
+            "label": "已开",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "dusk",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.0817766371817155
+            },
+            "updates": 10,
+            "revision": 44
+          },
+          "reset": {
+            "time": "dusk",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "dusk",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.0817766371817155
+            },
+            "updates": 11,
+            "revision": 46
+          }
+        },
+        {
+          "time": "night",
+          "auto": {
+            "time": "night",
+            "on": true,
+            "label": "常亮",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "night",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.0817766371817155
+            },
+            "updates": 12,
+            "revision": 48
+          },
+          "lockedOn": true
+        }
+      ],
+      "crossTimeReset": true,
+      "manualChoiceRetainedAcrossRoomsAndModes": true,
+      "keyboardToggle": true,
+      "layout": {
+        "box": {
+          "x": 250,
+          "y": 249,
+          "width": 128,
+          "height": 42
+        },
+        "covered": false,
+        "overflow": false
+      },
+      "snapshotMatches": true
+    },
+    {
+      "id": "compact",
+      "width": 320,
+      "height": 740,
+      "mobile": true,
+      "states": [
+        {
+          "time": "morning",
+          "auto": {
+            "time": "morning",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "morning",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.0855249876483692
+            },
+            "updates": 3,
+            "revision": 27
+          },
+          "manual": {
+            "time": "morning",
+            "on": true,
+            "label": "已开",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "morning",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.0855249876483692
+            },
+            "updates": 4,
+            "revision": 30
+          },
+          "reset": {
+            "time": "morning",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "morning",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.0855249876483692
+            },
+            "updates": 5,
+            "revision": 32
+          }
+        },
+        {
+          "time": "noon",
+          "auto": {
+            "time": "noon",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "noon",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.0855249876483692
+            },
+            "updates": 6,
+            "revision": 34
+          },
+          "manual": {
+            "time": "noon",
+            "on": true,
+            "label": "已开",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "noon",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.0855249876483692
+            },
+            "updates": 7,
+            "revision": 37
+          },
+          "reset": {
+            "time": "noon",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "noon",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.0855249876483692
+            },
+            "updates": 8,
+            "revision": 39
+          }
+        },
+        {
+          "time": "dusk",
+          "auto": {
+            "time": "dusk",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "dusk",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.0855249876483692
+            },
+            "updates": 9,
+            "revision": 41
+          },
+          "manual": {
+            "time": "dusk",
+            "on": true,
+            "label": "已开",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "dusk",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.0855249876483692
+            },
+            "updates": 10,
+            "revision": 44
+          },
+          "reset": {
+            "time": "dusk",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "dusk",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.0855249876483692
+            },
+            "updates": 11,
+            "revision": 46
+          }
+        },
+        {
+          "time": "night",
+          "auto": {
+            "time": "night",
+            "on": true,
+            "label": "常亮",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "night",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.0855249876483692
+            },
+            "updates": 12,
+            "revision": 48
+          },
+          "lockedOn": true
+        }
+      ],
+      "crossTimeReset": true,
+      "manualChoiceRetainedAcrossRoomsAndModes": true,
+      "keyboardToggle": true,
+      "layout": {
+        "box": {
+          "x": 180,
+          "y": 249,
+          "width": 128,
+          "height": 42
+        },
+        "covered": false,
+        "overflow": false
+      },
+      "snapshotMatches": true
+    },
+    {
+      "id": "landscape",
+      "width": 740,
+      "height": 360,
+      "mobile": true,
+      "states": [
+        {
+          "time": "morning",
+          "auto": {
+            "time": "morning",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "morning",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.1023263594553578
+            },
+            "updates": 3,
+            "revision": 27
+          },
+          "manual": {
+            "time": "morning",
+            "on": true,
+            "label": "已开",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "morning",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.1023263594553578
+            },
+            "updates": 4,
+            "revision": 30
+          },
+          "reset": {
+            "time": "morning",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "morning",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.1023263594553578
+            },
+            "updates": 5,
+            "revision": 32
+          }
+        },
+        {
+          "time": "noon",
+          "auto": {
+            "time": "noon",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "noon",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.1023263594553578
+            },
+            "updates": 6,
+            "revision": 34
+          },
+          "manual": {
+            "time": "noon",
+            "on": true,
+            "label": "已开",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "noon",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.1023263594553578
+            },
+            "updates": 7,
+            "revision": 37
+          },
+          "reset": {
+            "time": "noon",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "noon",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.1023263594553578
+            },
+            "updates": 8,
+            "revision": 39
+          }
+        },
+        {
+          "time": "dusk",
+          "auto": {
+            "time": "dusk",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "dusk",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.1023263594553578
+            },
+            "updates": 9,
+            "revision": 41
+          },
+          "manual": {
+            "time": "dusk",
+            "on": true,
+            "label": "已开",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "dusk",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.1023263594553578
+            },
+            "updates": 10,
+            "revision": 44
+          },
+          "reset": {
+            "time": "dusk",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "dusk",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.1023263594553578
+            },
+            "updates": 11,
+            "revision": 46
+          }
+        },
+        {
+          "time": "night",
+          "auto": {
+            "time": "night",
+            "on": true,
+            "label": "常亮",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "night",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.1023263594553578
+            },
+            "updates": 12,
+            "revision": 48
+          },
+          "lockedOn": true
+        }
+      ],
+      "crossTimeReset": true,
+      "manualChoiceRetainedAcrossRoomsAndModes": true,
+      "keyboardToggle": true,
+      "layout": {
+        "box": {
+          "x": 600,
+          "y": 77,
+          "width": 128,
+          "height": 42
+        },
+        "covered": false,
+        "overflow": false
+      },
+      "snapshotMatches": true
+    },
+    {
+      "id": "webkit",
+      "width": 390,
+      "height": 844,
+      "mobile": true,
+      "webkit": true,
+      "states": [
+        {
+          "time": "morning",
+          "auto": {
+            "time": "morning",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "morning",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.1
+            },
+            "updates": 3,
+            "revision": 27
+          },
+          "manual": {
+            "time": "morning",
+            "on": true,
+            "label": "已开",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "morning",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.1
+            },
+            "updates": 4,
+            "revision": 30
+          },
+          "reset": {
+            "time": "morning",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "morning",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.1
+            },
+            "updates": 5,
+            "revision": 32
+          }
+        },
+        {
+          "time": "noon",
+          "auto": {
+            "time": "noon",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "noon",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.1
+            },
+            "updates": 6,
+            "revision": 34
+          },
+          "manual": {
+            "time": "noon",
+            "on": true,
+            "label": "已开",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "noon",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.1
+            },
+            "updates": 7,
+            "revision": 37
+          },
+          "reset": {
+            "time": "noon",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "noon",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.1
+            },
+            "updates": 8,
+            "revision": 39
+          }
+        },
+        {
+          "time": "dusk",
+          "auto": {
+            "time": "dusk",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "dusk",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.1
+            },
+            "updates": 9,
+            "revision": 41
+          },
+          "manual": {
+            "time": "dusk",
+            "on": true,
+            "label": "已开",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "dusk",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.1
+            },
+            "updates": 10,
+            "revision": 44
+          },
+          "reset": {
+            "time": "dusk",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "dusk",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.1
+            },
+            "updates": 11,
+            "revision": 46
+          }
+        },
+        {
+          "time": "night",
+          "auto": {
+            "time": "night",
+            "on": true,
+            "label": "常亮",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "night",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.1
+            },
+            "updates": 12,
+            "revision": 48
+          },
+          "lockedOn": true
+        }
+      ],
+      "crossTimeReset": true,
+      "manualChoiceRetainedAcrossRoomsAndModes": true,
+      "keyboardToggle": true,
+      "layout": {
+        "box": {
+          "x": 250,
+          "y": 249,
+          "width": 128,
+          "height": 42
+        },
+        "covered": false,
+        "overflow": false
+      },
+      "snapshotMatches": true
+    },
+    {
+      "id": "fallback",
+      "width": 390,
+      "height": 844,
+      "mobile": true,
+      "fallback": true,
+      "states": [
+        {
+          "time": "morning",
+          "auto": {
+            "time": "morning",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "morning",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.083153903965113
+            },
+            "updates": 3,
+            "revision": 27
+          },
+          "manual": {
+            "time": "morning",
+            "on": true,
+            "label": "已开",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "morning",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.083153903965113
+            },
+            "updates": 4,
+            "revision": 30
+          },
+          "reset": {
+            "time": "morning",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "morning",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.083153903965113
+            },
+            "updates": 5,
+            "revision": 32
+          }
+        },
+        {
+          "time": "noon",
+          "auto": {
+            "time": "noon",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "noon",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.083153903965113
+            },
+            "updates": 6,
+            "revision": 34
+          },
+          "manual": {
+            "time": "noon",
+            "on": true,
+            "label": "已开",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "noon",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.083153903965113
+            },
+            "updates": 7,
+            "revision": 37
+          },
+          "reset": {
+            "time": "noon",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "noon",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.083153903965113
+            },
+            "updates": 8,
+            "revision": 39
+          }
+        },
+        {
+          "time": "dusk",
+          "auto": {
+            "time": "dusk",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "dusk",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.083153903965113
+            },
+            "updates": 9,
+            "revision": 41
+          },
+          "manual": {
+            "time": "dusk",
+            "on": true,
+            "label": "已开",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "dusk",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.083153903965113
+            },
+            "updates": 10,
+            "revision": 44
+          },
+          "reset": {
+            "time": "dusk",
+            "on": false,
+            "label": "已关",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "dusk",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0,
+              "exposure": 1.083153903965113
+            },
+            "updates": 11,
+            "revision": 46
+          }
+        },
+        {
+          "time": "night",
+          "auto": {
+            "time": "night",
+            "on": true,
+            "label": "常亮",
+            "calibration": {
+              "fixtureGain": 0.5,
+              "exposurePresets": {
+                "morning": 1,
+                "noon": 0.92,
+                "dusk": 1.04,
+                "night": 0.86
+              },
+              "exposurePolicy": "adaptive scene luminance with smooth bounded EV",
+              "time": "night",
+              "userLampMultiplier": 1,
+              "effectiveLampPower": 0.5,
+              "exposure": 1.083153903965113
+            },
+            "updates": 12,
+            "revision": 48
+          },
+          "lockedOn": true
+        }
+      ],
+      "crossTimeReset": true,
+      "manualChoiceRetainedAcrossRoomsAndModes": true,
+      "keyboardToggle": true,
+      "layout": {
+        "box": {
+          "x": 250,
+          "y": 249,
+          "width": 128,
+          "height": 42
+        },
+        "covered": false,
+        "overflow": false
+      },
+      "snapshotMatches": true
+    }
+  ],
+  "restores": [
+    {
+      "time": "morning",
+      "on": true,
+      "readOnly": true,
+      "nextNightForcedOn": true
+    },
+    {
+      "time": "night",
+      "on": false,
+      "readOnly": true,
+      "nextNightForcedOn": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "htmlSHA256": "5fec5eb5f679861ef670f98237ce62aac3924228a4721717ac1caf25d4e66223",
+  "result": "passed"
+}

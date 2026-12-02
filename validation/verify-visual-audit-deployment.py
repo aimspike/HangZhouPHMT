@@ -1,6 +1,6 @@
 """Verify the deployed three-document main preview against Pages assembly."""
 from pathlib import Path
-import gzip,hashlib,json,subprocess,sys,time,urllib.request
+import gzip,hashlib,json,os,subprocess,sys,time,urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -40,5 +40,5 @@ try:
         metadata=json.loads(download(path+'deployment.json?audit='+expected[:12]));assert metadata=={'branch':branch,'commit':sha},metadata;report[branch]=metadata
     report['result']='passed'
 finally:
-    (ROOT/'validation/visual-audit-deployment.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
+    (ROOT/os.environ.get('DEPLOYMENT_REPORT','validation/visual-audit-deployment.json')).write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
 print(json.dumps(report,indent=2))
