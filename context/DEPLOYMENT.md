@@ -1,5 +1,13 @@
 # 发布信息
 
+## B/C 中间套与外表面配准 main 验证（2026-12-02）
+
+功能`92359bc1b7e34bdec996f176525976aca9f39ce6`已部署main。B/C分别按W01第9/10页米制平面和窗改开口生成所在楼栋外表面，南侧定位、窗列/阳台、同层邻户剖切、整栋线框及原图/镜像配准；公共核心与具体楼号/门牌仍为示意。室内墙/门/家具和全部离线烘焙资产保持，夜晚常亮与自适应曝光保持。
+
+本地10环境288次实际窗面比较、非重叠楼板/暴露侧墙源检查、PC反复切楼号楼层内存稳定、三户型PC/手机6页离线回归和Pages10项通过。公开B/C×PC/390手机4页原图/镜像、1/18/24层、楼号、整栋视野、窗面宽高/位置、屋顶/快照、烘焙/PBR/曝光、夜晚常亮、0保存写入/0外部依赖通过；[公开报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/middle-envelope/)16张实际画布和两页原图、四宽1280/390/320/740与20资源字节检查通过。证据`validation/middle-envelope{,-sources,-offline,-a-budget,-report,-public,-report-public,-deployment}.json`。手机、微信UA及WebKit均模拟，非真机。
+
+公开HTML与本地Pages装配逐字节一致：A SHA256 `832cda1c611e15d1f214b8b5d064fd230e6934fed17cfd2793c0702a12702af1`，B `34dbf7e202043d1d91fa8431aaedeab7f948cb1dd05451c714030947cb286f9d`，C `b98674887a355e879bc1e1b10d4707f9cf9edb4e4757dddf521f3579d2ddc899`。正式release保持`640878b81259a5eceeb9f7caa5a9b27c6b33ae07`，feature保持`2bbbfe1c13700cc27f86f6b1c363ddb5d8dd25e4`。后续验证记录提交不改变已验应用或图像。
+
 ## 三类户型与镜像 main 验证（2026-12-01）
 
 638a286完成89A东边套，ee29902完成89B/65C独立模型、家具、灯/太阳/天光/AO/反射及镜像和户型切换。已部署 `/preview/main/`、`/preview/main/apartments/b/`、`/preview/main/apartments/c/`，各为独立自包含HTML。B/C按W01第9/10页、外侧尺寸链校准，未标线位/门窗节点和楼内定位保持估算；900mm内衬墙保留，平台/生活阳台未来封窗不采用。默认A西1栋1801保留，新户型不编造门牌。保存账号继续暂停，Pages嵌套文档存储前缀隔离。
