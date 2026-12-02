@@ -1,5 +1,9 @@
 # 发布信息
 
+## 发布前准备（2026-12-02，正式版保持）
+
+候选main cab49c00a8fbfe76950ad182edea87061a4e0f40，相关修复/资料会话已完成；AUD-09公开验收关闭，AUD-10—12仍P2。全1543本地资源hash、公开三入口/worker/inventory、11项Pages装配/隔离通过；release640878b是候选祖先并保持原值。候选与已验公开应用9b109b0仅记录差异。本轮只提交准备文档与报告，不推进release、不建tag/GitHub Release；旧11-26宣传素材不能冒充新候选。见[准备文档](RELEASE_PREPARATION_2026-12-02.md)及[在线准备报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/release-preparation-20261202/)。
+
 ## AUD-09兼容照明与移动镜头 main 验证（2026-12-02）
 
 功能`48cb2b3`及报告换行hash修正`9b109b0504f3c50522fb23b7d4806a339b5856f0`已部署main。兼容照明修正实际分房间clone仍读黑色占位的问题，失配时保留Cycles天空/灯光间接基底、当前门段日光遮挡及场景反射；加载整组提交、过时请求不覆盖当前状态。仍明确标记compatible而非固定匹配，不改变原模型/烘焙/曝光范围/灯倍率，默认三套夜晚同机位/.85曝光/固定天空时间像素差0。

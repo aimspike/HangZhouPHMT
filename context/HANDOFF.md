@@ -1,5 +1,9 @@
 # Codex 续接上下文
 
+## 发布前准备（2026-12-02，未正式发布）
+
+已按用户要求等待「效果提升 功能开发 问题修复」及「资料收集整理」完成。固定候选main cab49c00a8fbfe76950ad182edea87061a4e0f40；AUD-09已公开验收关闭，其他AUD-10/11/12仍P2。候选工作区干净并pull --ff-only；公开三HTML/worker/inventory与候选一致，全1543本地hash通过，release640878b保持且是候选祖先。公开应用9b109b0与候选仅证据/文档差异，不重新标全公开资产已下载。准备文档见[RELEASE_PREPARATION_2026-12-02.md](RELEASE_PREPARATION_2026-12-02.md)，在线入口quality-report/release-preparation-20261202/。本轮仅准备，不推进release、不建tag；旧视频/六宫格来自11-26，不作新候选素材。剩余问题及此前有问题先不发布约束保持。
+
 ## AUD-09修复与移动镜头专项（2026-12-02）
 
 用户追加要求修复P0—P1和实际移动镜头查闪烁；当前无P0，P1只有AUD-09。本轮在C:/PHMT干净main 141c9eb成功pull --ff-only后连续开发，旧worktree无需切回。兼容贴图原来仅绑定源material，分房间clone仍读fallbackBlack；仅修绑定仍存在旧兼容能量与Cycles差异。现失配态保留当前装修的Cycles天空/灯光间接基底，日光用原兼容太阳/反弹及实时门段，反射捕捉当前场景，stats.compatible=true、enabled=false与原失配reason保持，不冒充固定匹配。下载ensure与当前apply分离，整组资源就绪后提交并用request token取消过时提交；无全局曝光/灯倍率变化、不改几何或烘焙。
