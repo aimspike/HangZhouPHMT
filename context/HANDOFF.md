@@ -1,5 +1,8 @@
 # Codex 续接上下文
 
+功能726fba7b276eb336b320c4bc05664170946955f0已部署main（Actions46860776880）；公开三个应用入口按Pages隔离装配比对一致，1514个runtime资源115096770字节全量hash匹配，worker/inventory一致。公开PC/390手机共32组楼栋×户号切换通过，真实户号与模型/镜像/环境高度联动、跨页装修/时段/白天灯态/视图保留、夜晚常亮与无写入通过。报告43文件（42图）逐字节匹配，1280/390/320/740四宽各16组对比切换和8光照图通过。证据residence-{deployment,selector-public,report-public}.json。release仍640878b81259a5eceeb9f7caa5a9b27c6b33ae07。户号地理朝向仍暂定，面积精确记录限18层16样本，其他层为明确标注的同列参考。
+
+
 当前补充（2026-12-02）：真实户号入口与89B餐区修复见[RESIDENCE_CATALOGUE.md](RESIDENCE_CATALOGUE.md)。默认1-1801，四栋住宅2—24层01—04；1/4中间匹配C、2/3匹配B，户号地理东西配准仍暂定。B餐区改厨房南墙双人卡座，连续通路最窄0.930m；A/C照明和B毛坯保持。源码与报告验证后只推main，不推release。原C:/PHMT/main上一轮记录分叉保留，本轮在work/residence-selector基于已同步origin/main开发。
 
 

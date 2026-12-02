@@ -1,0 +1,13 @@
+/* Check deployed shells after preview assembly and every referenced hash asset. */
+const fs=require('fs'),assert=require('assert/strict'),crypto=require('crypto');
+const base='https://aimspike.github.io/HangZhouPHMT/preview/main/',commit=process.env.DEPLOYMENT_COMMIT;
+const digest=b=>crypto.createHash('sha256').update(b).digest('hex'),normal=s=>s.replace(/\r\n/g,'\n');
+const report={url:base,commit,shells:[],assets:[],other:[]};
+async function get(relative){const response=await fetch(new URL(relative,base),{signal:AbortSignal.timeout(45000)});assert.equal(response.status,200,relative);return Buffer.from(await response.arrayBuffer());}
+(async()=>{try{const deployment=JSON.parse(await get('deployment.json'));assert.equal(deployment.commit,commit);report.deployment=deployment;
+ for(const relative of ['index.html','apartments/b/index.html','apartments/c/index.html']){const local=normal(fs.readFileSync('docs/'+relative,'utf8')).replace("prefix='house89a.settings.v1.'","prefix='house89a.preview.main.settings.v1.'").replace('<title>','<meta name="robots" content="noindex, nofollow">\n<title>[main 测试] '),body=normal((await get(relative)).toString());assert.equal(body,local,relative);report.shells.push({relative,sha256:digest(body)})}
+ for(const relative of ['resource-inventory.json','resource-sw.js']){const body=await get(relative);assert.equal(normal(body.toString()),normal(fs.readFileSync('docs/'+relative,'utf8')));report.other.push({relative,sha256:digest(body)})}
+ const inventory=JSON.parse(fs.readFileSync('docs/resource-inventory.json')).assets,entries=Object.entries(inventory);let next=0;
+ await Promise.all(Array.from({length:8},async()=>{while(next<entries.length){const [name,expected]=entries[next++],body=await get('runtime/'+name);assert.equal(body.length,expected.bytes,name);assert.equal(digest(body),expected.sha256,name);report.assets.push({name,bytes:body.length,sha256:expected.sha256});if(report.assets.length%200===0)console.log(report.assets.length,'of',entries.length,'deployed assets matched')}}));
+ report.totalBytes=report.assets.reduce((n,a)=>n+a.bytes,0);report.assets.sort((a,b)=>a.name.localeCompare(b.name));const release=await fetch('https://aimspike.github.io/HangZhouPHMT/deployment.json').then(r=>r.json());assert.equal(release.branch,'release');assert.equal(release.commit,'640878b81259a5eceeb9f7caa5a9b27c6b33ae07');report.releaseUnchanged=release;report.result='passed';console.log('All',report.assets.length,'assets and 3 preview shells matched',report.totalBytes,'bytes');
+ }finally{fs.writeFileSync('validation/residence-deployment.json',JSON.stringify(report,null,2)+'\n')}})().catch(e=>{console.error(e);process.exit(1)});

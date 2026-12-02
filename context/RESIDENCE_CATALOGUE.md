@@ -37,3 +37,5 @@
 验证入口：`verify-residence-selector.cjs`、`verify-residence-envelope.cjs`、`verify-middle-decor.cjs`、`verify-residence-sources.py`、资源/房间导航回归。实际WebGL前后图与报告位于`docs/quality-report/residence-dining/`。浏览器手机、微信UA和Windows WebKit为模拟，不声称真机验收。
 
 共用米制外壳现覆盖A：A约89k/74k、B约95k/81k、C约89k/75k环境三角形（桌面/手机），绘制对象低于200。为对应实际四户组合，A旧通用外壳60k预算改用当前共用外壳120k；不意味着真机帧率或发热已验收。
+
+公开验收：功能726fba7b276eb336b320c4bc05664170946955f0已部署main（Actions46860776880）；公开三个应用入口按Pages隔离装配比对一致，1514个runtime资源115096770字节全量hash匹配，worker/inventory一致。公开PC/390手机共32组楼栋×户号切换通过，真实户号与模型/镜像/环境高度联动、跨页装修/时段/白天灯态/视图保留、夜晚常亮与无写入通过。报告43文件（42图）逐字节匹配，1280/390/320/740四宽各16组对比切换和8光照图通过。证据residence-{deployment,selector-public,report-public}.json。release仍640878b81259a5eceeb9f7caa5a9b27c6b33ae07。户号地理朝向仍暂定，面积精确记录限18层16样本，其他层为明确标注的同列参考。
