@@ -12,7 +12,9 @@
 
 本地验证资源包1513文件/约115.4MB（全站所有状态总量，不是首开量）、40个模型LOD原字节及所有烘焙输入保持。PC/390、740缺ANGLE-HDR-depth、WebKit、禁用Service Worker的A/B/C均检查当前包、LOD、两镜像/昼夜、房间反射、兼容图延迟、缓存及屋顶/快照/0写入/0站外依赖；WebKit不断言Playwright的fromServiceWorker标记，仅核CacheStorage内容，离线导航internal error如实列未验。缓存拒绝/503/16秒延迟/家具重试、guest/account保存只读、房间导航PC/手机6页232次点击和Pages11项通过。三套当前构建嵌入版vs分包同机位/曝光画布像素差0。光照换状态保留上个已完成atlas，数据到齐才切换，测光期间等待，不显示空兼容黑图。
 
-实测基线e90273c，gzip本地HTTP服务器发送字节（普通HTTP cache禁用、worker保留）：A旧36.89MB→家装9.05MB/毛坯4.19MB，B38.33→8.79/4.67，C32.50→7.63/3.74；家装降75.5/77.1/76.5%。二次访问约51.3/44.1/43.8KB，runtime网络请求0。用于量测的8888审计server/日志在work；不把字节等同固定秒数或真机性能。报告`quality-report/resource-loading/`四视口及5资源匹配；公开验收待提交后补记。
+实测基线e90273c，gzip本地HTTP服务器发送字节（普通HTTP cache禁用、worker保留）：A旧36.89MB→家装9.05MB/毛坯4.19MB，B38.33→8.79/4.67，C32.50→7.63/3.74；家装降75.5/77.1/76.5%。二次访问约51.3/44.1/43.8KB，runtime网络请求0。用于量测的8888审计server/日志在work；不把字节等同固定秒数或真机性能。报告`quality-report/resource-loading/`四视口及5资源匹配。
+
+功能88f57a0已部署main，三HTML与Pages装配逐字节一致，1513个hash资源共115397836字节、worker与inventory公开全量匹配；报告四宽/5资源匹配。`resource-scope-public.json`确认scope仅preview/main，release页面无controller，跨户型共享engine命中worker，deployment元数据不进缓存。公开A/B/C×PC/390手机六页冷/热/状态/两镜像/房间反射/兼容图/已访问断网、屋顶0缺口/快照一致/全部当前纹理、夜晚常亮/自动曝光/0设置写入/0站外依赖全部通过，证据`resource-loading-public.json`；release640878b及feature2bbbfe1保持。后续记录提交不改变应用或资源。
 
 ## 房间选择置顶、移除楼层与透明楼栋（2026-12-02）
 

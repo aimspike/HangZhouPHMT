@@ -1,5 +1,13 @@
 # 发布信息
 
+## 资源按需加载与独立缓存 main 验证（2026-12-02）
+
+功能`88f57a000a15d83553ad6a9ba8b083b959e2019c`已部署main，按用户要求覆盖单HTML约束。A/B/C入口约174/137/135KB，独立hash资源按当前户型/设备LOD/装修/时段/镜像/房间反射请求；正常固定态不下载兼容图，变更门/材质后才取。原模型/PNG/烘焙输入不变，相同机位曝光的三户型画布像素差0。网页资源独立CacheStorage与设置账号分离，后者继续暂停。
+
+公开HTML与Pages装配逐字节一致：A SHA256 `4f20171928c10855a15cd8b2a64b4181c280ab41465d4ee510c4b4d833f3bbdf`，B `aa7c47f729c811a23bf9671b0d3e97b1592c3d595649086c0d75525beddff594`，C `38a125e0efab94c5d3339cacbfa412197ab02ae9fc889065c95fb1b107b064d3`。1513独立资源115397836字节全部hash/体积匹配，worker/inventory一致。worker scope只到preview/main，release不被控制；跨户型engine复用，deployment元数据不缓存。公开PC/390手机×三户型六页完成冷/热/状态/两镜像/反射/兼容图/已访问离线重载、纹理/快照/屋顶0缺口、夜晚常亮和曝光、0设置写入/0站外依赖通过。报告四宽/5资源匹配；证据`resource-deployment-{html,assets}.json`、`resource-loading-public.json`、`resource-scope-public.json`、`resource-report-public.json`。
+
+本地15类环境用例含PC/390/缺ANGLE-HDR-depth/WebKit/禁用SW三户型，按需资源、热缓存、Chrome已访问离线、慢网16秒/503/缓存拒绝/家具失败重试、旧guest/account记录只读和0云请求通过；房间导航六页232次、Pages11项通过。Windows WebKit离线导航模拟internal error不宣称通过，在线缓存/渲染已验。旧版e90273c vs新家装首开gzip发送字节：A36.89→9.05MB，B38.33→8.79MB，C32.50→7.63MB；新毛坯4.19/4.67/3.74MB，热访问约51.3/44.1/43.8KB且runtime网络0。不等同固定时间/真机性能，明细见[下载与缓存报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/resource-loading/)。release640878b与feature2bbbfe1不变，后续验收记录提交不改应用资源。
+
 ## 房间导航置顶与移除楼层透明结构 main 验证（2026-12-02）
 
 功能`869ccff2fe86d06c8d3e9a8a047a1ee5768ca977`已部署main：房间选择是设置首区，由各户型实际rooms生成A10/B11/C8入口，补回玄关/过道，排除设备台；点击后选中/材质同步，相机落在本房间内可通行处。删除楼栋/楼层/透明结构/高度说明整组；户型与朝向保留，原缓存只读、旧floorLevel/showBuilding忽略，实际环境与整栋/小区取景保持，未改室内几何和烘焙。
