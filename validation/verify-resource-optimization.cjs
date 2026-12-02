@@ -1,7 +1,7 @@
 /* Compare transport changes with an immutable same-scene build, including fallback. */
 const fs=require('fs'),path=require('path'),assert=require('assert'),{chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 const root='work/resource-opt-20261202',base=process.env.HOUSE_URL||'http://127.0.0.1:8888/docs/',before=process.env.RESOURCE_BEFORE_URL||'http://127.0.0.1:8888/'+root+'/before/',log=root+'/network.jsonl';
-const report={baseline:'4a49944',method:'Actual server-sent bodies: gzip level 6 for text/binary, original image bytes; browser HTTP cache disabled, SW retained; identical cameras, exposure .60 and environment time; CPU/GPU are desktop hardware, mobile is simulation.',cases:[],errors:[]};
+const report={baseline:'e06e5ac',method:'Actual server-sent bodies: gzip level 6 for text/binary, original image bytes; browser HTTP cache disabled, SW retained; identical cameras, exposure .60 and environment time; CPU/GPU are desktop hardware, mobile is simulation.',cases:[],errors:[]};
 if(process.env.OPT_RESUME)Object.assign(report,JSON.parse(fs.readFileSync('validation/resource-optimization.json')));
 const read=()=>fs.readFileSync(log,'utf8').trim().split('\n').filter(Boolean).map(JSON.parse);
 async function ready(p,fallback=false){await p.waitForFunction(f=>houseBoot.ready&&!houseBoot.failed&&houseViewer.rebuiltAssets.texturesReady===houseViewer.rebuiltAssets.texturesExpected&&(f?!houseViewer.staticLighting.enabled&&houseViewer.staticLighting.reason!=='loading fallback lighting':houseViewer.staticLighting.enabled&&houseViewer.staticLighting.time===houseViewer.daylight)&&houseViewer.bakedMaps[0]===houseViewer.bakedMaps[1],fallback,{timeout:120000});await p.waitForTimeout(500);}
