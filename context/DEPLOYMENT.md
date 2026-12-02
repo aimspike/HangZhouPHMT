@@ -1,5 +1,13 @@
 # 发布信息
 
+## 资源传输v2与制作标准 main 验证（2026-12-02）
+
+功能7afd0f6652c182a8f0426dfb447a97c12ade675d已部署main，Actions46876610645成功。已授权合并保留本地床头验证、远程家具显隐/紧凑地址与楼号/图册校正。在线版manifest v2采用家具索引差分、原量化模型内置zlib、选择性PNG无损传输、兼容光照256KiB通道包；原模型/PNG通道值/UV与烘焙保持。相同common跨户型同URL，metadata/引擎/common并取、索引与模型并取；首次HTML不重复下载，缓存180MiB/2048条近似LRU/核心代码优先。RESOURCE_STANDARD.md及AGENTS/README/CI检查固化后续标准，pako2.1.0同站提供并保留许可。
+
+与同场景e06e5ac基线的本地实际gzip发送正文：手机A8.518→6.669MB、B8.402→6.630、C7.446→5.828，降21.1–21.7%；桌面10.815→8.544、10.398→8.326、9.438→7.517，降19.9–21.0%。热访问约52.0/44.4/44.1KB、runtime网络0，正午改门回退请求218/209/158→9/9/7；数据含少量独立房间反射请求。相同机位/曝光/天空时间24画布对比，23组全部通道差0，B桌面正午客厅5通道仅差1/255如实披露，其他无差；40模型LOD、六索引、1411原PNG及原输入完整验证。缺ANGLE/HDR/depth、WebKit、无缓存API、缓存拒绝、16秒慢加载、503/模型与回退包损坏、已访问断网通过；Windows WebKit离线导航不宣称真机通过。
+
+公开三HTML与Pages装配、worker/inventory和1543个runtime资源共109229071字节逐项hash匹配；真实线上编码抽样A手机索引194338B、沙发模型221429B、共同代码90947B、回退基础包255424B。报告四宽度/五资源字节通过，scope仅preview/main、release无controller、共享引擎缓存与部署元数据不缓存通过。证据resource-opt-public-assets/report-public/scope-public、resource-optimization、resource-png-lossless及resource-opt-*验证；应用公开冷/热/两侧/昼夜/反射/回退/断网验收另见resource-opt-public-loading.json。模拟不称真机微信；正式release640878b81259a5eceeb9f7caa5a9b27c6b33ae07保持。后续证据提交不改已验应用和资源。
+
 ## 床头与开门分侧 main 验证（2026-12-02）
 
 功能7a67ec6cfcb6a989afbe5b10a26cdf81cc2db352已部署main。公开A/B/C入口与Pages装配逐字节一致，1513个runtime资产115774333字节全量匹配；worker/inventory一致。公开B/C×PC/390手机×两镜像8组床头实墙/软包背面接触/门洞墙与停靠墙分离、门全扫掠/关闭无缝/全房间连续通行、112灯态、夜晚常亮/三维与室内曝光、原建筑快照和0写入/0站外依赖通过。A原床头高/手机两镜像4组也通过。报告四宽36图引用/33文件字节一致，含三张床与上一轮直接比较。证据headboard-{deployment,deployment-assets,public,a-public,report-public}.json。A线上instrument路由初次continue覆盖common补丁，改fallback后完整通过；直接公开无注入启动/静态照明也核对ready无error。release640878b与feature2bbbfe1保持；后续记录提交不改已验应用和图。

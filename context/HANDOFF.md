@@ -2,6 +2,8 @@
 
 ## 第二轮资源传输优化与长期标准（2026-12-02）
 
+已部署main 7afd0f6，完整公开资源核验1543文件109229071字节通过，CI成功。最终基线e06e5ac（同步楼号/图册修订），手机首开A6.669/B6.630/C5.828MB、相较首轮再降约21%；回退218/209/158请求变9/9/7。24画布中B桌面正午5个通道相差1/255，其余23组完全一致，原模型/索引/PNG字节往返均一致，报告如实写最低位边界。线上三个入口/worker/inventory全量匹配，实际索引194KB/沙发模型221KB，scope隔离与报告四宽度通过；部署细节与公开加载证据见DEPLOYMENT最新节及resource-opt-public-*.json。原release保持，不自动发布。
+
 用户要求实施资源分类报告建议并作为后续制作标准。先获用户授权保留历史merge本地床头验证与远程main，解决DEPLOYMENT文档冲突。`split_resources.py`保留原烘焙/模型输入，家具索引delta-int32、量化模型PHMTZP1内置zlib、PNG逐图选择更小像素无损版本、兼容回退按基础/侧太阳/反弹256KiB左右分包；loader在纹理创建前还原原PNG URL，UV/纹理参数不变。引擎/common/metadata并取、模型/索引并取；common统一暂停设置导出文件名以复用URL。首次HTML直接交worker缓存，去重复下载；资源缓存180MiB/2048条、批次近似LRU/核心代码优先。pako2.1.0随同站common提供，不依赖CDN/DecompressionStream/服务器bin gzip，许可保留。
 
 40模型LOD原量化字节、6份家具光照索引往返一致；1411个原PNG像素字节一致，传输选择合计省约5.04MB全状态数据。原几何/门/家具/烘焙未改，无需重烘焙。`RESOURCE_STANDARD.md`约束后续制作，AGENTS/README/RESOURCE_LOADING链接，Pages CI增加资源格式/引用/数组往返/公共代码复用检查。验证与实际字节见`resource-optimization.json`，同机位/曝光/天空时间24画布对比，最严格结果逐项保留；模拟不称真机。报告`quality-report/resource-optimization/`。仅main，公开部署完成后补证据，release保持。
