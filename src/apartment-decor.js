@@ -20,7 +20,15 @@ function createApartmentDecor(options){
   // Centre the rotated bounds, so asymmetric backs/handles cannot shift the
   // authored mounting rectangle after a 90-degree turn.
   inner.position.set(-center.x,-box.min.y,-center.z);g.scale.set(rect[2]/size.x,height?height/size.y:1,rect[3]/size.z);g.position.set(rect[0]+rect[2]/2+ox,y,rect[1]+rect[3]/2+oz);root.updateMatrixWorld(true);
-  const b=bounds(g);items.push({id,room,min:b.min.toArray(),max:b.max.toArray(),blocking});parts+=meshes.length;return g;
+  const b=bounds(g),item={id,room,min:b.min.toArray(),max:b.max.toArray(),blocking};
+  if(model==='master-bed'||model==='second-bed'){
+   // Record the actual upholstered headboard vertices, rather than assuming
+   // the whole bed's bounding edge is its head. Retain this before merging.
+   const head=new THREE.Box3(),inverse=root.matrixWorld.clone().invert();
+   for(const mesh of meshes)for(const part of mesh.userData.houseParts||[])if(part.name.endsWith(' / upholstered headboard')){const geometry=mesh.geometry,matrix=inverse.clone().multiply(mesh.matrixWorld);for(let i=part.start;i<part.start+part.count;i++){const index=geometry.index?geometry.index.getX(i):i;head.expandByPoint(new THREE.Vector3().fromBufferAttribute(geometry.attributes.position,index).applyMatrix4(matrix));}}
+   item.headboard={min:head.min.toArray(),max:head.max.toArray(),direction:[-Math.sin(angle),0,-Math.cos(angle)]};
+  }
+  items.push(item);parts+=meshes.length;return g;
  }
  function box(id,room,rect,y,h,name='wood',kind='furniture',blocking=false){const m=new THREE.Mesh(new THREE.BoxGeometry(rect[2],h,rect[3]),material(name,room));m.name=id;m.position.set(ox+rect[0]+rect[2]/2,y+h/2,oz+rect[1]+rect[3]/2);m.castShadow=m.receiveShadow=true;layer(room,kind).add(m);parts++;if(blocking){const b=bounds(m);items.push({id,room,min:b.min.toArray(),max:b.max.toArray(),blocking});}return m;}
  function tv(room,x,z,w,angle){const g=new THREE.Group();layer(room,'wall').add(g);g.position.set(x+ox,.77,z+oz);g.rotation.y=angle;const body=new THREE.Mesh(new THREE.BoxGeometry(w,.7,.045),material('black',room));body.position.y=.35;g.add(body);const screen=new THREE.Mesh(new THREE.BoxGeometry(w-.035,.665,.002),material('smokeGlass',room));screen.position.set(0,.35,.0235);g.add(screen);parts+=2;}
@@ -69,8 +77,8 @@ function createApartmentDecor(options){
    add('kitchen-sink','kitchen','kitchen-north',[1.585,.085,1.16,.665]);add('kitchen-cook','kitchen','kitchen-east',[2.745,.75,.67,1.615],-Math.PI/2,null,.0015);faucet(2.165,.1525,0);hood(3.415,1.95,-Math.PI/2);
    add('study-desk','study','study-desk',[7.285,1.80,.73,1.38],-Math.PI/2);add('study-chair','study','chair',[6.62,2.20,.563,.436],-Math.PI/2);
    add('bath-shower','bath','shower',[3.585,1.585,.78,.819]);add('toilet','bath','toilet',[4.65,1.585,.394,.736]);add('bath-vanity','bath','vanity',[3.585,2.975,.8,.44],0,null,.31,false);
-   add('master-bed','master','master-bed',[6.485,6.45,2.02,1.50],Math.PI/2);add('master-wardrobe','master','master-wardrobe',[8.935,4.885,.58,1.40],-Math.PI/2);box('master-nightstand','master',[6.485,8.05,.40,.40],.0015,.48,'oak','furniture',true);
-   add('second-bed','second','second-bed',[4.375,6.05,1.94,1.20],-Math.PI/2);add('second-wardrobe','second','second-wardrobe',[3.585,4.885,1.50,.58]);box('second-nightstand','second',[5.915,7.35,.40,.40],.0015,.48,'oak','furniture',true);
+   add('master-bed','master','master-bed',[7.495,6.45,2.02,1.50],-Math.PI/2);add('master-wardrobe','master','master-wardrobe',[8.935,4.885,.58,1.40],-Math.PI/2);box('master-nightstand','master',[9.115,8.05,.40,.40],.0015,.48,'oak','furniture',true);
+   add('second-bed','second','second-bed',[3.585,6.05,1.94,1.20],Math.PI/2);add('second-wardrobe','second','second-wardrobe',[3.585,4.885,1.50,.58]);box('second-nightstand','second',[3.585,7.35,.40,.40],.0015,.48,'oak','furniture',true);
    add('balcony-laundry','balcony','laundry-stack',[.085,7.78,.696,.68],-Math.PI/2);add('balcony-vanity','balcony','balcony-vanity',[.085,7.27,.567,.5],-Math.PI/2);
    box('corner-base','kitchen',[2.745,.085,.67,.665],.0015,.9,'oak');box('corner-top','kitchen',[2.745,.085,.67,.665],.9015,.038,'stone');
    shelves('storage',9.285,3.585,.23,1.13);shelves('storage',8.45,3.585,.835,.23);shelves('storage',8.60,4.485,.685,.23);
@@ -81,7 +89,7 @@ function createApartmentDecor(options){
    add('kitchen-sink','kitchen','kitchen-north',[2.685,.75,.665,1.12],Math.PI/2);add('kitchen-cook','kitchen','kitchen-east',[3.35,.085,1.165,.665]);faucet(2.7525,1.31,Math.PI/2);hood(3.93,.085,0);add('fridge','kitchen','fridge',[2.685,1.87,.707,.62],-Math.PI/2);
    add('bath-shower','bath','shower',[.085,2.685,.78,.819]);add('toilet','bath','toilet',[.085,3.77,.394,.736]);add('bath-vanity','bath','vanity',[.085,4.58,.44,.8],-Math.PI/2,null,.31,false);
    add('master-bed','master','master-bed',[.085,6.95,2.02,1.50],Math.PI/2);add('master-wardrobe','master','master-wardrobe',[.085,5.785,1.6,.58]);box('master-nightstand','master',[.085,8.54,.40,.35],.0015,.48,'oak','furniture',true);
-   add('second-bed','second','second-bed',[4.075,6.93,1.94,.90],-Math.PI/2);add('second-wardrobe','second','second-wardrobe',[3.285,5.785,1.50,.50]);box('second-nightstand','second',[5.665,7.98,.35,.33],.0015,.48,'oak','furniture',true);
+   add('second-bed','second','second-bed',[3.285,6.93,1.94,.90],Math.PI/2);add('second-wardrobe','second','second-wardrobe',[3.285,5.785,1.50,.50]);box('second-nightstand','second',[3.285,7.98,.35,.33],.0015,.48,'oak','furniture',true);
    add('balcony-laundry','balcony','laundry-stack',[5.319,9.10,.696,.68],Math.PI/2);add('balcony-vanity','balcony','balcony-vanity',[5.448,8.59,.567,.5],Math.PI/2);
    box('corner-base','kitchen',[2.685,.085,.665,.665],.0015,.9,'oak');box('corner-top','kitchen',[2.685,.085,.665,.665],.9015,.038,'stone');
    curtains('master',1.6,8.97,1.95);curtains('second',4.65,8.17,1.9);

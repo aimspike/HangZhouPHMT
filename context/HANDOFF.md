@@ -1,5 +1,13 @@
 # Codex 续接上下文
 
+## 床头与开门分侧修正（2026-12-02）
+
+用户要求床头贴实墙且不与开门停靠墙同侧。已按原图方向将89B主卧由西移东、次卧由东移西，65C次卧由东移西，床头柜随床移动；65C主卧西墙及89A主西/次东原本符合，保留。镜像整体翻转，不改墙线、门洞或门配置。apartment-decor.js在合并前从upholstered headboard真实顶点保留headboard边界/方向；验证墙段实心无开口、背面间隙约0.18mm且不是door opening/parkingWall。B/C桌面/手机/WebKit/缺扩展×两朝向16组、160灯态、门25步/成对625态、闭合及5cm网格全屋连通通过；A高/手机真实合并后软包顶点两镜像4组接触/门侧分离通过。
+
+只变B两床两柜和C一床一柜，其余家具包围边保持。导实际bare/a/a-mobile，建筑snapshot、非装修对象和bare场景逐字段一致；四包APARTMENT_DECOR_ONLY重烘焙家装高/手机照明AO反射并保留原bare lighting，verify-headboard-sources.py对d56452a验证。A源码/模型/静态照明完全不变，建筑回退图不变。旧middle-decor-source-equality保留历史记录，当前任务证据headboard-source-equality.json/headboard-moved-items.json/headboard-a.json及更新middle-decor.json。
+
+本机PrimaryRuntime在烘焙过程中由v26-1130更换为v26-1201-1055，旧进程中断；从已完成包续算并恢复中断中间包的bare数据后完整重算受影响包，最终四包authoring/input hash和独立bare payload精确检查通过。新版路径通过Get-AppxPackage取得，临时ps1/log/旧HTML均在work/headboard-20261202；Blender临时项目不提交。报告已刷新28当前画布＋3张上一轮直接对比＋2原图，共36个img引用、33个文件；三张床新增headboardRecords同相机/曝光。公开验收待push部署。
+
 ## 中间套家装A与门靠墙（2026-12-02）
 
 2026-12-02中间套家装A重新布置：89B西墙卡座餐区、冰箱移餐区东北、书桌贴东墙、卧室床柜重排；65C北侧卡座小餐区、东墙双人沙发与南端靠墙边几、次卧0.90m单人床及0.50m深柜、卫浴柜北收。原墙线/门洞/900mm内衬与平台不封窗保持。B/C房间门90°贴侧墙、厨房180°沿墙，入户门外开180°避厨房扫掠；外部公共走廊/邻户门缺标准层节点，实施需复核。每门25步实际定向碰撞、各门对625态、关闭射线、家具/墙和5cm网格连通验证；B餐区东1.352m/客厅1.118m、C桌沙发1.168m，C次卧南0.485m局部受限明确报告。高/手机、毛坯/A及镜像四包Cycles照明AO反射重算，建筑快照和回退图不变。A可选门参数不适用，实际bare/a/a-mobile导出逐字段与原scene完全一致，仅刷新共用源码校验hash，A照明payload保持。新资源继续按需和hash缓存。报告quality-report/middle-decor/；正式release不推进。
