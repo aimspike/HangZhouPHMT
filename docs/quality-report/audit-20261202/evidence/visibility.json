@@ -1,0 +1,1721 @@
+{
+  "url": "http://127.0.0.1:8896/docs/",
+  "scope": "Actual WebGL, native furniture control, multi-frame ceiling pixels at held exposure plus live automatic-exposure checks. Mobile / WebKit / missing-extension conditions are simulations.",
+  "cases": [
+    {
+      "spec": "pc",
+      "family": "a",
+      "cases": [
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7389481345315907,
+            "hidden": 0.7404682380174291,
+            "meanAbsoluteDifference": 0.002448450435729848
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.5907258265250547,
+            "hidden": 0.5871876021241831,
+            "meanAbsoluteDifference": 0.0035382244008714614
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7402758224400876,
+            "hidden": 0.7417740536492379,
+            "meanAbsoluteDifference": 0.0024343504901960782
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.5907141407952065,
+            "hidden": 0.5871802941176468,
+            "meanAbsoluteDifference": 0.003533846677559914
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        }
+      ],
+      "hiddenTimeAndLampTransitions": 7,
+      "liveExposureFrames": 13,
+      "maxEVStep": 0.0007822301891847687,
+      "realPresetSwitches": true,
+      "customFinishFallback": true,
+      "dynamicReflectionInvalidation": true
+    },
+    {
+      "spec": "pc",
+      "family": "b",
+      "cases": [
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "morning",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.3131190155228754,
+            "hidden": 0.3131190155228754,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.43511790985838755,
+            "hidden": 0.43511790985838755,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "dusk",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.2157443314270152,
+            "hidden": 0.2157443314270152,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7306545179738577,
+            "hidden": 0.7306545179738577,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "morning",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "dusk",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "morning",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.3083834436274509,
+            "hidden": 0.3083834436274509,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.4351650340413944,
+            "hidden": 0.4351650340413944,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "dusk",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.23438653186274497,
+            "hidden": 0.23438653186274497,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7306238548474957,
+            "hidden": 0.7306238548474957,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "morning",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "dusk",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        }
+      ],
+      "hiddenTimeAndLampTransitions": 7,
+      "liveExposureFrames": 13,
+      "maxEVStep": 0.0007956309842619442,
+      "realPresetSwitches": true,
+      "customFinishFallback": true,
+      "dynamicReflectionInvalidation": true
+    },
+    {
+      "spec": "pc",
+      "family": "c",
+      "cases": [
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.2862849863834415,
+            "hidden": 0.2862849863834415,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7345556345315898,
+            "hidden": 0.7345556345315898,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.2873554398148144,
+            "hidden": 0.2873554398148144,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7345760947712408,
+            "hidden": 0.7345760947712408,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        }
+      ],
+      "hiddenTimeAndLampTransitions": 7,
+      "liveExposureFrames": 13,
+      "maxEVStep": 0.0008061014485612125,
+      "realPresetSwitches": true,
+      "customFinishFallback": true,
+      "dynamicReflectionInvalidation": true
+    },
+    {
+      "spec": "mobile",
+      "family": "a",
+      "cases": [
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7571419389978211,
+            "hidden": 0.7571419389978211,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.5841595424836598,
+            "hidden": 0.5841595424836598,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.758408022875817,
+            "hidden": 0.758408022875817,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.5841595424836598,
+            "hidden": 0.5841595424836598,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        }
+      ],
+      "hiddenTimeAndLampTransitions": 7,
+      "liveExposureFrames": 13,
+      "maxEVStep": 0.001965515183135111,
+      "realPresetSwitches": true,
+      "customFinishFallback": true,
+      "dynamicReflectionInvalidation": true
+    },
+    {
+      "spec": "mobile",
+      "family": "b",
+      "cases": [
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "morning",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.32160667075163396,
+            "hidden": 0.32160667075163396,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.4468456304466224,
+            "hidden": 0.4468456304466224,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "dusk",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.22088633306100194,
+            "hidden": 0.22088633306100194,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7336221813725505,
+            "hidden": 0.7336221813725505,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "morning",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "dusk",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "morning",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.31672641203703666,
+            "hidden": 0.31672641203703666,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.44686453295206946,
+            "hidden": 0.44686453295206946,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "dusk",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.2411926811002176,
+            "hidden": 0.2411926811002176,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7336221813725504,
+            "hidden": 0.7336221813725504,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "morning",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "dusk",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        }
+      ],
+      "hiddenTimeAndLampTransitions": 7,
+      "liveExposureFrames": 13,
+      "maxEVStep": 0,
+      "realPresetSwitches": true,
+      "customFinishFallback": true,
+      "dynamicReflectionInvalidation": true
+    },
+    {
+      "spec": "mobile",
+      "family": "c",
+      "cases": [
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.326495162037037,
+            "hidden": 0.326495162037037,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7237085484749455,
+            "hidden": 0.7237085484749455,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.3273847331154686,
+            "hidden": 0.3273847331154686,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7237036791938996,
+            "hidden": 0.7237036791938996,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        }
+      ],
+      "hiddenTimeAndLampTransitions": 7,
+      "liveExposureFrames": 13,
+      "maxEVStep": 0.0013056354752853468,
+      "realPresetSwitches": true,
+      "customFinishFallback": true,
+      "dynamicReflectionInvalidation": true
+    },
+    {
+      "spec": "webkit",
+      "family": "a",
+      "cases": [
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7569414270152498,
+            "hidden": 0.7569414270152498,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.5840739460784312,
+            "hidden": 0.5840739460784312,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7583446405228758,
+            "hidden": 0.7583446405228758,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.5840739460784314,
+            "hidden": 0.5840739460784314,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        }
+      ],
+      "hiddenTimeAndLampTransitions": 7,
+      "liveExposureFrames": 13,
+      "maxEVStep": 0.0014509814004068692,
+      "realPresetSwitches": true,
+      "customFinishFallback": true,
+      "dynamicReflectionInvalidation": true
+    },
+    {
+      "spec": "webkit",
+      "family": "b",
+      "cases": [
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.49776886165577344,
+            "hidden": 0.49776886165577344,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7335462500000015,
+            "hidden": 0.7335462500000015,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.4978198624727669,
+            "hidden": 0.4978198624727669,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7335457584422672,
+            "hidden": 0.7335457584422672,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        }
+      ],
+      "hiddenTimeAndLampTransitions": 7,
+      "liveExposureFrames": 13,
+      "maxEVStep": 0.0020653621557235125,
+      "realPresetSwitches": true,
+      "customFinishFallback": true,
+      "dynamicReflectionInvalidation": true
+    },
+    {
+      "spec": "webkit",
+      "family": "c",
+      "cases": [
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.32638854302832254,
+            "hidden": 0.32638854302832254,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7238434368191715,
+            "hidden": 0.7238434368191715,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.3273392973856208,
+            "hidden": 0.3273392973856208,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7238434368191716,
+            "hidden": 0.7238434368191716,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        }
+      ],
+      "hiddenTimeAndLampTransitions": 7,
+      "liveExposureFrames": 13,
+      "maxEVStep": 0.0017190768082840234,
+      "realPresetSwitches": true,
+      "customFinishFallback": true,
+      "dynamicReflectionInvalidation": true
+    },
+    {
+      "spec": "fallback",
+      "family": "a",
+      "cases": [
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7063572140522891,
+            "hidden": 0.7058558728213524,
+            "meanAbsoluteDifference": 0.007481474673202613
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.5850200027233116,
+            "hidden": 0.5780034286492371,
+            "meanAbsoluteDifference": 0.00709816448801743
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7077408755446633,
+            "hidden": 0.707353077342049,
+            "meanAbsoluteDifference": 0.007438713235294117
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.5850224332788673,
+            "hidden": 0.5780048760893245,
+            "meanAbsoluteDifference": 0.007099147603485839
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        }
+      ],
+      "hiddenTimeAndLampTransitions": 7,
+      "liveExposureFrames": 13,
+      "maxEVStep": 0.0015474984056745142,
+      "realPresetSwitches": true,
+      "customFinishFallback": true,
+      "dynamicReflectionInvalidation": true
+    },
+    {
+      "spec": "fallback",
+      "family": "b",
+      "cases": [
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.4543030827886716,
+            "hidden": 0.4543030827886716,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.72861670751634,
+            "hidden": 0.72861670751634,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.4542321800108934,
+            "hidden": 0.4542321800108934,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7286186465141609,
+            "hidden": 0.7286186465141609,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        }
+      ],
+      "hiddenTimeAndLampTransitions": 7,
+      "liveExposureFrames": 13,
+      "maxEVStep": 0.0015235583837502566,
+      "realPresetSwitches": true,
+      "customFinishFallback": true,
+      "dynamicReflectionInvalidation": true
+    },
+    {
+      "spec": "fallback",
+      "family": "c",
+      "cases": [
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.2874321446078428,
+            "hidden": 0.2874321446078428,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7536497780501087,
+            "hidden": 0.7536497780501087,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "west",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.2886274155773419,
+            "hidden": 0.2886274155773419,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "walk",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": {
+            "before": 0.7536454003267967,
+            "hidden": 0.7536454003267967,
+            "meanAbsoluteDifference": 0
+          },
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "noon",
+          "lights": false,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        },
+        {
+          "side": "east",
+          "mode": "orbit",
+          "time": "night",
+          "lights": true,
+          "sampledFrames": 12,
+          "remainedLit": true,
+          "pixelComparison": null,
+          "noFallbackDownloads": true,
+          "finishesUnchanged": true,
+          "noExposureJump": true
+        }
+      ],
+      "hiddenTimeAndLampTransitions": 7,
+      "liveExposureFrames": 13,
+      "maxEVStep": 0.001527408199260079,
+      "realPresetSwitches": true,
+      "customFinishFallback": true,
+      "dynamicReflectionInvalidation": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "result": "passed"
+}

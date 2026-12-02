@@ -1,0 +1,3295 @@
+{
+  "base": "https://aimspike.github.io/HangZhouPHMT/preview/main/",
+  "cases": [
+    {
+      "family": "a",
+      "time": "noon",
+      "file": "a-noon-public.webp",
+      "mean": 152.63168719999737,
+      "darkFraction": 0,
+      "exposure": {
+        "enabled": true,
+        "mode": "orbit",
+        "status": "settled",
+        "samples": 24,
+        "meter": 0.6006381683649122,
+        "target": 0.46,
+        "exposure": 0.3018848290133174,
+        "targetExposure": 0.3,
+        "settled": true,
+        "error": null,
+        "meterSize": [
+          32,
+          18
+        ],
+        "intervalMs": 250,
+        "maxBrightenEVPerSecond": 0.42,
+        "maxDarkenEVPerSecond": 0.65,
+        "meterRect": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "filteredMeter": 0.6018391090766025,
+        "limits": [
+          0.3,
+          1.6
+        ],
+        "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+      },
+      "environment": {
+        "sourceRevision": "phmt-site-20261202-number-review",
+        "apartmentSide": "west",
+        "selectedBuilding": "1",
+        "locationConfirmed": false,
+        "overview": "community",
+        "mainBuildings": [
+          {
+            "id": "1",
+            "floors": 24,
+            "position": [
+              28,
+              -34
+            ],
+            "height": 72
+          },
+          {
+            "id": "2",
+            "floors": 24,
+            "position": [
+              -28,
+              -34
+            ],
+            "height": 72
+          },
+          {
+            "id": "3",
+            "floors": 24,
+            "position": [
+              -28,
+              34
+            ],
+            "height": 72
+          },
+          {
+            "id": "4",
+            "floors": 24,
+            "position": [
+              28,
+              34
+            ],
+            "height": 72
+          }
+        ],
+        "mainBuildingCount": 4,
+        "districtBuildings": 11,
+        "cityBuildings": 31,
+        "trees": 247,
+        "roads": [
+          {
+            "id": "chengye",
+            "name": "诚业南路",
+            "width": 18,
+            "points": [
+              [
+                68,
+                -180
+              ],
+              [
+                68,
+                180
+              ]
+            ]
+          },
+          {
+            "id": "chuangzhi",
+            "name": "创智街",
+            "width": 18,
+            "points": [
+              [
+                -360,
+                76
+              ],
+              [
+                210,
+                76
+              ]
+            ]
+          },
+          {
+            "id": "north",
+            "name": "北侧道路",
+            "width": 14,
+            "points": [
+              [
+                -360,
+                -75
+              ],
+              [
+                210,
+                -75
+              ]
+            ]
+          },
+          {
+            "id": "huoju",
+            "name": "火炬大道",
+            "width": 30,
+            "points": [
+              [
+                -319,
+                -220
+              ],
+              [
+                -319,
+                270
+              ]
+            ]
+          },
+          {
+            "id": "site-loop",
+            "name": "小区消防通道",
+            "width": 4,
+            "points": [
+              [
+                -47,
+                -51
+              ],
+              [
+                47,
+                -51
+              ],
+              [
+                47,
+                50
+              ],
+              [
+                -47,
+                50
+              ],
+              [
+                -47,
+                -51
+              ]
+            ]
+          },
+          {
+            "id": "centre-east",
+            "name": "东侧园路",
+            "width": 2.1,
+            "points": [
+              [
+                45,
+                -20
+              ],
+              [
+                38,
+                -8
+              ],
+              [
+                42,
+                12
+              ],
+              [
+                45,
+                24
+              ]
+            ]
+          },
+          {
+            "id": "centre-west",
+            "name": "西侧园路",
+            "width": 2.1,
+            "points": [
+              [
+                -45,
+                -20
+              ],
+              [
+                -36,
+                -10
+              ],
+              [
+                -37,
+                13
+              ],
+              [
+                -44,
+                25
+              ]
+            ]
+          }
+        ],
+        "facilities": [
+          "P1",
+          "power-north",
+          "power-south",
+          "gate"
+        ],
+        "anchor": [
+          18.799999999999997,
+          -32.3
+        ],
+        "horizontalOffset": [
+          -18.799999999999997,
+          32.3
+        ],
+        "hostUpperVisible": true,
+        "hostEnvelope": {
+          "family": "c",
+          "width": 24.6,
+          "activeCentre": [
+            3.1,
+            6.25
+          ],
+          "registration": "south-aligned metric unit; mirrored as one registered building",
+          "selectedFloorOmitted": true,
+          "unitBounds": [
+            {
+              "id": "a-west",
+              "family": "a",
+              "min": [
+                -12.3,
+                -4.55
+              ],
+              "max": [
+                -6.1000000000000005,
+                7.95
+              ]
+            },
+            {
+              "id": "middle-west",
+              "family": "c",
+              "min": [
+                -6.1000000000000005,
+                -1.9499999999999997
+              ],
+              "max": [
+                0,
+                7.95
+              ]
+            },
+            {
+              "id": "middle-east",
+              "family": "c",
+              "min": [
+                0,
+                -1.9499999999999997
+              ],
+              "max": [
+                6.099999999999998,
+                7.95
+              ]
+            },
+            {
+              "id": "a-east",
+              "family": "a",
+              "min": [
+                6.099999999999998,
+                -4.55
+              ],
+              "max": [
+                12.299999999999997,
+                7.95
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "floor": 17,
+              "wallId": "kitchen-north",
+              "kind": "window",
+              "center": [
+                -7.055000000000001,
+                49.6,
+                -4.55
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 0.95
+            },
+            {
+              "floor": 17,
+              "wallId": "study-west",
+              "kind": "window",
+              "center": [
+                -10.600000000000001,
+                49.6,
+                -2.7649999999999997
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 1.33
+            },
+            {
+              "floor": 17,
+              "id": "entry",
+              "wallId": "east",
+              "kind": "door",
+              "center": [
+                -6.1000000000000005,
+                49.05,
+                -1.13
+              ],
+              "bottom": 48,
+              "top": 50.1,
+              "width": 1.04
+            },
+            {
+              "floor": 17,
+              "wallId": "living-north",
+              "kind": "window",
+              "center": [
+                -11.450000000000001,
+                49.6,
+                -1.65
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 0.8
+            },
+            {
+              "floor": 17,
+              "id": "living-window-2025",
+              "wallId": "west",
+              "kind": "window",
+              "center": [
+                -12.365,
+                49.08825,
+                0.125
+              ],
+              "bottom": 47.9765,
+              "top": 50.2,
+              "width": 2.35
+            },
+            {
+              "floor": 17,
+              "wallId": "west",
+              "kind": "window",
+              "center": [
+                -12.3,
+                49.6,
+                2.38
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 0.6800000000000002
+            },
+            {
+              "floor": 17,
+              "wallId": "study-north",
+              "kind": "window",
+              "center": [
+                -9.385000000000002,
+                49.6,
+                -3.8499999999999996
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 1.49
+            },
+            {
+              "floor": 17,
+              "wallId": "master-south",
+              "kind": "window",
+              "center": [
+                -10.75,
+                49.6,
+                7.250000000000001
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 1.7
+            },
+            {
+              "floor": 17,
+              "wallId": "balcony-door",
+              "kind": "sliding",
+              "center": [
+                -7.675000000000001,
+                49.075,
+                6.45
+              ],
+              "bottom": 48.05,
+              "top": 50.1,
+              "width": 2.15
+            },
+            {
+              "floor": 19,
+              "wallId": "kitchen-north",
+              "kind": "window",
+              "center": [
+                -7.055000000000001,
+                55.6,
+                -4.55
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 0.95
+            },
+            {
+              "floor": 19,
+              "wallId": "study-west",
+              "kind": "window",
+              "center": [
+                -10.600000000000001,
+                55.6,
+                -2.7649999999999997
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 1.33
+            },
+            {
+              "floor": 19,
+              "id": "entry",
+              "wallId": "east",
+              "kind": "door",
+              "center": [
+                -6.1000000000000005,
+                55.05,
+                -1.13
+              ],
+              "bottom": 54,
+              "top": 56.1,
+              "width": 1.04
+            },
+            {
+              "floor": 19,
+              "wallId": "living-north",
+              "kind": "window",
+              "center": [
+                -11.450000000000001,
+                55.6,
+                -1.65
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 0.8
+            },
+            {
+              "floor": 19,
+              "id": "living-window-2025",
+              "wallId": "west",
+              "kind": "window",
+              "center": [
+                -12.365,
+                55.08825,
+                0.125
+              ],
+              "bottom": 53.9765,
+              "top": 56.2,
+              "width": 2.35
+            },
+            {
+              "floor": 19,
+              "wallId": "west",
+              "kind": "window",
+              "center": [
+                -12.3,
+                55.6,
+                2.38
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 0.6800000000000002
+            },
+            {
+              "floor": 19,
+              "wallId": "study-north",
+              "kind": "window",
+              "center": [
+                -9.385000000000002,
+                55.6,
+                -3.8499999999999996
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 1.49
+            },
+            {
+              "floor": 19,
+              "wallId": "master-south",
+              "kind": "window",
+              "center": [
+                -10.75,
+                55.6,
+                7.250000000000001
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 1.7
+            },
+            {
+              "floor": 19,
+              "wallId": "balcony-door",
+              "kind": "sliding",
+              "center": [
+                -7.675000000000001,
+                55.075,
+                6.45
+              ],
+              "bottom": 54.05,
+              "top": 56.1,
+              "width": 2.15
+            }
+          ],
+          "sourceHashes": {
+            "src/plan-layout.json": "5995d31fb9d89892b6adbb9e680217bd1e74fec5527f18a349c18f2381361347",
+            "src/apartments/c/plan-layout.json": "56171527dabe387722f37416a778703230882882a9a01dad1555741e4fe4d369",
+            "src/apartments/c/apartment.json": "345c4684fcd69f071bd8fcce15f95f13bc2d930d33a2397f076462b5e6610e45",
+            "references/whole-building-reference.png": "92099f1fb3e2f4584070d6e33949397d4c1764f3fee2d66cc38a592e57366915",
+            "references/phmt/window-change-2025/files/W01-facade-window-optimization-20250825.pdf": "7d50a07924a160c129edeb8ce7333119c4e6f4c8d1d731cc4aeaddd20138a634"
+          },
+          "placementConfirmed": false
+        },
+        "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+        "castOutdoorShadows": false,
+        "instancing": true,
+        "visible": true,
+        "sky": true,
+        "clouds": 1,
+        "preset": "noon",
+        "floor": 18,
+        "storeyHeight": 3,
+        "elevation": 51,
+        "contextOffset": -51,
+        "groundHeight": -51.32,
+        "panorama": {
+          "radius": 420,
+          "size": [
+            1024,
+            256
+          ],
+          "projectionRadius": 1200,
+          "eyeAltitude": 476.91785544393946,
+          "enabled": true,
+          "realPhoto": false,
+          "source": "P01 directional city/mountain synthesis",
+          "seamWrapped": true
+        },
+        "texturesReady": 2
+      },
+      "camera": [
+        262.34453674913846,
+        425.91785544393946,
+        461.6508386705288
+      ]
+    },
+    {
+      "family": "a",
+      "time": "night",
+      "file": "a-night-public.webp",
+      "mean": 16.314679449998824,
+      "darkFraction": 0.5428125,
+      "exposure": {
+        "enabled": true,
+        "mode": "orbit",
+        "status": "settled",
+        "samples": 58,
+        "meter": 0.045217072762379774,
+        "target": 0.46,
+        "exposure": 1.540124623584913,
+        "targetExposure": 1.55,
+        "settled": true,
+        "error": null,
+        "meterSize": [
+          32,
+          18
+        ],
+        "intervalMs": 250,
+        "maxBrightenEVPerSecond": 0.42,
+        "maxDarkenEVPerSecond": 0.65,
+        "meterRect": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "filteredMeter": 0.04499730532812859,
+        "limits": [
+          0.3,
+          1.55
+        ],
+        "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+      },
+      "environment": {
+        "sourceRevision": "phmt-site-20261202-number-review",
+        "apartmentSide": "west",
+        "selectedBuilding": "1",
+        "locationConfirmed": false,
+        "overview": "community",
+        "mainBuildings": [
+          {
+            "id": "1",
+            "floors": 24,
+            "position": [
+              28,
+              -34
+            ],
+            "height": 72
+          },
+          {
+            "id": "2",
+            "floors": 24,
+            "position": [
+              -28,
+              -34
+            ],
+            "height": 72
+          },
+          {
+            "id": "3",
+            "floors": 24,
+            "position": [
+              -28,
+              34
+            ],
+            "height": 72
+          },
+          {
+            "id": "4",
+            "floors": 24,
+            "position": [
+              28,
+              34
+            ],
+            "height": 72
+          }
+        ],
+        "mainBuildingCount": 4,
+        "districtBuildings": 11,
+        "cityBuildings": 31,
+        "trees": 247,
+        "roads": [
+          {
+            "id": "chengye",
+            "name": "诚业南路",
+            "width": 18,
+            "points": [
+              [
+                68,
+                -180
+              ],
+              [
+                68,
+                180
+              ]
+            ]
+          },
+          {
+            "id": "chuangzhi",
+            "name": "创智街",
+            "width": 18,
+            "points": [
+              [
+                -360,
+                76
+              ],
+              [
+                210,
+                76
+              ]
+            ]
+          },
+          {
+            "id": "north",
+            "name": "北侧道路",
+            "width": 14,
+            "points": [
+              [
+                -360,
+                -75
+              ],
+              [
+                210,
+                -75
+              ]
+            ]
+          },
+          {
+            "id": "huoju",
+            "name": "火炬大道",
+            "width": 30,
+            "points": [
+              [
+                -319,
+                -220
+              ],
+              [
+                -319,
+                270
+              ]
+            ]
+          },
+          {
+            "id": "site-loop",
+            "name": "小区消防通道",
+            "width": 4,
+            "points": [
+              [
+                -47,
+                -51
+              ],
+              [
+                47,
+                -51
+              ],
+              [
+                47,
+                50
+              ],
+              [
+                -47,
+                50
+              ],
+              [
+                -47,
+                -51
+              ]
+            ]
+          },
+          {
+            "id": "centre-east",
+            "name": "东侧园路",
+            "width": 2.1,
+            "points": [
+              [
+                45,
+                -20
+              ],
+              [
+                38,
+                -8
+              ],
+              [
+                42,
+                12
+              ],
+              [
+                45,
+                24
+              ]
+            ]
+          },
+          {
+            "id": "centre-west",
+            "name": "西侧园路",
+            "width": 2.1,
+            "points": [
+              [
+                -45,
+                -20
+              ],
+              [
+                -36,
+                -10
+              ],
+              [
+                -37,
+                13
+              ],
+              [
+                -44,
+                25
+              ]
+            ]
+          }
+        ],
+        "facilities": [
+          "P1",
+          "power-north",
+          "power-south",
+          "gate"
+        ],
+        "anchor": [
+          18.799999999999997,
+          -32.3
+        ],
+        "horizontalOffset": [
+          -18.799999999999997,
+          32.3
+        ],
+        "hostUpperVisible": true,
+        "hostEnvelope": {
+          "family": "c",
+          "width": 24.6,
+          "activeCentre": [
+            3.1,
+            6.25
+          ],
+          "registration": "south-aligned metric unit; mirrored as one registered building",
+          "selectedFloorOmitted": true,
+          "unitBounds": [
+            {
+              "id": "a-west",
+              "family": "a",
+              "min": [
+                -12.3,
+                -4.55
+              ],
+              "max": [
+                -6.1000000000000005,
+                7.95
+              ]
+            },
+            {
+              "id": "middle-west",
+              "family": "c",
+              "min": [
+                -6.1000000000000005,
+                -1.9499999999999997
+              ],
+              "max": [
+                0,
+                7.95
+              ]
+            },
+            {
+              "id": "middle-east",
+              "family": "c",
+              "min": [
+                0,
+                -1.9499999999999997
+              ],
+              "max": [
+                6.099999999999998,
+                7.95
+              ]
+            },
+            {
+              "id": "a-east",
+              "family": "a",
+              "min": [
+                6.099999999999998,
+                -4.55
+              ],
+              "max": [
+                12.299999999999997,
+                7.95
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "floor": 17,
+              "wallId": "kitchen-north",
+              "kind": "window",
+              "center": [
+                -7.055000000000001,
+                49.6,
+                -4.55
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 0.95
+            },
+            {
+              "floor": 17,
+              "wallId": "study-west",
+              "kind": "window",
+              "center": [
+                -10.600000000000001,
+                49.6,
+                -2.7649999999999997
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 1.33
+            },
+            {
+              "floor": 17,
+              "id": "entry",
+              "wallId": "east",
+              "kind": "door",
+              "center": [
+                -6.1000000000000005,
+                49.05,
+                -1.13
+              ],
+              "bottom": 48,
+              "top": 50.1,
+              "width": 1.04
+            },
+            {
+              "floor": 17,
+              "wallId": "living-north",
+              "kind": "window",
+              "center": [
+                -11.450000000000001,
+                49.6,
+                -1.65
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 0.8
+            },
+            {
+              "floor": 17,
+              "id": "living-window-2025",
+              "wallId": "west",
+              "kind": "window",
+              "center": [
+                -12.365,
+                49.08825,
+                0.125
+              ],
+              "bottom": 47.9765,
+              "top": 50.2,
+              "width": 2.35
+            },
+            {
+              "floor": 17,
+              "wallId": "west",
+              "kind": "window",
+              "center": [
+                -12.3,
+                49.6,
+                2.38
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 0.6800000000000002
+            },
+            {
+              "floor": 17,
+              "wallId": "study-north",
+              "kind": "window",
+              "center": [
+                -9.385000000000002,
+                49.6,
+                -3.8499999999999996
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 1.49
+            },
+            {
+              "floor": 17,
+              "wallId": "master-south",
+              "kind": "window",
+              "center": [
+                -10.75,
+                49.6,
+                7.250000000000001
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 1.7
+            },
+            {
+              "floor": 17,
+              "wallId": "balcony-door",
+              "kind": "sliding",
+              "center": [
+                -7.675000000000001,
+                49.075,
+                6.45
+              ],
+              "bottom": 48.05,
+              "top": 50.1,
+              "width": 2.15
+            },
+            {
+              "floor": 19,
+              "wallId": "kitchen-north",
+              "kind": "window",
+              "center": [
+                -7.055000000000001,
+                55.6,
+                -4.55
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 0.95
+            },
+            {
+              "floor": 19,
+              "wallId": "study-west",
+              "kind": "window",
+              "center": [
+                -10.600000000000001,
+                55.6,
+                -2.7649999999999997
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 1.33
+            },
+            {
+              "floor": 19,
+              "id": "entry",
+              "wallId": "east",
+              "kind": "door",
+              "center": [
+                -6.1000000000000005,
+                55.05,
+                -1.13
+              ],
+              "bottom": 54,
+              "top": 56.1,
+              "width": 1.04
+            },
+            {
+              "floor": 19,
+              "wallId": "living-north",
+              "kind": "window",
+              "center": [
+                -11.450000000000001,
+                55.6,
+                -1.65
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 0.8
+            },
+            {
+              "floor": 19,
+              "id": "living-window-2025",
+              "wallId": "west",
+              "kind": "window",
+              "center": [
+                -12.365,
+                55.08825,
+                0.125
+              ],
+              "bottom": 53.9765,
+              "top": 56.2,
+              "width": 2.35
+            },
+            {
+              "floor": 19,
+              "wallId": "west",
+              "kind": "window",
+              "center": [
+                -12.3,
+                55.6,
+                2.38
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 0.6800000000000002
+            },
+            {
+              "floor": 19,
+              "wallId": "study-north",
+              "kind": "window",
+              "center": [
+                -9.385000000000002,
+                55.6,
+                -3.8499999999999996
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 1.49
+            },
+            {
+              "floor": 19,
+              "wallId": "master-south",
+              "kind": "window",
+              "center": [
+                -10.75,
+                55.6,
+                7.250000000000001
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 1.7
+            },
+            {
+              "floor": 19,
+              "wallId": "balcony-door",
+              "kind": "sliding",
+              "center": [
+                -7.675000000000001,
+                55.075,
+                6.45
+              ],
+              "bottom": 54.05,
+              "top": 56.1,
+              "width": 2.15
+            }
+          ],
+          "sourceHashes": {
+            "src/plan-layout.json": "5995d31fb9d89892b6adbb9e680217bd1e74fec5527f18a349c18f2381361347",
+            "src/apartments/c/plan-layout.json": "56171527dabe387722f37416a778703230882882a9a01dad1555741e4fe4d369",
+            "src/apartments/c/apartment.json": "345c4684fcd69f071bd8fcce15f95f13bc2d930d33a2397f076462b5e6610e45",
+            "references/whole-building-reference.png": "92099f1fb3e2f4584070d6e33949397d4c1764f3fee2d66cc38a592e57366915",
+            "references/phmt/window-change-2025/files/W01-facade-window-optimization-20250825.pdf": "7d50a07924a160c129edeb8ce7333119c4e6f4c8d1d731cc4aeaddd20138a634"
+          },
+          "placementConfirmed": false
+        },
+        "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+        "castOutdoorShadows": false,
+        "instancing": true,
+        "visible": true,
+        "sky": true,
+        "clouds": 1,
+        "preset": "night",
+        "floor": 18,
+        "storeyHeight": 3,
+        "elevation": 51,
+        "contextOffset": -51,
+        "groundHeight": -51.32,
+        "panorama": {
+          "radius": 420,
+          "size": [
+            1024,
+            256
+          ],
+          "projectionRadius": 1200,
+          "eyeAltitude": 476.91785544393946,
+          "enabled": true,
+          "realPhoto": false,
+          "source": "P01 directional city/mountain synthesis",
+          "seamWrapped": true
+        },
+        "texturesReady": 2
+      },
+      "camera": [
+        262.34453674913846,
+        425.91785544393946,
+        461.6508386705288
+      ]
+    },
+    {
+      "family": "b",
+      "time": "noon",
+      "file": "b-noon-public.webp",
+      "mean": 152.66189936249748,
+      "darkFraction": 0,
+      "exposure": {
+        "enabled": true,
+        "mode": "orbit",
+        "status": "settled",
+        "samples": 24,
+        "meter": 0.6038636156310042,
+        "target": 0.46,
+        "exposure": 0.30187674339315773,
+        "targetExposure": 0.3,
+        "settled": true,
+        "error": null,
+        "meterSize": [
+          32,
+          18
+        ],
+        "intervalMs": 250,
+        "maxBrightenEVPerSecond": 0.42,
+        "maxDarkenEVPerSecond": 0.65,
+        "meterRect": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "filteredMeter": 0.6050418399576789,
+        "limits": [
+          0.3,
+          1.6
+        ],
+        "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+      },
+      "environment": {
+        "sourceRevision": "phmt-site-20261202-number-review",
+        "apartmentSide": "west",
+        "selectedBuilding": "2",
+        "locationConfirmed": false,
+        "overview": "community",
+        "mainBuildings": [
+          {
+            "id": "1",
+            "floors": 24,
+            "position": [
+              28,
+              -34
+            ],
+            "height": 72
+          },
+          {
+            "id": "2",
+            "floors": 24,
+            "position": [
+              -28,
+              -34
+            ],
+            "height": 72
+          },
+          {
+            "id": "3",
+            "floors": 24,
+            "position": [
+              -28,
+              34
+            ],
+            "height": 72
+          },
+          {
+            "id": "4",
+            "floors": 24,
+            "position": [
+              28,
+              34
+            ],
+            "height": 72
+          }
+        ],
+        "mainBuildingCount": 4,
+        "districtBuildings": 11,
+        "cityBuildings": 31,
+        "trees": 247,
+        "roads": [
+          {
+            "id": "chengye",
+            "name": "诚业南路",
+            "width": 18,
+            "points": [
+              [
+                68,
+                -180
+              ],
+              [
+                68,
+                180
+              ]
+            ]
+          },
+          {
+            "id": "chuangzhi",
+            "name": "创智街",
+            "width": 18,
+            "points": [
+              [
+                -360,
+                76
+              ],
+              [
+                210,
+                76
+              ]
+            ]
+          },
+          {
+            "id": "north",
+            "name": "北侧道路",
+            "width": 14,
+            "points": [
+              [
+                -360,
+                -75
+              ],
+              [
+                210,
+                -75
+              ]
+            ]
+          },
+          {
+            "id": "huoju",
+            "name": "火炬大道",
+            "width": 30,
+            "points": [
+              [
+                -319,
+                -220
+              ],
+              [
+                -319,
+                270
+              ]
+            ]
+          },
+          {
+            "id": "site-loop",
+            "name": "小区消防通道",
+            "width": 4,
+            "points": [
+              [
+                -47,
+                -51
+              ],
+              [
+                47,
+                -51
+              ],
+              [
+                47,
+                50
+              ],
+              [
+                -47,
+                50
+              ],
+              [
+                -47,
+                -51
+              ]
+            ]
+          },
+          {
+            "id": "centre-east",
+            "name": "东侧园路",
+            "width": 2.1,
+            "points": [
+              [
+                45,
+                -20
+              ],
+              [
+                38,
+                -8
+              ],
+              [
+                42,
+                12
+              ],
+              [
+                45,
+                24
+              ]
+            ]
+          },
+          {
+            "id": "centre-west",
+            "name": "西侧园路",
+            "width": 2.1,
+            "points": [
+              [
+                -45,
+                -20
+              ],
+              [
+                -36,
+                -10
+              ],
+              [
+                -37,
+                13
+              ],
+              [
+                -44,
+                25
+              ]
+            ]
+          }
+        ],
+        "facilities": [
+          "P1",
+          "power-north",
+          "power-south",
+          "gate"
+        ],
+        "anchor": [
+          -32.8,
+          -30.35
+        ],
+        "horizontalOffset": [
+          32.8,
+          30.35
+        ],
+        "hostUpperVisible": true,
+        "hostEnvelope": {
+          "family": "b",
+          "width": 31.6,
+          "activeCentre": [
+            11,
+            8.2
+          ],
+          "registration": "south-aligned metric unit; mirrored as one registered building",
+          "selectedFloorOmitted": true,
+          "unitBounds": [
+            {
+              "id": "a-west",
+              "family": "a",
+              "min": [
+                -15.8,
+                -4.55
+              ],
+              "max": [
+                -9.600000000000001,
+                7.95
+              ]
+            },
+            {
+              "id": "middle-west",
+              "family": "b",
+              "min": [
+                -9.600000000000001,
+                -0.6499999999999999
+              ],
+              "max": [
+                0,
+                7.95
+              ]
+            },
+            {
+              "id": "middle-east",
+              "family": "b",
+              "min": [
+                0,
+                -0.6499999999999999
+              ],
+              "max": [
+                9.599999999999998,
+                7.95
+              ]
+            },
+            {
+              "id": "a-east",
+              "family": "a",
+              "min": [
+                9.599999999999998,
+                -4.55
+              ],
+              "max": [
+                15.799999999999997,
+                7.95
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "floor": 17,
+              "id": "B-D01",
+              "wallId": "b-wall-00",
+              "kind": "door",
+              "center": [
+                -8.903571,
+                49.05,
+                -0.6499999999999999
+              ],
+              "bottom": 48,
+              "top": 50.1,
+              "width": 1
+            },
+            {
+              "floor": 17,
+              "id": "B-W02",
+              "wallId": "b-wall-03",
+              "kind": "window",
+              "center": [
+                -5.3226189999999995,
+                49.6,
+                0.8500000000000005
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 0.6785720000000001
+            },
+            {
+              "floor": 17,
+              "id": "B-W03",
+              "wallId": "b-wall-03",
+              "kind": "window",
+              "center": [
+                -2.7981669999999994,
+                49.6,
+                0.8500000000000005
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 1.2070000000000003
+            },
+            {
+              "floor": 17,
+              "id": "B-W04",
+              "wallId": "b-wall-05",
+              "kind": "window",
+              "center": [
+                -0.785714500000001,
+                49.6,
+                2.8500000000000005
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 0.678571
+            },
+            {
+              "floor": 17,
+              "id": "B-W06",
+              "wallId": "b-wall-07",
+              "kind": "window",
+              "center": [
+                -1.6094285,
+                49.08825,
+                8.010000000000002
+              ],
+              "bottom": 47.9765,
+              "top": 50.2,
+              "width": 1.9331429999999998
+            },
+            {
+              "floor": 17,
+              "id": "B-W01",
+              "wallId": "b-wall-15",
+              "kind": "window",
+              "center": [
+                -6.100000000000001,
+                49.6,
+                0.38235300000000016
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 0.7941179999999999
+            },
+            {
+              "floor": 17,
+              "id": "B-W05",
+              "wallId": "b-wall-21",
+              "kind": "window",
+              "center": [
+                -4.5634525,
+                49.6,
+                7.250000000000001
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 1.6635709999999997
+            },
+            {
+              "floor": 17,
+              "id": "B-D08",
+              "wallId": "b-wall-22",
+              "kind": "sliding",
+              "center": [
+                -7.731321000000001,
+                49.075,
+                6.45
+              ],
+              "bottom": 48.05,
+              "top": 50.1,
+              "width": 2.0945
+            },
+            {
+              "floor": 19,
+              "id": "B-D01",
+              "wallId": "b-wall-00",
+              "kind": "door",
+              "center": [
+                -8.903571,
+                55.05,
+                -0.6499999999999999
+              ],
+              "bottom": 54,
+              "top": 56.1,
+              "width": 1
+            },
+            {
+              "floor": 19,
+              "id": "B-W02",
+              "wallId": "b-wall-03",
+              "kind": "window",
+              "center": [
+                -5.3226189999999995,
+                55.6,
+                0.8500000000000005
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 0.6785720000000001
+            },
+            {
+              "floor": 19,
+              "id": "B-W03",
+              "wallId": "b-wall-03",
+              "kind": "window",
+              "center": [
+                -2.7981669999999994,
+                55.6,
+                0.8500000000000005
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 1.2070000000000003
+            },
+            {
+              "floor": 19,
+              "id": "B-W04",
+              "wallId": "b-wall-05",
+              "kind": "window",
+              "center": [
+                -0.785714500000001,
+                55.6,
+                2.8500000000000005
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 0.678571
+            },
+            {
+              "floor": 19,
+              "id": "B-W06",
+              "wallId": "b-wall-07",
+              "kind": "window",
+              "center": [
+                -1.6094285,
+                55.08825,
+                8.010000000000002
+              ],
+              "bottom": 53.9765,
+              "top": 56.2,
+              "width": 1.9331429999999998
+            },
+            {
+              "floor": 19,
+              "id": "B-W01",
+              "wallId": "b-wall-15",
+              "kind": "window",
+              "center": [
+                -6.100000000000001,
+                55.6,
+                0.38235300000000016
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 0.7941179999999999
+            },
+            {
+              "floor": 19,
+              "id": "B-W05",
+              "wallId": "b-wall-21",
+              "kind": "window",
+              "center": [
+                -4.5634525,
+                55.6,
+                7.250000000000001
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 1.6635709999999997
+            },
+            {
+              "floor": 19,
+              "id": "B-D08",
+              "wallId": "b-wall-22",
+              "kind": "sliding",
+              "center": [
+                -7.731321000000001,
+                55.075,
+                6.45
+              ],
+              "bottom": 54.05,
+              "top": 56.1,
+              "width": 2.0945
+            }
+          ],
+          "sourceHashes": {
+            "src/plan-layout.json": "5995d31fb9d89892b6adbb9e680217bd1e74fec5527f18a349c18f2381361347",
+            "src/apartments/b/plan-layout.json": "7c003fad37e757ac6029d9c4d05d6f712320e2c6dee7f28e8f2b1efdde289136",
+            "src/apartments/b/apartment.json": "98ce19cd9a0305a799b35e216281062b0084fa21f81f49872641c284da698222",
+            "references/whole-building-reference.png": "92099f1fb3e2f4584070d6e33949397d4c1764f3fee2d66cc38a592e57366915",
+            "references/phmt/window-change-2025/files/W01-facade-window-optimization-20250825.pdf": "7d50a07924a160c129edeb8ce7333119c4e6f4c8d1d731cc4aeaddd20138a634"
+          },
+          "placementConfirmed": false
+        },
+        "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+        "castOutdoorShadows": false,
+        "instancing": true,
+        "visible": true,
+        "sky": true,
+        "clouds": 1,
+        "preset": "noon",
+        "floor": 18,
+        "storeyHeight": 3,
+        "elevation": 51,
+        "contextOffset": -51,
+        "groundHeight": -51.32,
+        "panorama": {
+          "radius": 420,
+          "size": [
+            1024,
+            256
+          ],
+          "projectionRadius": 1200,
+          "eyeAltitude": 476.91785544393946,
+          "enabled": true,
+          "realPhoto": false,
+          "source": "P01 directional city/mountain synthesis",
+          "seamWrapped": true
+        },
+        "texturesReady": 2
+      },
+      "camera": [
+        313.9445367491385,
+        425.91785544393946,
+        459.7008386705288
+      ]
+    },
+    {
+      "family": "b",
+      "time": "night",
+      "file": "b-night-public.webp",
+      "mean": 16.312131399998822,
+      "darkFraction": 0.5435625,
+      "exposure": {
+        "enabled": true,
+        "mode": "orbit",
+        "status": "settled",
+        "samples": 58,
+        "meter": 0.04617791725902219,
+        "target": 0.46,
+        "exposure": 1.540176222636455,
+        "targetExposure": 1.55,
+        "settled": true,
+        "error": null,
+        "meterSize": [
+          32,
+          18
+        ],
+        "intervalMs": 250,
+        "maxBrightenEVPerSecond": 0.42,
+        "maxDarkenEVPerSecond": 0.65,
+        "meterRect": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "filteredMeter": 0.045950265256683206,
+        "limits": [
+          0.3,
+          1.55
+        ],
+        "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+      },
+      "environment": {
+        "sourceRevision": "phmt-site-20261202-number-review",
+        "apartmentSide": "west",
+        "selectedBuilding": "2",
+        "locationConfirmed": false,
+        "overview": "community",
+        "mainBuildings": [
+          {
+            "id": "1",
+            "floors": 24,
+            "position": [
+              28,
+              -34
+            ],
+            "height": 72
+          },
+          {
+            "id": "2",
+            "floors": 24,
+            "position": [
+              -28,
+              -34
+            ],
+            "height": 72
+          },
+          {
+            "id": "3",
+            "floors": 24,
+            "position": [
+              -28,
+              34
+            ],
+            "height": 72
+          },
+          {
+            "id": "4",
+            "floors": 24,
+            "position": [
+              28,
+              34
+            ],
+            "height": 72
+          }
+        ],
+        "mainBuildingCount": 4,
+        "districtBuildings": 11,
+        "cityBuildings": 31,
+        "trees": 247,
+        "roads": [
+          {
+            "id": "chengye",
+            "name": "诚业南路",
+            "width": 18,
+            "points": [
+              [
+                68,
+                -180
+              ],
+              [
+                68,
+                180
+              ]
+            ]
+          },
+          {
+            "id": "chuangzhi",
+            "name": "创智街",
+            "width": 18,
+            "points": [
+              [
+                -360,
+                76
+              ],
+              [
+                210,
+                76
+              ]
+            ]
+          },
+          {
+            "id": "north",
+            "name": "北侧道路",
+            "width": 14,
+            "points": [
+              [
+                -360,
+                -75
+              ],
+              [
+                210,
+                -75
+              ]
+            ]
+          },
+          {
+            "id": "huoju",
+            "name": "火炬大道",
+            "width": 30,
+            "points": [
+              [
+                -319,
+                -220
+              ],
+              [
+                -319,
+                270
+              ]
+            ]
+          },
+          {
+            "id": "site-loop",
+            "name": "小区消防通道",
+            "width": 4,
+            "points": [
+              [
+                -47,
+                -51
+              ],
+              [
+                47,
+                -51
+              ],
+              [
+                47,
+                50
+              ],
+              [
+                -47,
+                50
+              ],
+              [
+                -47,
+                -51
+              ]
+            ]
+          },
+          {
+            "id": "centre-east",
+            "name": "东侧园路",
+            "width": 2.1,
+            "points": [
+              [
+                45,
+                -20
+              ],
+              [
+                38,
+                -8
+              ],
+              [
+                42,
+                12
+              ],
+              [
+                45,
+                24
+              ]
+            ]
+          },
+          {
+            "id": "centre-west",
+            "name": "西侧园路",
+            "width": 2.1,
+            "points": [
+              [
+                -45,
+                -20
+              ],
+              [
+                -36,
+                -10
+              ],
+              [
+                -37,
+                13
+              ],
+              [
+                -44,
+                25
+              ]
+            ]
+          }
+        ],
+        "facilities": [
+          "P1",
+          "power-north",
+          "power-south",
+          "gate"
+        ],
+        "anchor": [
+          -32.8,
+          -30.35
+        ],
+        "horizontalOffset": [
+          32.8,
+          30.35
+        ],
+        "hostUpperVisible": true,
+        "hostEnvelope": {
+          "family": "b",
+          "width": 31.6,
+          "activeCentre": [
+            11,
+            8.2
+          ],
+          "registration": "south-aligned metric unit; mirrored as one registered building",
+          "selectedFloorOmitted": true,
+          "unitBounds": [
+            {
+              "id": "a-west",
+              "family": "a",
+              "min": [
+                -15.8,
+                -4.55
+              ],
+              "max": [
+                -9.600000000000001,
+                7.95
+              ]
+            },
+            {
+              "id": "middle-west",
+              "family": "b",
+              "min": [
+                -9.600000000000001,
+                -0.6499999999999999
+              ],
+              "max": [
+                0,
+                7.95
+              ]
+            },
+            {
+              "id": "middle-east",
+              "family": "b",
+              "min": [
+                0,
+                -0.6499999999999999
+              ],
+              "max": [
+                9.599999999999998,
+                7.95
+              ]
+            },
+            {
+              "id": "a-east",
+              "family": "a",
+              "min": [
+                9.599999999999998,
+                -4.55
+              ],
+              "max": [
+                15.799999999999997,
+                7.95
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "floor": 17,
+              "id": "B-D01",
+              "wallId": "b-wall-00",
+              "kind": "door",
+              "center": [
+                -8.903571,
+                49.05,
+                -0.6499999999999999
+              ],
+              "bottom": 48,
+              "top": 50.1,
+              "width": 1
+            },
+            {
+              "floor": 17,
+              "id": "B-W02",
+              "wallId": "b-wall-03",
+              "kind": "window",
+              "center": [
+                -5.3226189999999995,
+                49.6,
+                0.8500000000000005
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 0.6785720000000001
+            },
+            {
+              "floor": 17,
+              "id": "B-W03",
+              "wallId": "b-wall-03",
+              "kind": "window",
+              "center": [
+                -2.7981669999999994,
+                49.6,
+                0.8500000000000005
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 1.2070000000000003
+            },
+            {
+              "floor": 17,
+              "id": "B-W04",
+              "wallId": "b-wall-05",
+              "kind": "window",
+              "center": [
+                -0.785714500000001,
+                49.6,
+                2.8500000000000005
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 0.678571
+            },
+            {
+              "floor": 17,
+              "id": "B-W06",
+              "wallId": "b-wall-07",
+              "kind": "window",
+              "center": [
+                -1.6094285,
+                49.08825,
+                8.010000000000002
+              ],
+              "bottom": 47.9765,
+              "top": 50.2,
+              "width": 1.9331429999999998
+            },
+            {
+              "floor": 17,
+              "id": "B-W01",
+              "wallId": "b-wall-15",
+              "kind": "window",
+              "center": [
+                -6.100000000000001,
+                49.6,
+                0.38235300000000016
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 0.7941179999999999
+            },
+            {
+              "floor": 17,
+              "id": "B-W05",
+              "wallId": "b-wall-21",
+              "kind": "window",
+              "center": [
+                -4.5634525,
+                49.6,
+                7.250000000000001
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 1.6635709999999997
+            },
+            {
+              "floor": 17,
+              "id": "B-D08",
+              "wallId": "b-wall-22",
+              "kind": "sliding",
+              "center": [
+                -7.731321000000001,
+                49.075,
+                6.45
+              ],
+              "bottom": 48.05,
+              "top": 50.1,
+              "width": 2.0945
+            },
+            {
+              "floor": 19,
+              "id": "B-D01",
+              "wallId": "b-wall-00",
+              "kind": "door",
+              "center": [
+                -8.903571,
+                55.05,
+                -0.6499999999999999
+              ],
+              "bottom": 54,
+              "top": 56.1,
+              "width": 1
+            },
+            {
+              "floor": 19,
+              "id": "B-W02",
+              "wallId": "b-wall-03",
+              "kind": "window",
+              "center": [
+                -5.3226189999999995,
+                55.6,
+                0.8500000000000005
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 0.6785720000000001
+            },
+            {
+              "floor": 19,
+              "id": "B-W03",
+              "wallId": "b-wall-03",
+              "kind": "window",
+              "center": [
+                -2.7981669999999994,
+                55.6,
+                0.8500000000000005
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 1.2070000000000003
+            },
+            {
+              "floor": 19,
+              "id": "B-W04",
+              "wallId": "b-wall-05",
+              "kind": "window",
+              "center": [
+                -0.785714500000001,
+                55.6,
+                2.8500000000000005
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 0.678571
+            },
+            {
+              "floor": 19,
+              "id": "B-W06",
+              "wallId": "b-wall-07",
+              "kind": "window",
+              "center": [
+                -1.6094285,
+                55.08825,
+                8.010000000000002
+              ],
+              "bottom": 53.9765,
+              "top": 56.2,
+              "width": 1.9331429999999998
+            },
+            {
+              "floor": 19,
+              "id": "B-W01",
+              "wallId": "b-wall-15",
+              "kind": "window",
+              "center": [
+                -6.100000000000001,
+                55.6,
+                0.38235300000000016
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 0.7941179999999999
+            },
+            {
+              "floor": 19,
+              "id": "B-W05",
+              "wallId": "b-wall-21",
+              "kind": "window",
+              "center": [
+                -4.5634525,
+                55.6,
+                7.250000000000001
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 1.6635709999999997
+            },
+            {
+              "floor": 19,
+              "id": "B-D08",
+              "wallId": "b-wall-22",
+              "kind": "sliding",
+              "center": [
+                -7.731321000000001,
+                55.075,
+                6.45
+              ],
+              "bottom": 54.05,
+              "top": 56.1,
+              "width": 2.0945
+            }
+          ],
+          "sourceHashes": {
+            "src/plan-layout.json": "5995d31fb9d89892b6adbb9e680217bd1e74fec5527f18a349c18f2381361347",
+            "src/apartments/b/plan-layout.json": "7c003fad37e757ac6029d9c4d05d6f712320e2c6dee7f28e8f2b1efdde289136",
+            "src/apartments/b/apartment.json": "98ce19cd9a0305a799b35e216281062b0084fa21f81f49872641c284da698222",
+            "references/whole-building-reference.png": "92099f1fb3e2f4584070d6e33949397d4c1764f3fee2d66cc38a592e57366915",
+            "references/phmt/window-change-2025/files/W01-facade-window-optimization-20250825.pdf": "7d50a07924a160c129edeb8ce7333119c4e6f4c8d1d731cc4aeaddd20138a634"
+          },
+          "placementConfirmed": false
+        },
+        "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+        "castOutdoorShadows": false,
+        "instancing": true,
+        "visible": true,
+        "sky": true,
+        "clouds": 1,
+        "preset": "night",
+        "floor": 18,
+        "storeyHeight": 3,
+        "elevation": 51,
+        "contextOffset": -51,
+        "groundHeight": -51.32,
+        "panorama": {
+          "radius": 420,
+          "size": [
+            1024,
+            256
+          ],
+          "projectionRadius": 1200,
+          "eyeAltitude": 476.91785544393946,
+          "enabled": true,
+          "realPhoto": false,
+          "source": "P01 directional city/mountain synthesis",
+          "seamWrapped": true
+        },
+        "texturesReady": 2
+      },
+      "camera": [
+        313.9445367491385,
+        425.91785544393946,
+        459.7008386705288
+      ]
+    },
+    {
+      "family": "c",
+      "time": "noon",
+      "file": "c-noon-public.webp",
+      "mean": 152.62612921249737,
+      "darkFraction": 0,
+      "exposure": {
+        "enabled": true,
+        "mode": "orbit",
+        "status": "settled",
+        "samples": 24,
+        "meter": 0.6006381683649122,
+        "target": 0.46,
+        "exposure": 0.3018996528328379,
+        "targetExposure": 0.3,
+        "settled": true,
+        "error": null,
+        "meterSize": [
+          32,
+          18
+        ],
+        "intervalMs": 250,
+        "maxBrightenEVPerSecond": 0.42,
+        "maxDarkenEVPerSecond": 0.65,
+        "meterRect": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "filteredMeter": 0.6018394585187959,
+        "limits": [
+          0.3,
+          1.6
+        ],
+        "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+      },
+      "environment": {
+        "sourceRevision": "phmt-site-20261202-number-review",
+        "apartmentSide": "west",
+        "selectedBuilding": "1",
+        "locationConfirmed": false,
+        "overview": "community",
+        "mainBuildings": [
+          {
+            "id": "1",
+            "floors": 24,
+            "position": [
+              28,
+              -34
+            ],
+            "height": 72
+          },
+          {
+            "id": "2",
+            "floors": 24,
+            "position": [
+              -28,
+              -34
+            ],
+            "height": 72
+          },
+          {
+            "id": "3",
+            "floors": 24,
+            "position": [
+              -28,
+              34
+            ],
+            "height": 72
+          },
+          {
+            "id": "4",
+            "floors": 24,
+            "position": [
+              28,
+              34
+            ],
+            "height": 72
+          }
+        ],
+        "mainBuildingCount": 4,
+        "districtBuildings": 11,
+        "cityBuildings": 31,
+        "trees": 247,
+        "roads": [
+          {
+            "id": "chengye",
+            "name": "诚业南路",
+            "width": 18,
+            "points": [
+              [
+                68,
+                -180
+              ],
+              [
+                68,
+                180
+              ]
+            ]
+          },
+          {
+            "id": "chuangzhi",
+            "name": "创智街",
+            "width": 18,
+            "points": [
+              [
+                -360,
+                76
+              ],
+              [
+                210,
+                76
+              ]
+            ]
+          },
+          {
+            "id": "north",
+            "name": "北侧道路",
+            "width": 14,
+            "points": [
+              [
+                -360,
+                -75
+              ],
+              [
+                210,
+                -75
+              ]
+            ]
+          },
+          {
+            "id": "huoju",
+            "name": "火炬大道",
+            "width": 30,
+            "points": [
+              [
+                -319,
+                -220
+              ],
+              [
+                -319,
+                270
+              ]
+            ]
+          },
+          {
+            "id": "site-loop",
+            "name": "小区消防通道",
+            "width": 4,
+            "points": [
+              [
+                -47,
+                -51
+              ],
+              [
+                47,
+                -51
+              ],
+              [
+                47,
+                50
+              ],
+              [
+                -47,
+                50
+              ],
+              [
+                -47,
+                -51
+              ]
+            ]
+          },
+          {
+            "id": "centre-east",
+            "name": "东侧园路",
+            "width": 2.1,
+            "points": [
+              [
+                45,
+                -20
+              ],
+              [
+                38,
+                -8
+              ],
+              [
+                42,
+                12
+              ],
+              [
+                45,
+                24
+              ]
+            ]
+          },
+          {
+            "id": "centre-west",
+            "name": "西侧园路",
+            "width": 2.1,
+            "points": [
+              [
+                -45,
+                -20
+              ],
+              [
+                -36,
+                -10
+              ],
+              [
+                -37,
+                13
+              ],
+              [
+                -44,
+                25
+              ]
+            ]
+          }
+        ],
+        "facilities": [
+          "P1",
+          "power-north",
+          "power-south",
+          "gate"
+        ],
+        "anchor": [
+          24.95,
+          -31
+        ],
+        "horizontalOffset": [
+          -24.95,
+          31
+        ],
+        "hostUpperVisible": true,
+        "hostEnvelope": {
+          "family": "c",
+          "width": 24.6,
+          "activeCentre": [
+            9.25,
+            7.55
+          ],
+          "registration": "south-aligned metric unit; mirrored as one registered building",
+          "selectedFloorOmitted": true,
+          "unitBounds": [
+            {
+              "id": "a-west",
+              "family": "a",
+              "min": [
+                -12.3,
+                -4.55
+              ],
+              "max": [
+                -6.1000000000000005,
+                7.95
+              ]
+            },
+            {
+              "id": "middle-west",
+              "family": "c",
+              "min": [
+                -6.1000000000000005,
+                -1.9499999999999997
+              ],
+              "max": [
+                0,
+                7.95
+              ]
+            },
+            {
+              "id": "middle-east",
+              "family": "c",
+              "min": [
+                0,
+                -1.9499999999999997
+              ],
+              "max": [
+                6.099999999999998,
+                7.95
+              ]
+            },
+            {
+              "id": "a-east",
+              "family": "a",
+              "min": [
+                6.099999999999998,
+                -4.55
+              ],
+              "max": [
+                12.299999999999997,
+                7.95
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "floor": 17,
+              "id": "C-D01",
+              "wallId": "c-wall-01",
+              "kind": "door",
+              "center": [
+                -0.7222225000000009,
+                49.05,
+                -1.9499999999999997
+              ],
+              "bottom": 48,
+              "top": 50.1,
+              "width": 1.0370369999999998
+            },
+            {
+              "floor": 17,
+              "id": "C-W02",
+              "wallId": "c-wall-07",
+              "kind": "window",
+              "center": [
+                -5.155882500000001,
+                49.6,
+                0.6500000000000004
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 0.688235
+            },
+            {
+              "floor": 17,
+              "id": "C-W03",
+              "wallId": "c-wall-07",
+              "kind": "window",
+              "center": [
+                -4.008947500000001,
+                49.6,
+                0.6500000000000004
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 0.8978950000000001
+            },
+            {
+              "floor": 17,
+              "id": "C-W01",
+              "wallId": "c-wall-09",
+              "kind": "window",
+              "center": [
+                -3.5,
+                49.6,
+                -0.6375309999999996
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 0.784938
+            },
+            {
+              "floor": 17,
+              "id": "C-W04",
+              "wallId": "c-wall-14",
+              "kind": "window",
+              "center": [
+                -4.5088235,
+                49.08825,
+                7.31
+              ],
+              "bottom": 47.9765,
+              "top": 50.2,
+              "width": 2.017647
+            },
+            {
+              "floor": 17,
+              "id": "C-D06",
+              "wallId": "c-wall-15",
+              "kind": "sliding",
+              "center": [
+                -1.5551969999999997,
+                49.075,
+                6.45
+              ],
+              "bottom": 48.05,
+              "top": 50.1,
+              "width": 1.66595
+            },
+            {
+              "floor": 19,
+              "id": "C-D01",
+              "wallId": "c-wall-01",
+              "kind": "door",
+              "center": [
+                -0.7222225000000009,
+                55.05,
+                -1.9499999999999997
+              ],
+              "bottom": 54,
+              "top": 56.1,
+              "width": 1.0370369999999998
+            },
+            {
+              "floor": 19,
+              "id": "C-W02",
+              "wallId": "c-wall-07",
+              "kind": "window",
+              "center": [
+                -5.155882500000001,
+                55.6,
+                0.6500000000000004
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 0.688235
+            },
+            {
+              "floor": 19,
+              "id": "C-W03",
+              "wallId": "c-wall-07",
+              "kind": "window",
+              "center": [
+                -4.008947500000001,
+                55.6,
+                0.6500000000000004
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 0.8978950000000001
+            },
+            {
+              "floor": 19,
+              "id": "C-W01",
+              "wallId": "c-wall-09",
+              "kind": "window",
+              "center": [
+                -3.5,
+                55.6,
+                -0.6375309999999996
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 0.784938
+            },
+            {
+              "floor": 19,
+              "id": "C-W04",
+              "wallId": "c-wall-14",
+              "kind": "window",
+              "center": [
+                -4.5088235,
+                55.08825,
+                7.31
+              ],
+              "bottom": 53.9765,
+              "top": 56.2,
+              "width": 2.017647
+            },
+            {
+              "floor": 19,
+              "id": "C-D06",
+              "wallId": "c-wall-15",
+              "kind": "sliding",
+              "center": [
+                -1.5551969999999997,
+                55.075,
+                6.45
+              ],
+              "bottom": 54.05,
+              "top": 56.1,
+              "width": 1.66595
+            }
+          ],
+          "sourceHashes": {
+            "src/plan-layout.json": "5995d31fb9d89892b6adbb9e680217bd1e74fec5527f18a349c18f2381361347",
+            "src/apartments/c/plan-layout.json": "56171527dabe387722f37416a778703230882882a9a01dad1555741e4fe4d369",
+            "src/apartments/c/apartment.json": "345c4684fcd69f071bd8fcce15f95f13bc2d930d33a2397f076462b5e6610e45",
+            "references/whole-building-reference.png": "92099f1fb3e2f4584070d6e33949397d4c1764f3fee2d66cc38a592e57366915",
+            "references/phmt/window-change-2025/files/W01-facade-window-optimization-20250825.pdf": "7d50a07924a160c129edeb8ce7333119c4e6f4c8d1d731cc4aeaddd20138a634"
+          },
+          "placementConfirmed": false
+        },
+        "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+        "castOutdoorShadows": false,
+        "instancing": true,
+        "visible": true,
+        "sky": true,
+        "clouds": 1,
+        "preset": "noon",
+        "floor": 18,
+        "storeyHeight": 3,
+        "elevation": 51,
+        "contextOffset": -51,
+        "groundHeight": -51.32,
+        "panorama": {
+          "radius": 420,
+          "size": [
+            1024,
+            256
+          ],
+          "projectionRadius": 1200,
+          "eyeAltitude": 476.91785544393946,
+          "enabled": true,
+          "realPhoto": false,
+          "source": "P01 directional city/mountain synthesis",
+          "seamWrapped": true
+        },
+        "texturesReady": 2
+      },
+      "camera": [
+        256.1945367491385,
+        425.91785544393946,
+        460.3508386705288
+      ]
+    },
+    {
+      "family": "c",
+      "time": "night",
+      "file": "c-night-public.webp",
+      "mean": 16.316205274998822,
+      "darkFraction": 0.54275,
+      "exposure": {
+        "enabled": true,
+        "mode": "orbit",
+        "status": "settled",
+        "samples": 58,
+        "meter": 0.045217072762379774,
+        "target": 0.46,
+        "exposure": 1.539909176346118,
+        "targetExposure": 1.55,
+        "settled": true,
+        "error": null,
+        "meterSize": [
+          32,
+          18
+        ],
+        "intervalMs": 250,
+        "maxBrightenEVPerSecond": 0.42,
+        "maxDarkenEVPerSecond": 0.65,
+        "meterRect": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "filteredMeter": 0.04499728023557421,
+        "limits": [
+          0.3,
+          1.55
+        ],
+        "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+      },
+      "environment": {
+        "sourceRevision": "phmt-site-20261202-number-review",
+        "apartmentSide": "west",
+        "selectedBuilding": "1",
+        "locationConfirmed": false,
+        "overview": "community",
+        "mainBuildings": [
+          {
+            "id": "1",
+            "floors": 24,
+            "position": [
+              28,
+              -34
+            ],
+            "height": 72
+          },
+          {
+            "id": "2",
+            "floors": 24,
+            "position": [
+              -28,
+              -34
+            ],
+            "height": 72
+          },
+          {
+            "id": "3",
+            "floors": 24,
+            "position": [
+              -28,
+              34
+            ],
+            "height": 72
+          },
+          {
+            "id": "4",
+            "floors": 24,
+            "position": [
+              28,
+              34
+            ],
+            "height": 72
+          }
+        ],
+        "mainBuildingCount": 4,
+        "districtBuildings": 11,
+        "cityBuildings": 31,
+        "trees": 247,
+        "roads": [
+          {
+            "id": "chengye",
+            "name": "诚业南路",
+            "width": 18,
+            "points": [
+              [
+                68,
+                -180
+              ],
+              [
+                68,
+                180
+              ]
+            ]
+          },
+          {
+            "id": "chuangzhi",
+            "name": "创智街",
+            "width": 18,
+            "points": [
+              [
+                -360,
+                76
+              ],
+              [
+                210,
+                76
+              ]
+            ]
+          },
+          {
+            "id": "north",
+            "name": "北侧道路",
+            "width": 14,
+            "points": [
+              [
+                -360,
+                -75
+              ],
+              [
+                210,
+                -75
+              ]
+            ]
+          },
+          {
+            "id": "huoju",
+            "name": "火炬大道",
+            "width": 30,
+            "points": [
+              [
+                -319,
+                -220
+              ],
+              [
+                -319,
+                270
+              ]
+            ]
+          },
+          {
+            "id": "site-loop",
+            "name": "小区消防通道",
+            "width": 4,
+            "points": [
+              [
+                -47,
+                -51
+              ],
+              [
+                47,
+                -51
+              ],
+              [
+                47,
+                50
+              ],
+              [
+                -47,
+                50
+              ],
+              [
+                -47,
+                -51
+              ]
+            ]
+          },
+          {
+            "id": "centre-east",
+            "name": "东侧园路",
+            "width": 2.1,
+            "points": [
+              [
+                45,
+                -20
+              ],
+              [
+                38,
+                -8
+              ],
+              [
+                42,
+                12
+              ],
+              [
+                45,
+                24
+              ]
+            ]
+          },
+          {
+            "id": "centre-west",
+            "name": "西侧园路",
+            "width": 2.1,
+            "points": [
+              [
+                -45,
+                -20
+              ],
+              [
+                -36,
+                -10
+              ],
+              [
+                -37,
+                13
+              ],
+              [
+                -44,
+                25
+              ]
+            ]
+          }
+        ],
+        "facilities": [
+          "P1",
+          "power-north",
+          "power-south",
+          "gate"
+        ],
+        "anchor": [
+          24.95,
+          -31
+        ],
+        "horizontalOffset": [
+          -24.95,
+          31
+        ],
+        "hostUpperVisible": true,
+        "hostEnvelope": {
+          "family": "c",
+          "width": 24.6,
+          "activeCentre": [
+            9.25,
+            7.55
+          ],
+          "registration": "south-aligned metric unit; mirrored as one registered building",
+          "selectedFloorOmitted": true,
+          "unitBounds": [
+            {
+              "id": "a-west",
+              "family": "a",
+              "min": [
+                -12.3,
+                -4.55
+              ],
+              "max": [
+                -6.1000000000000005,
+                7.95
+              ]
+            },
+            {
+              "id": "middle-west",
+              "family": "c",
+              "min": [
+                -6.1000000000000005,
+                -1.9499999999999997
+              ],
+              "max": [
+                0,
+                7.95
+              ]
+            },
+            {
+              "id": "middle-east",
+              "family": "c",
+              "min": [
+                0,
+                -1.9499999999999997
+              ],
+              "max": [
+                6.099999999999998,
+                7.95
+              ]
+            },
+            {
+              "id": "a-east",
+              "family": "a",
+              "min": [
+                6.099999999999998,
+                -4.55
+              ],
+              "max": [
+                12.299999999999997,
+                7.95
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "floor": 17,
+              "id": "C-D01",
+              "wallId": "c-wall-01",
+              "kind": "door",
+              "center": [
+                -0.7222225000000009,
+                49.05,
+                -1.9499999999999997
+              ],
+              "bottom": 48,
+              "top": 50.1,
+              "width": 1.0370369999999998
+            },
+            {
+              "floor": 17,
+              "id": "C-W02",
+              "wallId": "c-wall-07",
+              "kind": "window",
+              "center": [
+                -5.155882500000001,
+                49.6,
+                0.6500000000000004
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 0.688235
+            },
+            {
+              "floor": 17,
+              "id": "C-W03",
+              "wallId": "c-wall-07",
+              "kind": "window",
+              "center": [
+                -4.008947500000001,
+                49.6,
+                0.6500000000000004
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 0.8978950000000001
+            },
+            {
+              "floor": 17,
+              "id": "C-W01",
+              "wallId": "c-wall-09",
+              "kind": "window",
+              "center": [
+                -3.5,
+                49.6,
+                -0.6375309999999996
+              ],
+              "bottom": 48.9,
+              "top": 50.3,
+              "width": 0.784938
+            },
+            {
+              "floor": 17,
+              "id": "C-W04",
+              "wallId": "c-wall-14",
+              "kind": "window",
+              "center": [
+                -4.5088235,
+                49.08825,
+                7.31
+              ],
+              "bottom": 47.9765,
+              "top": 50.2,
+              "width": 2.017647
+            },
+            {
+              "floor": 17,
+              "id": "C-D06",
+              "wallId": "c-wall-15",
+              "kind": "sliding",
+              "center": [
+                -1.5551969999999997,
+                49.075,
+                6.45
+              ],
+              "bottom": 48.05,
+              "top": 50.1,
+              "width": 1.66595
+            },
+            {
+              "floor": 19,
+              "id": "C-D01",
+              "wallId": "c-wall-01",
+              "kind": "door",
+              "center": [
+                -0.7222225000000009,
+                55.05,
+                -1.9499999999999997
+              ],
+              "bottom": 54,
+              "top": 56.1,
+              "width": 1.0370369999999998
+            },
+            {
+              "floor": 19,
+              "id": "C-W02",
+              "wallId": "c-wall-07",
+              "kind": "window",
+              "center": [
+                -5.155882500000001,
+                55.6,
+                0.6500000000000004
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 0.688235
+            },
+            {
+              "floor": 19,
+              "id": "C-W03",
+              "wallId": "c-wall-07",
+              "kind": "window",
+              "center": [
+                -4.008947500000001,
+                55.6,
+                0.6500000000000004
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 0.8978950000000001
+            },
+            {
+              "floor": 19,
+              "id": "C-W01",
+              "wallId": "c-wall-09",
+              "kind": "window",
+              "center": [
+                -3.5,
+                55.6,
+                -0.6375309999999996
+              ],
+              "bottom": 54.9,
+              "top": 56.3,
+              "width": 0.784938
+            },
+            {
+              "floor": 19,
+              "id": "C-W04",
+              "wallId": "c-wall-14",
+              "kind": "window",
+              "center": [
+                -4.5088235,
+                55.08825,
+                7.31
+              ],
+              "bottom": 53.9765,
+              "top": 56.2,
+              "width": 2.017647
+            },
+            {
+              "floor": 19,
+              "id": "C-D06",
+              "wallId": "c-wall-15",
+              "kind": "sliding",
+              "center": [
+                -1.5551969999999997,
+                55.075,
+                6.45
+              ],
+              "bottom": 54.05,
+              "top": 56.1,
+              "width": 1.66595
+            }
+          ],
+          "sourceHashes": {
+            "src/plan-layout.json": "5995d31fb9d89892b6adbb9e680217bd1e74fec5527f18a349c18f2381361347",
+            "src/apartments/c/plan-layout.json": "56171527dabe387722f37416a778703230882882a9a01dad1555741e4fe4d369",
+            "src/apartments/c/apartment.json": "345c4684fcd69f071bd8fcce15f95f13bc2d930d33a2397f076462b5e6610e45",
+            "references/whole-building-reference.png": "92099f1fb3e2f4584070d6e33949397d4c1764f3fee2d66cc38a592e57366915",
+            "references/phmt/window-change-2025/files/W01-facade-window-optimization-20250825.pdf": "7d50a07924a160c129edeb8ce7333119c4e6f4c8d1d731cc4aeaddd20138a634"
+          },
+          "placementConfirmed": false
+        },
+        "sourceAccuracy": "orthogonal reconstruction from the as-built plan; spacing and footprints are approximate, not surveyed coordinates",
+        "castOutdoorShadows": false,
+        "instancing": true,
+        "visible": true,
+        "sky": true,
+        "clouds": 1,
+        "preset": "night",
+        "floor": 18,
+        "storeyHeight": 3,
+        "elevation": 51,
+        "contextOffset": -51,
+        "groundHeight": -51.32,
+        "panorama": {
+          "radius": 420,
+          "size": [
+            1024,
+            256
+          ],
+          "projectionRadius": 1200,
+          "eyeAltitude": 476.91785544393946,
+          "enabled": true,
+          "realPhoto": false,
+          "source": "P01 directional city/mountain synthesis",
+          "seamWrapped": true
+        },
+        "texturesReady": 2
+      },
+      "camera": [
+        256.1945367491385,
+        425.91785544393946,
+        460.3508386705288
+      ]
+    }
+  ],
+  "errors": [],
+  "result": "passed"
+}
