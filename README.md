@@ -1,5 +1,7 @@
 # HangZhouPHMT · 项目说明与制作规范
 
+**楼号核对修订：1号楼在东北侧、靠诚业南路（用户确认）；当前北排西2东1、南排西3东4，其余三栋为销售图配准暂定。** [原总平工程编号与最终楼号的问题记录](references/phmt/building-number-20261202/README.md)。
+
 最新开发：房屋入口采用楼号、楼层、户号，默认1-1801；89B餐区移至厨房南墙双人卡座，玄关通道让出。户表/模型匹配与待核朝向边界见[依据说明](context/RESIDENCE_CATALOGUE.md)，[实际前后画面报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/residence-dining/)。
 
 

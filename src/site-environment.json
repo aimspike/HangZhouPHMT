@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "phmt-site-20261130",
+  "revision": "phmt-site-20261202-number-review",
   "name": "璞荟铭庭及周边",
   "referenceDate": "2026-10-28",
   "coordinates": {
@@ -27,40 +27,48 @@
       "name": "1号楼",
       "position": [
         28,
-        34
+        -34
       ],
       "floors": 24,
-      "source": "G01"
+      "source": "BN01 + USER-NE1; geometry/floors G01",
+      "engineeringId": "4",
+      "numberingStatus": "user-confirmed"
     },
     {
       "id": "2",
       "name": "2号楼",
       "position": [
         -28,
-        34
+        -34
       ],
       "floors": 24,
-      "source": "G01"
+      "source": "BN01 + USER-NE1; geometry/floors G01",
+      "engineeringId": "3",
+      "numberingStatus": "provisional-image-registration"
     },
     {
       "id": "3",
       "name": "3号楼",
       "position": [
         -28,
-        -34
+        34
       ],
       "floors": 24,
-      "source": "G01"
+      "source": "BN01 + USER-NE1; geometry/floors G01",
+      "engineeringId": "2",
+      "numberingStatus": "provisional-image-registration"
     },
     {
       "id": "4",
       "name": "4号楼",
       "position": [
         28,
-        -34
+        34
       ],
       "floors": 24,
-      "source": "G01"
+      "source": "BN01 + USER-NE1; geometry/floors G01",
+      "engineeringId": "1",
+      "numberingStatus": "provisional-image-registration"
     }
   ],
   "footprint": [
@@ -839,7 +847,7 @@
       "id": "G01",
       "file": "references/phmt/drawings/files/G01-asbuilt-plan-redacted.pdf",
       "sha256": "aef24301fe642da7312c378db8a7498fba381a10265d386112eef4a165c53567",
-      "adopted": "楼号、24层、两排两列布局、路口、附属建筑及中央活动空间"
+      "adopted": "工程编号单独保留；24层、两排两列几何、道路与配套，不用于最终门牌编号"
     },
     {
       "id": "N02",
@@ -858,6 +866,12 @@
       "file": "references/phmt/drawings/files/E02-community-render.jpg",
       "sha256": "efe4d3925bba77097e5f8ee9e47b5f68507541905cc1dbf87f56dbd7657f4682",
       "adopted": "立面分色、竖向线条及屋顶构件视觉参考，非竣工尺寸"
+    },
+    {
+      "id": "BN01",
+      "file": "references/phmt/building-number-20261202/files/GFT-cover-20240903.png",
+      "sha256": "b80459317a3ec949b136da8de5cefd4701f80e47d1344460fe71f06405ca7c78",
+      "adopted": "采用楼号相邻关系及1/4为C、2/3为B；无指北针，方位须结合用户东北1号楼锚点。"
     }
   ],
   "excludedSources": [
@@ -865,6 +879,7 @@
     "E03的面积及层数与官方资料冲突，未采用"
   ],
   "limitations": [
+    "最终1号楼东北靠诚业南路由用户确认；2/3/4按销售鸟瞰相邻关系暂定配准，未获正式门牌对照。",
     "用户指定默认1栋1801，可切换1—4栋；01户与西端模型的对应仍为展示定位，非竣工户号测绘",
     "楼体轮廓沿用用户整层示意，间距以总平关系及标注近似重建",
     "周边建筑没有完整竣工立面，高度和窗格为概化",
@@ -877,5 +892,7 @@
     "unit": "01",
     "apartment": "1801",
     "basis": "user-selected default on 2026-12-01; west-end placement remains a model assumption"
-  }
+  },
+  "numberingReview": "references/phmt/building-number-20261202/review.json",
+  "numberingConfirmed": false
 }
