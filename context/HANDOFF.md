@@ -4,7 +4,7 @@
 
 2026-12-02中间套家装A重新布置：89B西墙卡座餐区、冰箱移餐区东北、书桌贴东墙、卧室床柜重排；65C北侧卡座小餐区、东墙双人沙发与南端靠墙边几、次卧0.90m单人床及0.50m深柜、卫浴柜北收。原墙线/门洞/900mm内衬与平台不封窗保持。B/C房间门90°贴侧墙、厨房180°沿墙，入户门外开180°避厨房扫掠；外部公共走廊/邻户门缺标准层节点，实施需复核。每门25步实际定向碰撞、各门对625态、关闭射线、家具/墙和5cm网格连通验证；B餐区东1.352m/客厅1.118m、C桌沙发1.168m，C次卧南0.485m局部受限明确报告。高/手机、毛坯/A及镜像四包Cycles照明AO反射重算，建筑快照和回退图不变。A可选门参数不适用，实际bare/a/a-mobile导出逐字段与原scene完全一致，仅刷新共用源码校验hash，A照明payload保持。新资源继续按需和hash缓存。报告quality-report/middle-decor/；正式release不推进。
 
-本地16组几何/朝向环境、160灯态、A桌面/手机80次房间选择、B/C缓存及所有纹理、四包13320项编码gutter、850份原资产拓扑和Pages11项通过。原门碰撞诊断AABB包含转动空三角，现按定向投影检测；几何实证见validation/middle-decor.json，源不变证据middle-decor-source-equality.json。所有手机/微信UA/WebKit为模拟。公开验收待push部署。
+本地16组几何/朝向环境、160灯态、A桌面/手机80次房间选择、B/C缓存及所有纹理、四包13320项编码gutter、850份原资产拓扑和Pages11项通过。原门碰撞诊断AABB包含转动空三角，现按定向投影检测；几何实证见validation/middle-decor.json，源不变证据middle-decor-source-equality.json。所有手机/微信UA/WebKit为模拟。功能0859d2ef39e37c520f631b019b5bdb8ad3661d55已部署main。公开A/B/C三HTML与Pages装配逐字节一致，1513个runtime资产115682179字节全量匹配（所有状态总量，不是首开下载）；worker/inventory一致。公开PC/390手机B/C八组朝向几何、112灯态、门全扫掠/闭合、全房间通行、夜晚常亮与三维/室内曝光、建筑快照/屋顶及0写入/0站外依赖通过。报告四宽1280/390/320/740、30图（含两张来源页）与30文件字节匹配。证据validation/middle-decor{,-public,-deployment,-deployment-assets,-report-public}.json。release640878b、feature2bbbfe1实际部署保持。后续记录提交不改应用与资源。
 
 ## 拆分资源与按需缓存（2026-12-02）
 
