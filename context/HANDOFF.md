@@ -885,3 +885,5 @@ T06为待开始，保存/账号同步重新设计与恢复需用户新要求。r
 本轮本地验收：21页PDF逐页渲染目视，18图字体边界/图像/墙门/楼栋覆盖检查为0；13个可见提升方案对象与原PDF JPEG字节完全一致，6个mm DXF重新读取审计均0错误0修复；417目录、38来源、67PDF来源链接、104公开资源、102资源hash/103ZIP成员及四宽浏览通过。完整报告约5.7MB；矢量斜线避免打印栅格pattern膨胀。05ab15e基线下原件、src、assets、plans和全部三维运行资源无改动。证据atlas-drafting-{local,scope}.json、current-atlas-{local,archive}.json。
 
 公开验收：dfbf4f506046b9c9ef0a6a76270d6b02a9bc8d76已部署main。104资源逐项匹配，21页/18图、417资料/38来源、6CAD下载、四宽与来源入口通过；18图实际字体无互撞、无覆盖图像/墙门/楼栋、无越图框。13原JPEG字节不变。公开三应用入口按Pages隔离装配比对一致；release640878b保持。证据atlas-drafting-{public,deployment}.json及current-atlas-public.json。后续证据提交不改图册或应用。
+
+公开验收：报告提交af2df5f合并远程图册更新后，以8e320d308c47ab999119396c143fcee2ca04a1a2部署main，[Actions 46890554098](https://github.com/aimspike/HangZhouPHMT/actions/runs/46890554098)成功。在线报告443个内容文件及manifest与本地逐项匹配；1440/390/320/740四视口各6组昼夜户型对比、六类筛选、翻页及图片通过，0页面错误/横向溢出。公开三应用入口按Pages装配与审计基线一致，release仍640878b。证据validation/effect-audit-20261202-{report-local,report-public,deployment}.json。后续此证据提交不改变应用或报告内容。

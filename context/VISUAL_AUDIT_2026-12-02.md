@@ -103,3 +103,5 @@ B当前餐区西1.465m、南1.045m，入口实际连续通路最窄0.930m；C桌
 - 物理手机、真实微信、持续帧率/发热、长期内存、楼号2/3/4与户号地理配准、公共核心/邻户正式节点仍待验，不由模拟或预算通过代称。
 
 原始证据随在线报告发布，详见`evidence/`。审计脚本、快照和额外探索截图在本地`work/effect-audit-20261202/`；工作中间件和本地会话备份不作为应用资源发布。
+
+公开验收：报告提交af2df5f合并远程图册更新后，以8e320d308c47ab999119396c143fcee2ca04a1a2部署main，[Actions 46890554098](https://github.com/aimspike/HangZhouPHMT/actions/runs/46890554098)成功。在线报告443个内容文件及manifest与本地逐项匹配；1440/390/320/740四视口各6组昼夜户型对比、六类筛选、翻页及图片通过，0页面错误/横向溢出。公开三应用入口按Pages装配与审计基线一致，release仍640878b。证据validation/effect-audit-20261202-{report-local,report-public,deployment}.json。后续此证据提交不改变应用或报告内容。
