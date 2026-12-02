@@ -2,6 +2,8 @@
 
 **当前效果审计（2026-12-02）：[4项问题、复现与388张稳定画面](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/audit-20261202/) · [TodoList](context/TODO.md) · [完整记录](context/VISUAL_AUDIT_2026-12-02.md)**。main基线05ab15e；门态回退持续发黑、横屏按钮遮挡、小区夜景偏暗及65C次卧局部通道限制均保留待办。本轮只记录，不修应用、不发布release。
 
+**图册制图已更新**：核对原附件后提取提升方案外观、入口及改窗图；平面重制为分层SVG，增加6份毫米CAD DXF，注释放图外。[查看当前图册](https://aimspike.github.io/HangZhouPHMT/preview/main/library/current-atlas-20261202/) · [制图说明](context/DRAWING_STANDARD.md)。
+
 后续资源制作和发布统一遵循[网页资源标准](context/RESOURCE_STANDARD.md)：当前状态按需下载、hash缓存复用、显式版本编码、索引差分、选择性PNG无损压缩与兼容光照分包。每轮变更须量测实际传输，并核对原数值、相同机位画面、失败回退和公开部署。
 
 [第二轮资源优化实测与标准](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/resource-optimization/)：在第一轮按需拆分基础上，继续减少首开字节和改门回退请求；原模型、光照和几何数据保持。CI发布前检查版本化资源格式、引用完整、量化数组/光照索引往返及公共代码跨户型复用。

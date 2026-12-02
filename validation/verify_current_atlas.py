@@ -1,6 +1,6 @@
 """Verify final-only report, complete material register and source/geometry parity."""
 from pathlib import Path
-import csv,hashlib,json,subprocess,xml.etree.ElementTree as ET,zipfile
+import base64,csv,hashlib,json,subprocess,xml.etree.ElementTree as ET,zipfile
 from pypdf import PdfReader
 from PIL import Image
 ROOT=Path(__file__).resolve().parents[1]
@@ -9,7 +9,12 @@ NS={'s':'http://www.w3.org/2000/svg'}
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def run():
     data=json.loads((LIB/'manifest.json').read_text(encoding='utf-8'));assert len(data['drawings'])==18 and data['reportPages']==21
-    assert data['originalDataInReport'] is False and data['bearingConfirmed'] is False and data['runtimeChanged'] is True
+    assert data['originalDataInReport'] is False and data['bearingConfirmed'] is False and data['runtimeChanged'] is False
+    assert data['drawingRevision']==2 and data['sourceDerivedFinalImages'] is True
+    provenance=json.loads((LIB/'drawing-provenance.json').read_text(encoding='utf8'))
+    art={a['name']:a for a in provenance['assets']};assert len(art)==13
+    assert {a['xref'] for a in art.values()}=={26,33,36,39,42,50,54,58,62,68,71,73,78}
+    for a in art.values():assert sha(LIB/a['path'])==a['sha256'] and sha(ROOT/a['source'])==a['sourceSha256']
     assert [p['id'] for p in data['plans']]==['A','B','C']
     for plan in data['plans']:
         source=ROOT/plan['modelSource'];assert sha(source)==plan['modelSha256'];assert json.loads(source.read_text(encoding='utf-8'))==plan['layout']
@@ -29,12 +34,19 @@ def run():
     centers={b['id']:[sum(p[i] for p in b['poly'])/len(b['poly']) for i in [0,1]] for b in site['buildings']}
     assert centers['2'][0]<centers['1'][0] and centers['3'][0]<centers['4'][0] and centers['1'][1]<centers['4'][1]
     for d in data['drawings']:
-        svg=ET.parse(LIB/d['svg']).getroot();assert not svg.findall('.//s:image',NS),'Original raster source entered a drawing'
+        svg=ET.parse(LIB/d['svg']).getroot()
+        for image in svg.findall('.//s:image',NS):
+            a=art[image.attrib['data-source-image']]
+            assert hashlib.sha256(base64.b64decode(image.attrib['href'].split(',',1)[1])).hexdigest()==a['sha256']
+            assert image.attrib['data-protected-content']=='true'
         assert svg.findall('.//s:a',NS) and all((LIB/'s'/f'{s["id"]}.html').exists() for s in d['sources'])
         with Image.open(LIB/d['png']) as image:assert image.size==(1600,1100)
     for number in '1234':
-        svg=ET.parse(LIB/f'drawings/T{number}-E.svg').getroot();assert {e.attrib['data-direction'] for e in svg.findall('.//*[@data-direction]')}=={'north','south','east','west'}
-        assert len(svg.findall('.//*[@data-storey]'))==96 and '未取得完整北立面' in ''.join(svg.itertext())
+        svg=ET.parse(LIB/f'drawings/T{number}-E.svg').getroot()
+        assert {e.attrib['data-source-image'] for e in svg.findall('.//s:image',NS)}=={'tower-'+number,'entry-'+number}
+        assert not svg.findall('.//*[@data-storey]') and '未取得完整北立面' in ''.join(svg.itertext())
+    cad=json.loads((LIB/'cad-provenance.json').read_text(encoding='utf8'))
+    assert len(cad['files'])==6 and all(c['units']=='mm' and sha(LIB/c['path'])==c['sha256'] for c in cad['files'])
     for s in data['sources']:assert sha(ROOT/s['repo'])==s['sha256'] and (LIB/'s'/f'{s["id"]}.html').exists()
     inv=json.loads((LIB/'material-inventory.json').read_text(encoding='utf-8'));entries=inv['entries'];assert len(entries)==data['inventoryCount']
     actual={p.relative_to(ROOT).as_posix() for p in (ROOT/'references').rglob('*') if p.is_file() and 'current-atlas-20261202' not in p.parts}
@@ -47,8 +59,8 @@ def run():
     pdf=PdfReader(LIB/'current-atlas.pdf');assert len(pdf.pages)==21 and len(pdf.outline)==21
     assert not pdf.attachments and not pdf.get_fields()
     links=[]
-    for p in pdf.pages:
-        assert not p.images,'Raster/original page appended to final-only PDF'
+    for i,p in enumerate(pdf.pages,1):
+        assert bool(p.images)==(i in [15,16,17,18,19,20]),('Unexpected raster page',i)
         for a in p.get('/Annots',[]):
             act=a.get_object().get('/A',{});uri=str(act.get('/URI',''))
             if uri:assert uri.startswith('https://aimspike.github.io/HangZhouPHMT/preview/main/library/current-atlas-20261202/'),uri
@@ -83,6 +95,6 @@ def run():
     authored=subprocess.check_output(['git','log','-1','--format=%H','--','scripts/build_current_atlas.py'],cwd=ROOT,text=True).strip()
     if authored:assert not subprocess.check_output(['git','diff',authored+'^',authored,'--name-only','--',*protected],cwd=ROOT).strip()
     policy=json.loads((ROOT/'scripts/privacy-blocked-paths.json').read_text(encoding='utf-8'));assert all(not (ROOT/p).exists() for p in policy['paths']);assert sha(ROOT/policy['allowedAccountImage'])==policy['allowedAccountImageSha256']
-    report={'date':'2026-12-02','result':'passed','reportPages':21,'drawings':18,'inventoryEntries':len(entries),'sourceShortLinks':len(data['sources']),'pdfSourceAnnotations':len(links),'originalRasterOrAppendixInReport':False,'planGeometryMatchesCurrentSources':True,'threeIndependentFamiliesAndMirrors':True,'openPlatformsPreserved':True,'structuralBlackIsUnconfirmed':True,'fourBuildingsEach24Floors':True,'northFacadeMissingMarked':True,'hashedResources':len(hashes),'zipMembers':len(hashes)+1,'historicCatalogsAndArchivesLinked':5,'interiorAndBakeFilesUnchanged':True,'buildingNumberingCorrected':True,'officialDoorplateMappingConfirmed':False,'appreciationQrPreserved':True}
+    report={'date':'2026-12-02','result':'passed','drawingRevision':2,'reportPages':21,'drawings':18,'inventoryEntries':len(entries),'sourceShortLinks':len(data['sources']),'pdfSourceAnnotations':len(links),'originalPagesOrHistoricAppendixInReport':False,'sourceDerivedFinalImages':13,'editableMillimetreCADFiles':6,'planGeometryMatchesCurrentSources':True,'threeIndependentFamiliesAndMirrors':True,'openPlatformsPreserved':True,'structuralBlackIsUnconfirmed':True,'fourBuildingsEach24Floors':True,'northFacadeMissingMarked':True,'hashedResources':len(hashes),'zipMembers':len(hashes)+1,'historicCatalogsAndArchivesLinked':5,'interiorAndBakeFilesUnchanged':True,'officialDoorplateMappingConfirmed':False,'appreciationQrPreserved':True}
     (ROOT/'validation/current-atlas-archive.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8');print(json.dumps(report))
 if __name__=='__main__':run()
