@@ -6,7 +6,7 @@
 
 只变B两床两柜和C一床一柜，其余家具包围边保持。导实际bare/a/a-mobile，建筑snapshot、非装修对象和bare场景逐字段一致；四包APARTMENT_DECOR_ONLY重烘焙家装高/手机照明AO反射并保留原bare lighting，verify-headboard-sources.py对d56452a验证。A源码/模型/静态照明完全不变，建筑回退图不变。旧middle-decor-source-equality保留历史记录，当前任务证据headboard-source-equality.json/headboard-moved-items.json/headboard-a.json及更新middle-decor.json。
 
-本机PrimaryRuntime在烘焙过程中由v26-1130更换为v26-1201-1055，旧进程中断；从已完成包续算并恢复中断中间包的bare数据后完整重算受影响包，最终四包authoring/input hash和独立bare payload精确检查通过。新版路径通过Get-AppxPackage取得，临时ps1/log/旧HTML均在work/headboard-20261202；Blender临时项目不提交。报告已刷新28当前画布＋3张上一轮直接对比＋2原图，共36个img引用、33个文件；三张床新增headboardRecords同相机/曝光。公开验收待push部署。
+本机PrimaryRuntime在烘焙过程中由v26-1130更换为v26-1201-1055，旧进程中断；从已完成包续算并恢复中断中间包的bare数据后完整重算受影响包，最终四包authoring/input hash和独立bare payload精确检查通过。新版路径通过Get-AppxPackage取得，临时ps1/log/旧HTML均在work/headboard-20261202；Blender临时项目不提交。报告已刷新28当前画布＋3张上一轮直接对比＋2原图，共36个img引用、33个文件；三张床新增headboardRecords同相机/曝光。功能7a67ec6cfcb6a989afbe5b10a26cdf81cc2db352已部署main。公开A/B/C入口与Pages装配逐字节一致，1513个runtime资产115774333字节全量匹配；worker/inventory一致。公开B/C×PC/390手机×两镜像8组床头实墙/软包背面接触/门洞墙与停靠墙分离、门全扫掠/关闭无缝/全房间连续通行、112灯态、夜晚常亮/三维与室内曝光、原建筑快照和0写入/0站外依赖通过。A原床头高/手机两镜像4组也通过。报告四宽36图引用/33文件字节一致，含三张床与上一轮直接比较。证据headboard-{deployment,deployment-assets,public,a-public,report-public}.json。A线上instrument路由初次continue覆盖common补丁，改fallback后完整通过；直接公开无注入启动/静态照明也核对ready无error。release640878b与feature2bbbfe1保持；后续记录提交不改已验应用和图。
 
 ## 中间套家装A与门靠墙（2026-12-02）
 
