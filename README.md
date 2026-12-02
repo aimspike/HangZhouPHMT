@@ -1,5 +1,7 @@
 # HangZhouPHMT · 项目说明与制作规范
 
+2026-12-02 P1修复：改门、隐藏顶面或调整墙材后，兼容照明保留可用的天空/灯光间接传输，修正分房间材质仍读取黑色占位贴图的问题；正常固定态画面保持。新增实际鼠标拖动/松手/键盘平移、逐房间及地面深度复核：[P1照明修复与移动镜头证据](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/p1-lighting-motion/)。任意门态/材质的间接反弹仍是近似，不代表浏览器内完整重烘焙；当前状态见[TodoList](context/TODO.md)。
+
 **当前效果审计（2026-12-02）：[4项问题、复现与388张稳定画面](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/audit-20261202/) · [TodoList](context/TODO.md) · [完整记录](context/VISUAL_AUDIT_2026-12-02.md)**。main基线05ab15e；门态回退持续发黑、横屏按钮遮挡、小区夜景偏暗及65C次卧局部通道限制均保留待办。本轮只记录，不修应用、不发布release。
 
 **图册制图已更新**：核对原附件后提取提升方案外观、入口及改窗图；平面重制为分层SVG，增加6份毫米CAD DXF，注释放图外。[查看当前图册](https://aimspike.github.io/HangZhouPHMT/preview/main/library/current-atlas-20261202/) · [制图说明](context/DRAWING_STANDARD.md)。

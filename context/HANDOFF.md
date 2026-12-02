@@ -1,5 +1,13 @@
 # Codex 续接上下文
 
+## AUD-09修复与移动镜头专项（2026-12-02）
+
+用户追加要求修复P0—P1和实际移动镜头查闪烁；当前无P0，P1只有AUD-09。本轮在C:/PHMT干净main 141c9eb成功pull --ff-only后连续开发，旧worktree无需切回。兼容贴图原来仅绑定源material，分房间clone仍读fallbackBlack；仅修绑定仍存在旧兼容能量与Cycles差异。现失配态保留当前装修的Cycles天空/灯光间接基底，日光用原兼容太阳/反弹及实时门段，反射捕捉当前场景，stats.compatible=true、enabled=false与原失配reason保持，不冒充固定匹配。下载ensure与当前apply分离，整组资源就绪后提交并用request token取消过时提交；无全局曝光/灯倍率变化、不改几何或烘焙。
+
+验证脚本为validation/verify-compatible-lighting.cjs、verify-compatible-transitions.cjs、verify-camera-motion.cjs。移动脚本MOTION_ROOMS=1检查实际29房间；普通模式检查室内/三维/整栋/小区和改门兼容态。图册生成scripts/build_compatible_report.py依赖work/p1-lighting-20261202原始截图及最终validation结果，入口quality-report/p1-lighting-motion/。默认三户型在同机位/.85曝光/固定天空时间与141c9eb逐像素完全一致。旧审计388图与4项问题为原版本记录，当前修复状态以TODO最新项和本轮报告为准；AUD-10—12仍P2，真实手机/微信与任意材料多次反弹仍有边界。
+
+本地12环境/户型组合共504回退状态通过；实际拖动/松手/平移120总览与兼容场景7241帧，逐29房间PC/手机×昼夜镜像116组8117帧，合计236组15358帧，室内松手均亮变化最大0.00996/255。110组房间确有平移，6组因墙/家具碰撞保留旋转与松手检查；未把受阻位置强行穿墙。地面四环境144深度视角0穿出/重复覆盖；慢包与交错请求594帧，最大曝光步0.000906EV。家具显隐64组、缓存/已访问离线、三套standalone、1543资源/原40模型往返和Pages11项通过；报告1280/390/320/740四宽、3对比和8选帧控件通过。移动原始采样gzip无损存validation/camera-{motion,room-motion}-samples.json.gz，主JSON为摘要。WebKit颜色输入需按type属性发input（平台可能呈现text），早期测试超时为事件类型错误，修正后504组完整通过。公开验收待本轮push后继续。
+
 ## 当前版本效果审计（2026-12-02，只记录问题）
 
 main `05ab15e`不可变快照及对应公开三入口审计确认4项未解决：AUD-09/旧VIS-04改门回退后持续大面积发黑（P1），AUD-10横屏小区按钮遮住＋且误操作（P2），AUD-11小区稳定夜景过暗（P2），AUD-12已知65C次卧南侧0.485m紧凑通道转独立布局待办（P2）。均已加入[TODO](TODO.md)，复现/验收/边界见[本轮记录](VISUAL_AUDIT_2026-12-02.md)及[在线报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/audit-20261202/)。

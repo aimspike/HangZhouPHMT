@@ -1,5 +1,7 @@
 # 当前版本效果与边界组合审计 · 2026-12-02
 
+后续修复：用户追加要求处理P0—P1及移动镜头闪烁，AUD-09已实施兼容照明修复；当前验证状态以[TodoList](TODO.md)及[P1修复与移动复核](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/p1-lighting-motion/)为准。下文保留05ab15e基线的原始问题和证据，AUD-10—12仍为P2。
+
 结论：确认4项未解决事项，已加入[TodoList](TODO.md)。本轮只审计、记录及提交main报告，不修改应用、模型、原始烘焙或照明数值，不推进release。
 
 [完整在线报告与可筛选图册](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/audit-20261202/) · [本地HTML](../docs/quality-report/audit-20261202/index.html) · [问题与图册数据](../docs/quality-report/audit-20261202/audit-data.json) · [全部文件SHA-256](../docs/quality-report/audit-20261202/manifest.json)

@@ -338,7 +338,20 @@ function requestFallbackTexture(uri){
  fallbackTextures.set(uri,record);return record;
 }
 function fallbackNeeds(state){const list=[];for(const entry of sideSolarMaps){list.push(entry.item.image);if(state.time!=='night'){const item=state.side==='east'?entry.eastItem:entry.item;list.push(item.sunImage,item.sunBounceImage);}}return list;}
-if(window.houseResources)window.houseFallbackLighting={ready(state){return fallbackNeeds(state).every(uri=>fallbackTextures.get(uri)?.ready);},async ensure(state){const promises=[];for(const entry of sideSolarMaps){const base=requestFallbackTexture(entry.item.image);entry.material.lightMap=base.texture;promises.push(base.promise);if(state.time!=='night'){const item=state.side==='east'?entry.eastItem:entry.item,a=requestFallbackTexture(item.sunImage),b=requestFallbackTexture(item.sunBounceImage);entry.sunMap.value=a.texture;entry.bounceMap.value=b.texture;promises.push(a.promise,b.promise);}}await Promise.all(promises);}};
+if(window.houseResources)window.houseFallbackLighting={
+ ready(state){return fallbackNeeds(state).every(uri=>fallbackTextures.get(uri)?.ready);},
+ async ensure(state){await Promise.all(fallbackNeeds(state).map(uri=>requestFallbackTexture(uri).promise));},
+ apply(state){
+  // Finishes clone materials. Bind their actual lightMaps, not only the source
+  // material, and commit a complete current set after every image has loaded.
+  for(const entry of sideSolarMaps){
+   const texture=fallbackTextures.get(entry.item.image).texture,mesh=bakeMeshes[entry.item.id];
+   entry.material.lightMap=texture;
+   for(const material of Array.isArray(mesh.material)?mesh.material:[mesh.material])material.lightMap=texture;
+   if(state.time!=='night'){const item=state.side==='east'?entry.eastItem:entry.item;entry.sunMap.value=fallbackTextures.get(item.sunImage).texture;entry.bounceMap.value=fallbackTextures.get(item.sunBounceImage).texture;}
+  }
+ }
+};
 function installBakedLighting(){const data=window.HOUSE_BAKED_LIGHTING;if(!data)return;if(!data.maps.length){for(const m of bakeMeshes){m.geometry.setAttribute('uv2',m.geometry.attributes.uv.clone());m.material=m.material.clone();m.material.onBeforeCompile=shader=>{shader.uniforms.houseBakedEnabled=bakedUniforms.enabled;shader.fragmentShader='uniform float houseBakedEnabled;\n'+shader.fragmentShader;};}return;}bakedExpected=window.houseResources?0:data.maps.length*3;
  for(const item of data.maps){const mesh=bakeMeshes[item.id];if(!mesh)continue;const geom=mesh.geometry,positions=geom.attributes.position,uvs=geom.attributes.uv;const uv2=new Float32Array(positions.count*2);
   for(let i=0;i<positions.count;i++){if(item.roof){uv2[i*2]=(positions.getX(i)-roofBounds.minX)/(roofBounds.maxX-roofBounds.minX);uv2[i*2+1]=(positions.getY(i)-roofBounds.minZ)/(roofBounds.maxZ-roofBounds.minZ);}else{const rect=item.rects[Math.floor(i/4)];uv2[i*2]=(rect[0]+.5+uvs.getX(i)*(rect[2]-1))/item.width;uv2[i*2+1]=(rect[1]+.5+uvs.getY(i)*(rect[3]-1))/item.height;}}

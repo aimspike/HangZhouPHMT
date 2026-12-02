@@ -139,9 +139,9 @@ def publish(html,family='a'):
     html=html.replace('alt="微信赞赏码','loading="lazy" alt="微信赞赏码')
     loader=(ROOT/'src/resource-loader.js').read_text(encoding='utf-8')
     # The standalone/canonical scene keeps its original loaders and bake hashes.
-    old='async ensure(state){const promises=[];'
+    old='async ensure(state){await Promise.all('
     if app.count(old)!=1:raise ValueError('Fallback transport hook missing')
-    app=app.replace(old,'async ensure(state){await window.houseResources.fallback(fallbackNeeds(state));const promises=[];',1)
+    app=app.replace(old,'async ensure(state){await window.houseResources.fallback(fallbackNeeds(state));await Promise.all(',1)
     app=app.replace("\n'use strict';\ntry {","\n'use strict';\n(async()=>{await window.houseResources.start("+json.dumps(manifest,ensure_ascii=False,separators=(',',':'))+");\ntry {",1)
     app+='\n})().catch(error=>window.showHouseError(error.message));\n'
     prefix="window.HOUSE_STORAGE_PREFIX=(function(){const prefix='house89a.settings.v1.';return prefix;})();"

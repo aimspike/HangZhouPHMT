@@ -1,0 +1,1860 @@
+{
+  "baseline": "141c9eb",
+  "date": "2026-12-02",
+  "summary": {
+    "lightingEnvironments": 12,
+    "lightingStates": 504,
+    "motionCases": 120,
+    "motionFrames": 7241,
+    "roomMotionCases": 116,
+    "roomMotionFrames": 8117,
+    "groundDiagnosticFrames": 144,
+    "groundLeaks": 0,
+    "transitionFrames": 594,
+    "maxTransitionEVStep": 0.0009054634347981429,
+    "maxWalkReleaseMeanChange": 0.00995650462968456
+  },
+  "comparisons": [
+    {
+      "family": "a",
+      "label": "89A",
+      "exposure": 0.85,
+      "before": {
+        "mean": 26.076976387500373,
+        "dark": 0.562
+      },
+      "after": {
+        "mean": 121.95877688750022,
+        "dark": 0.008
+      },
+      "placeholderMaterialsBefore": 149,
+      "placeholderMaterialsAfter": 0
+    },
+    {
+      "family": "b",
+      "label": "89B",
+      "exposure": 0.85,
+      "before": {
+        "mean": 7.67320598750033,
+        "dark": 0.8668125
+      },
+      "after": {
+        "mean": 163.11206053749902,
+        "dark": 0.004375
+      },
+      "placeholderMaterialsBefore": 161,
+      "placeholderMaterialsAfter": 0
+    },
+    {
+      "family": "c",
+      "label": "65C",
+      "exposure": 0.85,
+      "before": {
+        "mean": 14.82793886249994,
+        "dark": 0.7489375
+      },
+      "after": {
+        "mean": 177.11749009999838,
+        "dark": 0.006125
+      },
+      "placeholderMaterialsBefore": 114,
+      "placeholderMaterialsAfter": 0
+    }
+  ],
+  "sequences": [
+    {
+      "name": "pc-b-walk-night-compatible",
+      "label": "89B 夜晚 · 改门后的兼容照明",
+      "frames": [
+        "pc-b-walk-night-compatible-0.webp",
+        "pc-b-walk-night-compatible-1.webp",
+        "pc-b-walk-night-compatible-2.webp",
+        "pc-b-walk-night-compatible-3.webp",
+        "pc-b-walk-night-compatible-4.webp",
+        "pc-b-walk-night-compatible-5.webp",
+        "pc-b-walk-night-compatible-6.webp",
+        "pc-b-walk-night-compatible-7.webp",
+        "pc-b-walk-night-compatible-8.webp",
+        "pc-b-walk-night-compatible-9.webp"
+      ]
+    },
+    {
+      "name": "pc-a-walk-master-noon",
+      "label": "89A 主卧 · 正午",
+      "frames": [
+        "pc-a-walk-master-noon-0.webp",
+        "pc-a-walk-master-noon-1.webp",
+        "pc-a-walk-master-noon-2.webp",
+        "pc-a-walk-master-noon-3.webp",
+        "pc-a-walk-master-noon-4.webp",
+        "pc-a-walk-master-noon-5.webp",
+        "pc-a-walk-master-noon-6.webp",
+        "pc-a-walk-master-noon-7.webp",
+        "pc-a-walk-master-noon-8.webp",
+        "pc-a-walk-master-noon-9.webp"
+      ]
+    },
+    {
+      "name": "pc-a-walk-bath-night",
+      "label": "89A 卫生间 · 夜晚",
+      "frames": [
+        "pc-a-walk-bath-night-0.webp",
+        "pc-a-walk-bath-night-1.webp",
+        "pc-a-walk-bath-night-2.webp",
+        "pc-a-walk-bath-night-3.webp",
+        "pc-a-walk-bath-night-4.webp",
+        "pc-a-walk-bath-night-5.webp",
+        "pc-a-walk-bath-night-6.webp",
+        "pc-a-walk-bath-night-7.webp",
+        "pc-a-walk-bath-night-8.webp",
+        "pc-a-walk-bath-night-9.webp"
+      ]
+    },
+    {
+      "name": "pc-b-walk-kitchen-noon",
+      "label": "89B 厨房 · 正午",
+      "frames": [
+        "pc-b-walk-kitchen-noon-0.webp",
+        "pc-b-walk-kitchen-noon-1.webp",
+        "pc-b-walk-kitchen-noon-2.webp",
+        "pc-b-walk-kitchen-noon-3.webp",
+        "pc-b-walk-kitchen-noon-4.webp",
+        "pc-b-walk-kitchen-noon-5.webp",
+        "pc-b-walk-kitchen-noon-6.webp",
+        "pc-b-walk-kitchen-noon-7.webp",
+        "pc-b-walk-kitchen-noon-8.webp",
+        "pc-b-walk-kitchen-noon-9.webp"
+      ]
+    },
+    {
+      "name": "mobile-c-walk-second-night",
+      "label": "65C 次卧 · 夜晚（手机模拟）",
+      "frames": [
+        "mobile-c-walk-second-night-0.webp",
+        "mobile-c-walk-second-night-1.webp",
+        "mobile-c-walk-second-night-2.webp",
+        "mobile-c-walk-second-night-3.webp",
+        "mobile-c-walk-second-night-4.webp",
+        "mobile-c-walk-second-night-5.webp",
+        "mobile-c-walk-second-night-6.webp",
+        "mobile-c-walk-second-night-7.webp",
+        "mobile-c-walk-second-night-8.webp",
+        "mobile-c-walk-second-night-9.webp"
+      ]
+    },
+    {
+      "name": "mobile-a-walk-balcony-noon",
+      "label": "89A 阳台 · 正午（手机模拟）",
+      "frames": [
+        "mobile-a-walk-balcony-noon-0.webp",
+        "mobile-a-walk-balcony-noon-1.webp",
+        "mobile-a-walk-balcony-noon-2.webp",
+        "mobile-a-walk-balcony-noon-3.webp",
+        "mobile-a-walk-balcony-noon-4.webp",
+        "mobile-a-walk-balcony-noon-5.webp",
+        "mobile-a-walk-balcony-noon-6.webp",
+        "mobile-a-walk-balcony-noon-7.webp",
+        "mobile-a-walk-balcony-noon-8.webp",
+        "mobile-a-walk-balcony-noon-9.webp"
+      ]
+    },
+    {
+      "name": "pc-a-orbit-noon",
+      "label": "三维俯瞰 · 正午",
+      "frames": [
+        "pc-a-orbit-noon-0.webp",
+        "pc-a-orbit-noon-1.webp",
+        "pc-a-orbit-noon-2.webp",
+        "pc-a-orbit-noon-3.webp",
+        "pc-a-orbit-noon-4.webp",
+        "pc-a-orbit-noon-5.webp"
+      ]
+    },
+    {
+      "name": "mobile-b-community-night",
+      "label": "小区总览 · 夜晚（手机模拟）",
+      "frames": [
+        "mobile-b-community-night-0.webp",
+        "mobile-b-community-night-1.webp",
+        "mobile-b-community-night-2.webp",
+        "mobile-b-community-night-3.webp",
+        "mobile-b-community-night-4.webp",
+        "mobile-b-community-night-5.webp"
+      ]
+    }
+  ],
+  "defaultPixels": {
+    "scope": "Exact same pose, exposure .85 and frozen sky clock; default fixed lighting before/after the code change. No image correction.",
+    "cases": [
+      {
+        "family": "a",
+        "defaultChangedChannels": 0,
+        "defaultMaxChannelDelta": 0
+      },
+      {
+        "family": "b",
+        "defaultChangedChannels": 0,
+        "defaultMaxChannelDelta": 0
+      },
+      {
+        "family": "c",
+        "defaultChangedChannels": 0,
+        "defaultMaxChannelDelta": 0
+      }
+    ]
+  },
+  "motionSummary": [
+    {
+      "id": "pc-a-walk-noon",
+      "frames": 106,
+      "maxReleaseMeanDelta": 0.00017381365736923726,
+      "maxReleaseStep": 4.1388888917026634e-05,
+      "walkDistance": 0.32095000000000223
+    },
+    {
+      "id": "pc-a-orbit-noon",
+      "frames": 83,
+      "maxReleaseMeanDelta": 0.41313831308414706,
+      "maxReleaseStep": 0.08660070312572543,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-a-building-noon",
+      "frames": 82,
+      "maxReleaseMeanDelta": 5.046283454864849,
+      "maxReleaseStep": 0.6500853848385617,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-a-community-noon",
+      "frames": 82,
+      "maxReleaseMeanDelta": 0.04630802372574294,
+      "maxReleaseStep": 0.031023799189313195,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-a-walk-noon-compatible",
+      "frames": 109,
+      "maxReleaseMeanDelta": 0.0001485648148218388,
+      "maxReleaseStep": 3.7193287084846816e-05,
+      "walkDistance": 0.3500000000000005
+    },
+    {
+      "id": "pc-a-walk-night",
+      "frames": 103,
+      "maxReleaseMeanDelta": 2.0694444458513317e-05,
+      "maxReleaseStep": 2.79658564750207e-05,
+      "walkDistance": 0.40845000000000237
+    },
+    {
+      "id": "pc-a-orbit-night",
+      "frames": 82,
+      "maxReleaseMeanDelta": 0.034703055555588946,
+      "maxReleaseStep": 0.0196300057872989,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-a-building-night",
+      "frames": 80,
+      "maxReleaseMeanDelta": 0.702411857636335,
+      "maxReleaseStep": 0.1305788136571664,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-a-community-night",
+      "frames": 81,
+      "maxReleaseMeanDelta": 0.17574454571752796,
+      "maxReleaseStep": 0.0328560619212972,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-a-walk-night-compatible",
+      "frames": 88,
+      "maxReleaseMeanDelta": 7.157696757076337e-05,
+      "maxReleaseStep": 2.3770254614419173e-05,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-b-walk-noon",
+      "frames": 88,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.3207750000000022
+    },
+    {
+      "id": "pc-b-orbit-noon",
+      "frames": 83,
+      "maxReleaseMeanDelta": 0.09355229166590107,
+      "maxReleaseStep": 0.04718009837938553,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-b-building-noon",
+      "frames": 81,
+      "maxReleaseMeanDelta": 0.446475914356256,
+      "maxReleaseStep": 0.08959547164283777,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-b-community-noon",
+      "frames": 82,
+      "maxReleaseMeanDelta": 0.055260760993320446,
+      "maxReleaseStep": 0.023877879050644424,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-b-walk-noon-compatible",
+      "frames": 108,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.4084499999999896
+    },
+    {
+      "id": "pc-b-walk-night",
+      "frames": 109,
+      "maxReleaseMeanDelta": 0.00014999131944648525,
+      "maxReleaseStep": 3.417534723837434e-05,
+      "walkDistance": 0.4374999999999999
+    },
+    {
+      "id": "pc-b-orbit-night",
+      "frames": 81,
+      "maxReleaseMeanDelta": 0.1958553645832808,
+      "maxReleaseStep": 0.03923349537065235,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-b-building-night",
+      "frames": 80,
+      "maxReleaseMeanDelta": 0.07926778645881427,
+      "maxReleaseStep": 0.07442197627336355,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-b-community-night",
+      "frames": 81,
+      "maxReleaseMeanDelta": 0.161676623263876,
+      "maxReleaseStep": 0.030541730323992766,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-b-walk-night-compatible",
+      "frames": 89,
+      "maxReleaseMeanDelta": 0.0004452459491517402,
+      "maxReleaseStep": 4.1313657433761364e-05,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-c-walk-noon",
+      "frames": 110,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.4376749999999975
+    },
+    {
+      "id": "pc-c-orbit-noon",
+      "frames": 82,
+      "maxReleaseMeanDelta": 0.06018815393710497,
+      "maxReleaseStep": 0.05028831018577762,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-c-building-noon",
+      "frames": 82,
+      "maxReleaseMeanDelta": 5.061724105906123,
+      "maxReleaseStep": 0.6556483420144446,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-c-community-noon",
+      "frames": 81,
+      "maxReleaseMeanDelta": 0.04980409722116974,
+      "maxReleaseStep": 0.032941663772817265,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-c-walk-noon-compatible",
+      "frames": 92,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.32077499999999237
+    },
+    {
+      "id": "pc-c-walk-night",
+      "frames": 83,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.32077499999999204
+    },
+    {
+      "id": "pc-c-orbit-night",
+      "frames": 83,
+      "maxReleaseMeanDelta": 0.1462603587965816,
+      "maxReleaseStep": 0.029513608217385467,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-c-building-night",
+      "frames": 82,
+      "maxReleaseMeanDelta": 0.656276600113415,
+      "maxReleaseStep": 0.11702584201348998,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-c-community-night",
+      "frames": 56,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0
+    },
+    {
+      "id": "pc-c-walk-night-compatible",
+      "frames": 102,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.32095000000001506
+    },
+    {
+      "id": "mobile-a-walk-noon",
+      "frames": 68,
+      "maxReleaseMeanDelta": 0.0003036979166495257,
+      "maxReleaseStep": 8.469907407970823e-05,
+      "walkDistance": 0.6415500000000007
+    },
+    {
+      "id": "mobile-a-orbit-noon",
+      "frames": 45,
+      "maxReleaseMeanDelta": 0.6439504600723467,
+      "maxReleaseStep": 0.09157650462992706,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-a-building-noon",
+      "frames": 45,
+      "maxReleaseMeanDelta": 9.44556265336037,
+      "maxReleaseStep": 5.504597942706113,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-a-community-noon",
+      "frames": 43,
+      "maxReleaseMeanDelta": 0.09983275752483678,
+      "maxReleaseStep": 0.025999678820539884,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-a-walk-noon-compatible",
+      "frames": 71,
+      "maxReleaseMeanDelta": 0.0003172366898809287,
+      "maxReleaseStep": 6.0052083313166804e-05,
+      "walkDistance": 0.6415499999999971
+    },
+    {
+      "id": "mobile-a-walk-night",
+      "frames": 72,
+      "maxReleaseMeanDelta": 6.305266202843995e-05,
+      "maxReleaseStep": 2.9921875011496013e-05,
+      "walkDistance": 0.6417250000000078
+    },
+    {
+      "id": "mobile-a-orbit-night",
+      "frames": 46,
+      "maxReleaseMeanDelta": 0.29525432870202195,
+      "maxReleaseStep": 0.04071694444444063,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-a-building-night",
+      "frames": 47,
+      "maxReleaseMeanDelta": 2.2100587355295858,
+      "maxReleaseStep": 0.64143728298626,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-a-community-night",
+      "frames": 43,
+      "maxReleaseMeanDelta": 0.10879969618054375,
+      "maxReleaseStep": 0.05720716724539088,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-a-walk-night-compatible",
+      "frames": 72,
+      "maxReleaseMeanDelta": 7.142650457581112e-05,
+      "maxReleaseStep": 2.999710648055043e-05,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-b-walk-noon",
+      "frames": 70,
+      "maxReleaseMeanDelta": 3.07581019853842e-06,
+      "maxReleaseStep": 3.07581019853842e-06,
+      "walkDistance": 0.6417249999999982
+    },
+    {
+      "id": "mobile-b-orbit-noon",
+      "frames": 48,
+      "maxReleaseMeanDelta": 0.9337540017401977,
+      "maxReleaseStep": 0.1283260706011049,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-b-building-noon",
+      "frames": 48,
+      "maxReleaseMeanDelta": 28.656744019090624,
+      "maxReleaseStep": 6.523585112851066,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-b-community-noon",
+      "frames": 45,
+      "maxReleaseMeanDelta": 0.07542096932928644,
+      "maxReleaseStep": 0.022482864584418394,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-b-walk-noon-compatible",
+      "frames": 68,
+      "maxReleaseMeanDelta": 1.9574652782239355e-05,
+      "maxReleaseStep": 1.0347222200834949e-05,
+      "walkDistance": 0.6417249999999947
+    },
+    {
+      "id": "mobile-b-walk-night",
+      "frames": 68,
+      "maxReleaseMeanDelta": 0.0002781105324203281,
+      "maxReleaseStep": 3.719328701379254e-05,
+      "walkDistance": 0.6415499999999971
+    },
+    {
+      "id": "mobile-b-orbit-night",
+      "frames": 45,
+      "maxReleaseMeanDelta": 0.07201527488689408,
+      "maxReleaseStep": 0.047215587384265234,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-b-building-night",
+      "frames": 44,
+      "maxReleaseMeanDelta": 6.798391270266748,
+      "maxReleaseStep": 4.581084641206509,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-b-community-night",
+      "frames": 44,
+      "maxReleaseMeanDelta": 0.10143170138889346,
+      "maxReleaseStep": 0.06174572916686927,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-b-walk-night-compatible",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0.00025923900464874805,
+      "maxReleaseStep": 3.411747687209754e-05,
+      "walkDistance": 0.6415499999999971
+    },
+    {
+      "id": "mobile-c-walk-noon",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.641724999999998
+    },
+    {
+      "id": "mobile-c-orbit-noon",
+      "frames": 43,
+      "maxReleaseMeanDelta": 0.5211350839201145,
+      "maxReleaseStep": 0.1481770515055416,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-c-building-noon",
+      "frames": 48,
+      "maxReleaseMeanDelta": 17.40926140625055,
+      "maxReleaseStep": 2.501435865161511,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-c-community-noon",
+      "frames": 43,
+      "maxReleaseMeanDelta": 0.09643078414492834,
+      "maxReleaseStep": 0.02478889178300392,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-c-walk-noon-compatible",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.6417250000000075
+    },
+    {
+      "id": "mobile-c-walk-night",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.6417249999999949
+    },
+    {
+      "id": "mobile-c-orbit-night",
+      "frames": 46,
+      "maxReleaseMeanDelta": 0.08977705439985328,
+      "maxReleaseStep": 0.03219540219961914,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-c-building-night",
+      "frames": 48,
+      "maxReleaseMeanDelta": 2.2510579137715965,
+      "maxReleaseStep": 0.7022998755782268,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-c-community-night",
+      "frames": 43,
+      "maxReleaseMeanDelta": 0.10976657986116223,
+      "maxReleaseStep": 0.06460394097221211,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-c-walk-night-compatible",
+      "frames": 70,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.6415500000000102
+    },
+    {
+      "id": "webkit-a-walk-noon",
+      "frames": 61,
+      "maxReleaseMeanDelta": 0.00018906539361296382,
+      "maxReleaseStep": 5.78125000174623e-05,
+      "walkDistance": 0.6912499999999996
+    },
+    {
+      "id": "webkit-a-orbit-noon",
+      "frames": 37,
+      "maxReleaseMeanDelta": 0.7711706915502532,
+      "maxReleaseStep": 0.1067476880774052,
+      "walkDistance": 0
+    },
+    {
+      "id": "webkit-a-building-noon",
+      "frames": 36,
+      "maxReleaseMeanDelta": 37.836512236675304,
+      "maxReleaseStep": 8.100880370371584,
+      "walkDistance": 0
+    },
+    {
+      "id": "webkit-a-community-noon",
+      "frames": 36,
+      "maxReleaseMeanDelta": 0.1520171527834009,
+      "maxReleaseStep": 0.03766323784688552,
+      "walkDistance": 0
+    },
+    {
+      "id": "webkit-a-walk-noon-compatible",
+      "frames": 60,
+      "maxReleaseMeanDelta": 0.00010328703692152885,
+      "maxReleaseStep": 4.866030093353402e-05,
+      "walkDistance": 0.6912499999999999
+    },
+    {
+      "id": "webkit-a-walk-night",
+      "frames": 60,
+      "maxReleaseMeanDelta": 3.831307867585565e-05,
+      "maxReleaseStep": 3.726851852547952e-05,
+      "walkDistance": 0.6789999999999998
+    },
+    {
+      "id": "webkit-a-orbit-night",
+      "frames": 37,
+      "maxReleaseMeanDelta": 0.34559504050807277,
+      "maxReleaseStep": 0.04541357928206935,
+      "walkDistance": 0
+    },
+    {
+      "id": "webkit-a-building-night",
+      "frames": 37,
+      "maxReleaseMeanDelta": 2.6090539901612786,
+      "maxReleaseStep": 1.694858567707655,
+      "walkDistance": 0
+    },
+    {
+      "id": "webkit-a-community-night",
+      "frames": 37,
+      "maxReleaseMeanDelta": 0.13599102141233388,
+      "maxReleaseStep": 0.07870888310155522,
+      "walkDistance": 0
+    },
+    {
+      "id": "webkit-a-walk-night-compatible",
+      "frames": 60,
+      "maxReleaseMeanDelta": 3.831307870427736e-05,
+      "maxReleaseStep": 3.3055555547889526e-05,
+      "walkDistance": 0.6510000000000001
+    },
+    {
+      "id": "webkit-b-walk-noon",
+      "frames": 60,
+      "maxReleaseMeanDelta": 1.0347222215045804e-05,
+      "maxReleaseStep": 1.0347222215045804e-05,
+      "walkDistance": 0.6667499999999998
+    },
+    {
+      "id": "webkit-b-orbit-noon",
+      "frames": 36,
+      "maxReleaseMeanDelta": 1.6511634895804264,
+      "maxReleaseStep": 0.2054690133098802,
+      "walkDistance": 0
+    },
+    {
+      "id": "webkit-b-building-noon",
+      "frames": 36,
+      "maxReleaseMeanDelta": 43.2384018026427,
+      "maxReleaseStep": 8.773624997100285,
+      "walkDistance": 0
+    },
+    {
+      "id": "webkit-b-community-noon",
+      "frames": 36,
+      "maxReleaseMeanDelta": 0.17542881944774535,
+      "maxReleaseStep": 0.040581964698844786,
+      "walkDistance": 0
+    },
+    {
+      "id": "webkit-b-walk-noon-compatible",
+      "frames": 60,
+      "maxReleaseMeanDelta": 3.075810212749275e-06,
+      "maxReleaseStep": 3.075810212749275e-06,
+      "walkDistance": 0.6772499999999997
+    },
+    {
+      "id": "webkit-b-walk-night",
+      "frames": 60,
+      "maxReleaseMeanDelta": 0.00028329282400818556,
+      "maxReleaseStep": 3.719328699958169e-05,
+      "walkDistance": 0.70175
+    },
+    {
+      "id": "webkit-b-orbit-night",
+      "frames": 36,
+      "maxReleaseMeanDelta": 0.10234765914462685,
+      "maxReleaseStep": 0.050296548032527255,
+      "walkDistance": 0
+    },
+    {
+      "id": "webkit-b-building-night",
+      "frames": 36,
+      "maxReleaseMeanDelta": 8.023598292824353,
+      "maxReleaseStep": 3.4232008622710595,
+      "walkDistance": 0
+    },
+    {
+      "id": "webkit-b-community-night",
+      "frames": 37,
+      "maxReleaseMeanDelta": 0.13794990162066867,
+      "maxReleaseStep": 0.06480477719887645,
+      "walkDistance": 0
+    },
+    {
+      "id": "webkit-b-walk-night-compatible",
+      "frames": 60,
+      "maxReleaseMeanDelta": 0.00027721643519385,
+      "maxReleaseStep": 3.096643519029385e-05,
+      "walkDistance": 0.6509999999999996
+    },
+    {
+      "id": "webkit-c-walk-noon",
+      "frames": 60,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.6562499999999998
+    },
+    {
+      "id": "webkit-c-orbit-noon",
+      "frames": 37,
+      "maxReleaseMeanDelta": 0.8229984693221013,
+      "maxReleaseStep": 0.20477346643323813,
+      "walkDistance": 0
+    },
+    {
+      "id": "webkit-c-building-noon",
+      "frames": 36,
+      "maxReleaseMeanDelta": 37.42881576965466,
+      "maxReleaseStep": 8.196054531250013,
+      "walkDistance": 0
+    },
+    {
+      "id": "webkit-c-community-noon",
+      "frames": 37,
+      "maxReleaseMeanDelta": 0.12753334490363955,
+      "maxReleaseStep": 0.037051461226894844,
+      "walkDistance": 0
+    },
+    {
+      "id": "webkit-c-walk-noon-compatible",
+      "frames": 60,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.6895
+    },
+    {
+      "id": "webkit-c-walk-night",
+      "frames": 60,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.6597499999999998
+    },
+    {
+      "id": "webkit-c-orbit-night",
+      "frames": 36,
+      "maxReleaseMeanDelta": 0.1134617534719311,
+      "maxReleaseStep": 0.05863933738424976,
+      "walkDistance": 0
+    },
+    {
+      "id": "webkit-c-building-night",
+      "frames": 36,
+      "maxReleaseMeanDelta": 2.354249696179231,
+      "maxReleaseStep": 1.42293385706013,
+      "walkDistance": 0
+    },
+    {
+      "id": "webkit-c-community-night",
+      "frames": 36,
+      "maxReleaseMeanDelta": 0.14008017071775214,
+      "maxReleaseStep": 0.06628173032393292,
+      "walkDistance": 0
+    },
+    {
+      "id": "webkit-c-walk-night-compatible",
+      "frames": 60,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.6859999999999998
+    },
+    {
+      "id": "fallback-a-walk-noon",
+      "frames": 68,
+      "maxReleaseMeanDelta": 0.00027266203707654313,
+      "maxReleaseStep": 3.8237847206801234e-05,
+      "walkDistance": 0.6415500000000007
+    },
+    {
+      "id": "fallback-a-orbit-noon",
+      "frames": 48,
+      "maxReleaseMeanDelta": 0.5359749218686432,
+      "maxReleaseStep": 0.12886108796300277,
+      "walkDistance": 0
+    },
+    {
+      "id": "fallback-a-building-noon",
+      "frames": 48,
+      "maxReleaseMeanDelta": 12.957850847768015,
+      "maxReleaseStep": 2.5574458477962168,
+      "walkDistance": 0
+    },
+    {
+      "id": "fallback-a-community-noon",
+      "frames": 43,
+      "maxReleaseMeanDelta": 0.12662155960589416,
+      "maxReleaseStep": 0.022462948495473256,
+      "walkDistance": 0
+    },
+    {
+      "id": "fallback-a-walk-noon-compatible",
+      "frames": 68,
+      "maxReleaseMeanDelta": 0.0003110445600498224,
+      "maxReleaseStep": 3.7233796291502586e-05,
+      "walkDistance": 0.7292250000000012
+    },
+    {
+      "id": "fallback-a-walk-night",
+      "frames": 69,
+      "maxReleaseMeanDelta": 9.730324080692299e-05,
+      "maxReleaseStep": 2.997974536356196e-05,
+      "walkDistance": 0.641724999999995
+    },
+    {
+      "id": "fallback-a-orbit-night",
+      "frames": 44,
+      "maxReleaseMeanDelta": 0.30503611979434453,
+      "maxReleaseStep": 0.0454740335653554,
+      "walkDistance": 0
+    },
+    {
+      "id": "fallback-a-building-night",
+      "frames": 44,
+      "maxReleaseMeanDelta": 3.2578350173607404,
+      "maxReleaseStep": 1.0391475462958368,
+      "walkDistance": 0
+    },
+    {
+      "id": "fallback-a-community-night",
+      "frames": 42,
+      "maxReleaseMeanDelta": 0.10865036168978648,
+      "maxReleaseStep": 0.04830576099540096,
+      "walkDistance": 0
+    },
+    {
+      "id": "fallback-a-walk-night-compatible",
+      "frames": 68,
+      "maxReleaseMeanDelta": 0.00010440104171038911,
+      "maxReleaseStep": 3.5179398167883846e-05,
+      "walkDistance": 0.6417250000000078
+    },
+    {
+      "id": "fallback-b-walk-noon",
+      "frames": 67,
+      "maxReleaseMeanDelta": 7.271412030718238e-06,
+      "maxReleaseStep": 1.0347222215045804e-05,
+      "walkDistance": 0.6417249999999998
+    },
+    {
+      "id": "fallback-b-orbit-noon",
+      "frames": 46,
+      "maxReleaseMeanDelta": 0.943208287026664,
+      "maxReleaseStep": 0.1357890422447099,
+      "walkDistance": 0
+    },
+    {
+      "id": "fallback-b-building-noon",
+      "frames": 45,
+      "maxReleaseMeanDelta": 30.129401495976765,
+      "maxReleaseStep": 6.352172685186446,
+      "walkDistance": 0
+    },
+    {
+      "id": "fallback-b-community-noon",
+      "frames": 42,
+      "maxReleaseMeanDelta": 0.12904276041484763,
+      "maxReleaseStep": 0.02864629918988726,
+      "walkDistance": 0
+    },
+    {
+      "id": "fallback-b-walk-noon-compatible",
+      "frames": 67,
+      "maxReleaseMeanDelta": 3.0758101843275654e-06,
+      "maxReleaseStep": 3.0758101843275654e-06,
+      "walkDistance": 0.6415499999999974
+    },
+    {
+      "id": "fallback-b-walk-night",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0.0001436892360118236,
+      "maxReleaseStep": 2.8935185156342413e-05,
+      "walkDistance": 0.6415499999999972
+    },
+    {
+      "id": "fallback-b-orbit-night",
+      "frames": 43,
+      "maxReleaseMeanDelta": 0.05693955439978282,
+      "maxReleaseStep": 0.033674519675898296,
+      "walkDistance": 0
+    },
+    {
+      "id": "fallback-b-building-night",
+      "frames": 42,
+      "maxReleaseMeanDelta": 3.487748480907186,
+      "maxReleaseStep": 4.2933018316002745,
+      "walkDistance": 0
+    },
+    {
+      "id": "fallback-b-community-night",
+      "frames": 43,
+      "maxReleaseMeanDelta": 0.10320901331013488,
+      "maxReleaseStep": 0.05961716724538135,
+      "walkDistance": 0
+    },
+    {
+      "id": "fallback-b-walk-night-compatible",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0.0001569618055441424,
+      "maxReleaseStep": 3.5086805553419254e-05,
+      "walkDistance": 0.6706000000000073
+    },
+    {
+      "id": "fallback-c-walk-noon",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.6412000000000003
+    },
+    {
+      "id": "fallback-c-orbit-noon",
+      "frames": 43,
+      "maxReleaseMeanDelta": 0.44425588830861784,
+      "maxReleaseStep": 0.13758907696859524,
+      "walkDistance": 0
+    },
+    {
+      "id": "fallback-c-building-noon",
+      "frames": 45,
+      "maxReleaseMeanDelta": 14.319241001139119,
+      "maxReleaseStep": 6.346421579848865,
+      "walkDistance": 0
+    },
+    {
+      "id": "fallback-c-community-noon",
+      "frames": 42,
+      "maxReleaseMeanDelta": 0.11689721643418238,
+      "maxReleaseStep": 0.028407989005273748,
+      "walkDistance": 0
+    },
+    {
+      "id": "fallback-c-walk-noon-compatible",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.6415499999999974
+    },
+    {
+      "id": "fallback-c-walk-night",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.6417250000000012
+    },
+    {
+      "id": "fallback-c-orbit-night",
+      "frames": 42,
+      "maxReleaseMeanDelta": 0.15976849826205353,
+      "maxReleaseStep": 0.05060058159774883,
+      "walkDistance": 0
+    },
+    {
+      "id": "fallback-c-building-night",
+      "frames": 42,
+      "maxReleaseMeanDelta": 3.9602948524308346,
+      "maxReleaseStep": 1.2664486140054976,
+      "walkDistance": 0
+    },
+    {
+      "id": "fallback-c-community-night",
+      "frames": 42,
+      "maxReleaseMeanDelta": 0.10532081597225584,
+      "maxReleaseStep": 0.06270189236118995,
+      "walkDistance": 0
+    },
+    {
+      "id": "fallback-c-walk-night-compatible",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.6418999999999921
+    },
+    {
+      "id": "pc-a-walk-living-noon",
+      "frames": 76,
+      "maxReleaseMeanDelta": 0.00020979456019176723,
+      "maxReleaseStep": 3.096643519029385e-05,
+      "walkDistance": 0.3209499999999993
+    },
+    {
+      "id": "pc-a-walk-dining-noon",
+      "frames": 74,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.32059999999999816
+    },
+    {
+      "id": "pc-a-walk-hall-noon",
+      "frames": 73,
+      "maxReleaseMeanDelta": 3.307291672172141e-05,
+      "maxReleaseStep": 1.0347222257678368e-05,
+      "walkDistance": 0.3205999999999981
+    },
+    {
+      "id": "pc-a-walk-study-noon",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0.0003557407405594404,
+      "maxReleaseStep": 9.012442123434994e-05,
+      "walkDistance": 0.3209499999999963
+    },
+    {
+      "id": "pc-a-walk-kitchen-noon",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0.00043546874992728135,
+      "maxReleaseStep": 0.0001250434027610936,
+      "walkDistance": 0.24491375447177002
+    },
+    {
+      "id": "pc-a-walk-bath-noon",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0.00021710648148598466,
+      "maxReleaseStep": 3.516203705089538e-05,
+      "walkDistance": 0.17811309731489025
+    },
+    {
+      "id": "pc-a-walk-storage-noon",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.16191908179390804
+    },
+    {
+      "id": "pc-a-walk-master-noon",
+      "frames": 75,
+      "maxReleaseMeanDelta": 0.00013745659722985692,
+      "maxReleaseStep": 4.44646991013542e-05,
+      "walkDistance": 0.3209499999999971
+    },
+    {
+      "id": "pc-a-walk-second-noon",
+      "frames": 76,
+      "maxReleaseMeanDelta": 0.00011163773146449785,
+      "maxReleaseStep": 1.866319442456188e-05,
+      "walkDistance": 0.32077499999999914
+    },
+    {
+      "id": "pc-a-walk-balcony-noon",
+      "frames": 74,
+      "maxReleaseMeanDelta": 0.0024866782406718357,
+      "maxReleaseStep": 0.0002573350694490273,
+      "walkDistance": 0.32094999999999413
+    },
+    {
+      "id": "pc-a-walk-living-night",
+      "frames": 76,
+      "maxReleaseMeanDelta": 4.550925922330862e-05,
+      "maxReleaseStep": 2.0694444430091608e-05,
+      "walkDistance": 0.32095000000000234
+    },
+    {
+      "id": "pc-a-walk-dining-night",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.3205999999999946
+    },
+    {
+      "id": "pc-a-walk-hall-night",
+      "frames": 73,
+      "maxReleaseMeanDelta": 2.4872685145282958e-05,
+      "maxReleaseStep": 1.3423032413584224e-05,
+      "walkDistance": 0.3207749999999923
+    },
+    {
+      "id": "pc-a-walk-study-night",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0.00030421296293070554,
+      "maxReleaseStep": 5.794560183858266e-05,
+      "walkDistance": 0.3129611424334256
+    },
+    {
+      "id": "pc-a-walk-kitchen-night",
+      "frames": 73,
+      "maxReleaseMeanDelta": 7.645833343872255e-05,
+      "maxReleaseStep": 1.7543402805131336e-05,
+      "walkDistance": 0.3205999999999946
+    },
+    {
+      "id": "pc-a-walk-bath-night",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0.000263828124985821,
+      "maxReleaseStep": 3.823784722101209e-05,
+      "walkDistance": 0.2957590196804744
+    },
+    {
+      "id": "pc-a-walk-storage-night",
+      "frames": 75,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.26637245267064824
+    },
+    {
+      "id": "pc-a-walk-master-night",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0.00011640914351573883,
+      "maxReleaseStep": 3.516203702247367e-05,
+      "walkDistance": 0.3207750000000059
+    },
+    {
+      "id": "pc-a-walk-second-night",
+      "frames": 77,
+      "maxReleaseMeanDelta": 1.0445601503761281e-06,
+      "maxReleaseStep": 1.0445601503761281e-06,
+      "walkDistance": 0.320775000000004
+    },
+    {
+      "id": "pc-a-walk-balcony-night",
+      "frames": 76,
+      "maxReleaseMeanDelta": 0.003727624421372866,
+      "maxReleaseStep": 0.000265708912039031,
+      "walkDistance": 0.3207750000000071
+    },
+    {
+      "id": "pc-b-walk-hall-noon",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.32094999999999957
+    },
+    {
+      "id": "pc-b-walk-kitchen-noon",
+      "frames": 74,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.32094999999999924
+    },
+    {
+      "id": "pc-b-walk-bath-noon",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.3207750000000018
+    },
+    {
+      "id": "pc-b-walk-study-noon",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.32077499999999937
+    },
+    {
+      "id": "pc-b-walk-dining-noon",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.320774999999999
+    },
+    {
+      "id": "pc-b-walk-living-noon",
+      "frames": 75,
+      "maxReleaseMeanDelta": 4.120370377336258e-06,
+      "maxReleaseStep": 3.0758101843275654e-06,
+      "walkDistance": 0.32060000000000116
+    },
+    {
+      "id": "pc-b-walk-corridor-noon",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.32060000000000116
+    },
+    {
+      "id": "pc-b-walk-storage-noon",
+      "frames": 74,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.23946824098067865
+    },
+    {
+      "id": "pc-b-walk-second-noon",
+      "frames": 74,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.32077499999999953
+    },
+    {
+      "id": "pc-b-walk-master-noon",
+      "frames": 75,
+      "maxReleaseMeanDelta": 3.111689812840268e-05,
+      "maxReleaseStep": 3.3072916664877994e-05,
+      "walkDistance": 0.3207749999999977
+    },
+    {
+      "id": "pc-b-walk-balcony-noon",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0.004881446759299024,
+      "maxReleaseStep": 0.00030142361109142257,
+      "walkDistance": 0.32095000000000196
+    },
+    {
+      "id": "pc-b-walk-hall-night",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.07873924095816776
+    },
+    {
+      "id": "pc-b-walk-kitchen-night",
+      "frames": 74,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.3207749999999985
+    },
+    {
+      "id": "pc-b-walk-bath-night",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.3004948137291766
+    },
+    {
+      "id": "pc-b-walk-study-night",
+      "frames": 74,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.21007374137293608
+    },
+    {
+      "id": "pc-b-walk-dining-night",
+      "frames": 76,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.3207749999999924
+    },
+    {
+      "id": "pc-b-walk-living-night",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0.0001498755787281425,
+      "maxReleaseStep": 2.7890625034387995e-05,
+      "walkDistance": 0.32077500000000536
+    },
+    {
+      "id": "pc-b-walk-corridor-night",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.3207750000000051
+    },
+    {
+      "id": "pc-b-walk-storage-night",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.3209500000000027
+    },
+    {
+      "id": "pc-b-walk-second-night",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0.00010017071755896723,
+      "maxReleaseStep": 4.446469907293249e-05,
+      "walkDistance": 0.3205999999999947
+    },
+    {
+      "id": "pc-b-walk-master-night",
+      "frames": 73,
+      "maxReleaseMeanDelta": 4.850983795279262e-05,
+      "maxReleaseStep": 1.4467592592382061e-05,
+      "walkDistance": 0.32077499999999287
+    },
+    {
+      "id": "pc-b-walk-balcony-night",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0.0003110677082958091,
+      "maxReleaseStep": 8.917824072796066e-05,
+      "walkDistance": 0.3207750000000045
+    },
+    {
+      "id": "pc-c-walk-kitchen-noon",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.32077500000000064
+    },
+    {
+      "id": "pc-c-walk-hall-noon",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.3209499999999989
+    },
+    {
+      "id": "pc-c-walk-bath-noon",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.32077500000000175
+    },
+    {
+      "id": "pc-c-walk-dining-noon",
+      "frames": 76,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.3023665388322952
+    },
+    {
+      "id": "pc-c-walk-living-noon",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.3207749999999991
+    },
+    {
+      "id": "pc-c-walk-master-noon",
+      "frames": 73,
+      "maxReleaseMeanDelta": 2.3770254671262592e-05,
+      "maxReleaseStep": 1.6574074095387914e-05,
+      "walkDistance": 0.32077499999999914
+    },
+    {
+      "id": "pc-c-walk-second-noon",
+      "frames": 80,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.3209500000000016
+    },
+    {
+      "id": "pc-c-walk-balcony-noon",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0.002138318865632982,
+      "maxReleaseStep": 0.00026217592593980044,
+      "walkDistance": 0.3207749999999978
+    },
+    {
+      "id": "pc-c-walk-kitchen-night",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.32077499999999964
+    },
+    {
+      "id": "pc-c-walk-hall-night",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.3209500000000013
+    },
+    {
+      "id": "pc-c-walk-bath-night",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.320950000000002
+    },
+    {
+      "id": "pc-c-walk-dining-night",
+      "frames": 73,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.32077500000000503
+    },
+    {
+      "id": "pc-c-walk-living-night",
+      "frames": 75,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.32077499999999887
+    },
+    {
+      "id": "pc-c-walk-master-night",
+      "frames": 75,
+      "maxReleaseMeanDelta": 3.3055555576311235e-05,
+      "maxReleaseStep": 2.3770254614419173e-05,
+      "walkDistance": 0.3209499999999955
+    },
+    {
+      "id": "pc-c-walk-second-night",
+      "frames": 76,
+      "maxReleaseMeanDelta": 0.00011477141202931307,
+      "maxReleaseStep": 3.1041666687769975e-05,
+      "walkDistance": 0.3207750000000051
+    },
+    {
+      "id": "pc-c-walk-balcony-night",
+      "frames": 74,
+      "maxReleaseMeanDelta": 0.0014324103008931388,
+      "maxReleaseStep": 0.00011995370370243563,
+      "walkDistance": 0.3205999999999954
+    },
+    {
+      "id": "mobile-a-walk-living-noon",
+      "frames": 67,
+      "maxReleaseMeanDelta": 6.417245370471392e-05,
+      "maxReleaseStep": 6.814236107288707e-05,
+      "walkDistance": 0.6417249999999983
+    },
+    {
+      "id": "mobile-a-walk-dining-noon",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.6417250000000015
+    },
+    {
+      "id": "mobile-a-walk-hall-noon",
+      "frames": 66,
+      "maxReleaseMeanDelta": 6.92795138661495e-05,
+      "maxReleaseStep": 1.7543402776709627e-05,
+      "walkDistance": 0.6261994444245766
+    },
+    {
+      "id": "mobile-a-walk-study-noon",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0.0005321788194976307,
+      "maxReleaseStep": 0.00013122974530688225,
+      "walkDistance": 0.6415499999999982
+    },
+    {
+      "id": "mobile-a-walk-kitchen-noon",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0.000518130787028781,
+      "maxReleaseStep": 0.0001023524305310275,
+      "walkDistance": 0.458492991378323
+    },
+    {
+      "id": "mobile-a-walk-bath-noon",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0.00023449942129616375,
+      "maxReleaseStep": 4.026909722654182e-05,
+      "walkDistance": 0.14043338411440714
+    },
+    {
+      "id": "mobile-a-walk-storage-noon",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.19385156694183578
+    },
+    {
+      "id": "mobile-a-walk-master-noon",
+      "frames": 66,
+      "maxReleaseMeanDelta": 7.193865738486238e-05,
+      "maxReleaseStep": 3.711805555894898e-05,
+      "walkDistance": 0.6417249999999945
+    },
+    {
+      "id": "mobile-a-walk-second-noon",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0.00013504918976536828,
+      "maxReleaseStep": 3.7193287056425106e-05,
+      "walkDistance": 0.6419000000000048
+    },
+    {
+      "id": "mobile-a-walk-balcony-noon",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0.00579267650471138,
+      "maxReleaseStep": 0.0004566319444165856,
+      "walkDistance": 0.6418999999999924
+    },
+    {
+      "id": "mobile-a-walk-living-night",
+      "frames": 70,
+      "maxReleaseMeanDelta": 4.742476852470645e-05,
+      "maxReleaseStep": 1.761863427418575e-05,
+      "walkDistance": 0.6415499999999974
+    },
+    {
+      "id": "mobile-a-walk-dining-night",
+      "frames": 70,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.6413750000000001
+    },
+    {
+      "id": "mobile-a-walk-hall-night",
+      "frames": 67,
+      "maxReleaseMeanDelta": 1.7543402776709627e-05,
+      "maxReleaseStep": 3.5028935201353306e-05,
+      "walkDistance": 0.6417249999999948
+    },
+    {
+      "id": "mobile-a-walk-study-night",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0.0007668113426149148,
+      "maxReleaseStep": 0.00010347222224993402,
+      "walkDistance": 0.6286554523731432
+    },
+    {
+      "id": "mobile-a-walk-kitchen-night",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0.0002739496528079144,
+      "maxReleaseStep": 3.516203702247367e-05,
+      "walkDistance": 0.5205288145867517
+    },
+    {
+      "id": "mobile-a-walk-bath-night",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0.0002279745370259434,
+      "maxReleaseStep": 6.005208332737766e-05,
+      "walkDistance": 0.3190950615605109
+    },
+    {
+      "id": "mobile-a-walk-storage-night",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.27559282893568626
+    },
+    {
+      "id": "mobile-a-walk-master-night",
+      "frames": 61,
+      "maxReleaseMeanDelta": 0.0008971527777816846,
+      "maxReleaseStep": 8.171585648142354e-05,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-a-walk-second-night",
+      "frames": 61,
+      "maxReleaseMeanDelta": 9.302662022037111e-06,
+      "maxReleaseStep": 1.0347222200834949e-05,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-a-walk-balcony-night",
+      "frames": 61,
+      "maxReleaseMeanDelta": 0.006287942708382843,
+      "maxReleaseStep": 0.0003834461805496403,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-b-walk-hall-noon",
+      "frames": 67,
+      "maxReleaseMeanDelta": 1.0347222215045804e-05,
+      "maxReleaseStep": 1.0347222215045804e-05,
+      "walkDistance": 0.6417249999999998
+    },
+    {
+      "id": "mobile-b-walk-kitchen-noon",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.6417249999999983
+    },
+    {
+      "id": "mobile-b-walk-bath-noon",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.6415500000000007
+    },
+    {
+      "id": "mobile-b-walk-study-noon",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.5688568011649143
+    },
+    {
+      "id": "mobile-b-walk-dining-noon",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.6418999999999988
+    },
+    {
+      "id": "mobile-b-walk-living-noon",
+      "frames": 66,
+      "maxReleaseMeanDelta": 1.0347222229256658e-05,
+      "maxReleaseStep": 1.0347222229256658e-05,
+      "walkDistance": 0.6417250000000012
+    },
+    {
+      "id": "mobile-b-walk-corridor-noon",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.32368993769087506
+    },
+    {
+      "id": "mobile-b-walk-storage-noon",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.23150106645081428
+    },
+    {
+      "id": "mobile-b-walk-second-noon",
+      "frames": 68,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.5043002124547781
+    },
+    {
+      "id": "mobile-b-walk-master-noon",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0.00012809606479891045,
+      "maxReleaseStep": 4.034432870980709e-05,
+      "walkDistance": 0.6413749999999999
+    },
+    {
+      "id": "mobile-b-walk-balcony-noon",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0.00995650462968456,
+      "maxReleaseStep": 0.0005412326388807287,
+      "walkDistance": 0.52708885069741
+    },
+    {
+      "id": "mobile-b-walk-hall-night",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.15747848191633462
+    },
+    {
+      "id": "mobile-b-walk-kitchen-night",
+      "frames": 68,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.5076780153511847
+    },
+    {
+      "id": "mobile-b-walk-bath-night",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.2776010058570234
+    },
+    {
+      "id": "mobile-b-walk-study-night",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.15685273632745866
+    },
+    {
+      "id": "mobile-b-walk-dining-night",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.641725000000008
+    },
+    {
+      "id": "mobile-b-walk-living-night",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0.0002470515045445154,
+      "maxReleaseStep": 3.516203702247367e-05,
+      "walkDistance": 0.6417250000000072
+    },
+    {
+      "id": "mobile-b-walk-corridor-night",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.32390085078243047
+    },
+    {
+      "id": "mobile-b-walk-storage-night",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.323520826669141
+    },
+    {
+      "id": "mobile-b-walk-second-night",
+      "frames": 61,
+      "maxReleaseMeanDelta": 0.00019812500002558409,
+      "maxReleaseStep": 2.8877314804276466e-05,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-b-walk-master-night",
+      "frames": 61,
+      "maxReleaseMeanDelta": 0.00013755497684542206,
+      "maxReleaseStep": 3.104166667355912e-05,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-b-walk-balcony-night",
+      "frames": 61,
+      "maxReleaseMeanDelta": 0.0012350086805952287,
+      "maxReleaseStep": 0.0002213020833465862,
+      "walkDistance": 0
+    },
+    {
+      "id": "mobile-c-walk-kitchen-noon",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.5684848718497806
+    },
+    {
+      "id": "mobile-c-walk-hall-noon",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.42615230259028075
+    },
+    {
+      "id": "mobile-c-walk-bath-noon",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.641375
+    },
+    {
+      "id": "mobile-c-walk-dining-noon",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.4260689219232215
+    },
+    {
+      "id": "mobile-c-walk-living-noon",
+      "frames": 67,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.6417250000000012
+    },
+    {
+      "id": "mobile-c-walk-master-noon",
+      "frames": 66,
+      "maxReleaseMeanDelta": 5.3692129654336895e-05,
+      "maxReleaseStep": 3.1041666687769975e-05,
+      "walkDistance": 0.6417250000000014
+    },
+    {
+      "id": "mobile-c-walk-second-noon",
+      "frames": 68,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.41285227314297657
+    },
+    {
+      "id": "mobile-c-walk-balcony-noon",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0.0034625376156611765,
+      "maxReleaseStep": 0.0003389930555499632,
+      "walkDistance": 0.6419000000000054
+    },
+    {
+      "id": "mobile-c-walk-kitchen-night",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.5260750937203825
+    },
+    {
+      "id": "mobile-c-walk-hall-night",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.32375265358599387
+    },
+    {
+      "id": "mobile-c-walk-bath-night",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.5947481810488271
+    },
+    {
+      "id": "mobile-c-walk-dining-night",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.6415500000000102
+    },
+    {
+      "id": "mobile-c-walk-living-night",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0,
+      "maxReleaseStep": 0,
+      "walkDistance": 0.6419000000000046
+    },
+    {
+      "id": "mobile-c-walk-master-night",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0.00016126736107935358,
+      "maxReleaseStep": 2.3770254614419173e-05,
+      "walkDistance": 0.6415499999999977
+    },
+    {
+      "id": "mobile-c-walk-second-night",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0.0001778414352315849,
+      "maxReleaseStep": 0.00010742476854375127,
+      "walkDistance": 0.6415499999999977
+    },
+    {
+      "id": "mobile-c-walk-balcony-night",
+      "frames": 66,
+      "maxReleaseMeanDelta": 0.0035450983795755064,
+      "maxReleaseStep": 0.0002781105323919064,
+      "walkDistance": 0.5289892053482889
+    }
+  ]
+}
