@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "title": "璞荟铭庭当前平面与外立面图册",
-  "baselineCommit": "d56452a5daf8715796b398dd0aa0a2244c439ac1",
+  "baselineCommit": "d901f5dd0a0f04b8eaca37e9c2012f1871ba1bfa",
   "reportPages": 21,
   "drawings": [
     {
@@ -13,9 +13,17 @@
         {
           "id": "G01",
           "page": 1
+        },
+        {
+          "id": "BN01",
+          "page": null
+        },
+        {
+          "id": "NUM-01",
+          "page": null
         }
       ],
-      "note": "轮廓正交概化；楼号与层数采用官方竣工总平；非实测坐标。"
+      "note": "G01仅用于几何/24层；1号东北由用户确认，2/3/4为销售图配准暂定；非实测坐标。"
     },
     {
       "id": "S02",
@@ -26,9 +34,17 @@
         {
           "id": "G01",
           "page": 1
+        },
+        {
+          "id": "BN01",
+          "page": null
+        },
+        {
+          "id": "NUM-01",
+          "page": null
         }
       ],
-      "note": "轮廓正交概化；楼号与层数采用官方竣工总平；非实测坐标。"
+      "note": "G01仅用于几何/24层；1号东北由用户确认，2/3/4为销售图配准暂定；非实测坐标。"
     },
     {
       "id": "S03",
@@ -39,9 +55,17 @@
         {
           "id": "G01",
           "page": 1
+        },
+        {
+          "id": "BN01",
+          "page": null
+        },
+        {
+          "id": "NUM-01",
+          "page": null
         }
       ],
-      "note": "轮廓正交概化；楼号与层数采用官方竣工总平；非实测坐标。"
+      "note": "G01仅用于几何/24层；1号东北由用户确认，2/3/4为销售图配准暂定；非实测坐标。"
     },
     {
       "id": "A-W",
@@ -356,7 +380,7 @@
       "url": "https://ghzy.hangzhou.gov.cn/col/col1228968948/art/2026/art_111eea0c0b984d20b8cdf9916c433f8b.html",
       "repo": "references/phmt/drawings/files/G01-asbuilt-plan-redacted.pdf",
       "archive": "../../phmt-drawings/files/G01-asbuilt-plan-redacted.pdf",
-      "status": "采用",
+      "status": "采用几何/层数；工程编号不作为最终楼号（NUM-01）",
       "privacy": "官方公开资料的脱敏副本",
       "sha256": "aef24301fe642da7312c378db8a7498fba381a10265d386112eef4a165c53567",
       "bytes": 3106317
@@ -473,7 +497,7 @@
       "url": "https://cdn.keyland.com.cn/news/78673.html",
       "repo": "references/phmt/drawings/files/P03-ownership-site-plan-2022.jpg",
       "archive": "../../phmt-drawings/files/P03-ownership-site-plan-2022.jpg",
-      "status": "参考归档",
+      "status": "采用几何/层数；工程编号不作为最终楼号（NUM-01）",
       "privacy": "媒体转载的早期规划资料",
       "sha256": "794b83ebde255dd6d2d0f29db4345f5f757ab02d3c276f99a149b63872fadddf",
       "bytes": 316717
@@ -509,10 +533,10 @@
       "title": "楼栋与 A/B/C 户型分布示意图",
       "publisher": "杭州楼盘网",
       "date": "未标注；图片地址含2024/1223",
-      "url": "https://hz.loupan.com/photo/7165191/tu1-955709.html",
+      "url": "https://hz.loupan.com/photo/7165191/tu1-955710.html",
       "repo": "references/phmt/drawings/files/E02-community-render.jpg",
       "archive": "../../phmt-drawings/files/E02-community-render.jpg",
-      "status": "参考归档",
+      "status": "采用销售楼号相邻关系；无指北针，方位依赖用户锚点（NUM-01）",
       "privacy": "房产平台相册",
       "sha256": "efe4d3925bba77097e5f8ee9e47b5f68507541905cc1dbf87f56dbd7657f4682",
       "bytes": 110471
@@ -594,6 +618,58 @@
       "privacy": "媒体转载的早期规划资料",
       "sha256": "8caf91ac546078535562e7a426e64a05cc4ea4df178d577223881495b402428b",
       "bytes": 402287
+    },
+    {
+      "id": "BN01",
+      "title": "销售楼号与户型分布鸟瞰图",
+      "publisher": "杭州购房通（销售资料转载）",
+      "date": "2024-09-03（资源路径，非确证发布日期）",
+      "url": "https://hzgoufangtong.com/building/7842",
+      "repo": "references/phmt/building-number-20261202/files/GFT-cover-20240903.png",
+      "archive": "../../building-number-20261202/files/GFT-cover-20240903.png",
+      "status": "采用楼号相邻关系及1/4为C、2/3为B；无指北针，方位须结合用户东北1号楼锚点。",
+      "privacy": "目视检查未见私人身份、合同或联系电话；保留公开水印。",
+      "sha256": "b80459317a3ec949b136da8de5cefd4701f80e47d1344460fe71f06405ca7c78",
+      "bytes": 4195709
+    },
+    {
+      "id": "BN02",
+      "title": "购房通总平选房图（方位待核）",
+      "publisher": "杭州购房通（销售资料转载）",
+      "date": "2026-07-15（资源路径，非确证发布日期）",
+      "url": "https://hzgoufangtong.com/building/7842",
+      "repo": "references/phmt/building-number-20261202/files/GFT-planar-20260715.jpg",
+      "archive": "../../building-number-20261202/files/GFT-planar-20260715.jpg",
+      "status": "归档不作方位依据：与BN01的画面楼号排列不同；缺指北针及视点/镜像说明，无法独立裁决最终方位。",
+      "privacy": "目视检查未见私人身份、合同或联系电话；保留公开水印。",
+      "sha256": "2c616f2378e6e850053e0dae7d5f0d76c0c65341c138d9f88554faf88674575e",
+      "bytes": 300640
+    },
+    {
+      "id": "BN03",
+      "title": "无楼号鸟瞰效果原图",
+      "publisher": "杭州购房通（销售资料转载）",
+      "date": "2022-11-10（资源路径，非确证发布日期）",
+      "url": "https://hzgoufangtong.com/building/7842",
+      "repo": "references/phmt/building-number-20261202/files/GFT-plan-20221110.jpg",
+      "archive": "../../building-number-20261202/files/GFT-plan-20221110.jpg",
+      "status": "视觉参考，无楼号；不能证明交付编号。",
+      "privacy": "目视检查未见私人身份、合同或联系电话；保留公开水印。",
+      "sha256": "15ac99c5991d1f63ac5adcbd8d12ee95da84090e0c26a1c8eccee76e85ca351a",
+      "bytes": 1426859
+    },
+    {
+      "id": "NUM-01",
+      "title": "楼号核对与原总平问题记录",
+      "publisher": "本项目核对记录（包含用户方位确认）",
+      "date": "2026-12-02",
+      "url": "https://aimspike.github.io/HangZhouPHMT/preview/main/library/building-number-20261202/",
+      "repo": "references/phmt/building-number-20261202/review.json",
+      "archive": "../../building-number-20261202/",
+      "status": "1号东北用户确认；2/3/4图面配准暂定，尚缺正式门牌对照",
+      "privacy": "不含私人合同或购房人身份信息",
+      "sha256": "467cf5cb067964d4e48bddfa2f7d797e83ec03cdf2ad2502f3eb186f28e13112",
+      "bytes": 4851
     },
     {
       "id": "W01",
@@ -730,9 +806,9 @@
       "title": "89A当前建筑墙线",
       "publisher": "本项目派生数据",
       "date": "2026-12-02",
-      "url": "https://github.com/aimspike/HangZhouPHMT/blob/d56452a5daf8715796b398dd0aa0a2244c439ac1/src/plan-layout.json",
+      "url": "https://github.com/aimspike/HangZhouPHMT/blob/d901f5dd0a0f04b8eaca37e9c2012f1871ba1bfa/src/plan-layout.json",
       "repo": "src/plan-layout.json",
-      "archive": "https://github.com/aimspike/HangZhouPHMT/blob/d56452a5daf8715796b398dd0aa0a2244c439ac1/src/plan-layout.json",
+      "archive": "https://github.com/aimspike/HangZhouPHMT/blob/d901f5dd0a0f04b8eaca37e9c2012f1871ba1bfa/src/plan-layout.json",
       "status": "当前项目表达",
       "privacy": "不含私人合同原照",
       "sha256": "4e54ad75693e4017dea413cd9cb282dc30e86e5bf4f95ecabe5f08c845feef54",
@@ -743,9 +819,9 @@
       "title": "89B当前建筑墙线",
       "publisher": "本项目派生数据",
       "date": "2026-12-02",
-      "url": "https://github.com/aimspike/HangZhouPHMT/blob/d56452a5daf8715796b398dd0aa0a2244c439ac1/src/apartments/b/plan-layout.json",
+      "url": "https://github.com/aimspike/HangZhouPHMT/blob/d901f5dd0a0f04b8eaca37e9c2012f1871ba1bfa/src/apartments/b/plan-layout.json",
       "repo": "src/apartments/b/plan-layout.json",
-      "archive": "https://github.com/aimspike/HangZhouPHMT/blob/d56452a5daf8715796b398dd0aa0a2244c439ac1/src/apartments/b/plan-layout.json",
+      "archive": "https://github.com/aimspike/HangZhouPHMT/blob/d901f5dd0a0f04b8eaca37e9c2012f1871ba1bfa/src/apartments/b/plan-layout.json",
       "status": "当前项目表达",
       "privacy": "不含私人合同原照",
       "sha256": "20c51598b4900788ee817ba7b335ab2341f301fd401ccfcc6b65540120d7ad31",
@@ -756,9 +832,9 @@
       "title": "65C当前建筑墙线",
       "publisher": "本项目派生数据",
       "date": "2026-12-02",
-      "url": "https://github.com/aimspike/HangZhouPHMT/blob/d56452a5daf8715796b398dd0aa0a2244c439ac1/src/apartments/c/plan-layout.json",
+      "url": "https://github.com/aimspike/HangZhouPHMT/blob/d901f5dd0a0f04b8eaca37e9c2012f1871ba1bfa/src/apartments/c/plan-layout.json",
       "repo": "src/apartments/c/plan-layout.json",
-      "archive": "https://github.com/aimspike/HangZhouPHMT/blob/d56452a5daf8715796b398dd0aa0a2244c439ac1/src/apartments/c/plan-layout.json",
+      "archive": "https://github.com/aimspike/HangZhouPHMT/blob/d901f5dd0a0f04b8eaca37e9c2012f1871ba1bfa/src/apartments/c/plan-layout.json",
       "status": "当前项目表达",
       "privacy": "不含私人合同原照",
       "sha256": "14234ea7296ad51c7ada243a316ad4052e9c8e27985a691ade54d6a859bf28b4",
@@ -769,22 +845,22 @@
       "title": "项目环境布置数据",
       "publisher": "本项目派生数据",
       "date": "2026-12-02",
-      "url": "https://github.com/aimspike/HangZhouPHMT/blob/d56452a5daf8715796b398dd0aa0a2244c439ac1/src/site-environment.json",
+      "url": "https://aimspike.github.io/HangZhouPHMT/preview/main/library/current-atlas-20261202/s/NUM-01.html",
       "repo": "src/site-environment.json",
-      "archive": "https://github.com/aimspike/HangZhouPHMT/blob/d56452a5daf8715796b398dd0aa0a2244c439ac1/src/site-environment.json",
+      "archive": "../../building-number-20261202/site-environment.json",
       "status": "当前项目表达",
       "privacy": "不含私人合同原照",
-      "sha256": "7b8d1f52fdb87479d79713d2ca251a46d5474e4f537a3c74d5753e9ffc729375",
-      "bytes": 14370
+      "sha256": "c80b5361ef0c1c040154e982f0b40934c9393b5fd58ec00f9f8a509867190ef8",
+      "bytes": 16338
     },
     {
       "id": "M-R",
       "title": "三户型公示复审数据",
       "publisher": "本项目派生数据",
       "date": "2026-12-02",
-      "url": "https://github.com/aimspike/HangZhouPHMT/blob/d56452a5daf8715796b398dd0aa0a2244c439ac1/references/phmt/plan-review-20261201/review-data.json",
+      "url": "https://github.com/aimspike/HangZhouPHMT/blob/d901f5dd0a0f04b8eaca37e9c2012f1871ba1bfa/references/phmt/plan-review-20261201/review-data.json",
       "repo": "references/phmt/plan-review-20261201/review-data.json",
-      "archive": "https://github.com/aimspike/HangZhouPHMT/blob/d56452a5daf8715796b398dd0aa0a2244c439ac1/references/phmt/plan-review-20261201/review-data.json",
+      "archive": "https://github.com/aimspike/HangZhouPHMT/blob/d901f5dd0a0f04b8eaca37e9c2012f1871ba1bfa/references/phmt/plan-review-20261201/review-data.json",
       "status": "当前项目表达",
       "privacy": "不含私人合同原照",
       "sha256": "c6188c4a6597cf24e4a1ef63e7055fffe58a3017e43ffc6463de33b76bb4d9d5",
@@ -3886,292 +3962,298 @@
     ],
     "buildings": [
       {
-        "id": "3",
-        "floors": 24,
-        "poly": [
-          [
-            877,
-            754
-          ],
-          [
-            942,
-            754
-          ],
-          [
-            942,
-            740
-          ],
-          [
-            977,
-            740
-          ],
-          [
-            977,
-            756
-          ],
-          [
-            1020,
-            756
-          ],
-          [
-            1020,
-            770
-          ],
-          [
-            1040,
-            770
-          ],
-          [
-            1040,
-            751
-          ],
-          [
-            1078,
-            751
-          ],
-          [
-            1078,
-            832
-          ],
-          [
-            1045,
-            832
-          ],
-          [
-            1045,
-            849
-          ],
-          [
-            1018,
-            849
-          ],
-          [
-            1018,
-            841
-          ],
-          [
-            970,
-            841
-          ],
-          [
-            970,
-            850
-          ],
-          [
-            944,
-            850
-          ],
-          [
-            944,
-            841
-          ],
-          [
-            910,
-            841
-          ],
-          [
-            910,
-            830
-          ],
-          [
-            877,
-            830
-          ]
-        ]
-      },
-      {
-        "id": "4",
-        "floors": 24,
-        "poly": [
-          [
-            1205,
-            750
-          ],
-          [
-            1260,
-            750
-          ],
-          [
-            1260,
-            735
-          ],
-          [
-            1292,
-            735
-          ],
-          [
-            1292,
-            749
-          ],
-          [
-            1333,
-            749
-          ],
-          [
-            1333,
-            766
-          ],
-          [
-            1350,
-            766
-          ],
-          [
-            1350,
-            750
-          ],
-          [
-            1398,
-            750
-          ],
-          [
-            1398,
-            836
-          ],
-          [
-            1365,
-            836
-          ],
-          [
-            1365,
-            851
-          ],
-          [
-            1340,
-            851
-          ],
-          [
-            1340,
-            843
-          ],
-          [
-            1290,
-            843
-          ],
-          [
-            1290,
-            850
-          ],
-          [
-            1266,
-            850
-          ],
-          [
-            1266,
-            842
-          ],
-          [
-            1233,
-            842
-          ],
-          [
-            1233,
-            830
-          ],
-          [
-            1205,
-            830
-          ]
-        ]
-      },
-      {
         "id": "2",
         "floors": 24,
         "poly": [
           [
-            857,
-            1245
+            877,
+            754
           ],
           [
-            887,
-            1245
+            942,
+            754
           ],
           [
-            887,
-            1220
-          ],
-          [
-            936,
-            1220
-          ],
-          [
-            936,
-            1235
+            942,
+            740
           ],
           [
             977,
-            1235
+            740
           ],
           [
             977,
-            1221
+            756
           ],
           [
-            1010,
-            1221
+            1020,
+            756
           ],
           [
-            1010,
-            1240
+            1020,
+            770
           ],
           [
-            1079,
-            1240
+            1040,
+            770
           ],
           [
-            1079,
-            1324
+            1040,
+            751
           ],
           [
-            1044,
-            1324
+            1078,
+            751
           ],
           [
-            1044,
-            1339
+            1078,
+            832
           ],
           [
-            1010,
-            1339
+            1045,
+            832
           ],
           [
-            1010,
-            1330
+            1045,
+            849
           ],
           [
-            960,
-            1330
+            1018,
+            849
           ],
           [
-            960,
-            1340
+            1018,
+            841
           ],
           [
-            932,
-            1340
+            970,
+            841
           ],
           [
-            932,
-            1329
+            970,
+            850
           ],
           [
-            891,
-            1329
+            944,
+            850
           ],
           [
-            891,
-            1318
+            944,
+            841
           ],
           [
-            857,
-            1318
+            910,
+            841
+          ],
+          [
+            910,
+            830
+          ],
+          [
+            877,
+            830
           ]
-        ]
+        ],
+        "engineeringId": "3",
+        "numberingStatus": "provisional-image-registration"
       },
       {
         "id": "1",
         "floors": 24,
         "poly": [
           [
+            1205,
+            750
+          ],
+          [
+            1260,
+            750
+          ],
+          [
+            1260,
+            735
+          ],
+          [
+            1292,
+            735
+          ],
+          [
+            1292,
+            749
+          ],
+          [
+            1333,
+            749
+          ],
+          [
+            1333,
+            766
+          ],
+          [
+            1350,
+            766
+          ],
+          [
+            1350,
+            750
+          ],
+          [
+            1398,
+            750
+          ],
+          [
+            1398,
+            836
+          ],
+          [
+            1365,
+            836
+          ],
+          [
+            1365,
+            851
+          ],
+          [
+            1340,
+            851
+          ],
+          [
+            1340,
+            843
+          ],
+          [
+            1290,
+            843
+          ],
+          [
+            1290,
+            850
+          ],
+          [
+            1266,
+            850
+          ],
+          [
+            1266,
+            842
+          ],
+          [
+            1233,
+            842
+          ],
+          [
+            1233,
+            830
+          ],
+          [
+            1205,
+            830
+          ]
+        ],
+        "engineeringId": "4",
+        "numberingStatus": "user-confirmed"
+      },
+      {
+        "id": "3",
+        "floors": 24,
+        "poly": [
+          [
+            857,
+            1245
+          ],
+          [
+            887,
+            1245
+          ],
+          [
+            887,
+            1220
+          ],
+          [
+            936,
+            1220
+          ],
+          [
+            936,
+            1235
+          ],
+          [
+            977,
+            1235
+          ],
+          [
+            977,
+            1221
+          ],
+          [
+            1010,
+            1221
+          ],
+          [
+            1010,
+            1240
+          ],
+          [
+            1079,
+            1240
+          ],
+          [
+            1079,
+            1324
+          ],
+          [
+            1044,
+            1324
+          ],
+          [
+            1044,
+            1339
+          ],
+          [
+            1010,
+            1339
+          ],
+          [
+            1010,
+            1330
+          ],
+          [
+            960,
+            1330
+          ],
+          [
+            960,
+            1340
+          ],
+          [
+            932,
+            1340
+          ],
+          [
+            932,
+            1329
+          ],
+          [
+            891,
+            1329
+          ],
+          [
+            891,
+            1318
+          ],
+          [
+            857,
+            1318
+          ]
+        ],
+        "engineeringId": "2",
+        "numberingStatus": "provisional-image-registration"
+      },
+      {
+        "id": "4",
+        "floors": 24,
+        "poly": [
+          [
             1233,
             1237
           ],
@@ -4259,7 +4341,9 @@
             1233,
             1312
           ]
-        ]
+        ],
+        "engineeringId": "1",
+        "numberingStatus": "provisional-image-registration"
       }
     ],
     "facilities": [
@@ -4393,13 +4477,16 @@
           1420
         ]
       }
-    ]
+    ],
+    "numberingReview": "NUM-01",
+    "officialDoorplateMappingConfirmed": false
   },
-  "inventoryCount": 408,
+  "inventoryCount": 417,
   "originalDataInReport": false,
   "sourceLinkStyle": "short identifiers with separate source landing pages",
   "bearingConfirmed": false,
   "buildingFloorCount": 24,
   "furnitureIncluded": false,
-  "runtimeChanged": false
+  "runtimeChanged": true,
+  "runtimeChangeScope": "building-number positions/source semantics only; interior geometry and bakes unchanged"
 }

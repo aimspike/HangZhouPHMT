@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-02",
+  "issueId": "NUM-01",
+  "status": "corrected-with-explicit-evidence-limits",
+  "userAnchor": "最终1号楼位于东北侧、靠诚业南路（用户本次对话确认）。",
+  "mapping": [
+    {
+      "finalId": "1",
+      "quadrant": "northeast",
+      "position": [
+        28,
+        -34
+      ],
+      "engineeringId": "4",
+      "basis": "用户直接确认：东北侧，靠诚业南路；BN01相邻关系兼容。",
+      "confidence": "user-confirmed"
+    },
+    {
+      "finalId": "2",
+      "quadrant": "northwest",
+      "position": [
+        -28,
+        -34
+      ],
+      "engineeringId": "3",
+      "basis": "以用户1号东北为锚点，将BN01与E02相同鸟瞰的相邻关系配准；W01第1页1/2南入口与北排关系相容。",
+      "confidence": "provisional-image-registration"
+    },
+    {
+      "finalId": "3",
+      "quadrant": "southwest",
+      "position": [
+        -28,
+        34
+      ],
+      "engineeringId": "2",
+      "basis": "BN01相邻关系配准；与W01第1页3/4北入口分组相容。",
+      "confidence": "provisional-image-registration"
+    },
+    {
+      "finalId": "4",
+      "quadrant": "southeast",
+      "position": [
+        28,
+        34
+      ],
+      "engineeringId": "1",
+      "basis": "BN01相邻关系配准；与W01第1页3/4北入口分组相容。",
+      "confidence": "provisional-image-registration"
+    }
+  ],
+  "officialDoorplateMappingConfirmed": false,
+  "adoptedNorthRowWestToEast": [
+    "2",
+    "1"
+  ],
+  "adoptedSouthRowWestToEast": [
+    "3",
+    "4"
+  ],
+  "problem": "G01/P03图面的工程编号被本项目直接当成最终楼号；G01官方身份不等于门牌编号证明。",
+  "originalEngineeringNorthRowWestToEast": [
+    "3",
+    "4"
+  ],
+  "originalEngineeringSouthRowWestToEast": [
+    "2",
+    "1"
+  ],
+  "oldReview": "validation/building-number-review.json（历史图面转录检查，最终楼号用途已撤销）",
+  "limits": [
+    "未找到正式施工号与交付门牌号对照表，2/3/4仅作当前图面配准采用。",
+    "销售鸟瞰图无指北针，北向锚点来自用户，不宣称独立网上确认1号楼方位。",
+    "BN02与BN01画面排列不同，缺指北针和视点/镜像说明，不据此断言原图标号错误。",
+    "原始G01/P03/W01及脱敏状态保持，不认定原官方工程图本身违法或技术错误。",
+    "楼号配准不确认01—04户地理朝向；不更改室内建筑或烘焙。"
+  ],
+  "sources": [
+    {
+      "id": "BN01",
+      "title": "销售楼号与户型分布鸟瞰图",
+      "file": "files/GFT-cover-20240903.png",
+      "url": "https://cdn.vip-wifi.com/timg/20240903/baab3ee2d5ef643e0015d15ff7e3aeba.png",
+      "publisher": "杭州购房通（销售资料转载）",
+      "date": "2024-09-03（资源路径，非确证发布日期）",
+      "source_url": "https://hzgoufangtong.com/building/7842",
+      "status": "采用楼号相邻关系及1/4为C、2/3为B；无指北针，方位须结合用户东北1号楼锚点。",
+      "sha256": "b80459317a3ec949b136da8de5cefd4701f80e47d1344460fe71f06405ca7c78",
+      "bytes": 4195709,
+      "privacy": "目视检查未见私人身份、合同或联系电话；保留公开水印。"
+    },
+    {
+      "id": "BN02",
+      "title": "购房通总平选房图（方位待核）",
+      "file": "files/GFT-planar-20260715.jpg",
+      "url": "https://cdn.vip-wifi.com/timg/20260715/843d79618c6c31f53b4e381185bc4e7a.jpg",
+      "publisher": "杭州购房通（销售资料转载）",
+      "date": "2026-07-15（资源路径，非确证发布日期）",
+      "source_url": "https://hzgoufangtong.com/building/7842",
+      "status": "归档不作方位依据：与BN01的画面楼号排列不同；缺指北针及视点/镜像说明，无法独立裁决最终方位。",
+      "sha256": "2c616f2378e6e850053e0dae7d5f0d76c0c65341c138d9f88554faf88674575e",
+      "bytes": 300640,
+      "privacy": "目视检查未见私人身份、合同或联系电话；保留公开水印。"
+    },
+    {
+      "id": "BN03",
+      "title": "无楼号鸟瞰效果原图",
+      "file": "files/GFT-plan-20221110.jpg",
+      "url": "https://cdn.vip-wifi.com/timg/20221110/010f6302d1e748d1be75b6f6247cf13a.jpg",
+      "publisher": "杭州购房通（销售资料转载）",
+      "date": "2022-11-10（资源路径，非确证发布日期）",
+      "source_url": "https://hzgoufangtong.com/building/7842",
+      "status": "视觉参考，无楼号；不能证明交付编号。",
+      "sha256": "15ac99c5991d1f63ac5adcbd8d12ee95da84090e0c26a1c8eccee76e85ca351a",
+      "bytes": 1426859,
+      "privacy": "目视检查未见私人身份、合同或联系电话；保留公开水印。"
+    }
+  ]
+}

@@ -50,6 +50,15 @@ def registry():
         if id in ['E01','E03']:status='不作本项目建筑依据'
         sources.append({'id':id,'title':item['title'],'publisher':item.get('publisher','原目录记录'),'date':item.get('published','未标注'),'url':item.get('source_url',''),
             'repo':'references/phmt/drawings/'+item['file'],'archive':'../../phmt-drawings/'+item['file'],'status':status,'privacy':item.get('source_level','')})
+        if id in ['G01','P03']:sources[-1]['status']='采用几何/层数；工程编号不作为最终楼号（NUM-01）'
+        if id=='E02':sources[-1]['status']='采用销售楼号相邻关系；无指北针，方位依赖用户锚点（NUM-01）'
+    review=read('references/phmt/building-number-20261202/review.json')
+    for s in review['sources']:
+        sources.append({'id':s['id'],'title':s['title'],'publisher':s['publisher'],'date':s['date'],'url':s['source_url'],
+            'repo':'references/phmt/building-number-20261202/'+s['file'],'archive':'../../building-number-20261202/'+s['file'],'status':s['status'],'privacy':s['privacy']})
+    sources.append({'id':'NUM-01','title':'楼号核对与原总平问题记录','publisher':'本项目核对记录（包含用户方位确认）','date':'2026-12-02',
+        'url':'https://aimspike.github.io/HangZhouPHMT/preview/main/library/building-number-20261202/','repo':'references/phmt/building-number-20261202/review.json',
+        'archive':'../../building-number-20261202/','status':'1号东北用户确认；2/3/4图面配准暂定，尚缺正式门牌对照','privacy':'不含私人合同或购房人身份信息'})
     for item in read('references/phmt/window-change-2025/manifest.json')['items']:
         for i,file in enumerate(item['files']):
             sources.append({'id':item['id']+('' if len(item['files'])==1 else '-'+str(i+1)),'title':item['title']+('' if len(item['files'])==1 else f'（{i+1}）'),'publisher':item.get('publisher','原目录记录'),
@@ -61,6 +70,8 @@ def registry():
     for id,title,file in model:
         link='https://github.com/aimspike/HangZhouPHMT/blob/'+commit+'/'+file
         sources.append({'id':id,'title':title,'publisher':'本项目派生数据','date':'2026-12-02','url':link,'repo':file,'archive':link,'status':'当前项目表达','privacy':'不含私人合同原照'})
+        if id=='M-S':
+            sources[-1].update(url=URL+'s/NUM-01.html',archive='../../building-number-20261202/site-environment.json')
     for s in sources:s['sha256']=sha(ROOT/s['repo']);s['bytes']=(ROOT/s['repo']).stat().st_size
     return sources
 
@@ -173,16 +184,25 @@ SITE={
  'entries':[{'id':'EN','name':'北侧车行口','point':[812,630]},{'id':'EE','name':'东侧人行口','point':[1558,1038]},{'id':'ES','name':'南侧车行口','point':[930,1420]},{'id':'EP','name':'南侧人行口','point':[1000,1420]}]
 }
 
+# G01 polygons keep their engineering identity. Final display numbers are a
+# separate correspondence, with confidence and user/source provenance retained.
+NUMBER_REVIEW=read('references/phmt/building-number-20261202/review.json')
+for b in SITE['buildings']:
+    match=next(r for r in NUMBER_REVIEW['mapping'] if r['engineeringId']==b['id'])
+    b.update(engineeringId=b['id'],id=match['finalId'],numberingStatus=match['confidence'])
+SITE['numberingReview']='NUM-01'
+SITE['officialDoorplateMappingConfirmed']=False
+
 
 def site_drawing(kind):
     title={'S01':'小区 · 当前总平面整理图','S02':'小区 · 交通、消防与配套定位','S03':'1—4号楼 · 首层外轮廓与定位'}[kind]
-    d=Sheet(title,kind,'依据G01竣工总平整理 / 轮廓按原图正交概化 / 无单位户型分配推定 / 不表示实测坐标')
+    d=Sheet(title,kind,'几何据G01；楼号分开配准 / 1号东北用户确认；2/3/4图面配准暂定 / 非实测坐标')
     def pt(x,y):return 120+(x-730)*.94,155+(y-590)*.94
     if kind=='S03':
         for i,b in enumerate(sorted(SITE['buildings'],key=lambda b:b['id'])):
             bx=70+i%2*760;by=160+i//2*395;xs=[v[0] for v in b['poly']];ys=[v[1] for v in b['poly']];s=1.7
             d.poly([(bx+70+(x-min(xs))*s,by+70+(y-min(ys))*s) for x,y in b['poly']],'#e5ece8',INK,3,extra=f'data-building="{b["id"]}"')
-            d.text(bx,by,b['id']+'号楼 · 地上24层',25,weight=700);d.text(bx,by+315,'楼号按G01；首层凹凸轮廓概化，未插入猜测户型。',17,MUTED)
+            d.text(bx,by,b['id']+'号楼'+(' · 用户确认' if b['id']=='1' else ' · 配准暂定')+' · 24层',25,weight=700);d.text(bx,by+315,'首层凹凸轮廓按G01概化；楼号另据NUM-01。',17,MUTED)
             d.text(bx,by+345,'公共核心、户号及标准层组合：尚无完整批准节点。',17,MUTED)
     else:
         d.rect(70,125,920,870,'#f4f6f1')
@@ -197,6 +217,7 @@ def site_drawing(kind):
             d.poly([pt(*v) for v in b['poly']],'#d1ddd7',INK,2.3,extra=f'data-building="{b["id"]}"')
             xs=[v[0] for v in b['poly']];ys=[v[1] for v in b['poly']];a=pt(sum(xs)/len(xs),sum(ys)/len(ys));d.text(a[0],a[1]+4,b['id']+'号楼',24,anchor='middle',weight=700)
             d.text(a[0],a[1]+30,'24层',15,anchor='middle')
+            d.text(a[0],a[1]+49,'用户确认' if b['id']=='1' else '配准暂定',12,anchor='middle')
         for f in SITE['facilities']:
             x,y,w,h=f['box'];a=pt(x,y);d.rect(*a,w*.94,h*.94,'#cadcc5' if f['id'] in ['F04','F05'] else '#dde7e5','#9bb0a5',1)
             if kind=='S02':label=f['id']
@@ -208,14 +229,14 @@ def site_drawing(kind):
         d.text(540,144,'北侧道路',21,MUTED,anchor='middle');d.text(538,990,'创智街',24,MUTED,anchor='middle')
         d.text(925,529,'诚\n业\n南\n路',21,MUTED,anchor='middle');d.text(80,580,'西\n侧\n公\n租\n房',19,MUTED,anchor='middle')
         d.text(1050,166,'定位与采用结果',24,weight=700);y=213
-        lines=['北排：西3号楼，东4号楼。','南排：西2号楼，东1号楼。','四栋均地上24层。','总平轮廓与距离为图面概化，','不从面积反推精确边长。'] if kind=='S01' else [f['id']+' '+f['name'].replace('\n',' ') for f in SITE['facilities']]+[e['id']+' '+e['name'] for e in SITE['entries']]
+        lines=['北排：西2号楼，东1号楼。','南排：西3号楼，东4号楼。','1号东北：用户确认。','其余三栋：图面配准暂定。','四栋24层；尚缺正式门牌对照。'] if kind=='S01' else [f['id']+' '+f['name'].replace('\n',' ') for f in SITE['facilities']]+[e['id']+' '+e['name'] for e in SITE['entries']]
         for line in lines:y=d.wrap(1050,y,line,460,18)+13
         if kind=='S01':
             d.text(1050,503,'图例',23,weight=700)
             for i,(col,label) in enumerate([('#d1ddd7','住宅楼'),('#dde7e5','配电 / 社区配套'),('#cadcc5','绿地 / 活动场地'),('#cbd4d1','道路 / 消防交通'),('#eef3f2','消防登高场地')]):d.rect(1050,535+i*45,24,20,col);d.text(1090,553+i*45,label,18)
         d.text(1090,795,'N',22,weight=700);d.line((1062,858),(1084,805),INK,2);d.poly([(1084,805),(1070,820),(1086,827)],INK,'none')
         d.text(1110,835,'按G01指北示意',15,MUTED)
-    d.sources([('G01',1)]);return d.end()
+    d.sources([('G01',1),('BN01',None),('NUM-01',None)]);return d.end()
 
 
 def unit_elevations(p):
@@ -273,7 +294,7 @@ def window_details(plans):
 
 
 def tower_elevations(number):
-    d=Sheet(f'{number}号楼 · 外立面整理示意',f'T{number}-E','南向及侧向按W01效果归整；北向缺正式正投影资料 / 四向均非施工立面 / 24层依据G01')
+    d=Sheet(f'{number}号楼 · 外立面整理示意',f'T{number}-E','楼号沿用W01公示；地理配准另见NUM-01 / 北立面缺件 / 非施工立面 / 四栋24层据G01')
     for i,side in enumerate(['south','east','west','north']):
         bx=70+i*385;top=210;bottom=889;w=290 if side in ['south','north'] else 185;xx=bx+(290-w)/2
         d.text(bx+145,160,{'south':'南立面 · 形态示意','east':'东立面 · 形态示意','west':'西立面 · 对称示意','north':'北立面 · 资料待补'}[side],20,anchor='middle',weight=700)
@@ -363,7 +384,7 @@ def build():
     specs=[]
     def add(code,title,content,src,note):
         write(LIB/'drawings'/f'{code}.svg',content);specs.append({'id':code,'title':title,'svg':f'drawings/{code}.svg','png':f'drawings/{code}.png','sources':[{'id':id,'page':page} for id,page in src],'note':note})
-    for id,title in [('S01','小区当前总平'),('S02','小区交通消防配套'),('S03','四栋首层外轮廓')]:add(id,title,site_drawing(id),[('G01',1)],'轮廓正交概化；楼号与层数采用官方竣工总平；非实测坐标。')
+    for id,title in [('S01','小区当前总平'),('S02','小区交通消防配套'),('S03','四栋首层外轮廓')]:add(id,title,site_drawing(id),[('G01',1),('BN01',None),('NUM-01',None)],'G01仅用于几何/24层；1号东北由用户确认，2/3/4为销售图配准暂定；非实测坐标。')
     for p in plans:
         for mirror in [False,True]:
             code=p['id']+('-E' if mirror else '-W');add(code,p['title']+('镜像平面' if mirror else '当前平面'),draw_plan(p,mirror),[('W01',p['page']),('M-'+p['id'],None)],'建筑墙线采用当前项目共同数据；门洞、窗宽、墙厚为近似。承重待正式结构图确认。')
@@ -373,20 +394,20 @@ def build():
     add('E-COMMON','四栋合并外墙做法',shared_facade(),[('W01',6),('W01',7),('W01',12),('W01',13),('W01',14),('W01',15)],'只合并共用材料与构件；首层裙房、雨棚和各栋图保留独立对应。')
     pages=[]
     def page(title,body,cls=''):pages.append(f'<section class="sheet {cls}" data-title="{esc(title)}"><h2>{esc(title)}</h2>{body}</section>')
-    page('璞荟铭庭 · 当前平面与外立面图册','<p style="font-size:24px;color:#527a6b;margin:30px 0">三类户型及镜像 / 小区总平 / 四栋外立面 / 2026.12.02</p>'+table(['对象','当前采用结果','来源'],[['住宅楼','1—4号楼，均地上24层',source_link('G01',1)],['楼号位置','北排西3东4；南排西2东1',source_link('G01',1)],['户型','89A边套、89B中间套、65C中间套及左右镜像',source_link('W01',8)+' · '+source_link('W01',9)+' · '+source_link('W01',10)],['外窗','A当前去墙落地窗；B/C保留900mm内衬墙',source_link('M-A')+' · '+source_link('M-B')+' · '+source_link('M-C')],['阳台 / 设备平台','保持开放围护，不纳入拟新增封窗',source_link('W01')]])+'<div class="callout">本册只展示最终采用结果及重绘图。原始材料通过简短来源链接查阅，不在正文重复铺图。资料总目录独立提供。</div>')
+    page('璞荟铭庭 · 当前平面与外立面图册','<p style="font-size:24px;color:#527a6b;margin:30px 0">三类户型及镜像 / 小区总平 / 四栋外立面 / 2026.12.02</p>'+table(['对象','当前采用结果','来源'],[['住宅楼','1—4号楼，均地上24层',source_link('G01',1)],['楼号位置','北排西2东1；南排西3东4。1号东北用户确认，其余配准暂定。',source_link('BN01')+' · '+source_link('NUM-01')],['户型','89A边套、89B中间套、65C中间套及左右镜像',source_link('W01',8)+' · '+source_link('W01',9)+' · '+source_link('W01',10)],['外窗','A当前去墙落地窗；B/C保留900mm内衬墙',source_link('M-A')+' · '+source_link('M-B')+' · '+source_link('M-C')],['阳台 / 设备平台','保持开放围护，不纳入拟新增封窗',source_link('W01')]])+'<div class="callout">本册只展示最终采用结果及重绘图。原始材料通过简短来源链接查阅，不在正文重复铺图。资料总目录独立提供。</div>')
     page('图纸目录与采用口径','<div class="two"><div><h3>平面图</h3><p>S01 小区总平；S02 交通、消防与配套；S03 四栋首层外轮廓。</p><p>A-W/A-E、B-W/B-E、C-W/C-E：三类户型与左右镜像。A-W对应当前项目西边套；B/C-W为W01原图方向。</p><h3>立面图</h3><p>A/B/C-ELEV：单户门窗四向展开；W-CURRENT：当前变更窗；T1—T4-E：各栋四向整理；E-COMMON：合并外墙做法。</p></div><div><h3>精度与适用范围</h3><p>小区和楼栋轮廓按G01正交概化。户型墙线直接使用当前项目共同数据；外侧尺寸链来自图纸，净尺寸和墙厚未实测。</p><p>暗红标记只转录实黑区域，承重属性待正式结构图。图册不形成可拆改墙清单。</p><p>24层有官方依据；3.00m层高、2.80m净高及约2.20m窗顶是模型值，未认定开发商标注尺寸。</p><p>各栋北立面缺完整正投影图，图上保留缺件标识；不补造窗格或门位。</p></div></div><div class="callout">相同外墙材料和主楼构件合并到E-COMMON；四栋首层、裙房及雨棚保留各自对应。整栋不以“看起来相同”认定为相同施工图。</div><p>来源：'+source_link('G01',1)+' · '+source_link('W01')+' · '+source_link('M-R')+'</p>')
     for s in specs:
         links=' · '.join(source_link(v['id'],v['page']) for v in s['sources'])
         page(s['id']+' · '+s['title'],f'<img src="{s["svg"]}" alt="{esc(s["title"])}"><p class="source-line">出处：{links}　　<a href="{s["svg"]}" download>SVG</a> · <a href="{s["png"]}" download>PNG</a></p><p class="source-line">{esc(s["note"])}</p>','drawing-sheet')
-    page('采用结论与交付核对项目',table(['项目','当前结论','还需对应的正式资料'],[['小区与楼层','四栋位置、楼号和24层采用G01；配套、消防场地按图示定位。','完整测量坐标、各栋最终门牌对应'],['户型建筑','采用三类独立墙线及镜像；A去内衬墙，B/C保留。','门窗表、实测净尺寸、批准变更及竣工节点'],['承重 / 结构','保留原图实黑待核标记。','结构平面、墙柱表和结构变更'],['开发商门窗','建筑外窗与入户门作为交付核对项，套内门洞单列。','门框门扇、玻璃五金、性能、安装责任和合同交付标准'],['外立面','共用外墙做法合并；首层裙房与雨棚分栋对应。','四向施工立面，尤其北立面与机房、首层细部']])+'<p class="source-line">出处：'+source_link('G01',1)+' · '+source_link('W01')+' · '+source_link('M-R')+'</p><div class="callout">本册“当前”指项目当前采用表达，不是对未取得资料的竣工验收认定。所有原始数据只从来源短链接进入。</div>')
+    page('采用结论与交付核对项目',table(['项目','当前结论','还需对应的正式资料'],[['小区与楼层','四栋24层及几何采用G01；1号东北用户确认，2/3/4配准暂定。','完整测量坐标、各栋最终门牌对应'],['户型建筑','采用三类独立墙线及镜像；A去内衬墙，B/C保留。','门窗表、实测净尺寸、批准变更及竣工节点'],['承重 / 结构','保留原图实黑待核标记。','结构平面、墙柱表和结构变更'],['开发商门窗','建筑外窗与入户门作为交付核对项，套内门洞单列。','门框门扇、玻璃五金、性能、安装责任和合同交付标准'],['外立面','共用外墙做法合并；首层裙房与雨棚分栋对应。','四向施工立面，尤其北立面与机房、首层细部']])+'<p class="source-line">出处：'+source_link('G01',1)+' · '+source_link('W01')+' · '+source_link('M-R')+'</p><div class="callout">本册“当前”指项目当前采用表达，不是对未取得资料的竣工验收认定。所有原始数据只从来源短链接进入。</div>')
     total=len(pages)
     pages=[p.replace('</section>',f'<footer>璞荟铭庭 · 当前图册 · 2026-12-02　{n+1} / {total}</footer></section>') for n,p in enumerate(pages)]
     header='<header><small>PHMT / CURRENT DRAWING ATLAS</small><h1>现在的户型、小区与楼栋立面</h1><p>只保留当前采用结果；原始出处以简短链接呈现。</p></header>'
-    nav='<nav><a href="current-atlas.pdf" target="_blank" rel="noopener">完整图册 PDF ↗</a><a href="current-atlas.zip" download>全部重绘图 ZIP</a><a href="inventory.html">资料总目录</a><a href="manifest.json">图纸数据目录</a><a href="README.md">文字说明</a></nav>'
+    nav='<nav><a href="current-atlas.pdf" target="_blank" rel="noopener">完整图册 PDF ↗</a><a href="current-atlas.zip" download>全部重绘图 ZIP</a><a href="inventory.html">资料总目录</a><a href="manifest.json">图纸数据目录</a><a href="README.md">文字说明</a><a href="s/NUM-01.html">楼号与原总平问题记录</a></nav>'
     write(LIB/'index.html',html_shell('璞荟铭庭当前图册',header+nav+'<main class="report">'+''.join(pages)+'</main><footer>原始资料在原资料库保留，通过图下来源编号打开；正文不内嵌原图或历史数据。所有来源链接均可追溯到发布方及已归档公开副本。</footer>'))
-    manifest={'date':'2026-12-02','title':'璞荟铭庭当前平面与外立面图册','baselineCommit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),'reportPages':total,'drawings':specs,'sources':sources,'plans':plans,'site':SITE,'inventoryCount':len(entries),'originalDataInReport':False,'sourceLinkStyle':'short identifiers with separate source landing pages','bearingConfirmed':False,'buildingFloorCount':24,'furnitureIncluded':False,'runtimeChanged':False}
+    manifest={'date':'2026-12-02','title':'璞荟铭庭当前平面与外立面图册','baselineCommit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),'reportPages':total,'drawings':specs,'sources':sources,'plans':plans,'site':SITE,'inventoryCount':len(entries),'originalDataInReport':False,'sourceLinkStyle':'short identifiers with separate source landing pages','bearingConfirmed':False,'buildingFloorCount':24,'furnitureIncluded':False,'runtimeChanged':True,'runtimeChangeScope':'building-number positions/source semantics only; interior geometry and bakes unchanged'}
     jsonwrite(LIB/'manifest.json',manifest)
-    write(LIB/'README.md',f'# 璞荟铭庭当前平面与外立面图册\n\n[在线图文](index.html) · [{total}页PDF](current-atlas.pdf) · [重绘SVG/PNG包](current-atlas.zip) · [全部资料目录](inventory.html)\n\n2026-12-02。{len(specs)}张SVG及PNG，含三类户型和镜像、小区总平与消防配套、四栋首层外轮廓、各栋四向立面及合并外墙做法。\n\n报告只保留最终采用结果；原件、原始数据和长网址通过图下简短来源编号查阅，不嵌入正文。\n\n- G01：四栋楼号、相对位置、24层、小区轮廓和配套。\n- W01：三类原始户型、外窗方案、各栋外立面和共用外墙做法。\n- M-A/B/C：当前项目的独立米制建筑墙线；A去内衬墙，B/C保留900mm内衬墙；平台均不封窗。\n- 北立面缺完整正投影资料，只显示已知体量，不编造门窗。全部立面为资料整理示意，不是施工图。\n- 结构标记仅转录实黑，承重性质待结构图；外窗、入户门与套内洞口交付分别核对。\n\n资料目录共{len(entries)}项，登记路径、SHA256、类别与采用状态，重复字节只标记、不删除原件。新包不复制私人合同或已撤下原件，不改3D及烘焙，赞赏码保留。\n\n重建：`python scripts/build_current_atlas.py` → `node scripts/export-current-atlas.cjs` → `python scripts/build_current_atlas.py --finalize`。\n')
+    write(LIB/'README.md',f'# 璞荟铭庭当前平面与外立面图册\n\n[在线图文](index.html) · [{total}页PDF](current-atlas.pdf) · [重绘SVG/PNG包](current-atlas.zip) · [全部资料目录](inventory.html)\n\n2026-12-02。{len(specs)}张SVG及PNG，含三类户型和镜像、小区总平与消防配套、四栋首层外轮廓、各栋四向立面及合并外墙做法。\n\n报告只保留最终采用结果；原件、原始数据和长网址通过图下简短来源编号查阅，不嵌入正文。\n\n- G01：仅采用几何、24层、小区轮廓和配套；工程编号不得直接作为最终楼号。\n- BN01 / NUM-01：当前采用北排西2东1、南排西3东4；1号东北用户确认，其余图面配准暂定。原图编号用途问题单独记录，尚缺正式门牌对照。\n- W01：三类原始户型、外窗方案、各栋外立面和共用外墙做法。\n- M-A/B/C：当前项目的独立米制建筑墙线；A去内衬墙，B/C保留900mm内衬墙；平台均不封窗。\n- 北立面缺完整正投影资料，只显示已知体量，不编造门窗。全部立面为资料整理示意，不是施工图。\n- 结构标记仅转录实黑，承重性质待结构图；外窗、入户门与套内洞口交付分别核对。\n\n资料目录共{len(entries)}项，登记路径、SHA256、类别与采用状态，重复字节只标记、不删除原件。新包不复制私人合同或已撤下原件，本轮仅同步三维楼号位置，不改室内建筑及烘焙，赞赏码保留。\n\n重建：`python scripts/build_current_atlas.py` → `node scripts/export-current-atlas.cjs` → `python scripts/build_current_atlas.py --finalize`。\n')
     print(json.dumps({'pages':total,'drawings':len(specs),'inventory':len(entries),'sources':len(sources)}))
 
 

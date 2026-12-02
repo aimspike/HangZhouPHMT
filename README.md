@@ -3,6 +3,7 @@
 后续资源制作和发布统一遵循[网页资源标准](context/RESOURCE_STANDARD.md)：当前状态按需下载、hash缓存复用、显式版本编码、索引差分、选择性PNG无损压缩与兼容光照分包。每轮变更须量测实际传输，并核对原数值、相同机位画面、失败回退和公开部署。
 
 [第二轮资源优化实测与标准](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/resource-optimization/)：在第一轮按需拆分基础上，继续减少首开字节和改门回退请求；原模型、光照和几何数据保持。CI发布前检查版本化资源格式、引用完整、量化数组/光照索引往返及公共代码跨户型复用。
+**楼号核对修订：1号楼在东北侧、靠诚业南路（用户确认）；当前北排西2东1、南排西3东4，其余三栋为销售图配准暂定。** [原总平工程编号与最终楼号的问题记录](references/phmt/building-number-20261202/README.md)。
 
 最新开发：房屋入口采用楼号、楼层、户号，默认1-1801；89B餐区移至厨房南墙双人卡座，玄关通道让出。户表/模型匹配与待核朝向边界见[依据说明](context/RESIDENCE_CATALOGUE.md)，[实际前后画面报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/residence-dining/)。
 

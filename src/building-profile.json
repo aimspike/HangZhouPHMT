@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "杭州·璞荟铭庭",
-  "checkedOn": "2026-12-01",
+  "checkedOn": "2026-12-02",
   "buildingCount": 4,
   "floorRange": [
     24,
@@ -34,7 +34,7 @@
   "defaultStoreyHeight": 3,
   "evidence": "official_asbuilt_plan",
   "currentBuilding": "1",
-  "caveat": "1—4号楼地上24层按官方竣工总平；层高3.00m和净高2.80m为项目模型值。用户指定默认1栋1801；楼体轮廓、01户对应的西端位置及邻户内部仍含示意。",
+  "caveat": "四栋均24层来自G01，不将工程号直接用作门牌；1号东北用户确认，其余编号配准暂定。3.00m层高/2.80m净高为模型值，户号方向未核准。",
   "conflicts": [
     {
       "sourceIds": [
@@ -75,5 +75,6 @@
   },
   "defaultUnit": "01",
   "totalFloorsFixed": true,
-  "legacyFloorPolicy": "clamp restored floorLevel to selected building; ignore historical totalFloors/storeyHeight; stored payload remains read-only"
+  "legacyFloorPolicy": "clamp restored floorLevel to selected building; ignore historical totalFloors/storeyHeight; stored payload remains read-only",
+  "numberingReview": "references/phmt/building-number-20261202/review.json"
 }

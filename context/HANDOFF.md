@@ -5,6 +5,7 @@
 用户要求实施资源分类报告建议并作为后续制作标准。先获用户授权保留历史merge本地床头验证与远程main，解决DEPLOYMENT文档冲突。`split_resources.py`保留原烘焙/模型输入，家具索引delta-int32、量化模型PHMTZP1内置zlib、PNG逐图选择更小像素无损版本、兼容回退按基础/侧太阳/反弹256KiB左右分包；loader在纹理创建前还原原PNG URL，UV/纹理参数不变。引擎/common/metadata并取、模型/索引并取；common统一暂停设置导出文件名以复用URL。首次HTML直接交worker缓存，去重复下载；资源缓存180MiB/2048条、批次近似LRU/核心代码优先。pako2.1.0随同站common提供，不依赖CDN/DecompressionStream/服务器bin gzip，许可保留。
 
 40模型LOD原量化字节、6份家具光照索引往返一致；1411个原PNG像素字节一致，传输选择合计省约5.04MB全状态数据。原几何/门/家具/烘焙未改，无需重烘焙。`RESOURCE_STANDARD.md`约束后续制作，AGENTS/README/RESOURCE_LOADING链接，Pages CI增加资源格式/引用/数组往返/公共代码复用检查。验证与实际字节见`resource-optimization.json`，同机位/曝光/天空时间24画布对比，最严格结果逐项保留；模拟不称真机。报告`quality-report/resource-optimization/`。仅main，公开部署完成后补证据，release保持。
+2026-12-02楼号纠正：当前采用北排西2东1、南排西3东4；1号楼东北靠诚业南路由用户确认，2/3/4按销售鸟瞰相邻关系暂定配准，未获正式门牌对照。G01/P03只提供工程号，不直接作为最终楼号；原图保留，旧复核结论撤销最终门牌用途。见[编号核对与原图问题](../references/phmt/building-number-20261202/README.md)。三维环境同步位置，室内/烘焙保持。
 
 当前补充（2026-12-02）：房屋选择区已收紧为楼号/楼层/户号三列，桌面36px、触屏40px点击高度，房间仍置顶。“显示家具”原来错误选择bare光照，与家装A墙面材质不匹配后退出固定烘焙；现改为按decorPreset选照明，显隐不重组atlas或固定反射，动态回退反射仍更新。墙线/家具/原照明资产不改、不重烘焙。本地及公开验收结果见本轮visibility/compact记录，当前任务在work/residence-selector连续编辑，勿改原main分叉。
 
@@ -864,3 +865,9 @@ validation/verify-storage-suspended.cjs包含5种纯函数边界（空/游客/�
 公开Chrome桌面、手机微信UA、旧游客/旧账号模拟记录与Windows WebKit均通过：入口完全移除，显示本次浏览说明；原记录只读恢复，新灯强/画质/时段修改和online/focus/pagehide事件不写入、不联网，刷新恢复原记录，三视图/屋顶/建筑快照/手机旋转及通用截图正常。无JS/Shader错误或外部资源请求。证据`validation/storage-suspended-public.json`、`storage-suspended-deployment.json`；只使用隔离的模拟缓存，未接触用户实际账号。后续证据提交不改应用。
 
 T06为待开始，保存/账号同步重新设计与恢复需用户新要求。release仍7b53b23568d18550822fbf98fb5f42e5cda60487，正式HTML hash5057ce9c…，feature历史预览保持。未正式发布，手机为模拟。
+
+
+楼号修订本地验收：417资料、38来源、67PDF链接、21页/18图已渲染查看；四宽目录与图册、8组实际WebGL位置/家庭/无写入、1514资源及Pages11项通过。新增references/phmt/building-number-20261202/，正式release保持；原G01/P03及室内资产/烘焙不变。需以NUM-01边界解释后三栋暂定关系，勿再次把旧passed当最终门牌证据。
+
+
+楼号修订公开验收：功能提交2078e71d5d9132ecd700141d3c2384d10767aa65已部署main。公开三应用入口与1514项runtime共115100838字节全部匹配；新编号资料库9资源（含3张原下载图和ZIP）逐字节匹配；当前图册83资源、21页/18图、417项目录/38来源、4宽/67PDF来源注释与原件页码入口通过；8组桌面/390手机真实WebGL位置、A/B/C、24层、夜晚常亮及0保存写入通过。正式release仍640878b81259a5eceeb9f7caa5a9b27c6b33ae07。证据validation/building-numbering-{public,deployment,archive-public}.json及current-atlas-public.json。手机为浏览器模拟，后三栋仍是图面配准暂定，不因程序验证通过而升级为正式门牌核准。

@@ -9,7 +9,7 @@ NS={'s':'http://www.w3.org/2000/svg'}
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def run():
     data=json.loads((LIB/'manifest.json').read_text(encoding='utf-8'));assert len(data['drawings'])==18 and data['reportPages']==21
-    assert data['originalDataInReport'] is False and data['bearingConfirmed'] is False and data['runtimeChanged'] is False
+    assert data['originalDataInReport'] is False and data['bearingConfirmed'] is False and data['runtimeChanged'] is True
     assert [p['id'] for p in data['plans']]==['A','B','C']
     for plan in data['plans']:
         source=ROOT/plan['modelSource'];assert sha(source)==plan['modelSha256'];assert json.loads(source.read_text(encoding='utf-8'))==plan['layout']
@@ -27,7 +27,7 @@ def run():
     for b in site['buildings']:
         for a,c in zip(b['poly'],b['poly'][1:]+b['poly'][:1]):assert a[0]==c[0] or a[1]==c[1],(b['id'],a,c)
     centers={b['id']:[sum(p[i] for p in b['poly'])/len(b['poly']) for i in [0,1]] for b in site['buildings']}
-    assert centers['3'][0]<centers['4'][0] and centers['2'][0]<centers['1'][0] and centers['3'][1]<centers['2'][1]
+    assert centers['2'][0]<centers['1'][0] and centers['3'][0]<centers['4'][0] and centers['1'][1]<centers['4'][1]
     for d in data['drawings']:
         svg=ET.parse(LIB/d['svg']).getroot();assert not svg.findall('.//s:image',NS),'Original raster source entered a drawing'
         assert svg.findall('.//s:a',NS) and all((LIB/'s'/f'{s["id"]}.html').exists() for s in d['sources'])
@@ -76,13 +76,13 @@ def run():
                 path=lib/n.split('/',1)[1];a=z.read(n);b=path.read_bytes()
                 if path.suffix in ['.csv','.svg','.html','.md','.json']:a=a.replace(b'\r\n',b'\n');b=b.replace(b'\r\n',b'\n')
                 assert a==b,(name,n)
-    protected=['src','assets','plans','docs/index.html','docs/runtime','docs/apartments','references/phmt/drawings/files','references/phmt/window-change-2025/files']
+    protected=['assets','plans','src/plan-layout.json','src/apartments/b/plan-layout.json','src/apartments/c/plan-layout.json','references/phmt/drawings/files','references/phmt/window-change-2025/files']
     # Main can advance with other authorized tasks while this atlas is reviewed.
     # Inspect the atlas implementation commit itself, and compare all plan
     # source hashes above, instead of attributing unrelated merged bakes here.
     authored=subprocess.check_output(['git','log','-1','--format=%H','--','scripts/build_current_atlas.py'],cwd=ROOT,text=True).strip()
     if authored:assert not subprocess.check_output(['git','diff',authored+'^',authored,'--name-only','--',*protected],cwd=ROOT).strip()
     policy=json.loads((ROOT/'scripts/privacy-blocked-paths.json').read_text(encoding='utf-8'));assert all(not (ROOT/p).exists() for p in policy['paths']);assert sha(ROOT/policy['allowedAccountImage'])==policy['allowedAccountImageSha256']
-    report={'date':'2026-12-02','result':'passed','reportPages':21,'drawings':18,'inventoryEntries':len(entries),'sourceShortLinks':len(data['sources']),'pdfSourceAnnotations':len(links),'originalRasterOrAppendixInReport':False,'planGeometryMatchesCurrentSources':True,'threeIndependentFamiliesAndMirrors':True,'openPlatformsPreserved':True,'structuralBlackIsUnconfirmed':True,'fourBuildingsEach24Floors':True,'northFacadeMissingMarked':True,'hashedResources':len(hashes),'zipMembers':len(hashes)+1,'historicCatalogsAndArchivesLinked':5,'viewerAndBakeFilesUnchanged':True,'appreciationQrPreserved':True}
+    report={'date':'2026-12-02','result':'passed','reportPages':21,'drawings':18,'inventoryEntries':len(entries),'sourceShortLinks':len(data['sources']),'pdfSourceAnnotations':len(links),'originalRasterOrAppendixInReport':False,'planGeometryMatchesCurrentSources':True,'threeIndependentFamiliesAndMirrors':True,'openPlatformsPreserved':True,'structuralBlackIsUnconfirmed':True,'fourBuildingsEach24Floors':True,'northFacadeMissingMarked':True,'hashedResources':len(hashes),'zipMembers':len(hashes)+1,'historicCatalogsAndArchivesLinked':5,'interiorAndBakeFilesUnchanged':True,'buildingNumberingCorrected':True,'officialDoorplateMappingConfirmed':False,'appreciationQrPreserved':True}
     (ROOT/'validation/current-atlas-archive.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8');print(json.dumps(report))
 if __name__=='__main__':run()
