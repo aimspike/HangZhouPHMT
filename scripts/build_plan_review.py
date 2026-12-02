@@ -15,6 +15,7 @@ import math
 import shutil
 import sys
 import zipfile
+from link_current_atlas import md as current_atlas_readme
 
 from PIL import Image
 from pypdf import PdfReader, PdfWriter
@@ -329,7 +330,7 @@ def build():
     lines += ['## 审核记录','']+[f'- **{x["id"]} {x["topic"]}**：{x["finding"]} {x["action"]}' for x in data['issues']]
     lines += ['','## 原始资料','']+[f'- [{s["id"]} {s["title"]}]({s["file"]})：{s["level"]}；[来源页]({s["url"]})；SHA256 `{s["sha256"]}`。' for s in data['sources']]
     lines += ['','## 待补','']+['- '+x for x in data['missing']]+['','本轮设计/材料帖11、13、14均要求登录，附件未取得。原始W01和销售图在报告附录全幅保留，无私人合同或未脱敏个人字段。报告只改资料，不改3D模型、建筑墙线或烘焙。','', '重建：`python scripts/build_plan_review.py` → `node scripts/export-plan-review.cjs` → `python scripts/build_plan_review.py --finalize`。']
-    write(LIB/'README.md','\n'.join(lines)+'\n')
+    write(LIB/'README.md',current_atlas_readme('\n'.join(lines)+'\n'))
     print(json.dumps(data['report']))
 
 

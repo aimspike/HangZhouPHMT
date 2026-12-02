@@ -52,24 +52,12 @@ def write_variants(base,preview=False):
         html=base
         for name,data in [('HOUSE_APARTMENT',config),('HOUSE_PLAN_LAYOUT',layout),('HOUSE_WALL_JUNCTIONS',junction_fills(layout)),('HOUSE_BAKED_LIGHTING',baked),('HOUSE_EAST_SOLAR',east),('HOUSE_STATIC_LIGHTING',static)]:html=assign(html,name,data)
         environment=json.loads((ROOT/'src/site-environment.json').read_text(encoding='utf-8'))
+        environment['residenceEnvelopes']={f:envelope_profile(f) for f in ['b','c']}
         envelope=envelope_profile(family)
         environment.update(middleApartment=True,hostEnvelope=envelope,genericFootprint=environment['footprint'],genericFootprintCentre=environment['footprintCentre'],apartmentCentre=envelope['activeCentre'],footprintCentre=envelope['centre'],footprint=envelope['footprint'],locationConfirmed=False)
         html=assign(html,'HOUSE_SITE_ENVIRONMENT',environment)
         html=html.replace((ROOT/'plans/restored-floor-plan.svg').read_text(encoding='utf-8'),floor_svg(config,layout))
         html=html.replace('89-A',config['label']).replace('6.20 × 12.50 m',f'{config["width"]:.2f} × {config["depth"]:.2f} m')
-        # A building inspection needs the actual selected facade at full
-        # height. The normal apartment view retains the user's section height.
-        replacements={
-            "const h=mode==='walk'?2.96:mode==='plan'?.18:cut;":"const h=mode==='walk'||buildingWide?2.96:mode==='plan'?.18:cut;",
-            "guard&&mode==='orbit'?Math.min(h,.38):h":"guard&&mode==='orbit'&&!buildingWide?Math.min(h,.38):h",
-            "function fitBuilding(){":"function fitBuilding(){updateCut();",
-            "function fitOverview(){":"function fitOverview(){updateCut();",
-            "environment.setOverview('apartment');setSelection(r);":"environment.setOverview('apartment');updateCut();setSelection(r);",
-            "cut=+e.target.value;updateCut();":"cut=+e.target.value;updateCut();environment.setOverview(buildingWide?'building':'apartment');",
-        }
-        for before,after in replacements.items():
-            if html.count(before)!=1:raise RuntimeError('Missing B/C envelope view integration: '+before)
-            html=html.replace(before,after)
         html=html.replace('restore(payload){const legacyBare=', 'restore(payload){if(apartment)return;const legacyBare=')
         destination=ROOT/f'work/apartment-preview/{family}' if preview else ROOT/f'docs/apartments/{family}';destination.mkdir(parents=True,exist_ok=True)
         if '--standalone' in sys.argv:(ROOT/f'work/resource-build/{family}-standalone.html').write_text(html,encoding='utf-8')

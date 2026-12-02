@@ -48,7 +48,6 @@ function createHouseApartmentEnvelope({profile,parent,floors,storey,floor,boxes,
 
 // Registered bounds only: no floor lines, transparent shell or scene objects.
 function createHouseBuildingBounds(data){
- const profile=data.hostEnvelope,centre=profile?.activeCentre||data.apartmentCentre,points=(profile?.footprint||data.footprint).map(([x,z])=>[x-centre[0],z-centre[1]]);
  let floor=18,height=3,total=24;
- return {rebuild(f,h,n){floor=f;height=h;total=n;},update(){},get bounds(){return new THREE.Box3(new THREE.Vector3(Math.min(...points.map(p=>p[0]))-.2,-(floor-1)*height,Math.min(...points.map(p=>p[1]))-.2),new THREE.Vector3(Math.max(...points.map(p=>p[0]))+.2,(total-floor+1)*height,Math.max(...points.map(p=>p[1]))+.2));},get diagnostics(){return {visible:false,enabled:false,floor,storeyHeight:height,totalFloors:total,bottom:-(floor-1)*height,top:(total-floor+1)*height,footprint:profile?.footprint||data.footprint};}};
+ return {rebuild(f,h,n){floor=f;height=h;total=n;},update(){},get bounds(){const profile=data.hostEnvelope,centre=profile?.activeCentre||data.apartmentCentre,points=(profile?.footprint||data.footprint).map(([x,z])=>[x-centre[0],z-centre[1]]);return new THREE.Box3(new THREE.Vector3(Math.min(...points.map(p=>p[0]))-.2,-(floor-1)*height,Math.min(...points.map(p=>p[1]))-.2),new THREE.Vector3(Math.max(...points.map(p=>p[0]))+.2,(total-floor+1)*height,Math.max(...points.map(p=>p[1]))+.2));},get diagnostics(){return {visible:false,enabled:false,floor,storeyHeight:height,totalFloors:total,bottom:-(floor-1)*height,top:(total-floor+1)*height,footprint:data.hostEnvelope?.footprint||data.footprint};}};
 }

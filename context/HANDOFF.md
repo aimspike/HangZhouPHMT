@@ -1,5 +1,24 @@
 # Codex 续接上下文
 
+当前补充（2026-12-02）：房屋选择区已收紧为楼号/楼层/户号三列，桌面36px、触屏40px点击高度，房间仍置顶。“显示家具”原来错误选择bare光照，与家装A墙面材质不匹配后退出固定烘焙；现改为按decorPreset选照明，显隐不重组atlas或固定反射，动态回退反射仍更新。墙线/家具/原照明资产不改、不重烘焙。本地及公开验收结果见本轮visibility/compact记录，当前任务在work/residence-selector连续编辑，勿改原main分叉。
+
+本地三户型×PC/390手机/WebKit/缺扩展12组，共112显隐状态/1344帧、隐藏时84灯态、真实毛坯/家装切换及自定义材质回退通过。固定曝光的天花均亮变化最大1.20%（家具/实时阴影像素允许改变），atlas/反射revision/光功率/材质/请求数保持；真实自适应曝光另验13帧/组，最大单帧0.00155EV。房屋三列13视口/户型检查通过，桌面高度208→91px、手机220→95px。B桌面/手机按需/热缓存/已访问离线、1514资源完整性、原模型烘焙未改、Pages11项通过。证据`furniture-visibility-lighting.json`、`furniture-visibility-resource-{loading,packages}.json`、`residence-compact-local.json`。手机/WebKit/缺扩展均为模拟。
+
+功能561e1ed已部署并公开复验：3个应用入口、worker/inventory和3个新bundle一致，1511未改资源沿用先前完整验收的hash。公开PC/390手机A/B/C共64显隐状态768帧、42灯态、材质回退/预设切换/曝光、用户3-402原URL36帧通过；房屋选择13组通过，证据`furniture-visibility-{deployment,lighting-public,user-url}.json`和`residence-compact-public.json`。release640878b保持，后续记录提交不改应用。
+
+功能726fba7b276eb336b320c4bc05664170946955f0已部署main（Actions46860776880）；公开三个应用入口按Pages隔离装配比对一致，1514个runtime资源115096770字节全量hash匹配，worker/inventory一致。公开PC/390手机共32组楼栋×户号切换通过，真实户号与模型/镜像/环境高度联动、跨页装修/时段/白天灯态/视图保留、夜晚常亮与无写入通过。报告43文件（42图）逐字节匹配，1280/390/320/740四宽各16组对比切换和8光照图通过。证据residence-{deployment,selector-public,report-public}.json。release仍640878b81259a5eceeb9f7caa5a9b27c6b33ae07。户号地理朝向仍暂定，面积精确记录限18层16样本，其他层为明确标注的同列参考。
+
+
+当前补充（2026-12-02）：真实户号入口与89B餐区修复见[RESIDENCE_CATALOGUE.md](RESIDENCE_CATALOGUE.md)。默认1-1801，四栋住宅2—24层01—04；1/4中间匹配C、2/3匹配B，户号地理东西配准仍暂定。B餐区改厨房南墙双人卡座，连续通路最窄0.930m；A/C照明和B毛坯保持。源码与报告验证后只推main，不推release。原C:/PHMT/main上一轮记录分叉保留，本轮在work/residence-selector基于已同步origin/main开发。
+
+
+## 当前图册与全部资料目录（2026-12-02）
+
+用户要求所有户型、小区平面、各楼外立面并注明原始出处；后续要求报告只保留最终数据，原始数据以短链接出现。本次21页PDF、18张SVG/PNG、408项公开资料目录、34短来源入口已入库`references/phmt/current-atlas-20261202/`及相同docs/library副本。正文无原图/原件附录，PDF60来源注释可点击；A/B/C当前墙线独立、全套镜像、平台不封窗。G01总平及四栋轮廓正交概化；四栋24层。共用材料做法合并；四栋北立面缺正式图，只标已知体量，南/侧立面为公示效果归整，非施工窗数或尺寸。暗红实黑承重待核。详见`CURRENT_ATLAS.md`。五个旧资料库入口/ZIP/hash与builder/template已联通。报告不改三维/建筑/烘焙/赞赏码。
+
+开始main d56452a有其他会话家具修改，保留现场，独立work/current-drawing-atlas从origin/main干净pull --ff-only。图册提交7f9f603，合入同时完成的main床头调整7a67ec6后，以7ca8ecb推送main；两者引用墙线与references不冲突，原资料来源链接固定到编制提交。21页最终目视、77资源hash/78ZIP成员、三类六图/18SVG、34来源/408目录、4宽/21打印页无溢出、搜索筛选、0页面错误/站外请求，Pages11项通过。公开7ca8ecb已验证：79资源与本地逐项匹配，4视口/21打印页/18SVG、34来源页及页码链接、408项目录搜索筛选、60相对目标通过；5个旧库更新后的目录与ZIP均匹配。证据`validation/current-atlas-public.json`、`validation/current-atlas-deployment.json`。正式release未发布；后续文档证据提交不改变图册资源。
+
+
 ## 床头与开门分侧修正（2026-12-02）
 
 用户要求床头贴实墙且不与开门停靠墙同侧。已按原图方向将89B主卧由西移东、次卧由东移西，65C次卧由东移西，床头柜随床移动；65C主卧西墙及89A主西/次东原本符合，保留。镜像整体翻转，不改墙线、门洞或门配置。apartment-decor.js在合并前从upholstered headboard真实顶点保留headboard边界/方向；验证墙段实心无开口、背面间隙约0.18mm且不是door opening/parkingWall。B/C桌面/手机/WebKit/缺扩展×两朝向16组、160灯态、门25步/成对625态、闭合及5cm网格全屋连通通过；A高/手机真实合并后软包顶点两镜像4组接触/门侧分离通过。

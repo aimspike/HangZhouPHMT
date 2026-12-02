@@ -1,5 +1,7 @@
 # A/B/C三户型图纸复审与建筑交付核对报告
 
+**当前图册：[户型、小区与各栋外立面](../current-atlas-20261202/README.md)**：仅最终采用结果；原始出处以简短来源链接呈现。
+
 [图文报告](index.html) · [45页完整PDF](plan-review.pdf) · [原件/图纸/目录包](plan-review-reviewed.zip) · [门窗CSV](door-window-schedule.csv) · [审核数据与来源](review-data.json)
 
 2026-12-01。原始资料、审核平面、实黑结构待核标记、四向外立面位置展开、改窗前后立面及门窗交付核对表统一编号。

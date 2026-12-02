@@ -1,5 +1,10 @@
 # HangZhouPHMT · 项目说明与制作规范
 
+最新开发：房屋入口采用楼号、楼层、户号，默认1-1801；89B餐区移至厨房南墙双人卡座，玄关通道让出。户表/模型匹配与待核朝向边界见[依据说明](context/RESIDENCE_CATALOGUE.md)，[实际前后画面报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/residence-dining/)。
+
+
+**当前平面与外立面图册：[所有户型、小区总平、各栋立面与合并做法](https://aimspike.github.io/HangZhouPHMT/preview/main/library/current-atlas-20261202/)** · [资料分类目录](references/phmt/current-atlas-20261202/inventory.html)。21页、18张重绘图；正文只保留最终采用结果，原始出处以简短来源链接查阅。完整北立面与正式节点缺件在图上注明。
+
 2026-12-02床头修订：89B主卧床头靠东墙、次卧靠西墙，65C两间床头均靠西侧实墙，避开卧室门打开后的停靠墙；床头柜同步移动，镜像整体翻转。[床头贴墙与开门方向复核](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/middle-decor/#headboards)。
 
 **89B / 65C 家装 A 家具与门停靠调整（2026-12-02）：[实际前后比较、通路尺寸及验证报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/middle-decor/)**。89B 卡座餐区和床柜重新安排；65C 双人沙发、靠墙边几与紧凑餐区释放中央通路，次卧采用0.90米单人床。房间门贴侧墙、厨房门沿墙展开，入户门外开避让；完整开关扫掠与两镜像验证，照明/AO/反射同步重算。65C次卧南侧约0.485米局部受限，尺寸为模型值。

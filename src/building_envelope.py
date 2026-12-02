@@ -24,7 +24,11 @@ def exposed_spans(a,b,others):
         probes=[]
         for sign in [-1,1]:
             q=p.copy();q[other]+=.01*sign;probes.append(q)
-        if not any(inside(q,poly) for poly in others for q in probes):result.append([low-lo,high-lo])
+        if not any(inside(q,poly) for poly in others for q in probes):
+            # A neighbour's unrelated corner need not split an exposed pane.
+            # Merge contiguous exposed intervals before clipping openings.
+            if result and abs(result[-1][1]-(low-lo))<1e-6:result[-1][1]=high-lo
+            else:result.append([low-lo,high-lo])
     return result
 
 def union_outline(polygons):

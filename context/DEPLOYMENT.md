@@ -4,6 +4,18 @@
 
 功能7a67ec6cfcb6a989afbe5b10a26cdf81cc2db352已部署main。公开A/B/C入口与Pages装配逐字节一致，1513个runtime资产115774333字节全量匹配；worker/inventory一致。公开B/C×PC/390手机×两镜像8组床头实墙/软包背面接触/门洞墙与停靠墙分离、门全扫掠/关闭无缝/全房间连续通行、112灯态、夜晚常亮/三维与室内曝光、原建筑快照和0写入/0站外依赖通过。A原床头高/手机两镜像4组也通过。报告四宽36图引用/33文件字节一致，含三张床与上一轮直接比较。证据headboard-{deployment,deployment-assets,public,a-public,report-public}.json。A线上instrument路由初次continue覆盖common补丁，改fallback后完整通过；直接公开无注入启动/静态照明也核对ready无error。release640878b与feature2bbbfe1保持；后续记录提交不改已验应用和图。
 
+## 家具显隐光照与紧凑房屋选择 main 验证（2026-12-02）
+
+功能`561e1ed60f0e06306097d79d9fb88f6c1049a38f`已部署main。家具显隐只控制对象可见性，固定照明/AO/反射继续按装修预设选择；真正毛坯/家装、材质/门变化维持原匹配/回退。房屋选择楼号/楼层/户号同排三列，桌面选择区208→91px、手机220→95px，点击高度36/40px。原模型/墙线/烘焙资产不改。
+
+公开A/B/C三入口、worker/inventory和3个新common bundle逐字节匹配；1511未改资源的inventory与此前全量公开验收基线一致，未重复下载原图片/模型。公开PC/390手机三户型×两朝向×室内/三维64显隐状态768帧、隐藏时42灯态、材质回退/真正预设切换/自适应曝光通过，0页面错误/站外请求。用户当前3栋402、89B夜晚室内原URL按真实控件连续隐藏/恢复/隐藏36帧通过。公开房屋选择四宽+WebKit13组、标签/键盘/无溢出通过。本地另有WebKit/缺扩展，共112显隐状态1344帧、84灯态、B缓存及已访问离线和Pages11项通过。手机/WebKit/缺扩展均为模拟。证据`furniture-visibility-{deployment,lighting-public,user-url}.json`和`residence-compact-public.json`。release仍`640878b81259a5eceeb9f7caa5a9b27c6b33ae07`。
+
+## 房号入口与89B餐区 main 验证（2026-12-02）
+
+功能726fba7b276eb336b320c4bc05664170946955f0已部署main（Actions46860776880）；公开三个应用入口按Pages隔离装配比对一致，1514个runtime资源115096770字节全量hash匹配，worker/inventory一致。公开PC/390手机共32组楼栋×户号切换通过，真实户号与模型/镜像/环境高度联动、跨页装修/时段/白天灯态/视图保留、夜晚常亮与无写入通过。报告43文件（42图）逐字节匹配，1280/390/320/740四宽各16组对比切换和8光照图通过。证据residence-{deployment,selector-public,report-public}.json。release仍640878b81259a5eceeb9f7caa5a9b27c6b33ae07。户号地理朝向仍暂定，面积精确记录限18层16样本，其他层为明确标注的同列参考。
+
+本地80组地址、232房间选择、440实玻璃配准、160固定光照状态通过；B连续通行最窄0.930m，A/C照明图与B毛坯照明保持。公开效果报告：`/preview/main/quality-report/residence-dining/`。后续仅验收记录提交，不改已验应用、图片或runtime资源。
+
 
 ## 中间套家装A与门停靠 main 验证（2026-12-02）
 
