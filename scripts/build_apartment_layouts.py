@@ -5,6 +5,7 @@ thicknesses remain estimates, never structural/measurement assertions.
 """
 from pathlib import Path
 import json,hashlib,bisect
+from apartment_door_parking import apply as apply_door_parking
 ROOT=Path(__file__).resolve().parents[1]
 review=ROOT/'references/phmt/plan-review-20261201/review-data.json'
 plans=json.loads(review.read_text(encoding='utf-8'))['plans']
@@ -88,6 +89,7 @@ def generate(key):
             if id!='entry':config['sideWall']=config['end'] if config['hingeSide']=='right' else config['start']
             doors.append(config)
         target.setdefault('openings',[]).append(opening)
+    apply_door_parking(key.lower(),doors)
     # Transcribe visible black patches only, without declaring bearing capacity.
     bearing=[]
     for group in p.get('black_groups',[]):

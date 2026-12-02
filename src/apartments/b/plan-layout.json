@@ -478,8 +478,11 @@
       "end": -0.503571,
       "depth": 0.17,
       "hingeSide": "right",
-      "angle": 1.5707963267948966,
-      "entry": true
+      "angle": -3.141592653589793,
+      "entry": true,
+      "pivotNormal": -0.12,
+      "parkingWall": "b-wall-00",
+      "parkingFace": "outside"
     },
     {
       "id": "kitchen",
@@ -489,9 +492,12 @@
       "start": 2.867647,
       "end": 3.819444,
       "depth": 0.17,
-      "hingeSide": "right",
-      "angle": 1.5707963267948966,
-      "sideWall": 3.819444
+      "hingeSide": "left",
+      "angle": -3.141592653589793,
+      "sideWall": 3.819444,
+      "pivotNormal": 0.09,
+      "parkingWall": "b-wall-13",
+      "parkingFace": "hall"
     },
     {
       "id": "bath",
@@ -502,8 +508,10 @@
       "end": 3.516667,
       "depth": 0.17,
       "hingeSide": "right",
-      "angle": 1.5707963267948966,
-      "sideWall": 3.516667
+      "angle": -1.5707963267948966,
+      "sideWall": 3.516667,
+      "parkingAxis": 3.415,
+      "parkingWall": "b-wall-17"
     },
     {
       "id": "study",
@@ -515,7 +523,9 @@
       "depth": 0.17,
       "hingeSide": "left",
       "angle": 1.5707963267948966,
-      "sideWall": 3.783333
+      "sideWall": 3.783333,
+      "parkingAxis": 3.785,
+      "parkingWall": "b-wall-17"
     },
     {
       "id": "storage",
@@ -525,9 +535,11 @@
       "start": 5.64697,
       "end": 6.474242,
       "depth": 0.17,
-      "hingeSide": "right",
-      "angle": -1.5707963267948966,
-      "sideWall": 6.474242
+      "hingeSide": "left",
+      "angle": 1.5707963267948966,
+      "sideWall": 6.474242,
+      "parkingAxis": 5.635,
+      "parkingWall": "b-wall-05"
     },
     {
       "id": "second",
@@ -537,9 +549,11 @@
       "start": 3.6,
       "end": 4.498333,
       "depth": 0.17,
-      "hingeSide": "left",
-      "angle": -1.5707963267948966,
-      "sideWall": 3.6
+      "hingeSide": "right",
+      "angle": 1.5707963267948966,
+      "sideWall": 3.6,
+      "parkingAxis": 4.515,
+      "parkingWall": "b-wall-08"
     },
     {
       "id": "master",
@@ -549,9 +563,11 @@
       "start": 4.925333,
       "end": 5.774667,
       "depth": 0.17,
-      "hingeSide": "right",
-      "angle": 1.5707963267948966,
-      "sideWall": 5.774667
+      "hingeSide": "left",
+      "angle": -1.5707963267948966,
+      "sideWall": 5.774667,
+      "parkingAxis": 4.885,
+      "parkingWall": "b-wall-08"
     }
   ],
   "bearing": [

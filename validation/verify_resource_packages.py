@@ -26,7 +26,9 @@ for family,relative in [('a',''),('b','apartments/b/'),('c','apartments/c/')]:
     assert set(manifest['models'])=={'high','mobile'}
     for file in manifest['data'].values():assert file in inventory
 protected=['src/plan-layout.json','src/bake-source.json','src/baked-lighting.json','src/baked-lighting-east-solar.json','src/apartments','src/interior.js','src/apartment-decor.js','src/decor-preset-a.js','assets']
-subprocess.run(['git','diff','--exit-code','HEAD','--',*protected],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
-report={'result':'passed','files':len(inventory),'totalBytes':sum(v['bytes'] for v in inventory.values()),'sameAuthoredModels':len(models['models'])*2,'protectedUnchanged':protected,'shells':{f:(ROOT/'docs'/p/'index.html').stat().st_size for f,p in [('a',''),('b','apartments/b'),('c','apartments/c')]}}
-(ROOT/'validation/resource-packages.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8',newline='\n')
+if '--content-only' not in sys.argv:
+    subprocess.run(['git','diff','--exit-code','HEAD','--',*protected],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
+report={'result':'passed','files':len(inventory),'totalBytes':sum(v['bytes'] for v in inventory.values()),'sameAuthoredModels':len(models['models'])*2,'protectedUnchanged':protected if '--content-only' not in sys.argv else 'Separate task-specific source checks required','shells':{f:(ROOT/'docs'/p/'index.html').stat().st_size for f,p in [('a',''),('b','apartments/b'),('c','apartments/c')]}}
+output='middle-decor-resource-packages.json' if '--content-only' in sys.argv else 'resource-packages.json'
+(ROOT/'validation'/output).write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8',newline='\n')
 print(report)

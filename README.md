@@ -1,5 +1,7 @@
 # HangZhouPHMT · 项目说明与制作规范
 
+**89B / 65C 家装 A 家具与门停靠调整（2026-12-02）：[实际前后比较、通路尺寸及验证报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/middle-decor/)**。89B 卡座餐区和床柜重新安排；65C 双人沙发、靠墙边几与紧凑餐区释放中央通路，次卧采用0.90米单人床。房间门贴侧墙、厨房门沿墙展开，入户门外开避让；完整开关扫掠与两镜像验证，照明/AO/反射同步重算。65C次卧南侧约0.485米局部受限，尺寸为模型值。
+
 2026-12-02资源加载改为轻量网页与同站独立资源：按当前户型、设备画质档、装修、时段和房间反射下载，内容指纹缓存复用。该架构覆盖下文历史“单HTML”说明；运行不使用CDN。已访问内容可从浏览器资源缓存复用，未下载内容断网不可用；`python src/build_house.py --standalone`可另外导出work中的单文件，不作为站点入口。账号和设置保存继续暂停。
 
 [下载量与缓存实测报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/resource-loading/) · [资源构建和缓存机制](context/RESOURCE_LOADING.md)。三套同机位/曝光实际画布与嵌入版本逐像素一致，模型/烘焙原资产保持；性能数字采用真实服务器发送字节，不等同固定秒数或真机体验。

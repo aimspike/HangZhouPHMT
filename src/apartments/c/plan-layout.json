@@ -363,9 +363,12 @@
       "start": 4.909259,
       "end": 5.946296,
       "depth": 0.17,
-      "hingeSide": "right",
-      "angle": 1.5707963267948966,
-      "entry": true
+      "hingeSide": "left",
+      "angle": 3.141592653589793,
+      "entry": true,
+      "pivotNormal": -0.12,
+      "parkingWall": "c-wall-01",
+      "parkingFace": "outside"
     },
     {
       "id": "kitchen",
@@ -376,8 +379,11 @@
       "end": 3.183951,
       "depth": 0.17,
       "hingeSide": "right",
-      "angle": 1.5707963267948966,
-      "sideWall": 3.183951
+      "angle": -3.141592653589793,
+      "sideWall": 3.183951,
+      "pivotNormal": -0.09,
+      "parkingWall": "c-wall-08",
+      "parkingFace": "hall"
     },
     {
       "id": "bath",
@@ -389,7 +395,9 @@
       "depth": 0.17,
       "hingeSide": "right",
       "angle": 1.5707963267948966,
-      "sideWall": 6.874566
+      "sideWall": 6.874566,
+      "parkingAxis": 6.815,
+      "parkingWall": "c-wall-11"
     },
     {
       "id": "master",
@@ -401,7 +409,9 @@
       "depth": 0.17,
       "hingeSide": "right",
       "angle": 1.5707963267948966,
-      "sideWall": 3.135
+      "sideWall": 3.135,
+      "parkingAxis": 3.065,
+      "parkingWall": "c-wall-12"
     },
     {
       "id": "second",
@@ -411,9 +421,11 @@
       "start": 5.02037,
       "end": 6.02037,
       "depth": 0.17,
-      "hingeSide": "left",
-      "angle": -1.5707963267948966,
-      "sideWall": 5.02037
+      "hingeSide": "right",
+      "angle": 1.5707963267948966,
+      "sideWall": 5.02037,
+      "parkingAxis": 5.965,
+      "parkingWall": "c-wall-02"
     }
   ],
   "bearing": [

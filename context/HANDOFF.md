@@ -1,5 +1,11 @@
 # Codex 续接上下文
 
+## 中间套家装A与门靠墙（2026-12-02）
+
+2026-12-02中间套家装A重新布置：89B西墙卡座餐区、冰箱移餐区东北、书桌贴东墙、卧室床柜重排；65C北侧卡座小餐区、东墙双人沙发与南端靠墙边几、次卧0.90m单人床及0.50m深柜、卫浴柜北收。原墙线/门洞/900mm内衬与平台不封窗保持。B/C房间门90°贴侧墙、厨房180°沿墙，入户门外开180°避厨房扫掠；外部公共走廊/邻户门缺标准层节点，实施需复核。每门25步实际定向碰撞、各门对625态、关闭射线、家具/墙和5cm网格连通验证；B餐区东1.352m/客厅1.118m、C桌沙发1.168m，C次卧南0.485m局部受限明确报告。高/手机、毛坯/A及镜像四包Cycles照明AO反射重算，建筑快照和回退图不变。A可选门参数不适用，实际bare/a/a-mobile导出逐字段与原scene完全一致，仅刷新共用源码校验hash，A照明payload保持。新资源继续按需和hash缓存。报告quality-report/middle-decor/；正式release不推进。
+
+本地16组几何/朝向环境、160灯态、A桌面/手机80次房间选择、B/C缓存及所有纹理、四包13320项编码gutter、850份原资产拓扑和Pages11项通过。原门碰撞诊断AABB包含转动空三角，现按定向投影检测；几何实证见validation/middle-decor.json，源不变证据middle-decor-source-equality.json。所有手机/微信UA/WebKit为模拟。公开验收待push部署。
+
 ## 拆分资源与按需缓存（2026-12-02）
 
 用户明确要求拆分资源＋按当前需要下载＋独立缓存，覆盖旧单HTML规则。开始main干净并成功pull --ff-only。`split_resources.py`在原构建校验后将内嵌数据转为内容hash独立文件，`docs/runtime/`共享引擎/common、40个原模型LOD、去重原PNG和各户型metadata；PNG逐字节/模型量化数据不改。A/B/C shell约174/137/135KB，资源完整索引`docs/resource-inventory.json`。`--standalone`只额外输出work/resource-build便于比对，站点不发布大单文件。

@@ -56,27 +56,32 @@ function createApartmentDecor(options){
    const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.setIndex(indices);g.computeVertexNormals();const m=new THREE.Mesh(g,material('linen',room));m.castShadow=m.receiveShadow=true;parent.add(m);parts++;
   }
  }
+ function bench(room,x,z,w,d,back='north'){
+  box('dining-bench-base',room,[x,z,w,d],.0015,.39,'oak','furniture',true);
+  box('dining-bench-seat',room,[x,z,w,d],.3915,.07,'linen');
+  box('dining-bench-back',room,back==='west'?[x,z,.055,d]:[x,z,w,.055],.4615,.37,'linen');
+ }
  function build(){if(built)return;built=true;
   if(apartment.id==='b'){
-   add('living-sofa','living','sofa',[.085,4.55,.847,2.26],-Math.PI/2);add('coffee-table','living','coffee',[1.55,5.15,.73,.66]);add('tv-console','living','console',[3.068,5.15,.347,1.45],-Math.PI/2);tv('living',3.24,5.875,1.26,-Math.PI/2);
-   add('dining-table','dining','dining-table',[1.48,3.10,1.05,1.05],0,.75);add('chair-left','dining','chair',[1.78,2.535,.436,.563],Math.PI);add('chair-right','dining','chair',[1.78,4.23,.436,.563]);
-   add('fridge','dining','fridge',[.085,2.45,.707,.62],-Math.PI/2);
+   add('living-sofa','living','sofa',[.085,4.65,.847,2.10],-Math.PI/2);add('coffee-table','living','coffee',[1.35,5.35,.60,.55]);add('tv-console','living','console',[3.068,5.20,.347,1.40],-Math.PI/2);tv('living',3.24,5.90,1.26,-Math.PI/2);
+   bench('dining',.085,2.90,.47,1.40,'west');add('dining-table','dining','dining-table',[.65,3.00,.75,1.20],0,.75);add('chair-left','dining','chair',[1.50,3.15,.563,.436],Math.PI/2);add('chair-right','dining','chair',[1.50,3.75,.563,.436],Math.PI/2);
+   add('fridge','dining','fridge',[2.708,2.535,.707,.62],Math.PI);
    add('kitchen-sink','kitchen','kitchen-north',[1.585,.085,1.16,.665]);add('kitchen-cook','kitchen','kitchen-east',[2.745,.75,.67,1.615],-Math.PI/2,null,.0015);faucet(2.165,.1525,0);hood(3.415,1.95,-Math.PI/2);
-   add('study-desk','study','study-desk',[6.10,1.585,1.38,.73],Math.PI/2);add('study-chair','study','chair',[6.80,2.48,.436,.563]);
+   add('study-desk','study','study-desk',[7.285,1.80,.73,1.38],-Math.PI/2);add('study-chair','study','chair',[6.62,2.20,.563,.436],-Math.PI/2);
    add('bath-shower','bath','shower',[3.585,1.585,.78,.819]);add('toilet','bath','toilet',[4.65,1.585,.394,.736]);add('bath-vanity','bath','vanity',[3.585,2.975,.8,.44],0,null,.31,false);
-   add('master-bed','master','master-bed',[7.495,6.20,2.02,1.58],-Math.PI/2);add('master-wardrobe','master','master-wardrobe',[7.915,4.885,1.6,.634]);box('master-nightstand','master',[9.075,7.82,.44,.42],.0015,.48,'oak', 'furniture',true);
-   add('second-bed','second','second-bed',[3.585,5.90,1.94,1.38],Math.PI/2);add('second-wardrobe','second','second-wardrobe',[3.585,4.885,1.5,.584]);box('second-nightstand','second',[3.585,7.32,.40,.40],.0015,.48,'oak','furniture',true);
+   add('master-bed','master','master-bed',[6.485,6.45,2.02,1.50],Math.PI/2);add('master-wardrobe','master','master-wardrobe',[8.935,4.885,.58,1.40],-Math.PI/2);box('master-nightstand','master',[6.485,8.05,.40,.40],.0015,.48,'oak','furniture',true);
+   add('second-bed','second','second-bed',[4.375,6.05,1.94,1.20],-Math.PI/2);add('second-wardrobe','second','second-wardrobe',[3.585,4.885,1.50,.58]);box('second-nightstand','second',[5.915,7.35,.40,.40],.0015,.48,'oak','furniture',true);
    add('balcony-laundry','balcony','laundry-stack',[.085,7.78,.696,.68],-Math.PI/2);add('balcony-vanity','balcony','balcony-vanity',[.085,7.27,.567,.5],-Math.PI/2);
    box('corner-base','kitchen',[2.745,.085,.67,.665],.0015,.9,'oak');box('corner-top','kitchen',[2.745,.085,.67,.665],.9015,.038,'stone');
    shelves('storage',9.285,3.585,.23,1.13);shelves('storage',8.45,3.585,.835,.23);shelves('storage',8.60,4.485,.685,.23);
    curtains('second',4.95,7.67,1.75);curtains('master',8.0,8.37,2.0);
   }else{
-   add('living-sofa','living','sofa',[5.168,2.88,.847,2.26],Math.PI/2);add('coffee-table','living','coffee',[4.15,4.22,.73,.66]);add('tv-console','dining','console',[1.585,2.70,.347,1.45],Math.PI/2);tv('dining',1.76,3.425,1.26,Math.PI/2);
-   add('dining-table','dining','dining-table',[2.8,3.3,1,1],0,.75);add('chair-left','dining','chair',[3.05,2.65,.436,.563],Math.PI);add('chair-right','dining','chair',[3.05,4.40,.436,.563]);
+   add('living-sofa','living','sofa',[5.168,2.85,.847,1.90],Math.PI/2);add('coffee-table','living','coffee',[5.465,4.75,.55,.50]);add('tv-console','dining','console',[1.585,2.70,.32,1.40],Math.PI/2);tv('dining',1.75,3.40,1.20,Math.PI/2);
+   bench('living',2.80,2.685,1.30,.42);add('dining-table','living','dining-table',[2.90,3.20,1.10,.65],0,.75);add('chair-left','living','chair',[3.22,3.98,.436,.563]);
    add('kitchen-sink','kitchen','kitchen-north',[2.685,.75,.665,1.12],Math.PI/2);add('kitchen-cook','kitchen','kitchen-east',[3.35,.085,1.165,.665]);faucet(2.7525,1.31,Math.PI/2);hood(3.93,.085,0);add('fridge','kitchen','fridge',[2.685,1.87,.707,.62],-Math.PI/2);
-   add('bath-shower','bath','shower',[.085,2.685,.78,.819]);add('toilet','bath','toilet',[.085,3.77,.394,.736]);add('bath-vanity','bath','vanity',[.085,4.78,.44,.8],-Math.PI/2,null,.31,false);
-   add('master-bed','master','master-bed',[.085,7.0,2.02,1.50],Math.PI/2);add('master-wardrobe','master','master-wardrobe',[.085,5.785,1.6,.58]);box('master-nightstand','master',[.085,8.54,.40,.35],.0015,.48,'oak','furniture',true);
-   add('second-bed','second','second-bed',[3.285,6.70,1.94,1.20],Math.PI/2);add('second-wardrobe','second','second-wardrobe',[3.285,5.785,1.5,.50]);box('second-nightstand','second',[3.285,6.32,.35,.33],.0015,.48,'oak','furniture',true);
+   add('bath-shower','bath','shower',[.085,2.685,.78,.819]);add('toilet','bath','toilet',[.085,3.77,.394,.736]);add('bath-vanity','bath','vanity',[.085,4.58,.44,.8],-Math.PI/2,null,.31,false);
+   add('master-bed','master','master-bed',[.085,6.95,2.02,1.50],Math.PI/2);add('master-wardrobe','master','master-wardrobe',[.085,5.785,1.6,.58]);box('master-nightstand','master',[.085,8.54,.40,.35],.0015,.48,'oak','furniture',true);
+   add('second-bed','second','second-bed',[4.075,6.93,1.94,.90],-Math.PI/2);add('second-wardrobe','second','second-wardrobe',[3.285,5.785,1.50,.50]);box('second-nightstand','second',[5.665,7.98,.35,.33],.0015,.48,'oak','furniture',true);
    add('balcony-laundry','balcony','laundry-stack',[5.319,9.10,.696,.68],Math.PI/2);add('balcony-vanity','balcony','balcony-vanity',[5.448,8.59,.567,.5],Math.PI/2);
    box('corner-base','kitchen',[2.685,.085,.665,.665],.0015,.9,'oak');box('corner-top','kitchen',[2.685,.085,.665,.665],.9015,.038,'stone');
    curtains('master',1.6,8.97,1.95);curtains('second',4.65,8.17,1.9);
