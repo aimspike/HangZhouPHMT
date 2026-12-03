@@ -8,6 +8,8 @@
 
 本地Chrome三户型各10视口连续旋屏30组、WebKit三户型重点10组、桌面真实鼠标6组、窄横屏/短高/刘海夜晚补验9组均通过。WebKit同一进程连续多次resize有停滞，改独立浏览器从390×844单次旋转后核控件；未将其连续resize压力计为通过。分别记录mobile-landscape{,-webkit,-desktop,-night}.json，单控件5点命中、零矩形交叠/越界/横溢出，真实＋/－不改overview，场景/恢复各自生效。1543原runtime、worker/inventory、模型和烘焙均未改；资源完整性/40模型往返及Pages11项通过。仅CSS和3页shell重构，无需重烘焙，公开验收待push后继续。
 
+功能f4acfbbc3bcfa05e969c86aa321ac2ac843c2217已部署main，公开3 shell按Pages隔离装配一致，1543资源inventory/worker与ce93a05完全相同，未重复下载原资产。公开Chrome三户型各portrait390/568×320/740×360/568带44px左右21px底safe模拟共12组、WebKitA两横屏2组，共70布局状态通过，0页面错误/站外请求。实际坐标＋/－不误切场景，场景与恢复独立，夜晚常亮/白天切灯、模式/选房/面板正常。证据mobile-landscape-{deployment,public,webkit-public}.json；TODO AUD-10关闭，AUD-11/12保持。release仍640878b，后续记录提交不改已验CSS/网页/资源。
+
 ## 发布前准备（2026-12-02，未正式发布）
 
 已按用户要求等待「效果提升 功能开发 问题修复」及「资料收集整理」完成。固定候选main cab49c00a8fbfe76950ad182edea87061a4e0f40；AUD-09已公开验收关闭，其他AUD-10/11/12仍P2。候选工作区干净并pull --ff-only；公开三HTML/worker/inventory与候选一致，全1543本地hash通过，release640878b保持且是候选祖先。公开应用9b109b0与候选仅证据/文档差异，不重新标全公开资产已下载。准备文档见[RELEASE_PREPARATION_2026-12-02.md](RELEASE_PREPARATION_2026-12-02.md)，在线入口quality-report/release-preparation-20261202/。本轮仅准备，不推进release、不建tag；旧视频/六宫格来自11-26，不作新候选素材。剩余问题及此前有问题先不发布约束保持。

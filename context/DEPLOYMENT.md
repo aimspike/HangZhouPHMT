@@ -1,5 +1,13 @@
 # 发布信息
 
+## 手机横屏AUD-10 main验证（2026-12-03）
+
+功能`f4acfbbc3bcfa05e969c86aa321ac2ac843c2217`已部署[main测试页](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)。横屏将整栋/小区入口横排放在缩放工具上方，最小间距8px，时段/快捷/灯控/场景与缩放触控高度44px；左右/底部safe-area、短可视高度方向键与装修快捷避让、设置面板适配。仅主模板CSS与A/B/C三shell改变，1543个runtime、worker/inventory、模型/烘焙不改，无需重新烘焙。
+
+本地Chrome三户型10视口连续旋转30组、WebKit重点10组、桌面鼠标6组、夜晚窄屏/短高/安全区9组，共55组合189布局状态16855控件点命中，零矩形遮挡/越界/横溢出。WebKit同一进程多次resize有停滞，独立浏览器从竖屏到目标尺寸单次旋转重验；不宣称其连续resize压力通过。资源完整性/40模型往返及Pages11项通过。证据`mobile-landscape{,-webkit,-desktop,-night}.json`、`mobile-landscape-resource-packages.json`。
+
+公开3 shell与Pages装配逐字节匹配，inventory/worker与ce93a05保持；未重复下载原模型/图片。Chrome三户型×390竖屏/568横屏/740横屏/568安全区共12组、WebKitA两问题横屏2组，共70昼夜/三模式布局状态，实际触屏＋/－只缩放、场景/恢复独立、灯控夜锁/设置/选房通过，0页面错误/站外依赖。证据`mobile-landscape-{deployment,public,webkit-public}.json`。AUD-10已关闭；AUD-11/12继续P2。手机/WebKit/安全区均为模拟，真机微信未验。正式release仍`640878b81259a5eceeb9f7caa5a9b27c6b33ae07`，后续证据提交不改变已验网页与资源。
+
 ## 发布前准备（2026-12-02，正式版保持）
 
 候选main cab49c00a8fbfe76950ad182edea87061a4e0f40，相关修复/资料会话已完成；AUD-09公开验收关闭，AUD-10—12仍P2。全1543本地资源hash、公开三入口/worker/inventory、11项Pages装配/隔离通过；release640878b是候选祖先并保持原值。候选与已验公开应用9b109b0仅记录差异。本轮只提交准备文档与报告，不推进release、不建tag/GitHub Release；旧11-26宣传素材不能冒充新候选。见[准备文档](RELEASE_PREPARATION_2026-12-02.md)及[在线准备报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/release-preparation-20261202/)。
