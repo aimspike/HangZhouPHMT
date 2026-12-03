@@ -1,0 +1,1760 @@
+{
+  "url": "https://aimspike.github.io/HangZhouPHMT/preview/main/apartments/b/?decor=a&side=east&building=3&floor=18&unit=03&time=morning&lights=0&mode=walk",
+  "cases": [
+    {
+      "mobile": false,
+      "residence": {
+        "building": "3",
+        "floor": 18,
+        "unit": "03",
+        "apartment": "1803",
+        "address": "3-1803",
+        "catalogueConfirmed": true,
+        "mappingConfirmed": false,
+        "orientationConfirmed": false,
+        "modelFamily": "b",
+        "modelSide": "east",
+        "areaReference": 88.86,
+        "areaSampleFloor": 18,
+        "previewFamily": "b",
+        "previewSide": "east",
+        "totalFloors": 24
+      },
+      "side": {
+        "id": "east",
+        "mirrorX": -1,
+        "family": "b",
+        "canonicalWidth": 9.6,
+        "canonicalDepth": 8.6,
+        "windowSide": "east",
+        "rootScale": [
+          -1,
+          1,
+          1
+        ],
+        "siteAnchor": [
+          -23.2,
+          37.650000000000006
+        ]
+      },
+      "time": "morning",
+      "lights": false,
+      "mode": "walk",
+      "lighting": {
+        "enabled": true,
+        "ready": true,
+        "layout": "a",
+        "time": "morning",
+        "side": "east",
+        "reason": "matched fixed state",
+        "atlasSize": 1536,
+        "states": 16,
+        "architectureMeshes": 72,
+        "furnitureMeshes": 80,
+        "matchedVertices": 642012,
+        "decodedImages": 8,
+        "decodeCacheBytes": 92153856,
+        "updates": 1,
+        "reflectionBakes": 1,
+        "error": null,
+        "composeMs": 7127.79999999702,
+        "compatible": false,
+        "transport": "authored fixed state",
+        "reflectionTextureSize": [
+          512,
+          256
+        ],
+        "irradianceBits": 16,
+        "decodeCacheBudget": 167772160,
+        "qualityProfile": "cycles-lightmap-v2",
+        "atlasProfile": "desktop",
+        "reflectionBits": 16,
+        "atlasTextureSize": [
+          1536,
+          3072
+        ],
+        "engine": "Blender 5.3 / Cycles OptiX offline bake",
+        "samples": 4096,
+        "bounces": 6,
+        "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+        "runtimePathTracing": false
+      },
+      "doors": [
+        {
+          "id": "entry",
+          "name": "入户门",
+          "open": false,
+          "type": "hinged",
+          "frame": "narrow-full-wrap",
+          "frameFaceWidth": 0.04,
+          "floorTrack": false,
+          "overheadHangers": 0,
+          "raisedThreshold": true,
+          "transparent": false,
+          "angle": 0,
+          "hingeSide": "right",
+          "hinge": [
+            3.649571000000001,
+            0,
+            -4.42
+          ],
+          "opening": [
+            -1.503571,
+            -0.503571
+          ],
+          "effectiveOpening": [
+            -1.503571,
+            -0.503571
+          ],
+          "returnInset": 0,
+          "wallClearance": null,
+          "parkingWall": "b-wall-00",
+          "parkingAngle": 180,
+          "leafFrameOverlap": 0.022,
+          "slidingAllowed": false,
+          "mountedOutside": false,
+          "stackSide": null,
+          "panelBounds": null
+        },
+        {
+          "id": "kitchen",
+          "name": "厨房入口",
+          "open": true,
+          "type": "hinged",
+          "frame": "narrow-full-wrap",
+          "frameFaceWidth": 0.04,
+          "floorTrack": false,
+          "overheadHangers": 0,
+          "raisedThreshold": true,
+          "transparent": false,
+          "angle": -3.141592653589793,
+          "hingeSide": "left",
+          "hinge": [
+            3.39,
+            0,
+            -3.3043530000000003
+          ],
+          "opening": [
+            2.867647,
+            3.819444
+          ],
+          "effectiveOpening": [
+            2.867647,
+            3.819444
+          ],
+          "returnInset": 0,
+          "wallClearance": null,
+          "parkingWall": "b-wall-13",
+          "parkingAngle": 180,
+          "leafFrameOverlap": 0.022,
+          "slidingAllowed": false,
+          "mountedOutside": false,
+          "stackSide": null,
+          "panelBounds": null
+        },
+        {
+          "id": "bath",
+          "name": "卫生间入口",
+          "open": true,
+          "type": "hinged",
+          "frame": "narrow-full-wrap",
+          "frameFaceWidth": 0.04,
+          "floorTrack": false,
+          "overheadHangers": 0,
+          "raisedThreshold": true,
+          "transparent": false,
+          "angle": -1.5707963267948966,
+          "hingeSide": "right",
+          "hinge": [
+            -0.42999999999999994,
+            0,
+            -0.9149999999999998
+          ],
+          "opening": [
+            2.75,
+            3.516667
+          ],
+          "effectiveOpening": [
+            2.75,
+            3.516667
+          ],
+          "returnInset": 0,
+          "wallClearance": null,
+          "parkingWall": "b-wall-17",
+          "parkingAngle": 90,
+          "leafFrameOverlap": 0.022,
+          "slidingAllowed": false,
+          "mountedOutside": false,
+          "stackSide": null,
+          "panelBounds": null
+        },
+        {
+          "id": "study",
+          "name": "书房入口",
+          "open": true,
+          "type": "hinged",
+          "frame": "narrow-full-wrap",
+          "frameFaceWidth": 0.04,
+          "floorTrack": false,
+          "overheadHangers": 0,
+          "raisedThreshold": true,
+          "transparent": false,
+          "angle": 1.5707963267948966,
+          "hingeSide": "left",
+          "hinge": [
+            -0.5700000000000001,
+            0,
+            -0.9149999999999998
+          ],
+          "opening": [
+            3.783333,
+            4.7
+          ],
+          "effectiveOpening": [
+            3.783333,
+            4.7
+          ],
+          "returnInset": 0,
+          "wallClearance": null,
+          "parkingWall": "b-wall-17",
+          "parkingAngle": 90,
+          "leafFrameOverlap": 0.022,
+          "slidingAllowed": false,
+          "mountedOutside": false,
+          "stackSide": null,
+          "panelBounds": null
+        },
+        {
+          "id": "storage",
+          "name": "储藏间入口",
+          "open": true,
+          "type": "hinged",
+          "frame": "narrow-full-wrap",
+          "frameFaceWidth": 0.04,
+          "floorTrack": false,
+          "overheadHangers": 0,
+          "raisedThreshold": true,
+          "transparent": false,
+          "angle": 1.5707963267948966,
+          "hingeSide": "left",
+          "hinge": [
+            -3.0149999999999997,
+            0,
+            -0.7300000000000002
+          ],
+          "opening": [
+            5.64697,
+            6.474242
+          ],
+          "effectiveOpening": [
+            5.64697,
+            6.474242
+          ],
+          "returnInset": 0,
+          "wallClearance": null,
+          "parkingWall": "b-wall-05",
+          "parkingAngle": 90,
+          "leafFrameOverlap": 0.022,
+          "slidingAllowed": false,
+          "mountedOutside": false,
+          "stackSide": null,
+          "panelBounds": null
+        },
+        {
+          "id": "second",
+          "name": "次卧入口",
+          "open": true,
+          "type": "hinged",
+          "frame": "narrow-full-wrap",
+          "frameFaceWidth": 0.04,
+          "floorTrack": false,
+          "overheadHangers": 0,
+          "raisedThreshold": true,
+          "transparent": false,
+          "angle": 1.5707963267948966,
+          "hingeSide": "right",
+          "hinge": [
+            -1.5299999999999996,
+            0,
+            0.615
+          ],
+          "opening": [
+            3.6,
+            4.498333
+          ],
+          "effectiveOpening": [
+            3.6,
+            4.498333
+          ],
+          "returnInset": 0,
+          "wallClearance": null,
+          "parkingWall": "b-wall-08",
+          "parkingAngle": 90,
+          "leafFrameOverlap": 0.022,
+          "slidingAllowed": false,
+          "mountedOutside": false,
+          "stackSide": null,
+          "panelBounds": null
+        },
+        {
+          "id": "master",
+          "name": "主卧门",
+          "open": true,
+          "type": "hinged",
+          "frame": "narrow-full-wrap",
+          "frameFaceWidth": 0.04,
+          "floorTrack": false,
+          "overheadHangers": 0,
+          "raisedThreshold": true,
+          "transparent": false,
+          "angle": -1.5707963267948966,
+          "hingeSide": "left",
+          "hinge": [
+            -1.6699999999999997,
+            0,
+            0.615
+          ],
+          "opening": [
+            4.925333,
+            5.774667
+          ],
+          "effectiveOpening": [
+            4.925333,
+            5.774667
+          ],
+          "returnInset": 0,
+          "wallClearance": null,
+          "parkingWall": "b-wall-08",
+          "parkingAngle": 90,
+          "leafFrameOverlap": 0.022,
+          "slidingAllowed": false,
+          "mountedOutside": false,
+          "stackSide": null,
+          "panelBounds": null
+        }
+      ],
+      "views": [
+        {
+          "id": "master",
+          "open": true,
+          "hinges": 3,
+          "linkError": 1.3877787807814457e-17,
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "morning",
+            "side": "east",
+            "reason": "matched fixed state",
+            "atlasSize": 1536,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 642012,
+            "decodedImages": 8,
+            "decodeCacheBytes": 92153856,
+            "updates": 1,
+            "reflectionBakes": 1,
+            "error": null,
+            "composeMs": 7127.79999999702,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              512,
+              256
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 167772160,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "desktop",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1536,
+              3072
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "settled",
+            "samples": 17,
+            "meter": 0.5065575771612685,
+            "target": 0.53,
+            "exposure": 2.603317408774138,
+            "targetExposure": 2.7,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.4943315945119386,
+            "limits": [
+              0.3,
+              2.7
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "camera": [
+            -2.461333,
+            1.35,
+            1.4
+          ],
+          "image": "pc-master-open.png"
+        },
+        {
+          "id": "master",
+          "open": false,
+          "hinges": 3,
+          "linkError": 1.3877787807814457e-17,
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "morning",
+            "side": "east",
+            "reason": "matched fixed state",
+            "atlasSize": 1536,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 642012,
+            "decodedImages": 10,
+            "decodeCacheBytes": 95299584,
+            "updates": 1,
+            "reflectionBakes": 2,
+            "error": null,
+            "composeMs": 7127.79999999702,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              512,
+              256
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 167772160,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "desktop",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1536,
+              3072
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "settled",
+            "samples": 18,
+            "meter": 0.44697768989491427,
+            "target": 0.53,
+            "exposure": 2.6048068398920914,
+            "targetExposure": 2.7,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.44697768989491427,
+            "limits": [
+              0.3,
+              2.7
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "camera": [
+            -2.461333,
+            1.35,
+            1.4
+          ],
+          "image": "pc-master-closed.png"
+        },
+        {
+          "id": "master",
+          "open": true,
+          "hinges": 3,
+          "linkError": 1.3877787807814457e-17,
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "morning",
+            "side": "east",
+            "reason": "matched fixed state",
+            "atlasSize": 1536,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 642012,
+            "decodedImages": 10,
+            "decodeCacheBytes": 95299584,
+            "updates": 1,
+            "reflectionBakes": 2,
+            "error": null,
+            "composeMs": 7127.79999999702,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              512,
+              256
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 167772160,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "desktop",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1536,
+              3072
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "settled",
+            "samples": 18,
+            "meter": 0.44697768989491427,
+            "target": 0.53,
+            "exposure": 2.6102656611991244,
+            "targetExposure": 2.7,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.44697768989491427,
+            "limits": [
+              0.3,
+              2.7
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "camera": [
+            -2.461333,
+            1.35,
+            1.4
+          ],
+          "image": "pc-master-open.png"
+        },
+        {
+          "id": "second",
+          "open": true,
+          "hinges": 3,
+          "linkError": 1.3877787807814457e-17,
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "morning",
+            "side": "east",
+            "reason": "matched fixed state",
+            "atlasSize": 1536,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 642012,
+            "decodedImages": 12,
+            "decodeCacheBytes": 98445312,
+            "updates": 1,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 7127.79999999702,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              512,
+              256
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 167772160,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "desktop",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1536,
+              3072
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "settled",
+            "samples": 28,
+            "meter": 0.5295328709397318,
+            "target": 0.53,
+            "exposure": 1.8398664087752745,
+            "targetExposure": 1.7724287643840642,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.5435757537923852,
+            "limits": [
+              0.3,
+              2.7
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "camera": [
+            -0.7623329999999996,
+            1.35,
+            1.4
+          ],
+          "image": "pc-second-open.png"
+        },
+        {
+          "id": "second",
+          "open": false,
+          "hinges": 3,
+          "linkError": 5.551115123125783e-17,
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "morning",
+            "side": "east",
+            "reason": "matched fixed state",
+            "atlasSize": 1536,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 642012,
+            "decodedImages": 12,
+            "decodeCacheBytes": 98445312,
+            "updates": 1,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 7127.79999999702,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              512,
+              256
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 167772160,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "desktop",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1536,
+              3072
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "settled",
+            "samples": 28,
+            "meter": 0.5295328709397318,
+            "target": 0.53,
+            "exposure": 1.8356487441745382,
+            "targetExposure": 1.7724287643840642,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.5435757537923852,
+            "limits": [
+              0.3,
+              2.7
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "camera": [
+            -0.7623329999999996,
+            1.35,
+            1.4
+          ],
+          "image": "pc-second-closed.png"
+        },
+        {
+          "id": "second",
+          "open": true,
+          "hinges": 3,
+          "linkError": 1.3877787807814457e-17,
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "morning",
+            "side": "east",
+            "reason": "matched fixed state",
+            "atlasSize": 1536,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 642012,
+            "decodedImages": 12,
+            "decodeCacheBytes": 98445312,
+            "updates": 1,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 7127.79999999702,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              512,
+              256
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 167772160,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "desktop",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1536,
+              3072
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "settled",
+            "samples": 28,
+            "meter": 0.5295328709397318,
+            "target": 0.53,
+            "exposure": 1.8316876130407047,
+            "targetExposure": 1.7724287643840642,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.5435757537923852,
+            "limits": [
+              0.3,
+              2.7
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "camera": [
+            -0.7623329999999996,
+            1.35,
+            1.4
+          ],
+          "image": "pc-second-open.png"
+        }
+      ],
+      "noWrites": true
+    },
+    {
+      "mobile": true,
+      "residence": {
+        "building": "3",
+        "floor": 18,
+        "unit": "03",
+        "apartment": "1803",
+        "address": "3-1803",
+        "catalogueConfirmed": true,
+        "mappingConfirmed": false,
+        "orientationConfirmed": false,
+        "modelFamily": "b",
+        "modelSide": "east",
+        "areaReference": 88.86,
+        "areaSampleFloor": 18,
+        "previewFamily": "b",
+        "previewSide": "east",
+        "totalFloors": 24
+      },
+      "side": {
+        "id": "east",
+        "mirrorX": -1,
+        "family": "b",
+        "canonicalWidth": 9.6,
+        "canonicalDepth": 8.6,
+        "windowSide": "east",
+        "rootScale": [
+          -1,
+          1,
+          1
+        ],
+        "siteAnchor": [
+          -23.2,
+          37.650000000000006
+        ]
+      },
+      "time": "morning",
+      "lights": false,
+      "mode": "walk",
+      "lighting": {
+        "enabled": true,
+        "ready": true,
+        "layout": "a",
+        "time": "morning",
+        "side": "east",
+        "reason": "matched fixed state",
+        "atlasSize": 1024,
+        "states": 16,
+        "architectureMeshes": 72,
+        "furnitureMeshes": 80,
+        "matchedVertices": 505314,
+        "decodedImages": 8,
+        "decodeCacheBytes": 41779200,
+        "updates": 1,
+        "reflectionBakes": 1,
+        "error": null,
+        "composeMs": 2030.4000000059605,
+        "compatible": false,
+        "transport": "authored fixed state",
+        "reflectionTextureSize": [
+          256,
+          128
+        ],
+        "irradianceBits": 16,
+        "decodeCacheBudget": 50331648,
+        "qualityProfile": "cycles-lightmap-v2",
+        "atlasProfile": "mobile",
+        "reflectionBits": 16,
+        "atlasTextureSize": [
+          1024,
+          2048
+        ],
+        "engine": "Blender 5.3 / Cycles OptiX offline bake",
+        "samples": 4096,
+        "bounces": 6,
+        "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+        "runtimePathTracing": false
+      },
+      "doors": [
+        {
+          "id": "entry",
+          "name": "入户门",
+          "open": false,
+          "type": "hinged",
+          "frame": "narrow-full-wrap",
+          "frameFaceWidth": 0.04,
+          "floorTrack": false,
+          "overheadHangers": 0,
+          "raisedThreshold": true,
+          "transparent": false,
+          "angle": 0,
+          "hingeSide": "right",
+          "hinge": [
+            3.649571000000001,
+            0,
+            -4.42
+          ],
+          "opening": [
+            -1.503571,
+            -0.503571
+          ],
+          "effectiveOpening": [
+            -1.503571,
+            -0.503571
+          ],
+          "returnInset": 0,
+          "wallClearance": null,
+          "parkingWall": "b-wall-00",
+          "parkingAngle": 180,
+          "leafFrameOverlap": 0.022,
+          "slidingAllowed": false,
+          "mountedOutside": false,
+          "stackSide": null,
+          "panelBounds": null
+        },
+        {
+          "id": "kitchen",
+          "name": "厨房入口",
+          "open": true,
+          "type": "hinged",
+          "frame": "narrow-full-wrap",
+          "frameFaceWidth": 0.04,
+          "floorTrack": false,
+          "overheadHangers": 0,
+          "raisedThreshold": true,
+          "transparent": false,
+          "angle": -3.141592653589793,
+          "hingeSide": "left",
+          "hinge": [
+            3.39,
+            0,
+            -3.3043530000000003
+          ],
+          "opening": [
+            2.867647,
+            3.819444
+          ],
+          "effectiveOpening": [
+            2.867647,
+            3.819444
+          ],
+          "returnInset": 0,
+          "wallClearance": null,
+          "parkingWall": "b-wall-13",
+          "parkingAngle": 180,
+          "leafFrameOverlap": 0.022,
+          "slidingAllowed": false,
+          "mountedOutside": false,
+          "stackSide": null,
+          "panelBounds": null
+        },
+        {
+          "id": "bath",
+          "name": "卫生间入口",
+          "open": true,
+          "type": "hinged",
+          "frame": "narrow-full-wrap",
+          "frameFaceWidth": 0.04,
+          "floorTrack": false,
+          "overheadHangers": 0,
+          "raisedThreshold": true,
+          "transparent": false,
+          "angle": -1.5707963267948966,
+          "hingeSide": "right",
+          "hinge": [
+            -0.42999999999999994,
+            0,
+            -0.9149999999999998
+          ],
+          "opening": [
+            2.75,
+            3.516667
+          ],
+          "effectiveOpening": [
+            2.75,
+            3.516667
+          ],
+          "returnInset": 0,
+          "wallClearance": null,
+          "parkingWall": "b-wall-17",
+          "parkingAngle": 90,
+          "leafFrameOverlap": 0.022,
+          "slidingAllowed": false,
+          "mountedOutside": false,
+          "stackSide": null,
+          "panelBounds": null
+        },
+        {
+          "id": "study",
+          "name": "书房入口",
+          "open": true,
+          "type": "hinged",
+          "frame": "narrow-full-wrap",
+          "frameFaceWidth": 0.04,
+          "floorTrack": false,
+          "overheadHangers": 0,
+          "raisedThreshold": true,
+          "transparent": false,
+          "angle": 1.5707963267948966,
+          "hingeSide": "left",
+          "hinge": [
+            -0.5700000000000001,
+            0,
+            -0.9149999999999998
+          ],
+          "opening": [
+            3.783333,
+            4.7
+          ],
+          "effectiveOpening": [
+            3.783333,
+            4.7
+          ],
+          "returnInset": 0,
+          "wallClearance": null,
+          "parkingWall": "b-wall-17",
+          "parkingAngle": 90,
+          "leafFrameOverlap": 0.022,
+          "slidingAllowed": false,
+          "mountedOutside": false,
+          "stackSide": null,
+          "panelBounds": null
+        },
+        {
+          "id": "storage",
+          "name": "储藏间入口",
+          "open": true,
+          "type": "hinged",
+          "frame": "narrow-full-wrap",
+          "frameFaceWidth": 0.04,
+          "floorTrack": false,
+          "overheadHangers": 0,
+          "raisedThreshold": true,
+          "transparent": false,
+          "angle": 1.5707963267948966,
+          "hingeSide": "left",
+          "hinge": [
+            -3.0149999999999997,
+            0,
+            -0.7300000000000002
+          ],
+          "opening": [
+            5.64697,
+            6.474242
+          ],
+          "effectiveOpening": [
+            5.64697,
+            6.474242
+          ],
+          "returnInset": 0,
+          "wallClearance": null,
+          "parkingWall": "b-wall-05",
+          "parkingAngle": 90,
+          "leafFrameOverlap": 0.022,
+          "slidingAllowed": false,
+          "mountedOutside": false,
+          "stackSide": null,
+          "panelBounds": null
+        },
+        {
+          "id": "second",
+          "name": "次卧入口",
+          "open": true,
+          "type": "hinged",
+          "frame": "narrow-full-wrap",
+          "frameFaceWidth": 0.04,
+          "floorTrack": false,
+          "overheadHangers": 0,
+          "raisedThreshold": true,
+          "transparent": false,
+          "angle": 1.5707963267948966,
+          "hingeSide": "right",
+          "hinge": [
+            -1.5299999999999996,
+            0,
+            0.615
+          ],
+          "opening": [
+            3.6,
+            4.498333
+          ],
+          "effectiveOpening": [
+            3.6,
+            4.498333
+          ],
+          "returnInset": 0,
+          "wallClearance": null,
+          "parkingWall": "b-wall-08",
+          "parkingAngle": 90,
+          "leafFrameOverlap": 0.022,
+          "slidingAllowed": false,
+          "mountedOutside": false,
+          "stackSide": null,
+          "panelBounds": null
+        },
+        {
+          "id": "master",
+          "name": "主卧门",
+          "open": true,
+          "type": "hinged",
+          "frame": "narrow-full-wrap",
+          "frameFaceWidth": 0.04,
+          "floorTrack": false,
+          "overheadHangers": 0,
+          "raisedThreshold": true,
+          "transparent": false,
+          "angle": -1.5707963267948966,
+          "hingeSide": "left",
+          "hinge": [
+            -1.6699999999999997,
+            0,
+            0.615
+          ],
+          "opening": [
+            4.925333,
+            5.774667
+          ],
+          "effectiveOpening": [
+            4.925333,
+            5.774667
+          ],
+          "returnInset": 0,
+          "wallClearance": null,
+          "parkingWall": "b-wall-08",
+          "parkingAngle": 90,
+          "leafFrameOverlap": 0.022,
+          "slidingAllowed": false,
+          "mountedOutside": false,
+          "stackSide": null,
+          "panelBounds": null
+        }
+      ],
+      "views": [
+        {
+          "id": "master",
+          "open": true,
+          "hinges": 3,
+          "linkError": 1.3877787807814457e-17,
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "morning",
+            "side": "east",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 505314,
+            "decodedImages": 8,
+            "decodeCacheBytes": 41779200,
+            "updates": 1,
+            "reflectionBakes": 1,
+            "error": null,
+            "composeMs": 2030.4000000059605,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "settled",
+            "samples": 16,
+            "meter": 0.5179314594959791,
+            "target": 0.53,
+            "exposure": 2.6033174087754833,
+            "targetExposure": 2.7,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.5048300484608201,
+            "limits": [
+              0.3,
+              2.7
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "camera": [
+            -2.461333,
+            1.35,
+            1.4
+          ],
+          "image": "mobile-master-open.png"
+        },
+        {
+          "id": "master",
+          "open": false,
+          "hinges": 3,
+          "linkError": 1.3877787807814457e-17,
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "morning",
+            "side": "east",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 505314,
+            "decodedImages": 10,
+            "decodeCacheBytes": 42565632,
+            "updates": 1,
+            "reflectionBakes": 2,
+            "error": null,
+            "composeMs": 2030.4000000059605,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "settled",
+            "samples": 17,
+            "meter": 0.48818938873506557,
+            "target": 0.53,
+            "exposure": 2.6062825103209857,
+            "targetExposure": 2.7,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.48818938873506557,
+            "limits": [
+              0.3,
+              2.7
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "camera": [
+            -2.461333,
+            1.35,
+            1.4
+          ],
+          "image": "mobile-master-closed.png"
+        },
+        {
+          "id": "master",
+          "open": true,
+          "hinges": 3,
+          "linkError": 1.3877787807814457e-17,
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "morning",
+            "side": "east",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 505314,
+            "decodedImages": 10,
+            "decodeCacheBytes": 42565632,
+            "updates": 1,
+            "reflectionBakes": 2,
+            "error": null,
+            "composeMs": 2030.4000000059605,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "settled",
+            "samples": 17,
+            "meter": 0.48818938873506557,
+            "target": 0.53,
+            "exposure": 2.6091582719290445,
+            "targetExposure": 2.7,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.48818938873506557,
+            "limits": [
+              0.3,
+              2.7
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "camera": [
+            -2.461333,
+            1.35,
+            1.4
+          ],
+          "image": "mobile-master-open.png"
+        },
+        {
+          "id": "second",
+          "open": true,
+          "hinges": 3,
+          "linkError": 1.3877787807814457e-17,
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "morning",
+            "side": "east",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 505314,
+            "decodedImages": 10,
+            "decodeCacheBytes": 42565632,
+            "updates": 1,
+            "reflectionBakes": 2,
+            "error": null,
+            "composeMs": 2030.4000000059605,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "settled",
+            "samples": 17,
+            "meter": 0.48818938873506557,
+            "target": 0.53,
+            "exposure": 2.6119472878916232,
+            "targetExposure": 2.7,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.48818938873506557,
+            "limits": [
+              0.3,
+              2.7
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "camera": [
+            -0.7623329999999996,
+            1.35,
+            1.4
+          ],
+          "image": "mobile-second-open.png"
+        },
+        {
+          "id": "second",
+          "open": false,
+          "hinges": 3,
+          "linkError": 5.551115123125783e-17,
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "morning",
+            "side": "east",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 505314,
+            "decodedImages": 12,
+            "decodeCacheBytes": 43352064,
+            "updates": 1,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 2030.4000000059605,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "settled",
+            "samples": 18,
+            "meter": 0.44425675819834354,
+            "target": 0.53,
+            "exposure": 2.6146760754437013,
+            "targetExposure": 2.7,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.44425675819834354,
+            "limits": [
+              0.3,
+              2.7
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "camera": [
+            -0.7623329999999996,
+            1.35,
+            1.4
+          ],
+          "image": "mobile-second-closed.png"
+        },
+        {
+          "id": "second",
+          "open": true,
+          "hinges": 3,
+          "linkError": 1.3877787807814457e-17,
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "morning",
+            "side": "east",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 505314,
+            "decodedImages": 12,
+            "decodeCacheBytes": 43352064,
+            "updates": 1,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 2030.4000000059605,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "settled",
+            "samples": 18,
+            "meter": 0.44425675819834354,
+            "target": 0.53,
+            "exposure": 2.617282871169009,
+            "targetExposure": 2.7,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.44425675819834354,
+            "limits": [
+              0.3,
+              2.7
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "camera": [
+            -0.7623329999999996,
+            1.35,
+            1.4
+          ],
+          "image": "mobile-second-open.png"
+        }
+      ],
+      "noWrites": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "result": "passed"
+}

@@ -1,5 +1,15 @@
 # Codex 续接上下文
 
+## 本轮公开验收 · 门/安装件与光照v2
+
+功能提交`55a01598d369964684b517bb01873a08b05fada8`已推main并由Actions47146243624部署成功。公开三个入口按Pages标题/只读设置命名空间转换逐字节核对，worker和inventory一致；2063个hash资源完整SHA256与体积全部匹配，共426166916解码后字节，实际响应编码正文404971615字节（这是全库验证，不是首开）。release远程及公开deployment仍640878b81259a5eceeb9f7caa5a9b27c6b33ae07。
+
+公开Chrome桌面/手机模拟六页：两镜像、正午/夜间固定光照、两档纹理与16位反射、当前档位请求、家具显隐不重组、改门兼容往返、夜晚/三维常亮、屋顶及0设置写入/0站外依赖通过。用户实际B东/3-1803/清晨关灯室内URL两设备复核，主次卧3组铰链开/关/开保持连接。B桌面/手机独立资源缓存、热开runtime网络0、已访问断网重载及门态回退通过。
+
+真正公开的夜间三维家装冷开正文（Resource Timing encodedBodySize，HTTP缓存/SW关闭，不含头）：A电脑13469689/手机7099167B；B电脑12789633/手机7114346B；C电脑11056178/手机6208601B。正文编码和每资源headers保存在quality-public-download-bytes.json，独立于报告本地gzip比较。全部原报告148文件及四宽交互核验通过；随后补入公开下载抽样表和public-downloads.json，当前报告及源数据更新另作证据提交，应用/图片/runtime字节保持。
+
+证据：validation/quality-deployment-{shells,assets}.json、lighting-profile-public.json、quality-user-url-public.json、quality-public-download-bytes.json、quality-resource-public.json、lighting-mounting-reports-public.json。模拟不称真机微信通过；后续记录提交不改变已验应用和光照数据。
+
 ## 门、安装件与高质量光照（2026-12-03）
 
 89B卧室门脱开及花洒装在玻璃上已修复：三类平开门各补三组双臂偏心铰链，原门洞、门体轨迹与贴墙开启保持；B/C花洒整套移西侧实墙，去除重复部件编号后缀后统一变换，B侧玻璃改东；C删玻璃后重建part范围。B/C阳台镜柜增加落地柜内背架，电视补柜面底座与立柱。建筑快照/门配置/原量化模型保持。76门实例1900态、208门对130000组合、76实墙射线112支撑连接通过；结构前后图26组，见quality-report/fixture-door-mounting/。

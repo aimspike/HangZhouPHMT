@@ -1,0 +1,49 @@
+{
+  "url": "https://aimspike.github.io/HangZhouPHMT/preview/main/",
+  "scenario": "家装A，西向，夜间三维；HTTP缓存关闭、Service Worker关闭的公开冷开。Resource Timing encodedBodySize，不含响应头；不同于前表同机本地gzip比较。",
+  "cases": [
+    {
+      "mobile": false,
+      "family": "a",
+      "encodedBodyBytes": 13469689,
+      "decodedBodyBytes": 19056015,
+      "requests": 55
+    },
+    {
+      "mobile": false,
+      "family": "b",
+      "encodedBodyBytes": 12789633,
+      "decodedBodyBytes": 17111882,
+      "requests": 53
+    },
+    {
+      "mobile": false,
+      "family": "c",
+      "encodedBodyBytes": 11056178,
+      "decodedBodyBytes": 15395636,
+      "requests": 52
+    },
+    {
+      "mobile": true,
+      "family": "a",
+      "encodedBodyBytes": 7099167,
+      "decodedBodyBytes": 11477252,
+      "requests": 55
+    },
+    {
+      "mobile": true,
+      "family": "b",
+      "encodedBodyBytes": 7114346,
+      "decodedBodyBytes": 10673074,
+      "requests": 53
+    },
+    {
+      "mobile": true,
+      "family": "c",
+      "encodedBodyBytes": 6208601,
+      "decodedBodyBytes": 9754244,
+      "requests": 52
+    }
+  ],
+  "result": "passed"
+}
