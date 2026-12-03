@@ -26,3 +26,9 @@
 ## 证据
 
 在线报告：`quality-report/c-redesign-debug/`。专项验证：`surface-ownership.json`、`zfighting-motion.json`、`debug-view.json`、`c-redesign.json`、`c-redesign-middle.json`、`c-redesign-scope.json`、`c-redesign-charts.json`、`c-redesign-east-charts.json`、`c-redesign-atlas.json`及资源缓存记录。浏览器/触屏/WebKit/缺扩展均为软件模拟，不能替代真机微信或持续帧率/发热验收。公开部署证据在推送后单独记录。
+
+## 公开验收
+
+功能41ecdc2d7d0f0a1cbcc2736cc1ccf8f718c85387已部署main并公开验证：三套入口按Pages隔离转换、worker/inventory逐字节一致；171变更资源全hash匹配，1372未变资源继承已验基线且inventory逐项保持。报告280文件/四宽104选择、图册104文件/四宽/21页打印与来源检查通过。89B桌面/手机两方向三维/室内8移动组合与四调试模式/几何材质恢复、触屏轻点查面通过；C四组布局/方向、夜锁、门扫掠/关闭、实黑标记、PC/手机冷/热/已访问离线缓存通过，零页面错误、站外运行依赖或设置写入。release Git与公开元数据仍640878b81259a5eceeb9f7caa5a9b27c6b33ae07。后续验收记录提交不改变已验网页、模型、照明、报告或图册字节。
+
+Windows WebKit复用进程在连续检查时曾出现按钮稳定性等待停滞；改为每户型独立浏览器进程后24组WebKit/缺扩展通过，数据中保留执行说明，不把此项当连续上下文压力通过。移动连续帧采集曾因未在同一调用中重绘而读到空画布，已修采集器并重采；报告生成额外断言每张运动图有有效亮度方差，最终280文件和实际画面均重新验过。

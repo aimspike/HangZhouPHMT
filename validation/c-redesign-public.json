@@ -1,0 +1,1597 @@
+{
+  "url": "https://aimspike.github.io/HangZhouPHMT/preview/main/",
+  "scope": "Actual WebGL metric geometry and screenshots; phone/WebKit/extension loss are simulations. Model clearances are not regulatory or measured construction claims.",
+  "cases": [
+    {
+      "spec": "pc",
+      "side": "west",
+      "captures": [
+        "pc-west-second-noon.png",
+        "pc-west-living-noon.png",
+        "pc-west-kitchen-noon.png",
+        "pc-west-bath-noon.png",
+        "pc-west-plan.png",
+        "pc-west-bath-night.png"
+      ],
+      "geometry": {
+        "sofa": {
+          "id": "living-sofa",
+          "room": "living",
+          "min": [
+            3.335,
+            0.0014999999999999996,
+            6.068
+          ],
+          "max": [
+            4.984999999999999,
+            0.9970179912503808,
+            6.914999999999999
+          ],
+          "blocking": true,
+          "frontDirection": [
+            0,
+            0,
+            -1
+          ],
+          "backSurface": {
+            "min": [
+              3.435054929619817,
+              0.5040212389882653,
+              6.658799793609514
+            ],
+            "max": [
+              3.9065014821461923,
+              0.9970179912503808,
+              6.914999999999999
+            ]
+          }
+        },
+        "toilet": {
+          "id": "toilet",
+          "room": "bath",
+          "min": [
+            0.13500000000000023,
+            0.0014999999999999996,
+            5.17
+          ],
+          "max": [
+            0.8710000000000004,
+            0.9883449987843632,
+            5.564
+          ],
+          "blocking": true,
+          "frontDirection": [
+            1,
+            0,
+            6.123233995736766e-17
+          ],
+          "backSurface": {
+            "min": [
+              0.13599954008861848,
+              0.39349740905314684,
+              5.19199810777942
+            ],
+            "max": [
+              0.285995969478859,
+              0.715503843255341,
+              5.54200189222058
+            ]
+          }
+        },
+        "shower": {
+          "id": "bath-shower",
+          "room": "bath",
+          "min": [
+            0.13500000000000023,
+            0.0015,
+            3.9850000000000003
+          ],
+          "max": [
+            1.4650000000000003,
+            2.114884008407593,
+            4.885000000000001
+          ],
+          "blocking": true,
+          "fixtureMounts": {
+            "min": [
+              0.13500000000000012,
+              1.0139958753585816,
+              4.404967389382077
+            ],
+            "max": [
+              0.1589945149207811,
+              1.0690113201141358,
+              4.459966694813304
+            ]
+          }
+        },
+        "vanity": {
+          "id": "bath-vanity",
+          "room": "bath",
+          "min": [
+            0.13500000000000023,
+            0.31,
+            5.8
+          ],
+          "max": [
+            0.5750000000000006,
+            2.1199998831748963,
+            6.45
+          ],
+          "blocking": false
+        },
+        "bed": {
+          "id": "second-bed",
+          "room": "second",
+          "min": [
+            3.335,
+            0.0015,
+            7.865
+          ],
+          "max": [
+            5.275,
+            1.1921269788742066,
+            9.065
+          ],
+          "blocking": true,
+          "headboard": {
+            "min": [
+              3.3351776218361917,
+              0.1516750648021698,
+              7.864999999999999
+            ],
+            "max": [
+              3.4448253098519714,
+              1.1921269788742066,
+              9.065
+            ],
+            "direction": [
+              -1,
+              0,
+              -6.123233995736766e-17
+            ]
+          }
+        },
+        "wardrobe": {
+          "id": "second-wardrobe",
+          "room": "second",
+          "min": [
+            3.335,
+            0.0015,
+            7.085
+          ],
+          "max": [
+            4.735,
+            2.4015000953674317,
+            7.485
+          ],
+          "blocking": true
+        },
+        "table": {
+          "id": "dining-table",
+          "room": "dining",
+          "min": [
+            1.635,
+            0.0015000000000000013,
+            4.084999999999999
+          ],
+          "max": [
+            2.1850000000000005,
+            0.7515000000000001,
+            5.135
+          ],
+          "blocking": true
+        },
+        "chairs": [
+          {
+            "id": "dining-chair-1",
+            "room": "dining",
+            "min": [
+              2.2350000000000003,
+              0.0014999999999999996,
+              4.12
+            ],
+            "max": [
+              2.6350000000000007,
+              0.7414999999999999,
+              4.5200000000000005
+            ],
+            "blocking": true,
+            "frontDirection": [
+              -1,
+              0,
+              -6.123233995736766e-17
+            ]
+          },
+          {
+            "id": "dining-chair-2",
+            "room": "dining",
+            "min": [
+              2.2350000000000003,
+              0.0014999999999999996,
+              4.7
+            ],
+            "max": [
+              2.6350000000000007,
+              0.7414999999999999,
+              5.1000000000000005
+            ],
+            "blocking": true,
+            "frontDirection": [
+              -1,
+              0,
+              -6.123233995736766e-17
+            ]
+          }
+        ],
+        "kitchen": {
+          "id": "kitchen",
+          "name": "厨房入口",
+          "open": true,
+          "type": "sliding",
+          "frame": "suspended-double-track",
+          "frameFaceWidth": 0.046,
+          "floorTrack": false,
+          "overheadHangers": 4,
+          "raisedThreshold": false,
+          "transparent": false,
+          "angle": -3.141592653589793,
+          "hingeSide": "right",
+          "hinge": [
+            1.6400000000000006,
+            0,
+            -3.144049
+          ],
+          "opening": [
+            2.060769,
+            3.183951
+          ],
+          "effectiveOpening": [
+            2.060769,
+            3.183951
+          ],
+          "returnInset": 0,
+          "wallClearance": null,
+          "parkingWall": "c-wall-08",
+          "parkingAngle": 180,
+          "leafFrameOverlap": 0.022,
+          "slidingAllowed": true,
+          "mountedOutside": true,
+          "stackSide": "right",
+          "panelBounds": [
+            {
+              "min": [
+                1.6714999999739235,
+                0.0010000486373900053,
+                -3.0260490064773555
+              ],
+              "max": [
+                1.7055000000260776,
+                2.1449999999403953,
+                -2.4724579935226436
+              ]
+            },
+            {
+              "min": [
+                1.7064999999739234,
+                0.0010000486373900053,
+                -3.0260490064773555
+              ],
+              "max": [
+                1.7405000000260775,
+                2.1449999999403953,
+                -2.4724579935226436
+              ]
+            }
+          ]
+        },
+        "bearing": {
+          "source": "原图实黑区域",
+          "sections": 17,
+          "pieces": 51,
+          "visible": false
+        },
+        "dimensions": {
+          "bedWidth": 1.1999999999999993,
+          "bedLength": 1.9400000000000004,
+          "bedSouth": 0.5500000000000007,
+          "bedNorth": 0.3799999999999999,
+          "bedFoot": 0.79,
+          "toiletFront": 0.5939999999999996,
+          "tableToSofa": 0.9329999999999998
+        },
+        "motion": [
+          {
+            "id": "kitchen",
+            "pathSteps": 25,
+            "otherDoorStates": 2500,
+            "outsideRoom": true,
+            "stackSide": "right",
+            "collisions": [],
+            "sweepEnvelopeCollisions": []
+          }
+        ],
+        "closure": [
+          {
+            "id": "entry",
+            "type": "hinged",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          },
+          {
+            "id": "kitchen",
+            "type": "sliding",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          },
+          {
+            "id": "bath",
+            "type": "hinged",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          },
+          {
+            "id": "master",
+            "type": "hinged",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          },
+          {
+            "id": "second",
+            "type": "hinged",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          }
+        ],
+        "furniture": [
+          {
+            "door": "entry",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "kitchen",
+            "type": "sliding",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "kitchen",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "bath",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "master",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "second",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          }
+        ]
+      },
+      "plan": {
+        "bearing": {
+          "source": "原图实黑区域",
+          "sections": 17,
+          "pieces": 51,
+          "visible": true
+        },
+        "label": "原图实黑区域 · 结构待核，不能据此拆墙",
+        "legend": true,
+        "redPixels": 9448
+      }
+    },
+    {
+      "spec": "pc",
+      "side": "east",
+      "captures": [
+        "pc-east-second-noon.png",
+        "pc-east-living-noon.png",
+        "pc-east-kitchen-noon.png",
+        "pc-east-bath-noon.png",
+        "pc-east-plan.png",
+        "pc-east-bath-night.png"
+      ],
+      "geometry": {
+        "sofa": {
+          "id": "living-sofa",
+          "room": "living",
+          "min": [
+            3.335,
+            0.0014999999999999996,
+            6.068
+          ],
+          "max": [
+            4.984999999999999,
+            0.9970179912503808,
+            6.914999999999999
+          ],
+          "blocking": true,
+          "frontDirection": [
+            0,
+            0,
+            -1
+          ],
+          "backSurface": {
+            "min": [
+              3.435054929619817,
+              0.5040212389882653,
+              6.658799793609514
+            ],
+            "max": [
+              3.9065014821461923,
+              0.9970179912503808,
+              6.914999999999999
+            ]
+          }
+        },
+        "toilet": {
+          "id": "toilet",
+          "room": "bath",
+          "min": [
+            0.13500000000000023,
+            0.0014999999999999996,
+            5.17
+          ],
+          "max": [
+            0.8710000000000004,
+            0.9883449987843632,
+            5.564
+          ],
+          "blocking": true,
+          "frontDirection": [
+            1,
+            0,
+            6.123233995736766e-17
+          ],
+          "backSurface": {
+            "min": [
+              0.13599954008861848,
+              0.39349740905314684,
+              5.19199810777942
+            ],
+            "max": [
+              0.285995969478859,
+              0.715503843255341,
+              5.54200189222058
+            ]
+          }
+        },
+        "shower": {
+          "id": "bath-shower",
+          "room": "bath",
+          "min": [
+            0.13500000000000023,
+            0.0015,
+            3.9850000000000003
+          ],
+          "max": [
+            1.4650000000000003,
+            2.114884008407593,
+            4.885000000000001
+          ],
+          "blocking": true,
+          "fixtureMounts": {
+            "min": [
+              0.13500000000000012,
+              1.0139958753585816,
+              4.404967389382077
+            ],
+            "max": [
+              0.1589945149207811,
+              1.0690113201141358,
+              4.459966694813304
+            ]
+          }
+        },
+        "vanity": {
+          "id": "bath-vanity",
+          "room": "bath",
+          "min": [
+            0.13500000000000023,
+            0.31,
+            5.8
+          ],
+          "max": [
+            0.5750000000000006,
+            2.1199998831748963,
+            6.45
+          ],
+          "blocking": false
+        },
+        "bed": {
+          "id": "second-bed",
+          "room": "second",
+          "min": [
+            3.335,
+            0.0015,
+            7.865
+          ],
+          "max": [
+            5.275,
+            1.1921269788742066,
+            9.065
+          ],
+          "blocking": true,
+          "headboard": {
+            "min": [
+              3.3351776218361917,
+              0.1516750648021698,
+              7.864999999999999
+            ],
+            "max": [
+              3.4448253098519714,
+              1.1921269788742066,
+              9.065
+            ],
+            "direction": [
+              -1,
+              0,
+              -6.123233995736766e-17
+            ]
+          }
+        },
+        "wardrobe": {
+          "id": "second-wardrobe",
+          "room": "second",
+          "min": [
+            3.335,
+            0.0015,
+            7.085
+          ],
+          "max": [
+            4.735,
+            2.4015000953674317,
+            7.485
+          ],
+          "blocking": true
+        },
+        "table": {
+          "id": "dining-table",
+          "room": "dining",
+          "min": [
+            1.635,
+            0.0015000000000000013,
+            4.084999999999999
+          ],
+          "max": [
+            2.1850000000000005,
+            0.7515000000000001,
+            5.135
+          ],
+          "blocking": true
+        },
+        "chairs": [
+          {
+            "id": "dining-chair-1",
+            "room": "dining",
+            "min": [
+              2.2350000000000003,
+              0.0014999999999999996,
+              4.12
+            ],
+            "max": [
+              2.6350000000000007,
+              0.7414999999999999,
+              4.5200000000000005
+            ],
+            "blocking": true,
+            "frontDirection": [
+              -1,
+              0,
+              -6.123233995736766e-17
+            ]
+          },
+          {
+            "id": "dining-chair-2",
+            "room": "dining",
+            "min": [
+              2.2350000000000003,
+              0.0014999999999999996,
+              4.7
+            ],
+            "max": [
+              2.6350000000000007,
+              0.7414999999999999,
+              5.1000000000000005
+            ],
+            "blocking": true,
+            "frontDirection": [
+              -1,
+              0,
+              -6.123233995736766e-17
+            ]
+          }
+        ],
+        "kitchen": {
+          "id": "kitchen",
+          "name": "厨房入口",
+          "open": true,
+          "type": "sliding",
+          "frame": "suspended-double-track",
+          "frameFaceWidth": 0.046,
+          "floorTrack": false,
+          "overheadHangers": 4,
+          "raisedThreshold": false,
+          "transparent": false,
+          "angle": -3.141592653589793,
+          "hingeSide": "right",
+          "hinge": [
+            -1.6400000000000006,
+            0,
+            -3.144049
+          ],
+          "opening": [
+            2.060769,
+            3.183951
+          ],
+          "effectiveOpening": [
+            2.060769,
+            3.183951
+          ],
+          "returnInset": 0,
+          "wallClearance": null,
+          "parkingWall": "c-wall-08",
+          "parkingAngle": 180,
+          "leafFrameOverlap": 0.022,
+          "slidingAllowed": true,
+          "mountedOutside": true,
+          "stackSide": "right",
+          "panelBounds": [
+            {
+              "min": [
+                -1.7055000000260776,
+                0.0010000486373900053,
+                -3.0260490064773555
+              ],
+              "max": [
+                -1.6714999999739235,
+                2.1449999999403953,
+                -2.4724579935226436
+              ]
+            },
+            {
+              "min": [
+                -1.7405000000260775,
+                0.0010000486373900053,
+                -3.0260490064773555
+              ],
+              "max": [
+                -1.7064999999739234,
+                2.1449999999403953,
+                -2.4724579935226436
+              ]
+            }
+          ]
+        },
+        "bearing": {
+          "source": "原图实黑区域",
+          "sections": 17,
+          "pieces": 51,
+          "visible": false
+        },
+        "dimensions": {
+          "bedWidth": 1.1999999999999993,
+          "bedLength": 1.9400000000000004,
+          "bedSouth": 0.5500000000000007,
+          "bedNorth": 0.3799999999999999,
+          "bedFoot": 0.79,
+          "toiletFront": 0.5939999999999996,
+          "tableToSofa": 0.9329999999999998
+        },
+        "motion": [
+          {
+            "id": "kitchen",
+            "pathSteps": 25,
+            "otherDoorStates": 2500,
+            "outsideRoom": true,
+            "stackSide": "right",
+            "collisions": [],
+            "sweepEnvelopeCollisions": []
+          }
+        ],
+        "closure": [
+          {
+            "id": "entry",
+            "type": "hinged",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          },
+          {
+            "id": "kitchen",
+            "type": "sliding",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          },
+          {
+            "id": "bath",
+            "type": "hinged",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          },
+          {
+            "id": "master",
+            "type": "hinged",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          },
+          {
+            "id": "second",
+            "type": "hinged",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          }
+        ],
+        "furniture": [
+          {
+            "door": "entry",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "kitchen",
+            "type": "sliding",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "kitchen",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "bath",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "master",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "second",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          }
+        ]
+      },
+      "plan": {
+        "bearing": {
+          "source": "原图实黑区域",
+          "sections": 17,
+          "pieces": 51,
+          "visible": true
+        },
+        "label": "原图实黑区域 · 结构待核，不能据此拆墙",
+        "legend": true,
+        "redPixels": 9448
+      }
+    },
+    {
+      "spec": "mobile",
+      "side": "west",
+      "captures": [
+        "mobile-west-second-noon.png",
+        "mobile-west-living-noon.png",
+        "mobile-west-kitchen-noon.png",
+        "mobile-west-bath-noon.png",
+        "mobile-west-plan.png",
+        "mobile-west-bath-night.png"
+      ],
+      "geometry": {
+        "sofa": {
+          "id": "living-sofa",
+          "room": "living",
+          "min": [
+            3.335,
+            0.0014999999999999996,
+            6.068
+          ],
+          "max": [
+            4.985,
+            0.9970179912503808,
+            6.914999999999999
+          ],
+          "blocking": true,
+          "frontDirection": [
+            0,
+            0,
+            -1
+          ],
+          "backSurface": {
+            "min": [
+              3.435054932531961,
+              0.5040972051080316,
+              6.658748082697912
+            ],
+            "max": [
+              3.9064007795650135,
+              0.9970179912503808,
+              6.914999999999999
+            ]
+          }
+        },
+        "toilet": {
+          "id": "toilet",
+          "room": "bath",
+          "min": [
+            0.13500000000000023,
+            0.0014999999999999996,
+            5.17
+          ],
+          "max": [
+            0.8710000000000004,
+            0.9883449987843632,
+            5.564
+          ],
+          "blocking": true,
+          "frontDirection": [
+            1,
+            0,
+            6.123233995736766e-17
+          ],
+          "backSurface": {
+            "min": [
+              0.13606692458673292,
+              0.39375338120013476,
+              5.1922265723864385
+            ],
+            "max": [
+              0.2855916462736469,
+              0.7152479009106755,
+              5.5417734276135615
+            ]
+          }
+        },
+        "shower": {
+          "id": "bath-shower",
+          "room": "bath",
+          "min": [
+            0.13500000000000023,
+            0.0015,
+            3.9850000000000003
+          ],
+          "max": [
+            1.4650000000000003,
+            2.1146620407104493,
+            4.885000000000001
+          ],
+          "blocking": true,
+          "fixtureMounts": {
+            "min": [
+              0.13500000000000012,
+              1.013986219406128,
+              4.404967389382077
+            ],
+            "max": [
+              0.1589945149207811,
+              1.0689958229064942,
+              4.459966694813304
+            ]
+          }
+        },
+        "vanity": {
+          "id": "bath-vanity",
+          "room": "bath",
+          "min": [
+            0.13500000000000023,
+            0.31,
+            5.8
+          ],
+          "max": [
+            0.5750000000000006,
+            2.1199998831748963,
+            6.45
+          ],
+          "blocking": false
+        },
+        "bed": {
+          "id": "second-bed",
+          "room": "second",
+          "min": [
+            3.335,
+            0.0015,
+            7.865
+          ],
+          "max": [
+            5.275,
+            1.1921269788742066,
+            9.065
+          ],
+          "blocking": true,
+          "headboard": {
+            "min": [
+              3.3353256201648036,
+              0.1518749042749405,
+              7.864999999999999
+            ],
+            "max": [
+              3.4446772519187165,
+              1.1921269788742066,
+              9.065
+            ],
+            "direction": [
+              -1,
+              0,
+              -6.123233995736766e-17
+            ]
+          }
+        },
+        "wardrobe": {
+          "id": "second-wardrobe",
+          "room": "second",
+          "min": [
+            3.335,
+            0.0015,
+            7.085
+          ],
+          "max": [
+            4.735,
+            2.4015000953674317,
+            7.485
+          ],
+          "blocking": true
+        },
+        "table": {
+          "id": "dining-table",
+          "room": "dining",
+          "min": [
+            1.635,
+            0.0015000000000000013,
+            4.084999999999999
+          ],
+          "max": [
+            2.1850000000000005,
+            0.7515,
+            5.135
+          ],
+          "blocking": true
+        },
+        "chairs": [
+          {
+            "id": "dining-chair-1",
+            "room": "dining",
+            "min": [
+              2.2350000000000003,
+              0.0014999999999999996,
+              4.12
+            ],
+            "max": [
+              2.6350000000000007,
+              0.7414999999999999,
+              4.5200000000000005
+            ],
+            "blocking": true,
+            "frontDirection": [
+              -1,
+              0,
+              -6.123233995736766e-17
+            ]
+          },
+          {
+            "id": "dining-chair-2",
+            "room": "dining",
+            "min": [
+              2.2350000000000003,
+              0.0014999999999999996,
+              4.7
+            ],
+            "max": [
+              2.6350000000000007,
+              0.7414999999999999,
+              5.1000000000000005
+            ],
+            "blocking": true,
+            "frontDirection": [
+              -1,
+              0,
+              -6.123233995736766e-17
+            ]
+          }
+        ],
+        "kitchen": {
+          "id": "kitchen",
+          "name": "厨房入口",
+          "open": true,
+          "type": "sliding",
+          "frame": "suspended-double-track",
+          "frameFaceWidth": 0.046,
+          "floorTrack": false,
+          "overheadHangers": 4,
+          "raisedThreshold": false,
+          "transparent": false,
+          "angle": -3.141592653589793,
+          "hingeSide": "right",
+          "hinge": [
+            1.6400000000000006,
+            0,
+            -3.144049
+          ],
+          "opening": [
+            2.060769,
+            3.183951
+          ],
+          "effectiveOpening": [
+            2.060769,
+            3.183951
+          ],
+          "returnInset": 0,
+          "wallClearance": null,
+          "parkingWall": "c-wall-08",
+          "parkingAngle": 180,
+          "leafFrameOverlap": 0.022,
+          "slidingAllowed": true,
+          "mountedOutside": true,
+          "stackSide": "right",
+          "panelBounds": [
+            {
+              "min": [
+                1.6714999999739235,
+                0.0010000486373900053,
+                -3.0260490064773555
+              ],
+              "max": [
+                1.7055000000260776,
+                2.1449999999403953,
+                -2.4724579935226436
+              ]
+            },
+            {
+              "min": [
+                1.7064999999739234,
+                0.0010000486373900053,
+                -3.0260490064773555
+              ],
+              "max": [
+                1.7405000000260775,
+                2.1449999999403953,
+                -2.4724579935226436
+              ]
+            }
+          ]
+        },
+        "bearing": {
+          "source": "原图实黑区域",
+          "sections": 17,
+          "pieces": 51,
+          "visible": false
+        },
+        "dimensions": {
+          "bedWidth": 1.1999999999999993,
+          "bedLength": 1.9400000000000004,
+          "bedSouth": 0.5500000000000007,
+          "bedNorth": 0.3799999999999999,
+          "bedFoot": 0.79,
+          "toiletFront": 0.5939999999999996,
+          "tableToSofa": 0.9329999999999998
+        },
+        "motion": [
+          {
+            "id": "kitchen",
+            "pathSteps": 25,
+            "otherDoorStates": 2500,
+            "outsideRoom": true,
+            "stackSide": "right",
+            "collisions": [],
+            "sweepEnvelopeCollisions": []
+          }
+        ],
+        "closure": [
+          {
+            "id": "entry",
+            "type": "hinged",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          },
+          {
+            "id": "kitchen",
+            "type": "sliding",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          },
+          {
+            "id": "bath",
+            "type": "hinged",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          },
+          {
+            "id": "master",
+            "type": "hinged",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          },
+          {
+            "id": "second",
+            "type": "hinged",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          }
+        ],
+        "furniture": [
+          {
+            "door": "entry",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "kitchen",
+            "type": "sliding",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "kitchen",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "bath",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "master",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "second",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          }
+        ]
+      },
+      "plan": {
+        "bearing": {
+          "source": "原图实黑区域",
+          "sections": 17,
+          "pieces": 51,
+          "visible": true
+        },
+        "label": "原图实黑区域 · 结构待核，不能据此拆墙",
+        "legend": true,
+        "redPixels": 7023
+      }
+    },
+    {
+      "spec": "mobile",
+      "side": "east",
+      "captures": [
+        "mobile-east-second-noon.png",
+        "mobile-east-living-noon.png",
+        "mobile-east-kitchen-noon.png",
+        "mobile-east-bath-noon.png",
+        "mobile-east-plan.png",
+        "mobile-east-bath-night.png"
+      ],
+      "geometry": {
+        "sofa": {
+          "id": "living-sofa",
+          "room": "living",
+          "min": [
+            3.335,
+            0.0014999999999999996,
+            6.068
+          ],
+          "max": [
+            4.985,
+            0.9970179912503808,
+            6.914999999999999
+          ],
+          "blocking": true,
+          "frontDirection": [
+            0,
+            0,
+            -1
+          ],
+          "backSurface": {
+            "min": [
+              3.435054932531961,
+              0.5040972051080316,
+              6.658748082697912
+            ],
+            "max": [
+              3.9064007795650135,
+              0.9970179912503808,
+              6.914999999999999
+            ]
+          }
+        },
+        "toilet": {
+          "id": "toilet",
+          "room": "bath",
+          "min": [
+            0.13500000000000023,
+            0.0014999999999999996,
+            5.17
+          ],
+          "max": [
+            0.8710000000000004,
+            0.9883449987843632,
+            5.564
+          ],
+          "blocking": true,
+          "frontDirection": [
+            1,
+            0,
+            6.123233995736766e-17
+          ],
+          "backSurface": {
+            "min": [
+              0.13606692458673292,
+              0.39375338120013476,
+              5.1922265723864385
+            ],
+            "max": [
+              0.2855916462736469,
+              0.7152479009106755,
+              5.5417734276135615
+            ]
+          }
+        },
+        "shower": {
+          "id": "bath-shower",
+          "room": "bath",
+          "min": [
+            0.13500000000000023,
+            0.0015,
+            3.9850000000000003
+          ],
+          "max": [
+            1.4650000000000003,
+            2.1146620407104493,
+            4.885000000000001
+          ],
+          "blocking": true,
+          "fixtureMounts": {
+            "min": [
+              0.13500000000000012,
+              1.013986219406128,
+              4.404967389382077
+            ],
+            "max": [
+              0.1589945149207811,
+              1.0689958229064942,
+              4.459966694813304
+            ]
+          }
+        },
+        "vanity": {
+          "id": "bath-vanity",
+          "room": "bath",
+          "min": [
+            0.13500000000000023,
+            0.31,
+            5.8
+          ],
+          "max": [
+            0.5750000000000006,
+            2.1199998831748963,
+            6.45
+          ],
+          "blocking": false
+        },
+        "bed": {
+          "id": "second-bed",
+          "room": "second",
+          "min": [
+            3.335,
+            0.0015,
+            7.865
+          ],
+          "max": [
+            5.275,
+            1.1921269788742066,
+            9.065
+          ],
+          "blocking": true,
+          "headboard": {
+            "min": [
+              3.3353256201648036,
+              0.1518749042749405,
+              7.864999999999999
+            ],
+            "max": [
+              3.4446772519187165,
+              1.1921269788742066,
+              9.065
+            ],
+            "direction": [
+              -1,
+              0,
+              -6.123233995736766e-17
+            ]
+          }
+        },
+        "wardrobe": {
+          "id": "second-wardrobe",
+          "room": "second",
+          "min": [
+            3.335,
+            0.0015,
+            7.085
+          ],
+          "max": [
+            4.735,
+            2.4015000953674317,
+            7.485
+          ],
+          "blocking": true
+        },
+        "table": {
+          "id": "dining-table",
+          "room": "dining",
+          "min": [
+            1.635,
+            0.0015000000000000013,
+            4.084999999999999
+          ],
+          "max": [
+            2.1850000000000005,
+            0.7515,
+            5.135
+          ],
+          "blocking": true
+        },
+        "chairs": [
+          {
+            "id": "dining-chair-1",
+            "room": "dining",
+            "min": [
+              2.2350000000000003,
+              0.0014999999999999996,
+              4.12
+            ],
+            "max": [
+              2.6350000000000007,
+              0.7414999999999999,
+              4.5200000000000005
+            ],
+            "blocking": true,
+            "frontDirection": [
+              -1,
+              0,
+              -6.123233995736766e-17
+            ]
+          },
+          {
+            "id": "dining-chair-2",
+            "room": "dining",
+            "min": [
+              2.2350000000000003,
+              0.0014999999999999996,
+              4.7
+            ],
+            "max": [
+              2.6350000000000007,
+              0.7414999999999999,
+              5.1000000000000005
+            ],
+            "blocking": true,
+            "frontDirection": [
+              -1,
+              0,
+              -6.123233995736766e-17
+            ]
+          }
+        ],
+        "kitchen": {
+          "id": "kitchen",
+          "name": "厨房入口",
+          "open": true,
+          "type": "sliding",
+          "frame": "suspended-double-track",
+          "frameFaceWidth": 0.046,
+          "floorTrack": false,
+          "overheadHangers": 4,
+          "raisedThreshold": false,
+          "transparent": false,
+          "angle": -3.141592653589793,
+          "hingeSide": "right",
+          "hinge": [
+            -1.6400000000000006,
+            0,
+            -3.144049
+          ],
+          "opening": [
+            2.060769,
+            3.183951
+          ],
+          "effectiveOpening": [
+            2.060769,
+            3.183951
+          ],
+          "returnInset": 0,
+          "wallClearance": null,
+          "parkingWall": "c-wall-08",
+          "parkingAngle": 180,
+          "leafFrameOverlap": 0.022,
+          "slidingAllowed": true,
+          "mountedOutside": true,
+          "stackSide": "right",
+          "panelBounds": [
+            {
+              "min": [
+                -1.7055000000260776,
+                0.0010000486373900053,
+                -3.0260490064773555
+              ],
+              "max": [
+                -1.6714999999739235,
+                2.1449999999403953,
+                -2.4724579935226436
+              ]
+            },
+            {
+              "min": [
+                -1.7405000000260775,
+                0.0010000486373900053,
+                -3.0260490064773555
+              ],
+              "max": [
+                -1.7064999999739234,
+                2.1449999999403953,
+                -2.4724579935226436
+              ]
+            }
+          ]
+        },
+        "bearing": {
+          "source": "原图实黑区域",
+          "sections": 17,
+          "pieces": 51,
+          "visible": false
+        },
+        "dimensions": {
+          "bedWidth": 1.1999999999999993,
+          "bedLength": 1.9400000000000004,
+          "bedSouth": 0.5500000000000007,
+          "bedNorth": 0.3799999999999999,
+          "bedFoot": 0.79,
+          "toiletFront": 0.5939999999999996,
+          "tableToSofa": 0.9329999999999998
+        },
+        "motion": [
+          {
+            "id": "kitchen",
+            "pathSteps": 25,
+            "otherDoorStates": 2500,
+            "outsideRoom": true,
+            "stackSide": "right",
+            "collisions": [],
+            "sweepEnvelopeCollisions": []
+          }
+        ],
+        "closure": [
+          {
+            "id": "entry",
+            "type": "hinged",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          },
+          {
+            "id": "kitchen",
+            "type": "sliding",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          },
+          {
+            "id": "bath",
+            "type": "hinged",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          },
+          {
+            "id": "master",
+            "type": "hinged",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          },
+          {
+            "id": "second",
+            "type": "hinged",
+            "rays": 1426,
+            "gaps": 0,
+            "examples": []
+          }
+        ],
+        "furniture": [
+          {
+            "door": "entry",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "kitchen",
+            "type": "sliding",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "kitchen",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "bath",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "master",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          },
+          {
+            "door": "second",
+            "type": "hinged",
+            "steps": 25,
+            "collisions": []
+          }
+        ]
+      },
+      "plan": {
+        "bearing": {
+          "source": "原图实黑区域",
+          "sections": 17,
+          "pieces": 51,
+          "visible": true
+        },
+        "label": "原图实黑区域 · 结构待核，不能据此拆墙",
+        "legend": true,
+        "redPixels": 7023
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "result": "passed"
+}

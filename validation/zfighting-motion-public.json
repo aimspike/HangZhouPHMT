@@ -1,0 +1,597 @@
+{
+  "url": "https://aimspike.github.io/HangZhouPHMT/preview/main/",
+  "scope": "Actual browser WebGL, real mouse drag/release and keyboard translation. Floor/window/wall architecture audit in full height and clipped 3D; Float32 slivers <=2 micrometres reported separately. Simulated devices, not physical phones.",
+  "cases": [
+    {
+      "spec": "pc",
+      "family": "b",
+      "side": "west",
+      "view": "orbit",
+      "frames": [
+        "pc-b-west-orbit-original-still-0.webp",
+        "pc-b-west-orbit-original-still-1.webp",
+        "pc-b-west-orbit-original-still-2.webp",
+        "pc-b-west-orbit-original-still-3.webp",
+        "pc-b-west-orbit-fixed-still-0.webp",
+        "pc-b-west-orbit-fixed-still-1.webp",
+        "pc-b-west-orbit-fixed-still-2.webp",
+        "pc-b-west-orbit-fixed-still-3.webp",
+        "pc-b-west-orbit-drag-0.webp",
+        "pc-b-west-orbit-drag-2.webp",
+        "pc-b-west-orbit-drag-4.webp",
+        "pc-b-west-orbit-drag-6.webp",
+        "pc-b-west-orbit-released-0.webp",
+        "pc-b-west-orbit-released-1.webp",
+        "pc-b-west-orbit-released-2.webp",
+        "pc-b-west-orbit-released-3.webp"
+      ],
+      "before": {
+        "total": 314.1454013585196,
+        "overlapArea": 0.6927086019978982,
+        "pairs": 547,
+        "roundingSlivers": 1,
+        "roundingArea": 5.245192986613745e-7
+      },
+      "after": {
+        "total": 313.4532595633958,
+        "overlapArea": 0,
+        "pairs": 0,
+        "roundingSlivers": 7,
+        "roundingArea": 0.0000024188829335081152
+      },
+      "sourceRestored": true,
+      "motion": {
+        "input": "mouse drag, release",
+        "lightingUnchanged": true,
+        "exposureHeld": true,
+        "cacheReused": true,
+        "start": {
+          "camera": [
+            8.023309917236116,
+            13.331046964181363,
+            13.506365225454065
+          ],
+          "angles": [
+            0,
+            -0.08
+          ],
+          "updates": 1,
+          "exposure": 0.5751994793913394,
+          "buildMs": 19.399999991059303
+        },
+        "end": {
+          "camera": [
+            13.866014750871924,
+            11.479614379981932,
+            10.502298914579152
+          ],
+          "angles": [
+            0,
+            -0.08
+          ],
+          "updates": 1,
+          "exposure": 0.5751994793913394,
+          "surfaces": {
+            "repairs": 258,
+            "removedArea": 0.6921424628281013,
+            "inputTriangles": 1964,
+            "outputTriangles": 2579,
+            "buildMs": 19.399999991059303,
+            "meshes": 62,
+            "sourceGeometryUnchanged": true,
+            "attributeInterpolation": true
+          }
+        }
+      }
+    },
+    {
+      "spec": "pc",
+      "family": "b",
+      "side": "west",
+      "view": "walk",
+      "frames": [
+        "pc-b-west-walk-original-still-0.webp",
+        "pc-b-west-walk-original-still-1.webp",
+        "pc-b-west-walk-original-still-2.webp",
+        "pc-b-west-walk-original-still-3.webp",
+        "pc-b-west-walk-fixed-still-0.webp",
+        "pc-b-west-walk-fixed-still-1.webp",
+        "pc-b-west-walk-fixed-still-2.webp",
+        "pc-b-west-walk-fixed-still-3.webp",
+        "pc-b-west-walk-drag-0.webp",
+        "pc-b-west-walk-drag-2.webp",
+        "pc-b-west-walk-drag-4.webp",
+        "pc-b-west-walk-drag-6.webp",
+        "pc-b-west-walk-released-0.webp",
+        "pc-b-west-walk-released-1.webp",
+        "pc-b-west-walk-released-2.webp",
+        "pc-b-west-walk-released-3.webp"
+      ],
+      "before": {
+        "total": 734.866441894426,
+        "overlapArea": 0.8240876278413267,
+        "pairs": 665,
+        "roundingSlivers": 1,
+        "roundingArea": 0.000001411433737885659
+      },
+      "after": {
+        "total": 734.042352100348,
+        "overlapArea": 0,
+        "pairs": 0,
+        "roundingSlivers": 7,
+        "roundingArea": 0.0000033057973727323997
+      },
+      "sourceRestored": true,
+      "motion": {
+        "input": "mouse drag, release, KeyD translation",
+        "lightingUnchanged": true,
+        "exposureHeld": true,
+        "cacheReused": true,
+        "start": {
+          "camera": [
+            -2.2,
+            1.5,
+            0.40000000000000036
+          ],
+          "angles": [
+            2.0152155366959956,
+            -0.2
+          ],
+          "updates": 2,
+          "exposure": 1.707137148590183,
+          "buildMs": 20.799999997019768
+        },
+        "end": {
+          "camera": [
+            -2.5253667309203105,
+            1.5,
+            -0.012021225679248414
+          ],
+          "angles": [
+            2.239215536695996,
+            -0.13599999999999995
+          ],
+          "updates": 2,
+          "exposure": 1.707137148590183,
+          "surfaces": {
+            "repairs": 302,
+            "removedArea": 0.8240907790532838,
+            "inputTriangles": 2776,
+            "outputTriangles": 3537,
+            "buildMs": 20.799999997019768,
+            "meshes": 61,
+            "sourceGeometryUnchanged": true,
+            "attributeInterpolation": true
+          }
+        }
+      }
+    },
+    {
+      "spec": "pc",
+      "family": "b",
+      "side": "east",
+      "view": "orbit",
+      "frames": [
+        "pc-b-east-orbit-original-still-0.webp",
+        "pc-b-east-orbit-original-still-1.webp",
+        "pc-b-east-orbit-original-still-2.webp",
+        "pc-b-east-orbit-original-still-3.webp",
+        "pc-b-east-orbit-fixed-still-0.webp",
+        "pc-b-east-orbit-fixed-still-1.webp",
+        "pc-b-east-orbit-fixed-still-2.webp",
+        "pc-b-east-orbit-fixed-still-3.webp",
+        "pc-b-east-orbit-drag-0.webp",
+        "pc-b-east-orbit-drag-2.webp",
+        "pc-b-east-orbit-drag-4.webp",
+        "pc-b-east-orbit-drag-6.webp",
+        "pc-b-east-orbit-released-0.webp",
+        "pc-b-east-orbit-released-1.webp",
+        "pc-b-east-orbit-released-2.webp",
+        "pc-b-east-orbit-released-3.webp"
+      ],
+      "before": {
+        "total": 314.1454013585196,
+        "overlapArea": 0.6927086019978982,
+        "pairs": 547,
+        "roundingSlivers": 1,
+        "roundingArea": 5.245192986613745e-7
+      },
+      "after": {
+        "total": 313.4532595633958,
+        "overlapArea": 0,
+        "pairs": 0,
+        "roundingSlivers": 7,
+        "roundingArea": 0.0000024188829335081152
+      },
+      "sourceRestored": true,
+      "motion": {
+        "input": "mouse drag, release",
+        "lightingUnchanged": true,
+        "exposureHeld": true,
+        "cacheReused": true,
+        "start": {
+          "camera": [
+            6.760465441638045,
+            14.485804923765507,
+            14.726451902330348
+          ],
+          "angles": [
+            -2.239215536695996,
+            -0.13599999999999995
+          ],
+          "updates": 3,
+          "exposure": 0.6069548417841404,
+          "buildMs": 17.5
+        },
+        "end": {
+          "camera": [
+            13.127158602434521,
+            12.46163124436197,
+            11.403451962616167
+          ],
+          "angles": [
+            -2.239215536695996,
+            -0.13599999999999995
+          ],
+          "updates": 3,
+          "exposure": 0.6069548417841404,
+          "surfaces": {
+            "repairs": 258,
+            "removedArea": 0.6921424628281013,
+            "inputTriangles": 1964,
+            "outputTriangles": 2579,
+            "buildMs": 17.5,
+            "meshes": 62,
+            "sourceGeometryUnchanged": true,
+            "attributeInterpolation": true
+          }
+        }
+      }
+    },
+    {
+      "spec": "pc",
+      "family": "b",
+      "side": "east",
+      "view": "walk",
+      "frames": [
+        "pc-b-east-walk-original-still-0.webp",
+        "pc-b-east-walk-original-still-1.webp",
+        "pc-b-east-walk-original-still-2.webp",
+        "pc-b-east-walk-original-still-3.webp",
+        "pc-b-east-walk-fixed-still-0.webp",
+        "pc-b-east-walk-fixed-still-1.webp",
+        "pc-b-east-walk-fixed-still-2.webp",
+        "pc-b-east-walk-fixed-still-3.webp",
+        "pc-b-east-walk-drag-0.webp",
+        "pc-b-east-walk-drag-2.webp",
+        "pc-b-east-walk-drag-4.webp",
+        "pc-b-east-walk-drag-6.webp",
+        "pc-b-east-walk-released-0.webp",
+        "pc-b-east-walk-released-1.webp",
+        "pc-b-east-walk-released-2.webp",
+        "pc-b-east-walk-released-3.webp"
+      ],
+      "before": {
+        "total": 734.866441894426,
+        "overlapArea": 0.8240876278413267,
+        "pairs": 665,
+        "roundingSlivers": 1,
+        "roundingArea": 0.000001411433737885659
+      },
+      "after": {
+        "total": 734.042352100348,
+        "overlapArea": 0,
+        "pairs": 0,
+        "roundingSlivers": 7,
+        "roundingArea": 0.0000033057973727323997
+      },
+      "sourceRestored": true,
+      "motion": {
+        "input": "mouse drag, release, KeyD translation",
+        "lightingUnchanged": true,
+        "exposureHeld": true,
+        "cacheReused": true,
+        "start": {
+          "camera": [
+            2.2,
+            1.5,
+            0.40000000000000036
+          ],
+          "angles": [
+            -2.0152155366959956,
+            -0.2
+          ],
+          "updates": 4,
+          "exposure": 1.7073596025349784,
+          "buildMs": 17.400000005960464
+        },
+        "end": {
+          "camera": [
+            2.0916426554396743,
+            1.5,
+            0.8836093939118946
+          ],
+          "angles": [
+            -1.7912155366959954,
+            -0.13599999999999995
+          ],
+          "updates": 4,
+          "exposure": 1.7073596025349784,
+          "surfaces": {
+            "repairs": 302,
+            "removedArea": 0.8240907790532838,
+            "inputTriangles": 2776,
+            "outputTriangles": 3537,
+            "buildMs": 17.400000005960464,
+            "meshes": 61,
+            "sourceGeometryUnchanged": true,
+            "attributeInterpolation": true
+          }
+        }
+      }
+    },
+    {
+      "spec": "mobile",
+      "family": "b",
+      "side": "west",
+      "view": "orbit",
+      "frames": [],
+      "before": {
+        "total": 314.1454013585196,
+        "overlapArea": 0.6927086019978982,
+        "pairs": 547,
+        "roundingSlivers": 1,
+        "roundingArea": 5.245192986613745e-7
+      },
+      "after": {
+        "total": 313.4532595633958,
+        "overlapArea": 0,
+        "pairs": 0,
+        "roundingSlivers": 7,
+        "roundingArea": 0.0000024188829335081152
+      },
+      "sourceRestored": true,
+      "motion": {
+        "input": "mouse drag, release",
+        "lightingUnchanged": true,
+        "exposureHeld": true,
+        "cacheReused": true,
+        "start": {
+          "camera": [
+            8.014763362926404,
+            15.142356143807858,
+            15.413006467166163
+          ],
+          "angles": [
+            0,
+            -0.08
+          ],
+          "updates": 1,
+          "exposure": 0.587914341450558,
+          "buildMs": 19.599999994039536
+        },
+        "end": {
+          "camera": [
+            19.03719995416319,
+            11.048337898840778,
+            6.5202284499708405
+          ],
+          "angles": [
+            0,
+            -0.08
+          ],
+          "updates": 1,
+          "exposure": 0.587914341450558,
+          "surfaces": {
+            "repairs": 258,
+            "removedArea": 0.6921424628281013,
+            "inputTriangles": 1964,
+            "outputTriangles": 2579,
+            "buildMs": 19.599999994039536,
+            "meshes": 62,
+            "sourceGeometryUnchanged": true,
+            "attributeInterpolation": true
+          }
+        }
+      }
+    },
+    {
+      "spec": "mobile",
+      "family": "b",
+      "side": "west",
+      "view": "walk",
+      "frames": [],
+      "before": {
+        "total": 734.866441894426,
+        "overlapArea": 0.8240876278413267,
+        "pairs": 665,
+        "roundingSlivers": 1,
+        "roundingArea": 0.000001411433737885659
+      },
+      "after": {
+        "total": 734.042352100348,
+        "overlapArea": 0,
+        "pairs": 0,
+        "roundingSlivers": 7,
+        "roundingArea": 0.0000033057973727323997
+      },
+      "sourceRestored": true,
+      "motion": {
+        "input": "mouse drag, release, KeyD translation",
+        "lightingUnchanged": true,
+        "exposureHeld": true,
+        "cacheReused": true,
+        "start": {
+          "camera": [
+            -2.2,
+            1.5,
+            0.40000000000000036
+          ],
+          "angles": [
+            2.0152155366959956,
+            -0.2
+          ],
+          "updates": 2,
+          "exposure": 1.5941683500955606,
+          "buildMs": 22.5
+        },
+        "end": {
+          "camera": [
+            -2.5253667309203114,
+            1.5,
+            -0.012021225679248335
+          ],
+          "angles": [
+            2.239215536695996,
+            -0.13599999999999995
+          ],
+          "updates": 2,
+          "exposure": 1.5941683500955606,
+          "surfaces": {
+            "repairs": 302,
+            "removedArea": 0.8240907790532838,
+            "inputTriangles": 2776,
+            "outputTriangles": 3537,
+            "buildMs": 22.5,
+            "meshes": 61,
+            "sourceGeometryUnchanged": true,
+            "attributeInterpolation": true
+          }
+        }
+      }
+    },
+    {
+      "spec": "mobile",
+      "family": "b",
+      "side": "east",
+      "view": "orbit",
+      "frames": [],
+      "before": {
+        "total": 314.1454013585196,
+        "overlapArea": 0.6927086019978982,
+        "pairs": 547,
+        "roundingSlivers": 1,
+        "roundingArea": 5.245192986613745e-7
+      },
+      "after": {
+        "total": 313.4532595633958,
+        "overlapArea": 0,
+        "pairs": 0,
+        "roundingSlivers": 7,
+        "roundingArea": 0.0000024188829335081152
+      },
+      "sourceRestored": true,
+      "motion": {
+        "input": "mouse drag, release",
+        "lightingUnchanged": true,
+        "exposureHeld": true,
+        "cacheReused": true,
+        "start": {
+          "camera": [
+            9.870051787867203,
+            14.600963808304618,
+            14.830397531570917
+          ],
+          "angles": [
+            -2.239215536695996,
+            -0.13599999999999995
+          ],
+          "updates": 3,
+          "exposure": 0.5581045593705432,
+          "buildMs": 17.200000002980232
+        },
+        "end": {
+          "camera": [
+            19.87235424109282,
+            10.473946570051691,
+            4.669659548296428
+          ],
+          "angles": [
+            -2.239215536695996,
+            -0.13599999999999995
+          ],
+          "updates": 3,
+          "exposure": 0.5581045593705432,
+          "surfaces": {
+            "repairs": 258,
+            "removedArea": 0.6921424628281013,
+            "inputTriangles": 1964,
+            "outputTriangles": 2579,
+            "buildMs": 17.200000002980232,
+            "meshes": 62,
+            "sourceGeometryUnchanged": true,
+            "attributeInterpolation": true
+          }
+        }
+      }
+    },
+    {
+      "spec": "mobile",
+      "family": "b",
+      "side": "east",
+      "view": "walk",
+      "frames": [],
+      "before": {
+        "total": 734.866441894426,
+        "overlapArea": 0.8240876278413267,
+        "pairs": 665,
+        "roundingSlivers": 1,
+        "roundingArea": 0.000001411433737885659
+      },
+      "after": {
+        "total": 734.042352100348,
+        "overlapArea": 0,
+        "pairs": 0,
+        "roundingSlivers": 7,
+        "roundingArea": 0.0000033057973727323997
+      },
+      "sourceRestored": true,
+      "motion": {
+        "input": "mouse drag, release, KeyD translation",
+        "lightingUnchanged": true,
+        "exposureHeld": true,
+        "cacheReused": true,
+        "start": {
+          "camera": [
+            2.2,
+            1.5,
+            0.40000000000000036
+          ],
+          "angles": [
+            -2.0152155366959956,
+            -0.2
+          ],
+          "updates": 4,
+          "exposure": 1.609073659897942,
+          "buildMs": 16.799999997019768
+        },
+        "end": {
+          "camera": [
+            2.0852529391467427,
+            1.5,
+            0.9121273207421587
+          ],
+          "angles": [
+            -1.7912155366959954,
+            -0.13599999999999995
+          ],
+          "updates": 4,
+          "exposure": 1.609073659897942,
+          "surfaces": {
+            "repairs": 302,
+            "removedArea": 0.8240907790532838,
+            "inputTriangles": 2776,
+            "outputTriangles": 3537,
+            "buildMs": 16.799999997019768,
+            "meshes": 61,
+            "sourceGeometryUnchanged": true,
+            "attributeInterpolation": true
+          }
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "result": "passed"
+}
