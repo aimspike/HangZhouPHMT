@@ -2,6 +2,8 @@
 
 后续修复：用户追加要求处理P0—P1及移动镜头闪烁，AUD-09已修复并通过main公开验收（功能48cb2b3 / 部署9b109b0）；验证明细见[TodoList](TODO.md)及[P1修复与移动复核](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/p1-lighting-motion/)。下文保留05ab15e基线的原始问题和证据，AUD-10—12仍为P2。
 
+2026-12-03追加：AUD-10手机横屏适配已修复并公开验收（main f4acfbb）；楼栋/小区入口与缩放独立，真实＋不再误切场景，见[TodoList](TODO.md)。原审计的误点截图保留作为修复前证据，AUD-11/12仍独立跟踪。
+
 结论：确认4项未解决事项，已加入[TodoList](TODO.md)。本轮只审计、记录及提交main报告，不修改应用、模型、原始烘焙或照明数值，不推进release。
 
 [完整在线报告与可筛选图册](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/audit-20261202/) · [本地HTML](../docs/quality-report/audit-20261202/index.html) · [问题与图册数据](../docs/quality-report/audit-20261202/audit-data.json) · [全部文件SHA-256](../docs/quality-report/audit-20261202/manifest.json)

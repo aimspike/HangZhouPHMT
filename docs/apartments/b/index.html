@@ -52,6 +52,26 @@ body[data-mode=walk] .brand,body[data-mode=walk] .selection{background:#ffffffeb
 .residence-fields .finish-room{min-width:0;min-height:36px;margin:0;padding:5px 6px}
 @media(max-width:760px),(pointer:coarse){.residence-fields .finish-room{min-height:40px}}
 </style>
+<style>
+/* Keep scene navigation above the zoom toolbar, including landscape safe areas. */
+@media(max-height:520px) and (orientation:landscape){
+ :root{--safe-left:env(safe-area-inset-left,0px);--safe-right:env(safe-area-inset-right,0px);--landscape-edge:12px;--landscape-target:44px;--landscape-tools-height:54px}
+ .topbar{left:calc(var(--landscape-edge) + var(--safe-left));right:calc(var(--landscape-edge) + var(--safe-right))}
+ .timebar,.decor-shortcut{left:calc(var(--landscape-edge) + var(--safe-left))}
+ .decor-shortcut{top:calc(127px + var(--safe-top))}
+ .time-buttons button,.decor-shortcut button{min-height:var(--landscape-target)}
+ .light-shortcut{right:calc(var(--landscape-edge) + var(--safe-right))}
+ .main-light-switch{min-height:var(--landscape-target)}
+ body[data-mode=walk] .decor-shortcut{left:auto;right:calc(var(--landscape-edge) + var(--safe-right))}
+ .bottombar{left:calc(var(--landscape-edge) + var(--safe-left));right:calc(var(--landscape-edge) + var(--safe-right));bottom:calc(var(--landscape-edge) + var(--safe-bottom))}
+ .bottom-tools .icon{width:var(--landscape-target);height:var(--landscape-target)}
+ .building-action{top:auto;right:calc(var(--landscape-edge) + var(--safe-right));bottom:calc(var(--landscape-edge) + var(--safe-bottom) + var(--landscape-tools-height) + 8px);flex-direction:row;gap:8px}
+ .building-action button{min-height:var(--landscape-target)}
+ .walkpad{left:calc(var(--landscape-edge) + var(--safe-left));bottom:calc(20px + var(--safe-bottom))}
+ .bearing-legend{left:calc(var(--landscape-edge) + var(--safe-left));bottom:calc(19px + var(--safe-bottom))}
+ .sidebar{right:calc(10px + var(--safe-right));bottom:calc(10px + var(--safe-bottom));max-height:calc(var(--app-height) - 80px - var(--safe-top) - var(--safe-bottom))}
+}
+</style>
 </head>
 <body data-mode="orbit">
 <main id="viewport" aria-label="89-B 三维户型模型"><div class="loading" id="loading">正在构建模型…</div></main>
