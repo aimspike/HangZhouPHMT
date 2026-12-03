@@ -1,5 +1,13 @@
 # 发布信息
 
+## 默认家装、65C通路与89B侧墙（2026-12-03）
+
+功能`990d903faab5cc18d04e1760bc066917a6471ab9`已部署[main测试页](https://aimspike.github.io/HangZhouPHMT/preview/main/)。无明确装修选择时默认家装A；显式毛坯与有效旧选择按规则恢复，保存账号继续暂停。65C沙发移至两卧室门之间，主要连续路线最窄约0.918m；89B按W01第9页补回b-wall-09实墙，平台外沿仍开放，当前图册REV04同步。见[前后画面报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/sofa-wall-20261203/)及[完整修复记录](SOFA_WALL_DEFAULT_20261203.md)。
+
+本地16组几何/两镜像、160灯态、14启动组合、40移动镜头与松手、36兼容照明状态、9横屏命中和16隐藏家具状态通过。B建筑与毛坯/装修全量、C仅装修重新烘焙；A室内和C毛坯保持。1543资源/40模型、13,320量化边缘、11项Pages装配和21页PDF/18图/6CAD通过。
+
+公开3 shell按Pages隔离变换一致，inventory/worker一致，1543资源108,661,895字节全hash匹配；14启动、4组PC/手机画面与墙遮挡、6组冷/热/已访问离线缓存通过，0页面错误/站外依赖/设置写入。报告16文件、图册104文件及四宽/18图字体检查通过。默认家装冷开HTML+runtime的Resource Timing压缩响应体：桌面A/B/C约8.156/7.961/7.121 MiB，手机约6.373/6.347/5.526 MiB；不含请求/TLS开销，不代表加载秒数或真机性能。证据`validation/sofa-wall-*.json`、`default-decor.json`。release Git及公开元数据仍`640878b81259a5eceeb9f7caa5a9b27c6b33ae07`；后续验收记录不改变已验应用/模型/烘焙/图册/报告字节。手机/WebKit均为模拟。
+
 ## 手机横屏AUD-10 main验证（2026-12-03）
 
 功能`f4acfbbc3bcfa05e969c86aa321ac2ac843c2217`已部署[main测试页](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)。横屏将整栋/小区入口横排放在缩放工具上方，最小间距8px，时段/快捷/灯控/场景与缩放触控高度44px；左右/底部safe-area、短可视高度方向键与装修快捷避让、设置面板适配。仅主模板CSS与A/B/C三shell改变，1543个runtime、worker/inventory、模型/烘焙不改，无需重新烘焙。
