@@ -1,0 +1,4820 @@
+{
+  "stage": "after",
+  "encoding": "gzip level 6 for HTML/JS/JSON/SVG, actual PNG and binary bodies; server sent-body log, HTTP cache disabled; headers excluded",
+  "cases": [
+    {
+      "family": "a",
+      "mobile": false,
+      "scene": "orbit-night",
+      "cold": {
+        "bodyBytes": 13526493,
+        "sourceBytes": 19060191,
+        "requests": 56,
+        "resources": [
+          {
+            "path": "/docs/?decor=a&side=west&time=night&mode=orbit",
+            "wire": 52317,
+            "raw": 186807,
+            "gzip": true
+          },
+          {
+            "path": "/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-environment-83f469459309c25d3754.json",
+            "wire": 7256,
+            "raw": 34773,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/common-f6cd18a679785b3aab69.js",
+            "wire": 99027,
+            "raw": 336682,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/plan-layout-1109cf0364a7ff1226cb.json",
+            "wire": 2621,
+            "raw": 7047,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/wall-junctions-3224e0f1bb0857998342.json",
+            "wire": 360,
+            "raw": 1399,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/static-lighting-9f75d85e4e1fc1bbe5a1.json",
+            "wire": 19235,
+            "raw": 127893,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/apartment-74234e98afe7498fb5da.json",
+            "wire": 24,
+            "raw": 4,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/east-solar-42556b4360157b56aa0f.json",
+            "wire": 3961,
+            "raw": 11876,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/baked-lighting-8b36e6fb2bc33e2226ac.json",
+            "wire": 7048,
+            "raw": 25176,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-coffee-high-a7137012b58680453751.bin",
+            "wire": 22094,
+            "raw": 22094,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-console-high-4479d29d03318901e0da.bin",
+            "wire": 31541,
+            "raw": 31541,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-sofa-high-66707e842af75d29f315.bin",
+            "wire": 421439,
+            "raw": 421439,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-dining-table-high-8113831101a5fd6f8b09.bin",
+            "wire": 21300,
+            "raw": 21300,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-chair-high-8807c9141cbddf89d1ea.bin",
+            "wire": 78983,
+            "raw": 78983,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-pendant-high-fdbe90532b1a74dd6193.bin",
+            "wire": 36526,
+            "raw": 36526,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-bed-high-f3c720016a55e7e49c82.bin",
+            "wire": 116753,
+            "raw": 116753,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-bed-high-66dcd95f4a03eddd6f4c.bin",
+            "wire": 117576,
+            "raw": 117576,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/furniture-a-high-bba607551588cff3a8f8.json",
+            "wire": 180092,
+            "raw": 4712675,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-master-wardrobe-high-d717ed97ef80fbb6001a.bin",
+            "wire": 34645,
+            "raw": 34645,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-wardrobe-high-fc90b50b4524784cd444.bin",
+            "wire": 31729,
+            "raw": 31729,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-sideboard-high-cf106e96a6f411e37808.bin",
+            "wire": 26159,
+            "raw": 26159,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-fridge-high-bfac03c7aa9b1534c170.bin",
+            "wire": 35647,
+            "raw": 35647,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-east-high-ab7fab4cf1500f046819.bin",
+            "wire": 135203,
+            "raw": 135203,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-north-high-f65451500b186aed6031.bin",
+            "wire": 189571,
+            "raw": 189571,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-study-desk-high-80e03c6b7b72370f7848.bin",
+            "wire": 13689,
+            "raw": 13689,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-vanity-high-c8f961682a3c313a79d8.bin",
+            "wire": 78904,
+            "raw": 78904,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-toilet-high-bcaf832a855d05448676.bin",
+            "wire": 85279,
+            "raw": 85279,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-shower-high-30b49a6c10bca34cb778.bin",
+            "wire": 99553,
+            "raw": 99553,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-laundry-stack-high-f2e61c9fca5c88fcec19.bin",
+            "wire": 93463,
+            "raw": 93463,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-balcony-vanity-high-0789cc4cd6289bfeda8e.bin",
+            "wire": 87937,
+            "raw": 87937,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-340430ac90d61e6cc9d2.jpg",
+            "wire": 173206,
+            "raw": 173206,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2ff190b4d47e4672281a.jpg",
+            "wire": 279062,
+            "raw": 279062,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-8cc38aab6ecbc51aa995.jpg",
+            "wire": 159674,
+            "raw": 159674,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-bd53520796bcf3136e39.jpg",
+            "wire": 175898,
+            "raw": 175898,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-c51f7f770a730083e459.jpg",
+            "wire": 46299,
+            "raw": 46299,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-e5966e9224534171c842.jpg",
+            "wire": 100367,
+            "raw": 100367,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-717867087a52bb1024ad.jpg",
+            "wire": 138844,
+            "raw": 138844,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-21233c3cab3bb2df29db.jpg",
+            "wire": 288620,
+            "raw": 288620,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-f5d4d3981f295eb597b4.jpg",
+            "wire": 64216,
+            "raw": 64216,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-99d0665af72c64b77241.jpg",
+            "wire": 56261,
+            "raw": 56261,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-fedf2652cc3e3017a738.jpg",
+            "wire": 49178,
+            "raw": 49178,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-30aa14df97b6bce7a914.jpg",
+            "wire": 130217,
+            "raw": 130217,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-7eb96c13b0a85cace3ef.jpg",
+            "wire": 12972,
+            "raw": 12972,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2e974f30ac1f63547930.png",
+            "wire": 525239,
+            "raw": 525239,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-e55da4145297fbb7eec0.png",
+            "wire": 3446181,
+            "raw": 3446181,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-be4e101bcac3b7a4bc1d.png",
+            "wire": 4110955,
+            "raw": 4110955,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-6632f95429566ede9ec6.png",
+            "wire": 591364,
+            "raw": 591364,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-55fd44cc5daec2fdc132.png",
+            "wire": 167759,
+            "raw": 167759,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-e5a4e7ad67ab50e680d3.png",
+            "wire": 725171,
+            "raw": 725171,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 52317,
+        "requests": 1,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "night",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1536,
+          "states": 16,
+          "architectureMeshes": 73,
+          "furnitureMeshes": 136,
+          "matchedVertices": 882516,
+          "decodedImages": 6,
+          "decodeCacheBytes": 90943488,
+          "updates": 1,
+          "reflectionBakes": 0,
+          "error": null,
+          "composeMs": 2091.2000000029802,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "irradianceBits": 16,
+          "decodeCacheBudget": 167772160,
+          "qualityProfile": "cycles-lightmap-v2",
+          "atlasProfile": "desktop",
+          "reflectionBits": 16,
+          "atlasTextureSize": [
+            1536,
+            3072
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 4096,
+          "bounces": 6,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 35,
+          "bytes": 7627649,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "a",
+      "mobile": false,
+      "scene": "walk-noon",
+      "cold": {
+        "bodyBytes": 11952957,
+        "sourceBytes": 17486655,
+        "requests": 58,
+        "resources": [
+          {
+            "path": "/docs/?decor=a&side=west&time=noon&mode=walk&lights=0",
+            "wire": 52317,
+            "raw": 186807,
+            "gzip": true
+          },
+          {
+            "path": "/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-environment-83f469459309c25d3754.json",
+            "wire": 7256,
+            "raw": 34773,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/common-f6cd18a679785b3aab69.js",
+            "wire": 99027,
+            "raw": 336682,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/plan-layout-1109cf0364a7ff1226cb.json",
+            "wire": 2621,
+            "raw": 7047,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/wall-junctions-3224e0f1bb0857998342.json",
+            "wire": 360,
+            "raw": 1399,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/apartment-74234e98afe7498fb5da.json",
+            "wire": 24,
+            "raw": 4,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/static-lighting-9f75d85e4e1fc1bbe5a1.json",
+            "wire": 19235,
+            "raw": 127893,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/east-solar-42556b4360157b56aa0f.json",
+            "wire": 3961,
+            "raw": 11876,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/baked-lighting-8b36e6fb2bc33e2226ac.json",
+            "wire": 7048,
+            "raw": 25176,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-console-high-4479d29d03318901e0da.bin",
+            "wire": 31541,
+            "raw": 31541,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-coffee-high-a7137012b58680453751.bin",
+            "wire": 22094,
+            "raw": 22094,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-sofa-high-66707e842af75d29f315.bin",
+            "wire": 421439,
+            "raw": 421439,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-dining-table-high-8113831101a5fd6f8b09.bin",
+            "wire": 21300,
+            "raw": 21300,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-chair-high-8807c9141cbddf89d1ea.bin",
+            "wire": 78983,
+            "raw": 78983,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-pendant-high-fdbe90532b1a74dd6193.bin",
+            "wire": 36526,
+            "raw": 36526,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-bed-high-f3c720016a55e7e49c82.bin",
+            "wire": 116753,
+            "raw": 116753,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-bed-high-66dcd95f4a03eddd6f4c.bin",
+            "wire": 117576,
+            "raw": 117576,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-wardrobe-high-d717ed97ef80fbb6001a.bin",
+            "wire": 34645,
+            "raw": 34645,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/furniture-a-high-bba607551588cff3a8f8.json",
+            "wire": 180092,
+            "raw": 4712675,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-second-wardrobe-high-fc90b50b4524784cd444.bin",
+            "wire": 31729,
+            "raw": 31729,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-sideboard-high-cf106e96a6f411e37808.bin",
+            "wire": 26159,
+            "raw": 26159,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-fridge-high-bfac03c7aa9b1534c170.bin",
+            "wire": 35647,
+            "raw": 35647,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-east-high-ab7fab4cf1500f046819.bin",
+            "wire": 135203,
+            "raw": 135203,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-north-high-f65451500b186aed6031.bin",
+            "wire": 189571,
+            "raw": 189571,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-study-desk-high-80e03c6b7b72370f7848.bin",
+            "wire": 13689,
+            "raw": 13689,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-vanity-high-c8f961682a3c313a79d8.bin",
+            "wire": 78904,
+            "raw": 78904,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-toilet-high-bcaf832a855d05448676.bin",
+            "wire": 85279,
+            "raw": 85279,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-shower-high-30b49a6c10bca34cb778.bin",
+            "wire": 99553,
+            "raw": 99553,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-laundry-stack-high-f2e61c9fca5c88fcec19.bin",
+            "wire": 93463,
+            "raw": 93463,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-balcony-vanity-high-0789cc4cd6289bfeda8e.bin",
+            "wire": 87937,
+            "raw": 87937,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-340430ac90d61e6cc9d2.jpg",
+            "wire": 173206,
+            "raw": 173206,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-bd53520796bcf3136e39.jpg",
+            "wire": 175898,
+            "raw": 175898,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-8cc38aab6ecbc51aa995.jpg",
+            "wire": 159674,
+            "raw": 159674,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2ff190b4d47e4672281a.jpg",
+            "wire": 279062,
+            "raw": 279062,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-e5966e9224534171c842.jpg",
+            "wire": 100367,
+            "raw": 100367,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-c51f7f770a730083e459.jpg",
+            "wire": 46299,
+            "raw": 46299,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-717867087a52bb1024ad.jpg",
+            "wire": 138844,
+            "raw": 138844,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-21233c3cab3bb2df29db.jpg",
+            "wire": 288620,
+            "raw": 288620,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-f5d4d3981f295eb597b4.jpg",
+            "wire": 64216,
+            "raw": 64216,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-99d0665af72c64b77241.jpg",
+            "wire": 56261,
+            "raw": 56261,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-30aa14df97b6bce7a914.jpg",
+            "wire": 130217,
+            "raw": 130217,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-fedf2652cc3e3017a738.jpg",
+            "wire": 49178,
+            "raw": 49178,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-7eb96c13b0a85cace3ef.jpg",
+            "wire": 12972,
+            "raw": 12972,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2e974f30ac1f63547930.png",
+            "wire": 525239,
+            "raw": 525239,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-e55da4145297fbb7eec0.png",
+            "wire": 3446181,
+            "raw": 3446181,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2cb33091e2687500cf5b.png",
+            "wire": 2281172,
+            "raw": 2281172,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-6632f95429566ede9ec6.png",
+            "wire": 591364,
+            "raw": 591364,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-55fd44cc5daec2fdc132.png",
+            "wire": 167759,
+            "raw": 167759,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-945723013f94cfb735c9.png",
+            "wire": 295718,
+            "raw": 295718,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-8853c8419e3c70b3c28a.png",
+            "wire": 510081,
+            "raw": 510081,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-ff85e4e555b16e20dda1.png",
+            "wire": 175619,
+            "raw": 175619,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 52317,
+        "requests": 1,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "noon",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1536,
+          "states": 16,
+          "architectureMeshes": 73,
+          "furnitureMeshes": 136,
+          "matchedVertices": 882516,
+          "decodedImages": 8,
+          "decodeCacheBytes": 94089216,
+          "updates": 1,
+          "reflectionBakes": 1,
+          "error": null,
+          "composeMs": 8291.90000000596,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "reflectionTextureSize": [
+            512,
+            256
+          ],
+          "irradianceBits": 16,
+          "decodeCacheBudget": 167772160,
+          "qualityProfile": "cycles-lightmap-v2",
+          "atlasProfile": "desktop",
+          "reflectionBits": 16,
+          "atlasTextureSize": [
+            1536,
+            3072
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 4096,
+          "bounces": 6,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 35,
+          "bytes": 7627649,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "b",
+      "mobile": false,
+      "scene": "orbit-night",
+      "cold": {
+        "bodyBytes": 12847033,
+        "sourceBytes": 17116058,
+        "requests": 54,
+        "resources": [
+          {
+            "path": "/docs/apartments/b/?decor=a&side=west&time=night&mode=orbit",
+            "wire": 45414,
+            "raw": 152658,
+            "gzip": true
+          },
+          {
+            "path": "/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-environment-a1ddce16ac516a9dea6c.json",
+            "wire": 7283,
+            "raw": 35354,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/common-f6cd18a679785b3aab69.js",
+            "wire": 99027,
+            "raw": 336682,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/plan-layout-50b9b5d8a2b382153a8f.json",
+            "wire": 2106,
+            "raw": 7477,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/wall-junctions-bd921437270b5e9f501b.json",
+            "wire": 368,
+            "raw": 1834,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/static-lighting-4f49b7cb119da7b16d6e.json",
+            "wire": 19637,
+            "raw": 134960,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/apartment-6dc8a7fe389c77c8207f.json",
+            "wire": 889,
+            "raw": 1802,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/east-solar-d208f6972da78f32dd62.json",
+            "wire": 2233,
+            "raw": 8541,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/baked-lighting-dd2a80c993eae423e672.json",
+            "wire": 6746,
+            "raw": 25056,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-coffee-high-a7137012b58680453751.bin",
+            "wire": 22094,
+            "raw": 22094,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-console-high-4479d29d03318901e0da.bin",
+            "wire": 31541,
+            "raw": 31541,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-sofa-high-66707e842af75d29f315.bin",
+            "wire": 421439,
+            "raw": 421439,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-dining-table-high-8113831101a5fd6f8b09.bin",
+            "wire": 21300,
+            "raw": 21300,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-chair-high-8807c9141cbddf89d1ea.bin",
+            "wire": 78983,
+            "raw": 78983,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-bed-high-f3c720016a55e7e49c82.bin",
+            "wire": 116753,
+            "raw": 116753,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/furniture-b-high-e50fecf8c2739efab408.json",
+            "wire": 140548,
+            "raw": 3427605,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-second-bed-high-66dcd95f4a03eddd6f4c.bin",
+            "wire": 117576,
+            "raw": 117576,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-wardrobe-high-d717ed97ef80fbb6001a.bin",
+            "wire": 34645,
+            "raw": 34645,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-wardrobe-high-fc90b50b4524784cd444.bin",
+            "wire": 31729,
+            "raw": 31729,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-fridge-high-bfac03c7aa9b1534c170.bin",
+            "wire": 35647,
+            "raw": 35647,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-east-high-ab7fab4cf1500f046819.bin",
+            "wire": 135203,
+            "raw": 135203,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-north-high-f65451500b186aed6031.bin",
+            "wire": 189571,
+            "raw": 189571,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-study-desk-high-80e03c6b7b72370f7848.bin",
+            "wire": 13689,
+            "raw": 13689,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-vanity-high-c8f961682a3c313a79d8.bin",
+            "wire": 78904,
+            "raw": 78904,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-toilet-high-bcaf832a855d05448676.bin",
+            "wire": 85279,
+            "raw": 85279,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-shower-high-30b49a6c10bca34cb778.bin",
+            "wire": 99553,
+            "raw": 99553,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-laundry-stack-high-f2e61c9fca5c88fcec19.bin",
+            "wire": 93463,
+            "raw": 93463,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-balcony-vanity-high-0789cc4cd6289bfeda8e.bin",
+            "wire": 87937,
+            "raw": 87937,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-340430ac90d61e6cc9d2.jpg",
+            "wire": 173206,
+            "raw": 173206,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-bd53520796bcf3136e39.jpg",
+            "wire": 175898,
+            "raw": 175898,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-8cc38aab6ecbc51aa995.jpg",
+            "wire": 159674,
+            "raw": 159674,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2ff190b4d47e4672281a.jpg",
+            "wire": 279062,
+            "raw": 279062,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-e5966e9224534171c842.jpg",
+            "wire": 100367,
+            "raw": 100367,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-c51f7f770a730083e459.jpg",
+            "wire": 46299,
+            "raw": 46299,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-717867087a52bb1024ad.jpg",
+            "wire": 138844,
+            "raw": 138844,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-21233c3cab3bb2df29db.jpg",
+            "wire": 288620,
+            "raw": 288620,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-f5d4d3981f295eb597b4.jpg",
+            "wire": 64216,
+            "raw": 64216,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-30aa14df97b6bce7a914.jpg",
+            "wire": 130217,
+            "raw": 130217,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-99d0665af72c64b77241.jpg",
+            "wire": 56261,
+            "raw": 56261,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-fedf2652cc3e3017a738.jpg",
+            "wire": 49178,
+            "raw": 49178,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-7eb96c13b0a85cace3ef.jpg",
+            "wire": 12972,
+            "raw": 12972,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-78e3bbcaec69249435bd.png",
+            "wire": 510239,
+            "raw": 510239,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-e5e57d7d619bc8aa4446.png",
+            "wire": 3357102,
+            "raw": 3357102,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-8b97ef814491e516649a.png",
+            "wire": 4154527,
+            "raw": 4154527,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-74f9a636f8772a0e43d3.png",
+            "wire": 380794,
+            "raw": 380794,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-5a0859978068805e6446.png",
+            "wire": 111085,
+            "raw": 111085,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-9507ad42b4e99df007a3.png",
+            "wire": 483837,
+            "raw": 483837,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 47099,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "night",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1536,
+          "states": 16,
+          "architectureMeshes": 72,
+          "furnitureMeshes": 80,
+          "matchedVertices": 642012,
+          "decodedImages": 6,
+          "decodeCacheBytes": 89008128,
+          "updates": 1,
+          "reflectionBakes": 0,
+          "error": null,
+          "composeMs": 1034,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "irradianceBits": 16,
+          "decodeCacheBudget": 167772160,
+          "qualityProfile": "cycles-lightmap-v2",
+          "atlasProfile": "desktop",
+          "reflectionBits": 16,
+          "atlasTextureSize": [
+            1536,
+            3072
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 4096,
+          "bounces": 6,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 33,
+          "bytes": 6286750,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "b",
+      "mobile": false,
+      "scene": "walk-noon",
+      "cold": {
+        "bodyBytes": 12116262,
+        "sourceBytes": 16385287,
+        "requests": 56,
+        "resources": [
+          {
+            "path": "/docs/apartments/b/?decor=a&side=west&time=noon&mode=walk&lights=0",
+            "wire": 45414,
+            "raw": 152658,
+            "gzip": true
+          },
+          {
+            "path": "/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/common-f6cd18a679785b3aab69.js",
+            "wire": 99027,
+            "raw": 336682,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-environment-a1ddce16ac516a9dea6c.json",
+            "wire": 7283,
+            "raw": 35354,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/plan-layout-50b9b5d8a2b382153a8f.json",
+            "wire": 2106,
+            "raw": 7477,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/wall-junctions-bd921437270b5e9f501b.json",
+            "wire": 368,
+            "raw": 1834,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/static-lighting-4f49b7cb119da7b16d6e.json",
+            "wire": 19637,
+            "raw": 134960,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/east-solar-d208f6972da78f32dd62.json",
+            "wire": 2233,
+            "raw": 8541,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/apartment-6dc8a7fe389c77c8207f.json",
+            "wire": 889,
+            "raw": 1802,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/baked-lighting-dd2a80c993eae423e672.json",
+            "wire": 6746,
+            "raw": 25056,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-console-high-4479d29d03318901e0da.bin",
+            "wire": 31541,
+            "raw": 31541,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-coffee-high-a7137012b58680453751.bin",
+            "wire": 22094,
+            "raw": 22094,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-sofa-high-66707e842af75d29f315.bin",
+            "wire": 421439,
+            "raw": 421439,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-dining-table-high-8113831101a5fd6f8b09.bin",
+            "wire": 21300,
+            "raw": 21300,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-chair-high-8807c9141cbddf89d1ea.bin",
+            "wire": 78983,
+            "raw": 78983,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-bed-high-f3c720016a55e7e49c82.bin",
+            "wire": 116753,
+            "raw": 116753,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-bed-high-66dcd95f4a03eddd6f4c.bin",
+            "wire": 117576,
+            "raw": 117576,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/furniture-b-high-e50fecf8c2739efab408.json",
+            "wire": 140548,
+            "raw": 3427605,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-master-wardrobe-high-d717ed97ef80fbb6001a.bin",
+            "wire": 34645,
+            "raw": 34645,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-wardrobe-high-fc90b50b4524784cd444.bin",
+            "wire": 31729,
+            "raw": 31729,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-fridge-high-bfac03c7aa9b1534c170.bin",
+            "wire": 35647,
+            "raw": 35647,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-east-high-ab7fab4cf1500f046819.bin",
+            "wire": 135203,
+            "raw": 135203,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-north-high-f65451500b186aed6031.bin",
+            "wire": 189571,
+            "raw": 189571,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-study-desk-high-80e03c6b7b72370f7848.bin",
+            "wire": 13689,
+            "raw": 13689,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-vanity-high-c8f961682a3c313a79d8.bin",
+            "wire": 78904,
+            "raw": 78904,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-toilet-high-bcaf832a855d05448676.bin",
+            "wire": 85279,
+            "raw": 85279,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-shower-high-30b49a6c10bca34cb778.bin",
+            "wire": 99553,
+            "raw": 99553,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-laundry-stack-high-f2e61c9fca5c88fcec19.bin",
+            "wire": 93463,
+            "raw": 93463,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-balcony-vanity-high-0789cc4cd6289bfeda8e.bin",
+            "wire": 87937,
+            "raw": 87937,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-8cc38aab6ecbc51aa995.jpg",
+            "wire": 159674,
+            "raw": 159674,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-bd53520796bcf3136e39.jpg",
+            "wire": 175898,
+            "raw": 175898,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-340430ac90d61e6cc9d2.jpg",
+            "wire": 173206,
+            "raw": 173206,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2ff190b4d47e4672281a.jpg",
+            "wire": 279062,
+            "raw": 279062,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-e5966e9224534171c842.jpg",
+            "wire": 100367,
+            "raw": 100367,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-c51f7f770a730083e459.jpg",
+            "wire": 46299,
+            "raw": 46299,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-717867087a52bb1024ad.jpg",
+            "wire": 138844,
+            "raw": 138844,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-f5d4d3981f295eb597b4.jpg",
+            "wire": 64216,
+            "raw": 64216,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-21233c3cab3bb2df29db.jpg",
+            "wire": 288620,
+            "raw": 288620,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-30aa14df97b6bce7a914.jpg",
+            "wire": 130217,
+            "raw": 130217,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-99d0665af72c64b77241.jpg",
+            "wire": 56261,
+            "raw": 56261,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-fedf2652cc3e3017a738.jpg",
+            "wire": 49178,
+            "raw": 49178,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-7eb96c13b0a85cace3ef.jpg",
+            "wire": 12972,
+            "raw": 12972,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-e5e57d7d619bc8aa4446.png",
+            "wire": 3357102,
+            "raw": 3357102,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-78e3bbcaec69249435bd.png",
+            "wire": 510239,
+            "raw": 510239,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-ac74d48eab08f5e79c68.png",
+            "wire": 2787217,
+            "raw": 2787217,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-74f9a636f8772a0e43d3.png",
+            "wire": 380794,
+            "raw": 380794,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-5a0859978068805e6446.png",
+            "wire": 111085,
+            "raw": 111085,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-289d404978dedcb3514d.png",
+            "wire": 285420,
+            "raw": 285420,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-c65e5cab61a0a982eb41.png",
+            "wire": 461986,
+            "raw": 461986,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-3804d6291a733742fd60.png",
+            "wire": 372970,
+            "raw": 372970,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 47099,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "noon",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1536,
+          "states": 16,
+          "architectureMeshes": 72,
+          "furnitureMeshes": 80,
+          "matchedVertices": 642012,
+          "decodedImages": 8,
+          "decodeCacheBytes": 92153856,
+          "updates": 1,
+          "reflectionBakes": 1,
+          "error": null,
+          "composeMs": 1842.7999999970198,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "reflectionTextureSize": [
+            512,
+            256
+          ],
+          "irradianceBits": 16,
+          "decodeCacheBudget": 167772160,
+          "qualityProfile": "cycles-lightmap-v2",
+          "atlasProfile": "desktop",
+          "reflectionBits": 16,
+          "atlasTextureSize": [
+            1536,
+            3072
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 4096,
+          "bounces": 6,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 33,
+          "bytes": 6286750,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "c",
+      "mobile": false,
+      "scene": "orbit-night",
+      "cold": {
+        "bodyBytes": 11113526,
+        "sourceBytes": 15399812,
+        "requests": 53,
+        "resources": [
+          {
+            "path": "/docs/apartments/c/?decor=a&side=west&time=night&mode=orbit",
+            "wire": 45119,
+            "raw": 150337,
+            "gzip": true
+          },
+          {
+            "path": "/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/common-f6cd18a679785b3aab69.js",
+            "wire": 99027,
+            "raw": 336682,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-environment-8abe1d1023c8b0a5d166.json",
+            "wire": 7300,
+            "raw": 35021,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/plan-layout-c294bdfc8471855406c5.json",
+            "wire": 1803,
+            "raw": 5847,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/wall-junctions-eee62ea90405e723cb60.json",
+            "wire": 328,
+            "raw": 1545,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/static-lighting-5e138749e798f7a4f1b3.json",
+            "wire": 15308,
+            "raw": 102295,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/east-solar-63b1c49a6efeabcaae00.json",
+            "wire": 1738,
+            "raw": 6293,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/apartment-db695c0aeac2928a80b5.json",
+            "wire": 779,
+            "raw": 1459,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/baked-lighting-23b2668298a27fba347f.json",
+            "wire": 5406,
+            "raw": 18910,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-coffee-high-a7137012b58680453751.bin",
+            "wire": 22094,
+            "raw": 22094,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-console-high-4479d29d03318901e0da.bin",
+            "wire": 31541,
+            "raw": 31541,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-sofa-high-66707e842af75d29f315.bin",
+            "wire": 421439,
+            "raw": 421439,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-dining-table-high-8113831101a5fd6f8b09.bin",
+            "wire": 21300,
+            "raw": 21300,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-chair-high-8807c9141cbddf89d1ea.bin",
+            "wire": 78983,
+            "raw": 78983,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-bed-high-f3c720016a55e7e49c82.bin",
+            "wire": 116753,
+            "raw": 116753,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-bed-high-66dcd95f4a03eddd6f4c.bin",
+            "wire": 117576,
+            "raw": 117576,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-wardrobe-high-d717ed97ef80fbb6001a.bin",
+            "wire": 34645,
+            "raw": 34645,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/furniture-c-high-7cf5c4170880008aaaf9.json",
+            "wire": 141849,
+            "raw": 3485247,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-second-wardrobe-high-fc90b50b4524784cd444.bin",
+            "wire": 31729,
+            "raw": 31729,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-fridge-high-bfac03c7aa9b1534c170.bin",
+            "wire": 35647,
+            "raw": 35647,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-east-high-ab7fab4cf1500f046819.bin",
+            "wire": 135203,
+            "raw": 135203,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-north-high-f65451500b186aed6031.bin",
+            "wire": 189571,
+            "raw": 189571,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-vanity-high-c8f961682a3c313a79d8.bin",
+            "wire": 78904,
+            "raw": 78904,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-toilet-high-bcaf832a855d05448676.bin",
+            "wire": 85279,
+            "raw": 85279,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-shower-high-30b49a6c10bca34cb778.bin",
+            "wire": 99553,
+            "raw": 99553,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-laundry-stack-high-f2e61c9fca5c88fcec19.bin",
+            "wire": 93463,
+            "raw": 93463,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-balcony-vanity-high-0789cc4cd6289bfeda8e.bin",
+            "wire": 87937,
+            "raw": 87937,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-340430ac90d61e6cc9d2.jpg",
+            "wire": 173206,
+            "raw": 173206,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-8cc38aab6ecbc51aa995.jpg",
+            "wire": 159674,
+            "raw": 159674,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-bd53520796bcf3136e39.jpg",
+            "wire": 175898,
+            "raw": 175898,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2ff190b4d47e4672281a.jpg",
+            "wire": 279062,
+            "raw": 279062,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-e5966e9224534171c842.jpg",
+            "wire": 100367,
+            "raw": 100367,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-c51f7f770a730083e459.jpg",
+            "wire": 46299,
+            "raw": 46299,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-717867087a52bb1024ad.jpg",
+            "wire": 138844,
+            "raw": 138844,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-21233c3cab3bb2df29db.jpg",
+            "wire": 288620,
+            "raw": 288620,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-f5d4d3981f295eb597b4.jpg",
+            "wire": 64216,
+            "raw": 64216,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-30aa14df97b6bce7a914.jpg",
+            "wire": 130217,
+            "raw": 130217,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-99d0665af72c64b77241.jpg",
+            "wire": 56261,
+            "raw": 56261,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-fedf2652cc3e3017a738.jpg",
+            "wire": 49178,
+            "raw": 49178,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-7eb96c13b0a85cace3ef.jpg",
+            "wire": 12972,
+            "raw": 12972,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-fcc1522cd98642ae1b57.png",
+            "wire": 2633545,
+            "raw": 2633545,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-5c5f33d7ac8010d2d2bb.png",
+            "wire": 394835,
+            "raw": 394835,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-0981a7ada5513ad2970b.png",
+            "wire": 3273627,
+            "raw": 3273627,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-1d4060a9e24051cb5b6f.png",
+            "wire": 378437,
+            "raw": 378437,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-ebcf76b7659c6c33c9b3.png",
+            "wire": 113004,
+            "raw": 113004,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-cbcb4bb78963ba0b92cd.png",
+            "wire": 489912,
+            "raw": 489912,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 46804,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "night",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1536,
+          "states": 16,
+          "architectureMeshes": 53,
+          "furnitureMeshes": 72,
+          "matchedVertices": 652884,
+          "decodedImages": 6,
+          "decodeCacheBytes": 89044992,
+          "updates": 1,
+          "reflectionBakes": 0,
+          "error": null,
+          "composeMs": 710.4000000059605,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "irradianceBits": 16,
+          "decodeCacheBudget": 167772160,
+          "qualityProfile": "cycles-lightmap-v2",
+          "atlasProfile": "desktop",
+          "reflectionBits": 16,
+          "atlasTextureSize": [
+            1536,
+            3072
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 4096,
+          "bounces": 6,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 32,
+          "bytes": 6287049,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "c",
+      "mobile": false,
+      "scene": "walk-noon",
+      "cold": {
+        "bodyBytes": 10131019,
+        "sourceBytes": 14417305,
+        "requests": 55,
+        "resources": [
+          {
+            "path": "/docs/apartments/c/?decor=a&side=west&time=noon&mode=walk&lights=0",
+            "wire": 45119,
+            "raw": 150337,
+            "gzip": true
+          },
+          {
+            "path": "/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-environment-8abe1d1023c8b0a5d166.json",
+            "wire": 7300,
+            "raw": 35021,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/common-f6cd18a679785b3aab69.js",
+            "wire": 99027,
+            "raw": 336682,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/plan-layout-c294bdfc8471855406c5.json",
+            "wire": 1803,
+            "raw": 5847,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/wall-junctions-eee62ea90405e723cb60.json",
+            "wire": 328,
+            "raw": 1545,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/static-lighting-5e138749e798f7a4f1b3.json",
+            "wire": 15308,
+            "raw": 102295,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/apartment-db695c0aeac2928a80b5.json",
+            "wire": 779,
+            "raw": 1459,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/east-solar-63b1c49a6efeabcaae00.json",
+            "wire": 1738,
+            "raw": 6293,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/baked-lighting-23b2668298a27fba347f.json",
+            "wire": 5406,
+            "raw": 18910,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-coffee-high-a7137012b58680453751.bin",
+            "wire": 22094,
+            "raw": 22094,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-console-high-4479d29d03318901e0da.bin",
+            "wire": 31541,
+            "raw": 31541,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-sofa-high-66707e842af75d29f315.bin",
+            "wire": 421439,
+            "raw": 421439,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-dining-table-high-8113831101a5fd6f8b09.bin",
+            "wire": 21300,
+            "raw": 21300,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-chair-high-8807c9141cbddf89d1ea.bin",
+            "wire": 78983,
+            "raw": 78983,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/furniture-c-high-7cf5c4170880008aaaf9.json",
+            "wire": 141849,
+            "raw": 3485247,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-master-bed-high-f3c720016a55e7e49c82.bin",
+            "wire": 116753,
+            "raw": 116753,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-bed-high-66dcd95f4a03eddd6f4c.bin",
+            "wire": 117576,
+            "raw": 117576,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-wardrobe-high-d717ed97ef80fbb6001a.bin",
+            "wire": 34645,
+            "raw": 34645,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-wardrobe-high-fc90b50b4524784cd444.bin",
+            "wire": 31729,
+            "raw": 31729,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-fridge-high-bfac03c7aa9b1534c170.bin",
+            "wire": 35647,
+            "raw": 35647,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-east-high-ab7fab4cf1500f046819.bin",
+            "wire": 135203,
+            "raw": 135203,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-north-high-f65451500b186aed6031.bin",
+            "wire": 189571,
+            "raw": 189571,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-vanity-high-c8f961682a3c313a79d8.bin",
+            "wire": 78904,
+            "raw": 78904,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-toilet-high-bcaf832a855d05448676.bin",
+            "wire": 85279,
+            "raw": 85279,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-shower-high-30b49a6c10bca34cb778.bin",
+            "wire": 99553,
+            "raw": 99553,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-laundry-stack-high-f2e61c9fca5c88fcec19.bin",
+            "wire": 93463,
+            "raw": 93463,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-balcony-vanity-high-0789cc4cd6289bfeda8e.bin",
+            "wire": 87937,
+            "raw": 87937,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-340430ac90d61e6cc9d2.jpg",
+            "wire": 173206,
+            "raw": 173206,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2ff190b4d47e4672281a.jpg",
+            "wire": 279062,
+            "raw": 279062,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-8cc38aab6ecbc51aa995.jpg",
+            "wire": 159674,
+            "raw": 159674,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-bd53520796bcf3136e39.jpg",
+            "wire": 175898,
+            "raw": 175898,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-e5966e9224534171c842.jpg",
+            "wire": 100367,
+            "raw": 100367,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-c51f7f770a730083e459.jpg",
+            "wire": 46299,
+            "raw": 46299,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-717867087a52bb1024ad.jpg",
+            "wire": 138844,
+            "raw": 138844,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-21233c3cab3bb2df29db.jpg",
+            "wire": 288620,
+            "raw": 288620,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-f5d4d3981f295eb597b4.jpg",
+            "wire": 64216,
+            "raw": 64216,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-99d0665af72c64b77241.jpg",
+            "wire": 56261,
+            "raw": 56261,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-30aa14df97b6bce7a914.jpg",
+            "wire": 130217,
+            "raw": 130217,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-fedf2652cc3e3017a738.jpg",
+            "wire": 49178,
+            "raw": 49178,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-7eb96c13b0a85cace3ef.jpg",
+            "wire": 12972,
+            "raw": 12972,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-5c5f33d7ac8010d2d2bb.png",
+            "wire": 394835,
+            "raw": 394835,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-fcc1522cd98642ae1b57.png",
+            "wire": 2633545,
+            "raw": 2633545,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-821645b1df3356211658.png",
+            "wire": 1938782,
+            "raw": 1938782,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-1d4060a9e24051cb5b6f.png",
+            "wire": 378437,
+            "raw": 378437,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-ebcf76b7659c6c33c9b3.png",
+            "wire": 113004,
+            "raw": 113004,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-7e15a601c91fd270f18c.png",
+            "wire": 208137,
+            "raw": 208137,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-4a404db492bdebe4a9f0.png",
+            "wire": 409709,
+            "raw": 409709,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-88c9ccd006027ab66abd.png",
+            "wire": 224404,
+            "raw": 224404,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 46804,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "noon",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1536,
+          "states": 16,
+          "architectureMeshes": 53,
+          "furnitureMeshes": 72,
+          "matchedVertices": 652884,
+          "decodedImages": 8,
+          "decodeCacheBytes": 92190720,
+          "updates": 1,
+          "reflectionBakes": 1,
+          "error": null,
+          "composeMs": 1311.8999999910593,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "reflectionTextureSize": [
+            512,
+            256
+          ],
+          "irradianceBits": 16,
+          "decodeCacheBudget": 167772160,
+          "qualityProfile": "cycles-lightmap-v2",
+          "atlasProfile": "desktop",
+          "reflectionBits": 16,
+          "atlasTextureSize": [
+            1536,
+            3072
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 4096,
+          "bounces": 6,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 32,
+          "bytes": 6287049,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "a",
+      "mobile": true,
+      "scene": "orbit-night",
+      "cold": {
+        "bodyBytes": 7132480,
+        "sourceBytes": 11481428,
+        "requests": 56,
+        "resources": [
+          {
+            "path": "/docs/?decor=a&side=west&time=night&mode=orbit",
+            "wire": 52317,
+            "raw": 186807,
+            "gzip": true
+          },
+          {
+            "path": "/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/common-f6cd18a679785b3aab69.js",
+            "wire": 99027,
+            "raw": 336682,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-environment-83f469459309c25d3754.json",
+            "wire": 7256,
+            "raw": 34773,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/plan-layout-1109cf0364a7ff1226cb.json",
+            "wire": 2621,
+            "raw": 7047,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/wall-junctions-3224e0f1bb0857998342.json",
+            "wire": 360,
+            "raw": 1399,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/static-lighting-9f75d85e4e1fc1bbe5a1.json",
+            "wire": 19235,
+            "raw": 127893,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/east-solar-42556b4360157b56aa0f.json",
+            "wire": 3961,
+            "raw": 11876,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/apartment-74234e98afe7498fb5da.json",
+            "wire": 24,
+            "raw": 4,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/baked-lighting-8b36e6fb2bc33e2226ac.json",
+            "wire": 7048,
+            "raw": 25176,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-coffee-mobile-8bed06bb3934d98da9bc.bin",
+            "wire": 16565,
+            "raw": 16565,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-console-mobile-5c78facaec6bd295db2f.bin",
+            "wire": 26040,
+            "raw": 26040,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-sofa-mobile-71298d457326d68cb40c.bin",
+            "wire": 226170,
+            "raw": 226170,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-dining-table-mobile-2dde9156d87174393454.bin",
+            "wire": 13084,
+            "raw": 13084,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-chair-mobile-07f845c760a40a7fcb74.bin",
+            "wire": 53804,
+            "raw": 53804,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-pendant-mobile-81b2aa1697248f95b583.bin",
+            "wire": 23037,
+            "raw": 23037,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-bed-mobile-9cc1b1a1c7f35c4a1b79.bin",
+            "wire": 86625,
+            "raw": 86625,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-bed-mobile-3f4345602851c9bca60e.bin",
+            "wire": 86666,
+            "raw": 86666,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-wardrobe-mobile-4c8dfb957cfed98c170d.bin",
+            "wire": 34535,
+            "raw": 34535,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-wardrobe-mobile-8acd7581babd72ba80bd.bin",
+            "wire": 31632,
+            "raw": 31632,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-sideboard-mobile-131d5ba809b7e72c5497.bin",
+            "wire": 26140,
+            "raw": 26140,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-fridge-mobile-ac9c10075853bde48a39.bin",
+            "wire": 33776,
+            "raw": 33776,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-east-mobile-c9b2d321514740936557.bin",
+            "wire": 135087,
+            "raw": 135087,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-north-mobile-8f84d9de51705749a54f.bin",
+            "wire": 184532,
+            "raw": 184532,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-study-desk-mobile-59235c981428685cdd61.bin",
+            "wire": 13648,
+            "raw": 13648,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/furniture-a-mobile-accaa8c14a29ca506ed7.json",
+            "wire": 180984,
+            "raw": 3528817,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-vanity-mobile-57ffe385088b28001b0d.bin",
+            "wire": 72873,
+            "raw": 72873,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-toilet-mobile-e0a1d27cf81ed8162dd9.bin",
+            "wire": 77958,
+            "raw": 77958,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-shower-mobile-148b3157fbfcf601d3c1.bin",
+            "wire": 89977,
+            "raw": 89977,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-laundry-stack-mobile-1114fe24c3c7c2b09996.bin",
+            "wire": 77422,
+            "raw": 77422,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-balcony-vanity-mobile-250583498a762efb759b.bin",
+            "wire": 84666,
+            "raw": 84666,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-4425a9d334d42e52f4b8.jpg",
+            "wire": 41968,
+            "raw": 41968,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-9f4ac373fc54e6c6e768.jpg",
+            "wire": 25686,
+            "raw": 25686,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-e8fcb59685e0f0f3af1c.jpg",
+            "wire": 40378,
+            "raw": 40378,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-a43c5c2401f3a9b0c199.jpg",
+            "wire": 65462,
+            "raw": 65462,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-9764bf43979a82a07944.jpg",
+            "wire": 23882,
+            "raw": 23882,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-b8aaa2871fb7a43f5bfc.jpg",
+            "wire": 10851,
+            "raw": 10851,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2222c69ceaf1dfcd1086.jpg",
+            "wire": 55273,
+            "raw": 55273,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-b8c3c753fc7fc0adf86b.jpg",
+            "wire": 108764,
+            "raw": 108764,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-aaf4b4e2c0d19c68a47e.jpg",
+            "wire": 25516,
+            "raw": 25516,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-72a8ed6d1f9bacaf85fa.jpg",
+            "wire": 52936,
+            "raw": 52936,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2713a64244327e2ba67b.jpg",
+            "wire": 17298,
+            "raw": 17298,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-6cd686531890c3977a37.jpg",
+            "wire": 15047,
+            "raw": 15047,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-19362e4321829b5cf186.jpg",
+            "wire": 4463,
+            "raw": 4463,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-0e2ae59d900820952f91.png",
+            "wire": 1571685,
+            "raw": 1571685,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-3aa5c3c39e2d245c678a.png",
+            "wire": 202540,
+            "raw": 202540,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-608bfc3d17e8174e3611.png",
+            "wire": 1805585,
+            "raw": 1805585,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-9d0184dc3d0cce72f95e.png",
+            "wire": 450224,
+            "raw": 450224,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-23a0809e26de2c4d73b4.png",
+            "wire": 128029,
+            "raw": 128029,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-145794379264c219f384.png",
+            "wire": 564745,
+            "raw": 564745,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 54002,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "night",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 73,
+          "furnitureMeshes": 136,
+          "matchedVertices": 660546,
+          "decodedImages": 6,
+          "decodeCacheBytes": 42430464,
+          "updates": 1,
+          "reflectionBakes": 0,
+          "error": null,
+          "composeMs": 613.7000000029802,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "irradianceBits": 16,
+          "decodeCacheBudget": 50331648,
+          "qualityProfile": "cycles-lightmap-v2",
+          "atlasProfile": "mobile",
+          "reflectionBits": 16,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 4096,
+          "bounces": 6,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 35,
+          "bytes": 6080037,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "a",
+      "mobile": true,
+      "scene": "walk-noon",
+      "cold": {
+        "bodyBytes": 6138349,
+        "sourceBytes": 10487297,
+        "requests": 58,
+        "resources": [
+          {
+            "path": "/docs/?decor=a&side=west&time=noon&mode=walk&lights=0",
+            "wire": 52317,
+            "raw": 186807,
+            "gzip": true
+          },
+          {
+            "path": "/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-environment-83f469459309c25d3754.json",
+            "wire": 7256,
+            "raw": 34773,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/common-f6cd18a679785b3aab69.js",
+            "wire": 99027,
+            "raw": 336682,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/plan-layout-1109cf0364a7ff1226cb.json",
+            "wire": 2621,
+            "raw": 7047,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/wall-junctions-3224e0f1bb0857998342.json",
+            "wire": 360,
+            "raw": 1399,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/static-lighting-9f75d85e4e1fc1bbe5a1.json",
+            "wire": 19235,
+            "raw": 127893,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/apartment-74234e98afe7498fb5da.json",
+            "wire": 24,
+            "raw": 4,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/east-solar-42556b4360157b56aa0f.json",
+            "wire": 3961,
+            "raw": 11876,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/baked-lighting-8b36e6fb2bc33e2226ac.json",
+            "wire": 7048,
+            "raw": 25176,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-coffee-mobile-8bed06bb3934d98da9bc.bin",
+            "wire": 16565,
+            "raw": 16565,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-console-mobile-5c78facaec6bd295db2f.bin",
+            "wire": 26040,
+            "raw": 26040,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-sofa-mobile-71298d457326d68cb40c.bin",
+            "wire": 226170,
+            "raw": 226170,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-dining-table-mobile-2dde9156d87174393454.bin",
+            "wire": 13084,
+            "raw": 13084,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-chair-mobile-07f845c760a40a7fcb74.bin",
+            "wire": 53804,
+            "raw": 53804,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-pendant-mobile-81b2aa1697248f95b583.bin",
+            "wire": 23037,
+            "raw": 23037,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-bed-mobile-9cc1b1a1c7f35c4a1b79.bin",
+            "wire": 86625,
+            "raw": 86625,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-bed-mobile-3f4345602851c9bca60e.bin",
+            "wire": 86666,
+            "raw": 86666,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-wardrobe-mobile-4c8dfb957cfed98c170d.bin",
+            "wire": 34535,
+            "raw": 34535,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-wardrobe-mobile-8acd7581babd72ba80bd.bin",
+            "wire": 31632,
+            "raw": 31632,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-sideboard-mobile-131d5ba809b7e72c5497.bin",
+            "wire": 26140,
+            "raw": 26140,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-fridge-mobile-ac9c10075853bde48a39.bin",
+            "wire": 33776,
+            "raw": 33776,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-east-mobile-c9b2d321514740936557.bin",
+            "wire": 135087,
+            "raw": 135087,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-north-mobile-8f84d9de51705749a54f.bin",
+            "wire": 184532,
+            "raw": 184532,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-study-desk-mobile-59235c981428685cdd61.bin",
+            "wire": 13648,
+            "raw": 13648,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/furniture-a-mobile-accaa8c14a29ca506ed7.json",
+            "wire": 180984,
+            "raw": 3528817,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-vanity-mobile-57ffe385088b28001b0d.bin",
+            "wire": 72873,
+            "raw": 72873,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-toilet-mobile-e0a1d27cf81ed8162dd9.bin",
+            "wire": 77958,
+            "raw": 77958,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-shower-mobile-148b3157fbfcf601d3c1.bin",
+            "wire": 89977,
+            "raw": 89977,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-laundry-stack-mobile-1114fe24c3c7c2b09996.bin",
+            "wire": 77422,
+            "raw": 77422,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-balcony-vanity-mobile-250583498a762efb759b.bin",
+            "wire": 84666,
+            "raw": 84666,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-4425a9d334d42e52f4b8.jpg",
+            "wire": 41968,
+            "raw": 41968,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-9f4ac373fc54e6c6e768.jpg",
+            "wire": 25686,
+            "raw": 25686,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-e8fcb59685e0f0f3af1c.jpg",
+            "wire": 40378,
+            "raw": 40378,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-a43c5c2401f3a9b0c199.jpg",
+            "wire": 65462,
+            "raw": 65462,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-9764bf43979a82a07944.jpg",
+            "wire": 23882,
+            "raw": 23882,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-b8aaa2871fb7a43f5bfc.jpg",
+            "wire": 10851,
+            "raw": 10851,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2222c69ceaf1dfcd1086.jpg",
+            "wire": 55273,
+            "raw": 55273,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-aaf4b4e2c0d19c68a47e.jpg",
+            "wire": 25516,
+            "raw": 25516,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-b8c3c753fc7fc0adf86b.jpg",
+            "wire": 108764,
+            "raw": 108764,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-72a8ed6d1f9bacaf85fa.jpg",
+            "wire": 52936,
+            "raw": 52936,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2713a64244327e2ba67b.jpg",
+            "wire": 17298,
+            "raw": 17298,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-6cd686531890c3977a37.jpg",
+            "wire": 15047,
+            "raw": 15047,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-19362e4321829b5cf186.jpg",
+            "wire": 4463,
+            "raw": 4463,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-0e2ae59d900820952f91.png",
+            "wire": 1571685,
+            "raw": 1571685,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-3aa5c3c39e2d245c678a.png",
+            "wire": 202540,
+            "raw": 202540,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-6738bfbe085440467a1f.png",
+            "wire": 963621,
+            "raw": 963621,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-9d0184dc3d0cce72f95e.png",
+            "wire": 450224,
+            "raw": 450224,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-23a0809e26de2c4d73b4.png",
+            "wire": 128029,
+            "raw": 128029,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-4e55f9548b77a34da9e8.png",
+            "wire": 215720,
+            "raw": 215720,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-cca4849d3156305bdfb4.png",
+            "wire": 141088,
+            "raw": 141088,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-5ace2492f7d99f446307.png",
+            "wire": 55770,
+            "raw": 55770,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 54002,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "noon",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 73,
+          "furnitureMeshes": 136,
+          "matchedVertices": 660546,
+          "decodedImages": 8,
+          "decodeCacheBytes": 43216896,
+          "updates": 1,
+          "reflectionBakes": 1,
+          "error": null,
+          "composeMs": 1110.5,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "reflectionTextureSize": [
+            256,
+            128
+          ],
+          "irradianceBits": 16,
+          "decodeCacheBudget": 50331648,
+          "qualityProfile": "cycles-lightmap-v2",
+          "atlasProfile": "mobile",
+          "reflectionBits": 16,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 4096,
+          "bounces": 6,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 35,
+          "bytes": 6080037,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "b",
+      "mobile": true,
+      "scene": "orbit-night",
+      "cold": {
+        "bodyBytes": 7149612,
+        "sourceBytes": 10677250,
+        "requests": 54,
+        "resources": [
+          {
+            "path": "/docs/apartments/b/?decor=a&side=west&time=night&mode=orbit",
+            "wire": 45414,
+            "raw": 152658,
+            "gzip": true
+          },
+          {
+            "path": "/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-environment-a1ddce16ac516a9dea6c.json",
+            "wire": 7283,
+            "raw": 35354,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/common-f6cd18a679785b3aab69.js",
+            "wire": 99027,
+            "raw": 336682,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/plan-layout-50b9b5d8a2b382153a8f.json",
+            "wire": 2106,
+            "raw": 7477,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/wall-junctions-bd921437270b5e9f501b.json",
+            "wire": 368,
+            "raw": 1834,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/static-lighting-4f49b7cb119da7b16d6e.json",
+            "wire": 19637,
+            "raw": 134960,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/apartment-6dc8a7fe389c77c8207f.json",
+            "wire": 889,
+            "raw": 1802,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/east-solar-d208f6972da78f32dd62.json",
+            "wire": 2233,
+            "raw": 8541,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/baked-lighting-dd2a80c993eae423e672.json",
+            "wire": 6746,
+            "raw": 25056,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-coffee-mobile-8bed06bb3934d98da9bc.bin",
+            "wire": 16565,
+            "raw": 16565,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-console-mobile-5c78facaec6bd295db2f.bin",
+            "wire": 26040,
+            "raw": 26040,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-sofa-mobile-71298d457326d68cb40c.bin",
+            "wire": 226170,
+            "raw": 226170,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-dining-table-mobile-2dde9156d87174393454.bin",
+            "wire": 13084,
+            "raw": 13084,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-chair-mobile-07f845c760a40a7fcb74.bin",
+            "wire": 53804,
+            "raw": 53804,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-bed-mobile-9cc1b1a1c7f35c4a1b79.bin",
+            "wire": 86625,
+            "raw": 86625,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-bed-mobile-3f4345602851c9bca60e.bin",
+            "wire": 86666,
+            "raw": 86666,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-wardrobe-mobile-4c8dfb957cfed98c170d.bin",
+            "wire": 34535,
+            "raw": 34535,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-wardrobe-mobile-8acd7581babd72ba80bd.bin",
+            "wire": 31632,
+            "raw": 31632,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-fridge-mobile-ac9c10075853bde48a39.bin",
+            "wire": 33776,
+            "raw": 33776,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-east-mobile-c9b2d321514740936557.bin",
+            "wire": 135087,
+            "raw": 135087,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-north-mobile-8f84d9de51705749a54f.bin",
+            "wire": 184532,
+            "raw": 184532,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/furniture-b-mobile-0f2a8716cbee7fd016e7.json",
+            "wire": 152861,
+            "raw": 2698531,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-study-desk-mobile-59235c981428685cdd61.bin",
+            "wire": 13648,
+            "raw": 13648,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-vanity-mobile-57ffe385088b28001b0d.bin",
+            "wire": 72873,
+            "raw": 72873,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-toilet-mobile-e0a1d27cf81ed8162dd9.bin",
+            "wire": 77958,
+            "raw": 77958,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-shower-mobile-148b3157fbfcf601d3c1.bin",
+            "wire": 89977,
+            "raw": 89977,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-laundry-stack-mobile-1114fe24c3c7c2b09996.bin",
+            "wire": 77422,
+            "raw": 77422,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-balcony-vanity-mobile-250583498a762efb759b.bin",
+            "wire": 84666,
+            "raw": 84666,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-4425a9d334d42e52f4b8.jpg",
+            "wire": 41968,
+            "raw": 41968,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-e8fcb59685e0f0f3af1c.jpg",
+            "wire": 40378,
+            "raw": 40378,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-9f4ac373fc54e6c6e768.jpg",
+            "wire": 25686,
+            "raw": 25686,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-a43c5c2401f3a9b0c199.jpg",
+            "wire": 65462,
+            "raw": 65462,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-9764bf43979a82a07944.jpg",
+            "wire": 23882,
+            "raw": 23882,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-b8aaa2871fb7a43f5bfc.jpg",
+            "wire": 10851,
+            "raw": 10851,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2222c69ceaf1dfcd1086.jpg",
+            "wire": 55273,
+            "raw": 55273,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-aaf4b4e2c0d19c68a47e.jpg",
+            "wire": 25516,
+            "raw": 25516,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-b8c3c753fc7fc0adf86b.jpg",
+            "wire": 108764,
+            "raw": 108764,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-72a8ed6d1f9bacaf85fa.jpg",
+            "wire": 52936,
+            "raw": 52936,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2713a64244327e2ba67b.jpg",
+            "wire": 17298,
+            "raw": 17298,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-6cd686531890c3977a37.jpg",
+            "wire": 15047,
+            "raw": 15047,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-19362e4321829b5cf186.jpg",
+            "wire": 4463,
+            "raw": 4463,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2cf5fdc88db6b1532b4d.png",
+            "wire": 221061,
+            "raw": 221061,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-4a61a778b291554d3cae.png",
+            "wire": 1735812,
+            "raw": 1735812,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-b2479d45c18cd6cc3b13.png",
+            "wire": 2078027,
+            "raw": 2078027,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-b97a83a67435873d4758.png",
+            "wire": 89849,
+            "raw": 89849,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-1f8a297c78659c605aac.png",
+            "wire": 306691,
+            "raw": 306691,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-d0234e510dab75a34dd7.png",
+            "wire": 393946,
+            "raw": 393946,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 47099,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "night",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 72,
+          "furnitureMeshes": 80,
+          "matchedVertices": 505314,
+          "decodedImages": 6,
+          "decodeCacheBytes": 40992768,
+          "updates": 1,
+          "reflectionBakes": 0,
+          "error": null,
+          "composeMs": 522.2999999970198,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "irradianceBits": 16,
+          "decodeCacheBudget": 50331648,
+          "qualityProfile": "cycles-lightmap-v2",
+          "atlasProfile": "mobile",
+          "reflectionBits": 16,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 4096,
+          "bounces": 6,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 33,
+          "bytes": 5207430,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "b",
+      "mobile": true,
+      "scene": "walk-noon",
+      "cold": {
+        "bodyBytes": 6394117,
+        "sourceBytes": 9921755,
+        "requests": 56,
+        "resources": [
+          {
+            "path": "/docs/apartments/b/?decor=a&side=west&time=noon&mode=walk&lights=0",
+            "wire": 45414,
+            "raw": 152658,
+            "gzip": true
+          },
+          {
+            "path": "/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-environment-a1ddce16ac516a9dea6c.json",
+            "wire": 7283,
+            "raw": 35354,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/common-f6cd18a679785b3aab69.js",
+            "wire": 99027,
+            "raw": 336682,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/plan-layout-50b9b5d8a2b382153a8f.json",
+            "wire": 2106,
+            "raw": 7477,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/wall-junctions-bd921437270b5e9f501b.json",
+            "wire": 368,
+            "raw": 1834,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/static-lighting-4f49b7cb119da7b16d6e.json",
+            "wire": 19637,
+            "raw": 134960,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/apartment-6dc8a7fe389c77c8207f.json",
+            "wire": 889,
+            "raw": 1802,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/east-solar-d208f6972da78f32dd62.json",
+            "wire": 2233,
+            "raw": 8541,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/baked-lighting-dd2a80c993eae423e672.json",
+            "wire": 6746,
+            "raw": 25056,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-coffee-mobile-8bed06bb3934d98da9bc.bin",
+            "wire": 16565,
+            "raw": 16565,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-console-mobile-5c78facaec6bd295db2f.bin",
+            "wire": 26040,
+            "raw": 26040,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-sofa-mobile-71298d457326d68cb40c.bin",
+            "wire": 226170,
+            "raw": 226170,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-dining-table-mobile-2dde9156d87174393454.bin",
+            "wire": 13084,
+            "raw": 13084,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-chair-mobile-07f845c760a40a7fcb74.bin",
+            "wire": 53804,
+            "raw": 53804,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-bed-mobile-9cc1b1a1c7f35c4a1b79.bin",
+            "wire": 86625,
+            "raw": 86625,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-bed-mobile-3f4345602851c9bca60e.bin",
+            "wire": 86666,
+            "raw": 86666,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-wardrobe-mobile-4c8dfb957cfed98c170d.bin",
+            "wire": 34535,
+            "raw": 34535,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-wardrobe-mobile-8acd7581babd72ba80bd.bin",
+            "wire": 31632,
+            "raw": 31632,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-fridge-mobile-ac9c10075853bde48a39.bin",
+            "wire": 33776,
+            "raw": 33776,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-east-mobile-c9b2d321514740936557.bin",
+            "wire": 135087,
+            "raw": 135087,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-north-mobile-8f84d9de51705749a54f.bin",
+            "wire": 184532,
+            "raw": 184532,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-study-desk-mobile-59235c981428685cdd61.bin",
+            "wire": 13648,
+            "raw": 13648,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/furniture-b-mobile-0f2a8716cbee7fd016e7.json",
+            "wire": 152861,
+            "raw": 2698531,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-vanity-mobile-57ffe385088b28001b0d.bin",
+            "wire": 72873,
+            "raw": 72873,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-toilet-mobile-e0a1d27cf81ed8162dd9.bin",
+            "wire": 77958,
+            "raw": 77958,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-shower-mobile-148b3157fbfcf601d3c1.bin",
+            "wire": 89977,
+            "raw": 89977,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-laundry-stack-mobile-1114fe24c3c7c2b09996.bin",
+            "wire": 77422,
+            "raw": 77422,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-balcony-vanity-mobile-250583498a762efb759b.bin",
+            "wire": 84666,
+            "raw": 84666,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-4425a9d334d42e52f4b8.jpg",
+            "wire": 41968,
+            "raw": 41968,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-9f4ac373fc54e6c6e768.jpg",
+            "wire": 25686,
+            "raw": 25686,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-a43c5c2401f3a9b0c199.jpg",
+            "wire": 65462,
+            "raw": 65462,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-e8fcb59685e0f0f3af1c.jpg",
+            "wire": 40378,
+            "raw": 40378,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-9764bf43979a82a07944.jpg",
+            "wire": 23882,
+            "raw": 23882,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-b8aaa2871fb7a43f5bfc.jpg",
+            "wire": 10851,
+            "raw": 10851,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2222c69ceaf1dfcd1086.jpg",
+            "wire": 55273,
+            "raw": 55273,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-b8c3c753fc7fc0adf86b.jpg",
+            "wire": 108764,
+            "raw": 108764,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-aaf4b4e2c0d19c68a47e.jpg",
+            "wire": 25516,
+            "raw": 25516,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-72a8ed6d1f9bacaf85fa.jpg",
+            "wire": 52936,
+            "raw": 52936,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2713a64244327e2ba67b.jpg",
+            "wire": 17298,
+            "raw": 17298,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-6cd686531890c3977a37.jpg",
+            "wire": 15047,
+            "raw": 15047,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-19362e4321829b5cf186.jpg",
+            "wire": 4463,
+            "raw": 4463,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-4a61a778b291554d3cae.png",
+            "wire": 1735812,
+            "raw": 1735812,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2cf5fdc88db6b1532b4d.png",
+            "wire": 221061,
+            "raw": 221061,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-7b5eab4f0e7122e2ebc2.png",
+            "wire": 1255123,
+            "raw": 1255123,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-1f8a297c78659c605aac.png",
+            "wire": 306691,
+            "raw": 306691,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-b97a83a67435873d4758.png",
+            "wire": 89849,
+            "raw": 89849,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-f9408b231c2613bb40c0.png",
+            "wire": 220645,
+            "raw": 220645,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-9b034e633be865bb9145.png",
+            "wire": 131416,
+            "raw": 131416,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2413d54749c7a7d0039a.png",
+            "wire": 109294,
+            "raw": 109294,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 47099,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "noon",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 72,
+          "furnitureMeshes": 80,
+          "matchedVertices": 505314,
+          "decodedImages": 8,
+          "decodeCacheBytes": 41779200,
+          "updates": 1,
+          "reflectionBakes": 1,
+          "error": null,
+          "composeMs": 815,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "reflectionTextureSize": [
+            256,
+            128
+          ],
+          "irradianceBits": 16,
+          "decodeCacheBudget": 50331648,
+          "qualityProfile": "cycles-lightmap-v2",
+          "atlasProfile": "mobile",
+          "reflectionBits": 16,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 4096,
+          "bounces": 6,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 33,
+          "bytes": 5207430,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "c",
+      "mobile": true,
+      "scene": "orbit-night",
+      "cold": {
+        "bodyBytes": 6243347,
+        "sourceBytes": 9758420,
+        "requests": 53,
+        "resources": [
+          {
+            "path": "/docs/apartments/c/?decor=a&side=west&time=night&mode=orbit",
+            "wire": 45119,
+            "raw": 150337,
+            "gzip": true
+          },
+          {
+            "path": "/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/common-f6cd18a679785b3aab69.js",
+            "wire": 99027,
+            "raw": 336682,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-environment-8abe1d1023c8b0a5d166.json",
+            "wire": 7300,
+            "raw": 35021,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/plan-layout-c294bdfc8471855406c5.json",
+            "wire": 1803,
+            "raw": 5847,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/wall-junctions-eee62ea90405e723cb60.json",
+            "wire": 328,
+            "raw": 1545,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/static-lighting-5e138749e798f7a4f1b3.json",
+            "wire": 15308,
+            "raw": 102295,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/apartment-db695c0aeac2928a80b5.json",
+            "wire": 779,
+            "raw": 1459,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/east-solar-63b1c49a6efeabcaae00.json",
+            "wire": 1738,
+            "raw": 6293,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/baked-lighting-23b2668298a27fba347f.json",
+            "wire": 5406,
+            "raw": 18910,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-coffee-mobile-8bed06bb3934d98da9bc.bin",
+            "wire": 16565,
+            "raw": 16565,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-console-mobile-5c78facaec6bd295db2f.bin",
+            "wire": 26040,
+            "raw": 26040,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-sofa-mobile-71298d457326d68cb40c.bin",
+            "wire": 226170,
+            "raw": 226170,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-dining-table-mobile-2dde9156d87174393454.bin",
+            "wire": 13084,
+            "raw": 13084,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-chair-mobile-07f845c760a40a7fcb74.bin",
+            "wire": 53804,
+            "raw": 53804,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-bed-mobile-9cc1b1a1c7f35c4a1b79.bin",
+            "wire": 86625,
+            "raw": 86625,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-bed-mobile-3f4345602851c9bca60e.bin",
+            "wire": 86666,
+            "raw": 86666,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-wardrobe-mobile-4c8dfb957cfed98c170d.bin",
+            "wire": 34535,
+            "raw": 34535,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-wardrobe-mobile-8acd7581babd72ba80bd.bin",
+            "wire": 31632,
+            "raw": 31632,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-fridge-mobile-ac9c10075853bde48a39.bin",
+            "wire": 33776,
+            "raw": 33776,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-east-mobile-c9b2d321514740936557.bin",
+            "wire": 135087,
+            "raw": 135087,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/furniture-c-mobile-b204851e7418fbfafae3.json",
+            "wire": 149916,
+            "raw": 2722101,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-north-mobile-8f84d9de51705749a54f.bin",
+            "wire": 184532,
+            "raw": 184532,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-vanity-mobile-57ffe385088b28001b0d.bin",
+            "wire": 72873,
+            "raw": 72873,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-toilet-mobile-e0a1d27cf81ed8162dd9.bin",
+            "wire": 77958,
+            "raw": 77958,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-shower-mobile-148b3157fbfcf601d3c1.bin",
+            "wire": 89977,
+            "raw": 89977,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-laundry-stack-mobile-1114fe24c3c7c2b09996.bin",
+            "wire": 77422,
+            "raw": 77422,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-balcony-vanity-mobile-250583498a762efb759b.bin",
+            "wire": 84666,
+            "raw": 84666,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-4425a9d334d42e52f4b8.jpg",
+            "wire": 41968,
+            "raw": 41968,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-e8fcb59685e0f0f3af1c.jpg",
+            "wire": 40378,
+            "raw": 40378,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-9f4ac373fc54e6c6e768.jpg",
+            "wire": 25686,
+            "raw": 25686,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-a43c5c2401f3a9b0c199.jpg",
+            "wire": 65462,
+            "raw": 65462,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-9764bf43979a82a07944.jpg",
+            "wire": 23882,
+            "raw": 23882,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-b8aaa2871fb7a43f5bfc.jpg",
+            "wire": 10851,
+            "raw": 10851,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2222c69ceaf1dfcd1086.jpg",
+            "wire": 55273,
+            "raw": 55273,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-aaf4b4e2c0d19c68a47e.jpg",
+            "wire": 25516,
+            "raw": 25516,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-b8c3c753fc7fc0adf86b.jpg",
+            "wire": 108764,
+            "raw": 108764,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-72a8ed6d1f9bacaf85fa.jpg",
+            "wire": 52936,
+            "raw": 52936,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2713a64244327e2ba67b.jpg",
+            "wire": 17298,
+            "raw": 17298,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-6cd686531890c3977a37.jpg",
+            "wire": 15047,
+            "raw": 15047,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-19362e4321829b5cf186.jpg",
+            "wire": 4463,
+            "raw": 4463,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-e9d227ae532b7bafd333.png",
+            "wire": 1357370,
+            "raw": 1357370,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-87ad492e9b6477014981.png",
+            "wire": 171450,
+            "raw": 171450,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2f4fac7ca9189a6efdbb.png",
+            "wire": 1625176,
+            "raw": 1625176,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2ceced26bfe35190de94.png",
+            "wire": 302769,
+            "raw": 302769,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-8042924255cc49b8056a.png",
+            "wire": 90158,
+            "raw": 90158,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-9de30bca5c33266dc775.png",
+            "wire": 395686,
+            "raw": 395686,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 46804,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "night",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 53,
+          "furnitureMeshes": 72,
+          "matchedVertices": 509796,
+          "decodedImages": 6,
+          "decodeCacheBytes": 40992768,
+          "updates": 1,
+          "reflectionBakes": 0,
+          "error": null,
+          "composeMs": 474.29999999701977,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "irradianceBits": 16,
+          "decodeCacheBudget": 50331648,
+          "qualityProfile": "cycles-lightmap-v2",
+          "atlasProfile": "mobile",
+          "reflectionBits": 16,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 4096,
+          "bounces": 6,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 32,
+          "bytes": 5173698,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "c",
+      "mobile": true,
+      "scene": "walk-noon",
+      "cold": {
+        "bodyBytes": 5521400,
+        "sourceBytes": 9036473,
+        "requests": 55,
+        "resources": [
+          {
+            "path": "/docs/apartments/c/?decor=a&side=west&time=noon&mode=walk&lights=0",
+            "wire": 45119,
+            "raw": 150337,
+            "gzip": true
+          },
+          {
+            "path": "/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/site-environment-8abe1d1023c8b0a5d166.json",
+            "wire": 7300,
+            "raw": 35021,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/common-f6cd18a679785b3aab69.js",
+            "wire": 99027,
+            "raw": 336682,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/plan-layout-c294bdfc8471855406c5.json",
+            "wire": 1803,
+            "raw": 5847,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/wall-junctions-eee62ea90405e723cb60.json",
+            "wire": 328,
+            "raw": 1545,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/static-lighting-5e138749e798f7a4f1b3.json",
+            "wire": 15308,
+            "raw": 102295,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/apartment-db695c0aeac2928a80b5.json",
+            "wire": 779,
+            "raw": 1459,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/east-solar-63b1c49a6efeabcaae00.json",
+            "wire": 1738,
+            "raw": 6293,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/baked-lighting-23b2668298a27fba347f.json",
+            "wire": 5406,
+            "raw": 18910,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-coffee-mobile-8bed06bb3934d98da9bc.bin",
+            "wire": 16565,
+            "raw": 16565,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-console-mobile-5c78facaec6bd295db2f.bin",
+            "wire": 26040,
+            "raw": 26040,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-sofa-mobile-71298d457326d68cb40c.bin",
+            "wire": 226170,
+            "raw": 226170,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-dining-table-mobile-2dde9156d87174393454.bin",
+            "wire": 13084,
+            "raw": 13084,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-chair-mobile-07f845c760a40a7fcb74.bin",
+            "wire": 53804,
+            "raw": 53804,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-bed-mobile-9cc1b1a1c7f35c4a1b79.bin",
+            "wire": 86625,
+            "raw": 86625,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-bed-mobile-3f4345602851c9bca60e.bin",
+            "wire": 86666,
+            "raw": 86666,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-master-wardrobe-mobile-4c8dfb957cfed98c170d.bin",
+            "wire": 34535,
+            "raw": 34535,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-second-wardrobe-mobile-8acd7581babd72ba80bd.bin",
+            "wire": 31632,
+            "raw": 31632,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-fridge-mobile-ac9c10075853bde48a39.bin",
+            "wire": 33776,
+            "raw": 33776,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-east-mobile-c9b2d321514740936557.bin",
+            "wire": 135087,
+            "raw": 135087,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/furniture-c-mobile-b204851e7418fbfafae3.json",
+            "wire": 149916,
+            "raw": 2722101,
+            "gzip": true
+          },
+          {
+            "path": "/docs/runtime/model-kitchen-north-mobile-8f84d9de51705749a54f.bin",
+            "wire": 184532,
+            "raw": 184532,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-vanity-mobile-57ffe385088b28001b0d.bin",
+            "wire": 72873,
+            "raw": 72873,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-toilet-mobile-e0a1d27cf81ed8162dd9.bin",
+            "wire": 77958,
+            "raw": 77958,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-shower-mobile-148b3157fbfcf601d3c1.bin",
+            "wire": 89977,
+            "raw": 89977,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-laundry-stack-mobile-1114fe24c3c7c2b09996.bin",
+            "wire": 77422,
+            "raw": 77422,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/model-balcony-vanity-mobile-250583498a762efb759b.bin",
+            "wire": 84666,
+            "raw": 84666,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-4425a9d334d42e52f4b8.jpg",
+            "wire": 41968,
+            "raw": 41968,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-9f4ac373fc54e6c6e768.jpg",
+            "wire": 25686,
+            "raw": 25686,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-e8fcb59685e0f0f3af1c.jpg",
+            "wire": 40378,
+            "raw": 40378,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-a43c5c2401f3a9b0c199.jpg",
+            "wire": 65462,
+            "raw": 65462,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-9764bf43979a82a07944.jpg",
+            "wire": 23882,
+            "raw": 23882,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-b8aaa2871fb7a43f5bfc.jpg",
+            "wire": 10851,
+            "raw": 10851,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2222c69ceaf1dfcd1086.jpg",
+            "wire": 55273,
+            "raw": 55273,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-b8c3c753fc7fc0adf86b.jpg",
+            "wire": 108764,
+            "raw": 108764,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-aaf4b4e2c0d19c68a47e.jpg",
+            "wire": 25516,
+            "raw": 25516,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2713a64244327e2ba67b.jpg",
+            "wire": 17298,
+            "raw": 17298,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-72a8ed6d1f9bacaf85fa.jpg",
+            "wire": 52936,
+            "raw": 52936,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-6cd686531890c3977a37.jpg",
+            "wire": 15047,
+            "raw": 15047,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-19362e4321829b5cf186.jpg",
+            "wire": 4463,
+            "raw": 4463,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-e9d227ae532b7bafd333.png",
+            "wire": 1357370,
+            "raw": 1357370,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-87ad492e9b6477014981.png",
+            "wire": 171450,
+            "raw": 171450,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-b89744f525e7a4752b9c.png",
+            "wire": 950566,
+            "raw": 950566,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-2ceced26bfe35190de94.png",
+            "wire": 302769,
+            "raw": 302769,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-68b00ae561447281e110.png",
+            "wire": 162061,
+            "raw": 162061,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-8042924255cc49b8056a.png",
+            "wire": 90158,
+            "raw": 90158,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-d1bb71920c96ef54d224.png",
+            "wire": 118026,
+            "raw": 118026,
+            "gzip": false
+          },
+          {
+            "path": "/docs/runtime/image-7688dfb637c8e809f2d3.png",
+            "wire": 68262,
+            "raw": 68262,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 46804,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "noon",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 53,
+          "furnitureMeshes": 72,
+          "matchedVertices": 509796,
+          "decodedImages": 8,
+          "decodeCacheBytes": 41779200,
+          "updates": 1,
+          "reflectionBakes": 1,
+          "error": null,
+          "composeMs": 855.7000000029802,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "reflectionTextureSize": [
+            256,
+            128
+          ],
+          "irradianceBits": 16,
+          "decodeCacheBudget": 50331648,
+          "qualityProfile": "cycles-lightmap-v2",
+          "atlasProfile": "mobile",
+          "reflectionBits": 16,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 4096,
+          "bounces": 6,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 32,
+          "bytes": 5173698,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "result": "passed"
+}

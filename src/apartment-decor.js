@@ -15,13 +15,18 @@ function createApartmentDecor(options){
  function bounds(node){root.updateMatrixWorld(true);return new THREE.Box3().setFromObject(node).applyMatrix4(root.matrixWorld.clone().invert());}
  function add(id,room,model,rect,angle=0,height=null,y=.0015,blocking=true){
   const g=new THREE.Group();g.name=id;layer(room).add(g);const meshes=assets.add(model,g,n=>material(n,room));if(!meshes)throw Error('Missing furniture '+model);const inner=meshes[0].parent;
-  if(apartment.id==='c'&&model==='shower'){
+  if(model==='shower'){
    // The north side contains the real bathroom window. Mount the fixture set
    // on the west solid wall, while retaining the south-facing glass entrance.
    const fixtureNames=new Set(['shower pipe wall rosette','rain shower riser','overhead rain shower','rain head silicone nozzle','thermostatic mixer body','mixer end control','hand shower hose','hand shower handle','hand shower head','hand shower wall clip','wall soap shelf','shelf mounting bracket','shower bottle','bottle pump']);
    const matrix=new THREE.Matrix4().makeScale(.78/rect[2],1,.819/rect[3]).multiply(new THREE.Matrix4().makeRotationY(Math.PI/2));matrix.setPosition(-.39+.4*.78/rect[2],0,.08);
    const normal=new THREE.Matrix3().getNormalMatrix(matrix);
-   for(const mesh of meshes){mesh.geometry=mesh.geometry.clone();const geometry=mesh.geometry,vertices=new Set(),omit=new Set();for(const part of mesh.userData.houseParts||[]){const name=part.name.split(' / ').pop();for(let i=part.start;i<part.start+part.count;i++){if(fixtureNames.has(name))vertices.add(geometry.index?geometry.index.getX(i):i);if(name==='8 mm fixed side glass')omit.add(i);}}for(const i of vertices){const p=new THREE.Vector3().fromBufferAttribute(geometry.attributes.position,i).applyMatrix4(matrix),n=new THREE.Vector3().fromBufferAttribute(geometry.attributes.normal,i).applyMatrix3(normal).normalize();geometry.attributes.position.setXYZ(i,p.x,p.y,p.z);geometry.attributes.normal.setXYZ(i,n.x,n.y,n.z);}if(omit.size)geometry.setIndex(Array.from(geometry.index.array).filter((_,i)=>!omit.has(i)));geometry.attributes.position.needsUpdate=geometry.attributes.normal.needsUpdate=true;geometry.computeBoundingBox();geometry.computeBoundingSphere();}
+   for(const mesh of meshes){mesh.geometry=mesh.geometry.clone();const geometry=mesh.geometry,vertices=new Set(),enclosure=new Set(),omit=new Set();for(const part of mesh.userData.houseParts||[]){const name=part.name.split(' / ').pop().replace(/\.\d+$/,'');for(let i=part.start;i<part.start+part.count;i++){const index=geometry.index?geometry.index.getX(i):i;if(fixtureNames.has(name))vertices.add(index);else if(apartment.id==='b')enclosure.add(index);if(apartment.id==='c'&&name==='8 mm fixed side glass')omit.add(i);}}
+    // B occupies the north-west corner: the east side needs glass, while the
+    // west wall carries the fixture. Mirror the enclosure without mirroring
+    // its independently fitted plumbing. C spans between two solid side walls.
+    if(enclosure.size){for(const i of enclosure){geometry.attributes.position.setX(i,-geometry.attributes.position.getX(i));geometry.attributes.normal.setX(i,-geometry.attributes.normal.getX(i));}const indices=geometry.index.array;for(let i=0;i<indices.length;i+=3)if(enclosure.has(indices[i])&&enclosure.has(indices[i+1])&&enclosure.has(indices[i+2]))[indices[i+1],indices[i+2]]=[indices[i+2],indices[i+1]];}
+    for(const i of vertices){const p=new THREE.Vector3().fromBufferAttribute(geometry.attributes.position,i).applyMatrix4(matrix),n=new THREE.Vector3().fromBufferAttribute(geometry.attributes.normal,i).applyMatrix3(normal).normalize();geometry.attributes.position.setXYZ(i,p.x,p.y,p.z);geometry.attributes.normal.setXYZ(i,n.x,n.y,n.z);}if(omit.size){let start=0;mesh.userData.houseParts=(mesh.userData.houseParts||[]).map(part=>{let count=0;for(let i=part.start;i<part.start+part.count;i++)if(!omit.has(i))count++;const value={...part,start,count};start+=count;return value;}).filter(p=>p.count);geometry.setIndex(Array.from(geometry.index.array).filter((_,i)=>!omit.has(i)));}geometry.attributes.position.needsUpdate=geometry.attributes.normal.needsUpdate=true;geometry.computeBoundingBox();geometry.computeBoundingSphere();}
   }
   inner.rotation.y=angle;root.updateMatrixWorld(true);
   const box=new THREE.Box3().setFromObject(g).applyMatrix4(root.matrixWorld.clone().invert()),size=box.getSize(new THREE.Vector3()),center=box.getCenter(new THREE.Vector3());
@@ -29,9 +34,20 @@ function createApartmentDecor(options){
   // authored mounting rectangle after a 90-degree turn.
   inner.position.set(-center.x,-box.min.y,-center.z);g.scale.set(rect[2]/size.x,height?height/size.y:1,rect[3]/size.z);g.position.set(rect[0]+rect[2]/2+ox,y,rect[1]+rect[3]/2+oz);root.updateMatrixWorld(true);
   const b=bounds(g),item={id,room,min:b.min.toArray(),max:b.max.toArray(),blocking};
+  if(model==='balcony-vanity'){
+   // B/C balcony sides are low guards, so tall storage and the mirror must
+   // belong to a floor-standing cabinet, not hang from an absent upper wall.
+   const support=new THREE.Group();support.name='floor-standing vanity rear frame';g.add(support);
+   const backAxis=Math.abs(Math.sin(angle))>.5?'x':'z',across=backAxis==='x'?'z':'x',side=Math.sign(backAxis==='x'?Math.sin(angle):Math.cos(angle)),depth=.024/g.scale[backAxis],width=.024/g.scale[across],back=side*(size[backAxis]/2-depth/2-.002/g.scale[backAxis]);
+   const piece=(x,y,z,w,h,d)=>{const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material('oak',room));m.position.set(x,y,z);m.name='vanity structural rear frame';m.castShadow=m.receiveShadow=true;support.add(m);};
+   const frame=(u,y,w,h)=>backAxis==='x'?piece(back,y,u,depth,h,w):piece(u,y,back,w,h,depth);
+   const top=2.222,bottom=.118;for(const u of [-size[across]/2+width/2,size[across]/2-width/2])frame(u,(top+bottom)/2,width,top-bottom);
+   for(const y of [.137,.75,1.84,2.208])frame(0,y,size[across]-width*2,.028);
+   item.support='floor-standing cabinet rear frame';
+  }
   if(apartment.id==='c'&&model==='chair')item.frontDirection=[-Math.sin(angle),0,-Math.cos(angle)];
-  if(apartment.id==='c'&&model==='shower'){
-   const mounts=new THREE.Box3(),inverse=root.matrixWorld.clone().invert();for(const mesh of meshes)for(const part of mesh.userData.houseParts||[])if(part.name.endsWith(' / shower pipe wall rosette')){const geometry=mesh.geometry,matrix=inverse.clone().multiply(mesh.matrixWorld);for(let i=part.start;i<part.start+part.count;i++){const index=geometry.index?geometry.index.getX(i):i;mounts.expandByPoint(new THREE.Vector3().fromBufferAttribute(geometry.attributes.position,index).applyMatrix4(matrix));}}
+  if(model==='shower'){
+   const mounts=new THREE.Box3(),inverse=root.matrixWorld.clone().invert();for(const mesh of meshes)for(const part of mesh.userData.houseParts||[])if(part.name.split(' / ').pop().replace(/\.\d+$/,'')==='shower pipe wall rosette'){const geometry=mesh.geometry,matrix=inverse.clone().multiply(mesh.matrixWorld);for(let i=part.start;i<part.start+part.count;i++){const index=geometry.index?geometry.index.getX(i):i;mounts.expandByPoint(new THREE.Vector3().fromBufferAttribute(geometry.attributes.position,index).applyMatrix4(matrix));}}
    item.fixtureMounts={min:mounts.min.toArray(),max:mounts.max.toArray()};
   }
   if(apartment.id==='c'&&['sofa','toilet'].includes(model)){
@@ -50,7 +66,9 @@ function createApartmentDecor(options){
   items.push(item);parts+=meshes.length;return g;
  }
  function box(id,room,rect,y,h,name='wood',kind='furniture',blocking=false){const m=new THREE.Mesh(new THREE.BoxGeometry(rect[2],h,rect[3]),material(name,room));m.name=id;m.position.set(ox+rect[0]+rect[2]/2,y+h/2,oz+rect[1]+rect[3]/2);m.castShadow=m.receiveShadow=true;layer(room,kind).add(m);parts++;if(blocking){const b=bounds(m);items.push({id,room,min:b.min.toArray(),max:b.max.toArray(),blocking});}return m;}
- function tv(room,x,z,w,angle,y=.77){const g=new THREE.Group();layer(room,'wall').add(g);g.position.set(x+ox,y,z+oz);g.rotation.y=angle;const body=new THREE.Mesh(new THREE.BoxGeometry(w,.7,.045),material('black',room));body.position.y=.35;g.add(body);const screen=new THREE.Mesh(new THREE.BoxGeometry(w-.035,.665,.002),material('smokeGlass',room));screen.position.set(0,.35,.0235);g.add(screen);parts+=2;}
+ function tv(room,x,z,w,angle,y=.77){const g=new THREE.Group();g.name='table supported television';layer(room,'wall').add(g);g.position.set(x+ox,y,z+oz);g.rotation.y=angle;const body=new THREE.Mesh(new THREE.BoxGeometry(w,.7,.045),material('black',room));body.position.y=.35;g.add(body);const screen=new THREE.Mesh(new THREE.BoxGeometry(w-.035,.665,.002),material('smokeGlass',room));screen.position.set(0,.35,.0235);g.add(screen);
+  const top=items.find(i=>i.id==='tv-console').max[1]-y;
+  for(const [name,cy,width,height,depth] of [['television pedestal foot',top+.009,.40,.018,.18],['television pedestal stem',(top+.018+.05)/2,.06,.05-top-.018,.035]]){const m=new THREE.Mesh(new THREE.BoxGeometry(width,height,depth),material('black',room));m.name=name;m.position.set(0,cy,name.endsWith('foot')?.07:0);m.castShadow=m.receiveShadow=true;g.add(m);}parts+=4;}
  function shelves(room,x,z,w,d){for(let i=0;i<6;i++)box('rack-shelf-'+i,room,[x,z,w,d],.20+i*.43,.018,'oak');for(const a of [x,x+w-.024])for(const b of [z,z+d-.024])box('rack-post',room,[a,b,.024,.024],.0015,2.43,'steel');}
  function faucet(x,z,angle){
   const g=new THREE.Group();g.name='kitchen mixer';g.position.set(x+ox,0,z+oz);g.rotation.y=angle;layer('kitchen').add(g);

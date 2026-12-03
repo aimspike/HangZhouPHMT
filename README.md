@@ -1,5 +1,9 @@
 # HangZhouPHMT · 项目说明与制作规范
 
+2026-12-03：提升离线光照质量：建筑/家具4096采样、AO1024、6次漫反射，采用光照图专用降噪；电脑1536/手机1024图集和两档16位反射按需加载。[固定/自动曝光画面对比及实际下载数据](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/lighting-quality/) · [配方、压缩和验证方法](context/LIGHTING_QUALITY_20261203.md)。
+
+2026-12-03：修复89B卧室门与门框脱开的观感，三类户型平开门补齐可随开合连接的偏心铰链。B/C花洒安装在实墙，补齐带编号的同源部件变换；阳台镜柜增加落地柜背架，电视补柜面支座。[门与安装件复核报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/fixture-door-mounting/) · [范围和检查方法](context/FIXTURE_DOORS_20261203.md)。
+
 2026-12-03：三维模式全天强制开灯，普通俯瞰/整栋/小区均显示常亮；室内白天仍可手动。切时段的曝光过渡缩短，保持连续适应。[实际画面对比与过渡曲线](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/orbit-daylight/)。
 
 2026-12-03：修复地坪、墙角、窗框的重复可见面及厨房吊轨接缝，新增“设置→模型调试”的归属/线框/法线/深度视图。65C次卧床改1.20米、客厅朝向与卫生间重排、玄关厨房入口改双片收叠门；原图实黑结构待核标记同步网页/图册。[实际画面与检查报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/c-redesign-debug/) · [修订和保留限制](context/C_REDESIGN_DEBUG_20261203.md)。

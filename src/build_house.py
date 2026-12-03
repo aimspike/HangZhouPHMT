@@ -1,3 +1,4 @@
+from lighting_package import validate_quality, authoring, EAST_FIELDS, hydrate_standalone
 """Build the complete offline viewer and GitHub Pages assets, with no CDN."""
 from pathlib import Path
 import shutil
@@ -52,6 +53,7 @@ html = html.replace('/*__SURFACE_OWNERSHIP__*/', (SOURCE/'surface-ownership.js')
 html = html.replace('/*__CLOUD_CONFIG__*/', (SOURCE/'cloud-config.json').read_text(encoding='utf-8'))
 static_contents=(ROOT/'assets/static-bake/static-lighting.json').read_text(encoding='utf-8')
 static_data=json.loads(static_contents)
+validate_quality(static_data)
 static_script=ROOT/'scripts/bake_static_cycles.py'
 if static_data['scriptSha256'] != hashlib.sha256(static_script.read_text(encoding='utf-8').encode()).hexdigest():
     raise RuntimeError('Static lighting is stale; regenerate using bake_static_cycles.py')
@@ -60,18 +62,19 @@ for filename,expected_hash in static_data['inputHashes'].items():
         raise RuntimeError(f'Static lighting scene is stale: {filename}; export and rebake')
 east_path=ROOT/'assets/static-bake-east/static-lighting.json'
 east_data=json.loads(east_path.read_text(encoding='utf-8'))
+validate_quality(east_data)
 def source_hash(path):
     return hashlib.sha256((ROOT/path).read_text(encoding='utf-8').encode()).hexdigest()
-for key,path in [('authoringScriptSha256','scripts/bake_east_lighting.py'),('baseScriptSha256','scripts/bake_static_cycles.py'),('sharedWestPackageSha256','assets/static-bake/static-lighting.json')]:
+for key,path in [('authoringScriptSha256',authoring(east_data,'scripts/bake_east_lighting.py')),('baseScriptSha256','scripts/bake_static_cycles.py'),('sharedWestPackageSha256','assets/static-bake/static-lighting.json')]:
     if east_data[key]!=source_hash(path):
         raise RuntimeError(f'East static lighting is stale: {path}')
 for filename,expected_hash in east_data['inputHashes'].items():
     if source_hash(filename)!=expected_hash:
         raise RuntimeError(f'East static scene is stale: {filename}')
-for key in ['rects','charts','atlasSize','doorReference']:
+for key in ['rects','charts','atlasSize','doorReference']+(['mobileCharts','mobileRects','mobileAtlasSize'] if static_data.get('qualityBake') else []):
     if east_data[key]!=static_data[key]:
         raise RuntimeError(f'East/west canonical bake mismatch: {key}')
-static_data['east']={'layouts':{name:{key:value for key,value in layout.items() if key in ['atlas','vertices','mobileVertices','reflections']} for name,layout in east_data['layouts'].items()}}
+static_data['east']={'layouts':{name:{key:value for key,value in layout.items() if key in EAST_FIELDS} for name,layout in east_data['layouts'].items()}}
 html = html.replace('/*__STATIC_LIGHTING_DATA__*/', json.dumps(static_data,separators=(',',':')))
 east_solar=json.loads((SOURCE/'baked-lighting-east-solar.json').read_text(encoding='utf-8'))
 for filename,expected_hash in east_solar['sourceHashes'].items():
@@ -90,7 +93,7 @@ if '/*__' in html:
     raise RuntimeError('Unresolved template marker')
 (ROOT/'work/resource-build').mkdir(parents=True,exist_ok=True)
 if '--standalone' in __import__('sys').argv:
-    (ROOT/'work/resource-build/89a-standalone.html').write_text(html,encoding='utf-8')
+    (ROOT/'work/resource-build/89a-standalone.html').write_text(hydrate_standalone(html),encoding='utf-8')
 (OUTPUT/'index.html').write_text(publish(html), encoding='utf-8',newline='\n')
 (OUTPUT/'.nojekyll').touch()
 (OUTPUT/'plans').mkdir(exist_ok=True)

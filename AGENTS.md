@@ -1,5 +1,9 @@
 # 项目工作指引
 
+- 2026-12-03高质量照明：`scripts/lighting-quality-profile.json`与`bake_quality_lighting.py`是显式v2配方，建筑/家具4096、AO1024、6次漫反射、独立chart的OIDN RTLightmap，无额外高斯平滑；电脑1536/手机1024及512×256/256×128的16位反射。手机从高质量HDR逐chart面积积分并重填gutter，只下载本档；低于3072纹理上限选小图集，家具LOD独立。完整OIDN2.5.0由`setup_lightmap_denoiser.py`安装到work，隔离持久Python加载完整权重，不能在Blender进程混用同名DLL。六包完成后`finalize_quality_packages.py`保存原PNG与`external-png-v1`引用，禁止把150MB级重复Base64元数据原样提交。正常build核验配方、格式化脚本和输入hash；同模型同机位固定/自动曝光、两档请求、4px gutter/无损PNG、冷/热/失败/离线须复核。原v1 baker保留可复现基线，不恢复运行时路径追踪，不提高曝光范围来代替光照细节。
+
+- 2026-12-03门与安装支撑：平开门保留原门洞、门扇轨迹及贴墙停车，通过三组等长双臂偏心铰链连接门框和门扇；硬件需与门扇一起做25步墙/其他门框及每门对625态检查，不能只验门体。B/C花洒整套转至西侧实墙，部件名去除`.数字`后缀后匹配；B固定玻璃在东侧，C不恢复西侧玻璃。B/C阳台镜柜由柜内落地背架承托，不增加阳台建筑墙；电视用柜面底座支撑。验证`verify-door-connections.cjs`、`verify-fixture-mounting.cjs`。这些可见几何进入完整场景，六套Cycles包均重算，原建筑snapshot/门配置/量化模型不改。
+
 - 三维白天常亮与切时段（2026-12-03）：orbit（普通/整栋/小区）室内灯全天强制开且禁用开关；walk白天手动、夜晚强制保持。daytimeLights与强制值分离，保存/URL携带手动值，B/C不读A旧记录。明确切时段短期加速有界AE，不跳设曝光，允许漫反射就绪先测光、反射继续加载；相机运动原策略保持。原模型/烘焙不改。验证verify-orbit-lights-transition.cjs、verify-orbit-light-entry.cjs及verify-camera-motion.cjs，报告quality-report/orbit-daylight/，只推main。
 
 - 2026-12-03接缝与调试：src/surface-ownership.js仅在绘制期间裁除可见建筑同向轴对齐共面覆盖，保留uv2/houseStaticUV，finally恢复源几何；相机移动复用缓存，不改建筑bake-source。模型调试在设置内，诊断不进曝光/反射，退出正常材质与平滑曝光；原始面只作调试对照。厨房吊轨顶盖80mm、避侧/端盖，不恢复重叠外顶面。验证verify-surface-ownership.cjs、verify-zfighting-motion.cjs、verify-debug-view.cjs。

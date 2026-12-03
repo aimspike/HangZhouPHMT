@@ -1,13 +1,13 @@
 {
   "engine": "Blender 5.3 / Cycles OptiX offline bake",
-  "samples": 2048,
-  "furnitureSamples": 1024,
-  "aoSamples": 256,
-  "denoiser": "Open Image Denoise RT HDR per independent UV chart",
-  "bounces": 4,
+  "samples": 4096,
+  "furnitureSamples": 4096,
+  "aoSamples": 1024,
+  "denoiser": "OIDN RTLightmap HDR per independent UV chart; no Gaussian post blur",
+  "bounces": 6,
   "states": 16,
-  "images": 124,
-  "bytes": 18166804,
+  "images": 236,
+  "bytes": 106716017,
   "layouts": {
     "bare": {
       "reflectionRooms": 10,

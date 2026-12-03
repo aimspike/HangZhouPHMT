@@ -1,5 +1,7 @@
 # 房屋光照品质提升方案
 
+2026-12-03：以下早期评估保留为历史。本轮已按用户要求实施更高质量的Cycles固定态烘焙、RTLightmap降噪、两档图集与反射和下载评审，见[当前光照质量说明](LIGHTING_QUALITY_20261203.md)及[同机位与数据对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/lighting-quality/)。网页仍为WebGL1，未恢复运行时路径追踪。
+
 评估日期：2026-11-19。根据当前项目源码、实际截图和官方资料评估。用户要求撤除运行时路径追踪，本轮已执行回退；以下均为待实施方案，没有更换在线照明。Blender 5.2.3 LTS已在本机确认可运行。
 
 ## 后续实施状态

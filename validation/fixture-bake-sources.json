@@ -1,0 +1,158 @@
+{
+  "baseline": "a4c9095",
+  "preserved": [
+    "src/house.template.html",
+    "src/auto-exposure.js",
+    "src/render-quality.js",
+    "src/environment.js",
+    "src/solar-presets.json",
+    "src/plan-layout.json",
+    "src/bake-source.json",
+    "src/baked-lighting.json",
+    "src/baked-lighting-east-solar.json",
+    "src/decor-preset-a.js",
+    "assets/rebuild/models.json",
+    "src/apartments/b/apartment.json",
+    "src/apartments/b/plan-layout.json",
+    "src/apartments/b/bake-source.json",
+    "src/apartments/b/baked-lighting.json",
+    "src/apartments/c/apartment.json",
+    "src/apartments/c/plan-layout.json",
+    "src/apartments/c/bake-source.json",
+    "src/apartments/c/baked-lighting.json"
+  ],
+  "packages": [
+    {
+      "file": "assets/static-bake/static-lighting.json",
+      "sha256": "0f22c6c53a44cc73de11f47434c4e5181d0f4b22c643830aaecb8ea37d74de88",
+      "seconds": 1943.8,
+      "samples": 4096,
+      "furnitureSamples": 4096,
+      "aoSamples": 1024
+    },
+    {
+      "file": "assets/static-bake-east/static-lighting.json",
+      "sha256": "26629aea046898c6a513a8ad28bcc7f8dcdc3aedc65c644bcee6acf5a3f684b1",
+      "seconds": 1381.7,
+      "samples": 4096,
+      "furnitureSamples": 4096,
+      "aoSamples": 1024
+    },
+    {
+      "file": "assets/static-bake-b/static-lighting.json",
+      "sha256": "d2ca877188b064d292e2078cd2560861132b6e3343aaad9d74ee50dbc34adf5b",
+      "seconds": 1938.3,
+      "samples": 4096,
+      "furnitureSamples": 4096,
+      "aoSamples": 1024
+    },
+    {
+      "file": "assets/static-bake-b-east/static-lighting.json",
+      "sha256": "a52b21e20b59e7746c4d3a1e97a7ec053f1765dbfe3dfd6684db83a195ace057",
+      "seconds": 1306.7,
+      "samples": 4096,
+      "furnitureSamples": 4096,
+      "aoSamples": 1024
+    },
+    {
+      "file": "assets/static-bake-c/static-lighting.json",
+      "sha256": "ffdb213f0ad6cfd3d030568476578b8a54f0548f942aefe42560530b1619b5c9",
+      "seconds": 654.3,
+      "samples": 4096,
+      "furnitureSamples": 4096,
+      "aoSamples": 1024
+    },
+    {
+      "file": "assets/static-bake-c-east/static-lighting.json",
+      "sha256": "7e1da9a7f473feca70e3c0caba7a75193577a7f80f4986f3f68bd860e2cc884e",
+      "seconds": 388.3,
+      "samples": 4096,
+      "furnitureSamples": 4096,
+      "aoSamples": 1024
+    }
+  ],
+  "scenes": [
+    {
+      "family": "a",
+      "layout": "bare",
+      "architectureMeshes": 124,
+      "oldObjects": 272,
+      "newObjects": 419,
+      "oldTriangles": 4458,
+      "newTriangles": 8490
+    },
+    {
+      "family": "a",
+      "layout": "a",
+      "architectureMeshes": 124,
+      "oldObjects": 408,
+      "newObjects": 555,
+      "oldTriangles": 298630,
+      "newTriangles": 302662
+    },
+    {
+      "family": "a",
+      "layout": "a-mobile",
+      "architectureMeshes": 124,
+      "oldObjects": 408,
+      "newObjects": 555,
+      "oldTriangles": 224640,
+      "newTriangles": 228672
+    },
+    {
+      "family": "b",
+      "layout": "bare",
+      "architectureMeshes": 121,
+      "oldObjects": 271,
+      "newObjects": 418,
+      "oldTriangles": 4592,
+      "newTriangles": 8624
+    },
+    {
+      "family": "b",
+      "layout": "a",
+      "architectureMeshes": 121,
+      "oldObjects": 351,
+      "newObjects": 498,
+      "oldTriangles": 218500,
+      "newTriangles": 222628
+    },
+    {
+      "family": "b",
+      "layout": "a-mobile",
+      "architectureMeshes": 121,
+      "oldObjects": 351,
+      "newObjects": 498,
+      "oldTriangles": 172934,
+      "newTriangles": 177062
+    },
+    {
+      "family": "c",
+      "layout": "bare",
+      "architectureMeshes": 89,
+      "oldObjects": 227,
+      "newObjects": 311,
+      "oldTriangles": 3738,
+      "newTriangles": 6042
+    },
+    {
+      "family": "c",
+      "layout": "a",
+      "architectureMeshes": 89,
+      "oldObjects": 299,
+      "newObjects": 383,
+      "oldTriangles": 221270,
+      "newTriangles": 223670
+    },
+    {
+      "family": "c",
+      "layout": "a-mobile",
+      "architectureMeshes": 89,
+      "oldObjects": 299,
+      "newObjects": 383,
+      "oldTriangles": 173574,
+      "newTriangles": 175974
+    }
+  ],
+  "result": "passed"
+}

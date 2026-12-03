@@ -13,6 +13,8 @@
 
 T01 的效果修复与验收继续支撑预设方案；T02、T03保留已有进度。T06保存 / 同步重做作为后续自定义方案的配套，保持当前暂停状态；首批预设的浏览与切换不以恢复账号 / 云同步为前提。
 
+2026-12-03追加修复：89B门/花洒及跨户型安装支撑完成，光照质量配方v2及下载/同曝光对比已整合；具体测试和边界见[当前光照报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/lighting-quality/)与[模型安装报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/fixture-door-mounting/)。原审计未涉及的剩余限制继续按队列跟踪，不据本轮通过宣称全屋所有瑕疵为零。
+
 ## 当前效果审计问题队列（2026-12-02）
 
 发布准备补充：12月2日候选cab49c0与旧素材差异见[发布前准备](RELEASE_PREPARATION_2026-12-02.md)。AUD-09已关闭；12月3日手机横屏适配AUD-10已修复并通过main公开验证，AUD-11/12继续保留。旧候选记录不代表本轮正式发布授权。

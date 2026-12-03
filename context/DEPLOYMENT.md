@@ -504,3 +504,18 @@ release仍640878b81259a5eceeb9f7caa5a9b27c6b33ae07，历史feature仍2bbbfe1c137
 公开验收：报告提交af2df5f合并远程图册更新后，以8e320d308c47ab999119396c143fcee2ca04a1a2部署main，[Actions 46890554098](https://github.com/aimspike/HangZhouPHMT/actions/runs/46890554098)成功。在线报告443个内容文件及manifest与本地逐项匹配；1440/390/320/740四视口各6组昼夜户型对比、六类筛选、翻页及图片通过，0页面错误/横向溢出。公开三应用入口按Pages装配与审计基线一致，release仍640878b。证据validation/effect-audit-20261202-{report-local,report-public,deployment}.json。后续此证据提交不改变应用或报告内容。
 
 公开准备报告验收：d0d026aa50f33aa584a638441c3a7ca0dbd328af由Actions46910888948成功部署main，3个报告文件与本地hash一致，1440/390/320/740四宽无溢出，三项未解决事项/证据和看房链接正常。公开main metadata为d0d026a，正式release仍640878b。证据validation/release-preparation-20261202-{local,public,deployment,candidate}.json。此后验收记录提交不改候选应用或准备报告内容。
+
+
+## 门、安装件与高质量光照（2026-12-03）
+
+89B卧室门脱开及花洒装在玻璃上已修复：三类平开门各补三组双臂偏心铰链，原门洞、门体轨迹与贴墙开启保持；B/C花洒整套移西侧实墙，去除重复部件编号后缀后统一变换，B侧玻璃改东；C删玻璃后重建part范围。B/C阳台镜柜增加落地柜内背架，电视补柜面底座与立柱。建筑快照/门配置/原量化模型保持。76门实例1900态、208门对130000组合、76实墙射线112支撑连接通过；结构前后图26组，见quality-report/fixture-door-mounting/。
+
+用户追加高质量光照已实施显式cycles-lightmap-v2：建筑/家具4096、AO1024、6次漫反射；OIDN RTLightmap独立chart，取消额外Gaussian；电脑1536/手机1024图集、512×256/256×128的16位反射（128 samples）。手机用HDR逐chart面积积分重填4px边界；按设备/纹理上限独立选择，家具LOD不跟随降级。原v1 baker保留，完整OIDN权重只在离线工具中经隔离Python float32管道使用。canonical采用external-png-v1，原PNG不变，JSON重复Base64去除，正常build核对作者/配方/formatter/输入hash。
+
+六包累计记录7613.1进程秒，基准1701.9秒；两个GPU任务并行存在竞争，不是独占性能测试。建筑有效接收面像素2.19—2.56倍。PNG无损核对1931份，474625077→393939379字节；完整在线资源2063项426166916字节（基准1543项109477388），不是首开下载。元数据嵌入Base64原始输出668.50MB，引用式canonical41.69MB，原PNG仍独立保存。
+
+真实本地gzip发送正文：手机三户型/两场景冷开5.09—6.73→5.52—7.15MB，+5.8%—9.8%；电脑6.74—8.62→10.13—13.53MB，+45.7%—61.8%。12组热开约46.8—54.0KB且runtime网络请求0；HTTP缓存关闭、独立SW开启，页头字节不计。建筑GPU纹理电脑8→18MiB/手机8MiB；解码缓存上限电脑160MiB、手机48MiB，不是全页显存。
+
+效果对比30机位含固定基准曝光/实际AE，照明及反射稳定后采真实WebGL，源模型、相机、太阳与灯强度一致。89B同曝光纯墙ROI去二次趋势后的显示亮度残差标准差4.701→3.438/255，该局部指标含材质/编码，并非真值质量评分。画面及完整数据见quality-report/lighting-quality/、context/LIGHTING_QUALITY_20261203.md。
+
+本地检查覆盖15个设备/纹理上限/WebKit/缺扩展profile、六包两档gutter/完整源hash、1931PNG像素、静态16位数据、家具显隐、夜晚/三维全天常亮、鼠标松手和移动、时段连续AE、慢网/503/缓存拒绝、已访问断网及无SW、B/C通行、手机横屏实际坐标与Pages11项。手机/WebKit/缺扩展均为模拟；任意改门/材质保持近似兼容间接基底，未全组合重烘焙。只推main，release640878b保持；公开部署结果另记。

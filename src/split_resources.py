@@ -2,6 +2,7 @@
 from pathlib import Path
 import base64,hashlib,json,re,io,struct,zlib
 from PIL import Image
+from lighting_package import png_bytes
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'docs/runtime'
 ASSETS={}
@@ -98,6 +99,8 @@ def fallback_packages(data):
         flush()
     return mapping
 def external(value,kind):
+    if isinstance(value,str) and value.startswith('$png:'):
+        return '$asset:'+emit(png_transport(png_bytes(value)),'image','png')
     if isinstance(value,str) and value.startswith('data:image/'):
         header,encoded=value.split(',',1);mime=header.split(';')[0][11:];extension={'jpeg':'jpg','png':'png','webp':'webp','svg+xml':'svg'}[mime]
         # Pixel identity, rather than the containing package, deduplicates all

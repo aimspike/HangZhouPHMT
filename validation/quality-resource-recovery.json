@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "name": "slow engine",
+      "ready": true,
+      "noFalseTimeout": true
+    },
+    {
+      "name": "initial resource 503",
+      "retry": true,
+      "fallbackPlan": true
+    },
+    {
+      "name": "CacheStorage denied",
+      "networkFallback": true
+    },
+    {
+      "name": "optional furniture 503",
+      "barePreserved": true,
+      "retrySucceeded": true
+    }
+  ],
+  "errors": [],
+  "result": "passed"
+}

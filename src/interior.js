@@ -161,6 +161,26 @@ function createHouseDoors(options){
   pivot.position.z=normal;const carrier=normal?new THREE.Group():pivot;if(normal){carrier.position.z=-normal;pivot.add(carrier);}
   leaf(item,carrier,leafLeft-pivot.position.x,leafRight-pivot.position.x,.048,config.entry);
   item.hingedSegments=[{parent:carrier,a:leafLeft-pivot.position.x,b:leafRight-pivot.position.x,z:0}];
+  // Swing-clear hinges join the authored offset axis to both jamb and leaf.
+  // Retain the proven closed opening and wall-parking pose, rather than letting
+  // an invisible remote pivot make the open slab float beside its frame.
+  const hingeHardware=item.hingeHardware=new THREE.Group();hinged.add(hingeHardware);
+  const hingeX=hingeLeft?leafLeft:leafRight,jambX=hingeLeft?revealStart+leftJamb/2:W-rightJamb/2;
+  const hingeSide=normal?Math.sign(normal):Math.sign(-config.angle*(hingeLeft?1:-1)),faceZ=hingeSide*(depth/2+.020),leafZ=(normal?hingeSide:-hingeSide)*.026;
+  item.connections=[];
+  const leafPin=new THREE.Vector3(hingeX-pivot.position.x+(hingeLeft?.012:-.012),0,leafZ-normal),framePin=new THREE.Vector3(jambX,0,faceZ);
+  const leafPoint=progress=>leafPin.clone().applyAxisAngle(new THREE.Vector3(0,1,0),progress*config.angle).add(pivot.position);
+  let reach=0;for(let i=0;i<=24;i++)reach=Math.max(reach,leafPoint(i/24).distanceTo(framePin));const linkLength=Math.max(.028,reach/2+.009);
+  item.hingeLinkage={framePin,leafPin,leafPoint,linkLength,side:hingeSide,hardware:hingeHardware};
+  function hingeBar(y){const m=box(hingeHardware,0,y,0,1,.012,.009,item.materials.bronze);m.name='articulated hinge arm';m.userData.doorHardware=true;return m;}
+  function hingePin(y){const m=new THREE.Mesh(new THREE.CylinderGeometry(.007,.007,.064,12),item.materials.bronze);m.position.y=y;m.name='articulated hinge pin';m.userData.doorHardware=true;hingeHardware.add(m);return m;}
+  for(const y of [.25,1.045,1.84]){
+   const fixedPlate=box(hingeHardware,jambX,y,faceZ,.026,.082,.012,item.materials.bronze);fixedPlate.name='hinge jamb plate';fixedPlate.userData.doorHardware=true;
+   const barrel=hingePin(y);barrel.position.x=jambX;barrel.position.z=faceZ;
+   const fixedArm=hingeBar(y-.018),movingArm=hingeBar(y+.018),elbowPin=hingePin(y),leafBarrel=hingePin(y);
+   const movingPlate=box(hingeHardware,0,y,0,.028,.082,.008,item.materials.bronze);movingPlate.name='hinge leaf plate';movingPlate.userData.doorHardware=true;
+   item.connections.push({fixedPlate,fixedArm,barrel,movingArm,elbowPin,leafBarrel,movingPlate,y,hingeX,jambX,faceZ,leafZ});
+  }
   const sliding=item.sliding=new THREE.Group();container.add(sliding);
   const run=(W-.056)/2,panelWidth=run+.02,outside=config.outside||1;
   item.closedPositions=[.028,.028+run-.02];
@@ -208,6 +228,11 @@ function createHouseDoors(options){
  function pose(item,progress=item.open?1:0){
   item.hinged.visible=item.type==='hinged';item.sliding.visible=item.type==='sliding';item.hinge.rotation.y=progress*item.angle;
   item.hingedFrame.visible=item.type==='hinged';item.slidingFrame.visible=item.type==='sliding';
+  // Keep one elbow branch throughout the sweep; choosing by world Z can flip it.
+  if(item.hingeLinkage){const {framePin:a,leafPoint,linkLength:L,side}=item.hingeLinkage,c=leafPoint(progress),dx=c.x-a.x,dz=c.z-a.z,d=Math.hypot(dx,dz),h=Math.sqrt(Math.max(0,L*L-d*d/4)),perp=d>1e-6?new THREE.Vector3(-dz/d,0,dx/d):new THREE.Vector3(0,0,side),mid=a.clone().add(c).multiplyScalar(.5),one=mid.clone().addScaledVector(perp,h),two=mid.clone().addScaledVector(perp,-h),e=side*(item.hingeSide==='left'?1:-1)>0?one:two;
+   const arm=(mesh,p,q)=>{mesh.position.x=(p.x+q.x)/2;mesh.position.z=(p.z+q.z)/2;mesh.scale.x=p.distanceTo(q);mesh.rotation.y=-Math.atan2(q.z-p.z,q.x-p.x);};
+   for(const joint of item.connections){arm(joint.fixedArm,a,e);arm(joint.movingArm,e,c);joint.elbowPin.position.x=e.x;joint.elbowPin.position.z=e.z;joint.leafBarrel.position.x=c.x;joint.leafBarrel.position.z=c.z;joint.movingPlate.position.x=c.x;joint.movingPlate.position.z=c.z;joint.movingPlate.rotation.y=item.angle*progress;}
+  }
   item.panels.forEach((panel,i)=>panel.position.x=THREE.MathUtils.lerp(item.closedPositions[i],item.parkPosition,progress));
   const points=[],line=(a,b)=>points.push(new THREE.Vector3(a[0],.2,a[1]),new THREE.Vector3(b[0],.2,b[1]));
   if(item.type==='sliding'){

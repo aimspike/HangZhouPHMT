@@ -1,3 +1,4 @@
+from lighting_package import validate_quality, authoring, EAST_FIELDS, hydrate_standalone
 """Build standalone B/C documents from the common application template."""
 from pathlib import Path
 import json,re,hashlib,sys
@@ -53,14 +54,16 @@ def write_variants(base,preview=False):
             if not baked['maps'] or not east['maps'] or not static:raise RuntimeError(f'{family} lighting missing')
             for file,expected in static['inputHashes'].items():
                 if sha(file)!=expected:raise RuntimeError(f'{family} static bake is stale: {file}')
-            for key,path in [('scriptSha256','scripts/bake_static_cycles.py'),('authoringScriptSha256','scripts/bake_apartment_cycles.py')]:
+            for key,path in [('scriptSha256','scripts/bake_static_cycles.py'),('authoringScriptSha256',authoring(static,'scripts/bake_apartment_cycles.py'))]:
                 if static[key]!=sha(path):raise RuntimeError(f'{family} static authoring is stale')
             other=json.loads((ROOT/f'assets/static-bake-{family}-east/static-lighting.json').read_text())
             for file,expected in other['inputHashes'].items():
                 if sha(file)!=expected:raise RuntimeError(f'{family} mirrored static bake is stale: {file}')
-            for key in ['rects','charts','atlasSize','doorReference']:
+            validate_quality(other)
+            if other['authoringScriptSha256']!=sha(authoring(other,'scripts/bake_apartment_cycles.py')):raise RuntimeError(f'{family} east authoring is stale')
+            for key in ['rects','charts','atlasSize','doorReference']+(['mobileCharts','mobileRects','mobileAtlasSize'] if static.get('qualityBake') else []):
                 if static[key]!=other[key]:raise RuntimeError(f'{family} east/west chart mismatch')
-            static['east']={'layouts':{name:{key:value for key,value in v.items() if key in ['atlas','vertices','mobileVertices','reflections']} for name,v in other['layouts'].items()}}
+            static['east']={'layouts':{name:{key:value for key,value in v.items() if key in EAST_FIELDS} for name,v in other['layouts'].items()}}
         if preview:static=None
         if preview and '--geometry-preview' in sys.argv:baked={'maps':[]}
         if preview:
@@ -77,6 +80,6 @@ def write_variants(base,preview=False):
         html=html.replace('89-A',config['label']).replace('6.20 × 12.50 m',f'{config["width"]:.2f} × {config["depth"]:.2f} m')
         html=html.replace('restore(payload){if(typeof payload.controls?', 'restore(payload){if(apartment)return;if(typeof payload.controls?')
         destination=ROOT/f'work/apartment-preview/{family}' if preview else ROOT/f'docs/apartments/{family}';destination.mkdir(parents=True,exist_ok=True)
-        if '--standalone' in sys.argv:(ROOT/f'work/resource-build/{family}-standalone.html').write_text(html,encoding='utf-8')
+        if '--standalone' in sys.argv:(ROOT/f'work/resource-build/{family}-standalone.html').write_text(hydrate_standalone(html),encoding='utf-8')
         (destination/'index.html').write_text(html if preview else publish(html,family),encoding='utf-8',newline='\n');(destination/'plans').mkdir(exist_ok=True);(destination/'plans/restored-floor-plan.svg').write_text(floor_svg(config,layout),encoding='utf-8')
         print(f'Built {family} ({(destination/"index.html").stat().st_size:,} byte shell)'+(' preview' if preview else ''))
