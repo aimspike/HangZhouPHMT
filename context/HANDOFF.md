@@ -1,5 +1,13 @@
 # Codex 续接上下文
 
+## 手机横屏AUD-10（2026-12-03）
+
+本轮在C:/PHMT干净main ce93a05成功pull --ff-only后开发。A/B/C在568×320与740×360实际点击zoomIn中心均复现命中communityOverview。主模板增加统一横屏布局：building-action横排固定在底部工具栏上方8px，toolbar高度按44px按钮+10px边框内边距=54px计算；顶栏/时段/快捷/面板/工具栏加入左右safe-area，保留底部safe-area。横屏time/decor/light与缩放点击高44px；walk装修快捷移至右侧，解决667×280短可视高度下与前进键交叠。纯CSS，运行时/模型/烘焙/inventory不改。
+
+`validation/verify-mobile-landscape.cjs`使用真实触屏坐标点击、每控件5点命中、矩形交叠、缩放/场景动作独立、夜晚锁灯/白天灯控、三模式、旋转/刘海safe模拟和设置关闭/选房检查；手机/WebKit均为模拟。中间截图和旧版6组复现于work/mobile-landscape-20261203/，本地及公开结果另存mobile-landscape{,-public}.json。完成后关闭TODO的AUD-10，AUD-11/12保留，release不推进。
+
+本地Chrome三户型各10视口连续旋屏30组、WebKit三户型重点10组、桌面真实鼠标6组、窄横屏/短高/刘海夜晚补验9组均通过。WebKit同一进程连续多次resize有停滞，改独立浏览器从390×844单次旋转后核控件；未将其连续resize压力计为通过。分别记录mobile-landscape{,-webkit,-desktop,-night}.json，单控件5点命中、零矩形交叠/越界/横溢出，真实＋/－不改overview，场景/恢复各自生效。1543原runtime、worker/inventory、模型和烘焙均未改；资源完整性/40模型往返及Pages11项通过。仅CSS和3页shell重构，无需重烘焙，公开验收待push后继续。
+
 ## 发布前准备（2026-12-02，未正式发布）
 
 已按用户要求等待「效果提升 功能开发 问题修复」及「资料收集整理」完成。固定候选main cab49c00a8fbfe76950ad182edea87061a4e0f40；AUD-09已公开验收关闭，其他AUD-10/11/12仍P2。候选工作区干净并pull --ff-only；公开三HTML/worker/inventory与候选一致，全1543本地hash通过，release640878b保持且是候选祖先。公开应用9b109b0与候选仅证据/文档差异，不重新标全公开资产已下载。准备文档见[RELEASE_PREPARATION_2026-12-02.md](RELEASE_PREPARATION_2026-12-02.md)，在线入口quality-report/release-preparation-20261202/。本轮仅准备，不推进release、不建tag；旧视频/六宫格来自11-26，不作新候选素材。剩余问题及此前有问题先不发布约束保持。
