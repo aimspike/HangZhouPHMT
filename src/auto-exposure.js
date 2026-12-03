@@ -10,11 +10,14 @@ function createHouseAutoExposure({renderer,source}){
   fragmentShader:'varying vec2 uvMeter;uniform sampler2D source;uniform vec4 meterRect;void main(){gl_FragColor=vec4(texture2D(source,mix(meterRect.xy,meterRect.zw,uvMeter)).rgb,1.0);}'});
  scene.add(new THREE.Mesh(new THREE.PlaneGeometry(2,2),material));
  const stats={enabled:false,mode:'plan',status:'plan view',samples:0,meter:null,target:.53,exposure:renderer.toneMappingExposure,targetExposure:renderer.toneMappingExposure,settled:false,error:null,meterSize:[width,height],intervalMs:250,maxBrightenEVPerSecond:.42,maxDarkenEVPerSecond:.65};
- let active=false,lastFrame=0,lastSample=0,readySince=0,filtered=null,desired=renderer.toneMappingExposure,signature='',time='night',view='walk';
+ let active=false,lastFrame=0,lastSample=0,readySince=0,filtered=null,desired=renderer.toneMappingExposure,signature='',time='night',view='walk',timeTransition=null;
+ // A deliberate time change can move the scene by several stops. Adapt sooner
+ // and faster for this short transition; camera motion keeps the original pace.
+ function beginTimeTransition(next){if(!active||next===time)return;timeTransition={from:time,to:next,readyAt:0};desired=renderer.toneMappingExposure;filtered=null;lastSample=0;readySince=0;stats.settled=false;}
  const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),bounds=()=>view==='orbit'?(time==='night'?[.30,1.55]:time==='noon'?[.30,1.6]:[.30,2.4]):time==='night'?[.30,1.35]:time==='noon'?[.30,1.8]:[.30,2.7];
  function configure(enabled,baseline,preset,mode='walk'){
   if(enabled&&!active){renderer.toneMappingExposure=baseline;desired=baseline;filtered=null;readySince=0;lastSample=0;}
-  if(!enabled){renderer.toneMappingExposure=baseline;desired=baseline;}
+  if(!enabled){renderer.toneMappingExposure=baseline;desired=baseline;timeTransition=null;}
   active=enabled;time=preset;view=mode;stats.mode=mode;stats.target=mode==='orbit'?.46:.53;stats.enabled=enabled;stats.exposure=renderer.toneMappingExposure;stats.targetExposure=desired;
   if(!enabled){stats.status='plan view';stats.settled=false;}
  }
@@ -26,8 +29,10 @@ function createHouseAutoExposure({renderer,source}){
   if(state!==signature){signature=state;readySince=0;filtered=null;stats.settled=false;}
   if(!ready){readySince=0;stats.status='waiting for lighting';stats.settled=false;return;}
   if(!readySince)readySince=now;
-  if(now-readySince<450){stats.status='waiting for stable lighting';return;}
-  if(now-lastSample>=stats.intervalMs){
+  const changing=!!timeTransition;
+  if(changing&&!timeTransition.readyAt)timeTransition.readyAt=now;
+  if(now-readySince<(changing?60:450)){stats.status='waiting for stable lighting';return;}
+  if(now-lastSample>=(changing?100:stats.intervalMs)){
    const saved=renderer.getRenderTarget();
    try{
     material.uniforms.meterRect.value.fromArray(region||[0,0,1,1]);stats.meterRect=region?region.slice():[0,0,1,1];
@@ -42,7 +47,7 @@ function createHouseAutoExposure({renderer,source}){
     // central midtones guide exposure without letting the sky darken a room.
     let cumulative=0,sum=0,weight=0;
     for(let i=0;i<256;i++){const next=cumulative+histogram[i],w=Math.max(0,Math.min(next,total*.80)-Math.max(cumulative,total*.18));sum+=w*i/255;weight+=w;cumulative=next;}
-    const measured=sum/Math.max(weight,1e-6),alpha=1-Math.exp(-Math.min(1,(now-lastSample)/1000)/.65);
+    const measured=sum/Math.max(weight,1e-6),alpha=1-Math.exp(-Math.min(1,(now-lastSample)/1000)/(changing?.20:.65));
     filtered=filtered===null?measured:filtered+(measured-filtered)*alpha;
     const error=Math.log2(stats.target/Math.max(.035,filtered))*1.65;
     const [min,max]=bounds();desired=clamp(renderer.toneMappingExposure*Math.pow(2,Math.abs(error)<.045?0:error),min,max);
@@ -51,12 +56,13 @@ function createHouseAutoExposure({renderer,source}){
    finally{renderer.setRenderTarget(saved);}
   }
   const ev=Math.log2(renderer.toneMappingExposure),delta=Math.log2(desired)-ev;
-  const speed=delta>0?stats.maxBrightenEVPerSecond:stats.maxDarkenEVPerSecond;
-  const step=clamp(delta*(1-Math.exp(-dt/1.05)),-speed*dt,speed*dt);
+  const speed=changing?(delta>0?1.15:1.35):delta>0?stats.maxBrightenEVPerSecond:stats.maxDarkenEVPerSecond;
+  const step=clamp(delta*(1-Math.exp(-dt/(changing?.35:1.05))),-speed*dt,speed*dt);
   renderer.toneMappingExposure=Math.pow(2,ev+step);
   const [minimum,maximum]=bounds();
   stats.exposure=renderer.toneMappingExposure;stats.targetExposure=desired;stats.settled=Math.abs(delta)<.055&&stats.exposure>=minimum*.999&&stats.exposure<=maximum*1.001;
   stats.status=stats.error?'meter fallback':stats.settled?'settled':'adapting';
+  if(timeTransition&&(now-timeTransition.readyAt>4000||stats.settled&&now-timeTransition.readyAt>1100))timeTransition=null;
  }
- return {configure,update,get diagnostics(){return {...stats,limits:bounds(),policy:'center-weighted trimmed scene luminance; bounded smooth EV adaptation'};}};
+ return {configure,update,beginTimeTransition,get timeTransitionActive(){return !!timeTransition},get diagnostics(){return {...stats,limits:bounds(),timeTransition:timeTransition?{...timeTransition}:null,timeChangePolicy:{stableDelayMs:60,intervalMs:100,maxBrightenEVPerSecond:1.15,maxDarkenEVPerSecond:1.35,maxDurationMs:4000},policy:'center-weighted trimmed scene luminance; bounded smooth EV adaptation'};}};
 }

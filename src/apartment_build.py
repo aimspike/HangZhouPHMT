@@ -75,7 +75,7 @@ def write_variants(base,preview=False):
         html=assign(html,'HOUSE_SITE_ENVIRONMENT',environment)
         html=html.replace((ROOT/'plans/restored-floor-plan.svg').read_text(encoding='utf-8'),floor_svg(config,layout))
         html=html.replace('89-A',config['label']).replace('6.20 × 12.50 m',f'{config["width"]:.2f} × {config["depth"]:.2f} m')
-        html=html.replace('restore(payload){const legacyBare=', 'restore(payload){if(apartment)return;const legacyBare=')
+        html=html.replace('restore(payload){if(typeof payload.controls?', 'restore(payload){if(apartment)return;if(typeof payload.controls?')
         destination=ROOT/f'work/apartment-preview/{family}' if preview else ROOT/f'docs/apartments/{family}';destination.mkdir(parents=True,exist_ok=True)
         if '--standalone' in sys.argv:(ROOT/f'work/resource-build/{family}-standalone.html').write_text(html,encoding='utf-8')
         (destination/'index.html').write_text(html if preview else publish(html,family),encoding='utf-8',newline='\n');(destination/'plans').mkdir(exist_ok=True);(destination/'plans/restored-floor-plan.svg').write_text(floor_svg(config,layout),encoding='utf-8')

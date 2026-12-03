@@ -1,0 +1,190 @@
+{
+  "url": "http://127.0.0.1:8891/docs/",
+  "baseline": true,
+  "scope": "Actual WebGL frames, native time/mode inputs. Phone/WebKit/extensions are simulations, not physical-device checks.",
+  "cases": [
+    {
+      "spec": "pc",
+      "family": "b",
+      "transitions": [
+        {
+          "mode": "orbit",
+          "time": "noon",
+          "forced": true,
+          "matchedMs": 254.5,
+          "within012EVms": 3899.7000000029802,
+          "totalMs": 5417.70000000298,
+          "maxStep": 0.011050000000000164,
+          "finalExposure": 0.307774154315878
+        },
+        {
+          "mode": "orbit",
+          "time": "morning",
+          "forced": true,
+          "matchedMs": 269.20000000298023,
+          "within012EVms": 1907.6000000089407,
+          "totalMs": 3191.7000000029802,
+          "maxStep": 0.0070979999962449015,
+          "finalExposure": 0.435507539391297
+        },
+        {
+          "mode": "orbit",
+          "time": "dusk",
+          "forced": true,
+          "matchedMs": 314.20000000298023,
+          "within012EVms": 1647.2000000029802,
+          "totalMs": 3114.2999999970198,
+          "maxStep": 0.004680166639908599,
+          "finalExposure": 0.5427519803592701
+        },
+        {
+          "mode": "orbit",
+          "time": "night",
+          "forced": true,
+          "matchedMs": 183.29999999701977,
+          "within012EVms": 2691,
+          "totalMs": 4008.0999999940395,
+          "maxStep": 0.007139999999999948,
+          "finalExposure": 1.0217967555116094
+        },
+        {
+          "mode": "walk",
+          "time": "noon",
+          "forced": false,
+          "matchedMs": 203.6000000089407,
+          "within012EVms": 5469.5,
+          "totalMs": 6783.4000000059605,
+          "maxStep": 0.007224000001251959,
+          "finalExposure": 1.6896560877325053
+        },
+        {
+          "mode": "walk",
+          "time": "morning",
+          "forced": false,
+          "matchedMs": 174.20000000298023,
+          "within012EVms": 2485.2999999970198,
+          "totalMs": 3985.2000000029802,
+          "maxStep": 0.007182000003755209,
+          "finalExposure": 2.6308670307573414
+        },
+        {
+          "mode": "walk",
+          "time": "dusk",
+          "forced": false,
+          "matchedMs": 239.90000000596046,
+          "within012EVms": 239.90000000596046,
+          "totalMs": 1312.5999999940395,
+          "maxStep": 0.0005291100476559233,
+          "finalExposure": 2.660061515667641
+        },
+        {
+          "mode": "walk",
+          "time": "night",
+          "forced": true,
+          "matchedMs": 213.70000000298023,
+          "within012EVms": 5351.70000000298,
+          "totalMs": 6651.5999999940395,
+          "maxStep": 0.011439999996125612,
+          "finalExposure": 0.43230061080729776
+        }
+      ],
+      "policy": [],
+      "manualDaytimePreserved": true,
+      "nightLocked": true,
+      "noWrites": true
+    },
+    {
+      "spec": "mobile",
+      "family": "b",
+      "transitions": [
+        {
+          "mode": "orbit",
+          "time": "noon",
+          "forced": true,
+          "matchedMs": 271.90000000596046,
+          "within012EVms": 3843,
+          "totalMs": 5341.300000011921,
+          "maxStep": 0.02301000000387427,
+          "finalExposure": 0.3077381029185939
+        },
+        {
+          "mode": "orbit",
+          "time": "morning",
+          "forced": true,
+          "matchedMs": 321.30000001192093,
+          "within012EVms": 1869.6000000089407,
+          "totalMs": 3302.1000000089407,
+          "maxStep": 0.013009027875383092,
+          "finalExposure": 0.41553637494090845
+        },
+        {
+          "mode": "orbit",
+          "time": "dusk",
+          "forced": true,
+          "matchedMs": 363.29999999701977,
+          "within012EVms": 1717,
+          "totalMs": 3117.2000000029802,
+          "maxStep": 0.009059936206069385,
+          "finalExposure": 0.5165381942339279
+        },
+        {
+          "mode": "orbit",
+          "time": "night",
+          "forced": true,
+          "matchedMs": 229.90000000596046,
+          "within012EVms": 2803.6000000089407,
+          "totalMs": 4036.9000000059605,
+          "maxStep": 0.014154000001251608,
+          "finalExposure": 0.9789049142886659
+        },
+        {
+          "mode": "walk",
+          "time": "noon",
+          "forced": false,
+          "matchedMs": 225.40000000596046,
+          "within012EVms": 5282.5,
+          "totalMs": 6647.79999999702,
+          "maxStep": 0.014448000002503628,
+          "finalExposure": 1.5885110470033779
+        },
+        {
+          "mode": "walk",
+          "time": "morning",
+          "forced": false,
+          "matchedMs": 184,
+          "within012EVms": 2738.7000000029802,
+          "totalMs": 4238.79999999702,
+          "maxStep": 0.014111999997496691,
+          "finalExposure": 2.6311431853718195
+        },
+        {
+          "mode": "walk",
+          "time": "dusk",
+          "forced": false,
+          "matchedMs": 243.09999999403954,
+          "within012EVms": 243.09999999403954,
+          "totalMs": 1324.5,
+          "maxStep": 0.001060970665802036,
+          "finalExposure": 2.658352110337831
+        },
+        {
+          "mode": "walk",
+          "time": "night",
+          "forced": true,
+          "matchedMs": 188.09999999403954,
+          "within012EVms": 5417.0999999940395,
+          "totalMs": 6850.29999999702,
+          "maxStep": 0.022555000001937255,
+          "finalExposure": 0.43097085849483335
+        }
+      ],
+      "policy": [],
+      "manualDaytimePreserved": true,
+      "nightLocked": true,
+      "noWrites": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "result": "passed"
+}

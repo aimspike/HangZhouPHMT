@@ -1,5 +1,7 @@
 # HangZhouPHMT · 项目说明与制作规范
 
+2026-12-03：三维模式全天强制开灯，普通俯瞰/整栋/小区均显示常亮；室内白天仍可手动。切时段的曝光过渡缩短，保持连续适应。[实际画面对比与过渡曲线](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/orbit-daylight/)。
+
 2026-12-03：修复地坪、墙角、窗框的重复可见面及厨房吊轨接缝，新增“设置→模型调试”的归属/线框/法线/深度视图。65C次卧床改1.20米、客厅朝向与卫生间重排、玄关厨房入口改双片收叠门；原图实黑结构待核标记同步网页/图册。[实际画面与检查报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/c-redesign-debug/) · [修订和保留限制](context/C_REDESIGN_DEBUG_20261203.md)。
 
 2026-12-03 AUD-11夜景：小区道路与楼体加入室外专用天空散射及柔和暖光池，保留夜晚色调，复查总览/室内曝光平滑过渡；不改室内烘焙和曝光范围。[实际稳定画面对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/community-night/) · [修复记录](context/COMMUNITY_NIGHT_20261203.md)。

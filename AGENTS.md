@@ -1,5 +1,7 @@
 # 项目工作指引
 
+- 三维白天常亮与切时段（2026-12-03）：orbit（普通/整栋/小区）室内灯全天强制开且禁用开关；walk白天手动、夜晚强制保持。daytimeLights与强制值分离，保存/URL携带手动值，B/C不读A旧记录。明确切时段短期加速有界AE，不跳设曝光，允许漫反射就绪先测光、反射继续加载；相机运动原策略保持。原模型/烘焙不改。验证verify-orbit-lights-transition.cjs、verify-orbit-light-entry.cjs及verify-camera-motion.cjs，报告quality-report/orbit-daylight/，只推main。
+
 - 2026-12-03接缝与调试：src/surface-ownership.js仅在绘制期间裁除可见建筑同向轴对齐共面覆盖，保留uv2/houseStaticUV，finally恢复源几何；相机移动复用缓存，不改建筑bake-source。模型调试在设置内，诊断不进曝光/反射，退出正常材质与平滑曝光；原始面只作调试对照。厨房吊轨顶盖80mm、避侧/端盖，不恢复重叠外顶面。验证verify-surface-ownership.cjs、verify-zfighting-motion.cjs、verify-debug-view.cjs。
 - 2026-12-03 65C覆盖旧布局：次卧1.20m床、0.40m深柜、无床头柜，床南0.55m/床尾0.79m、柜前0.38m仍受限；沙发背南墙朝北电视、西侧小餐吧。厨房原洞口保留，默认双片约0.554m房外吊轨向南收叠，允许平开；马桶背西墙朝东，北侧整宽淋浴区，花洒安装西实墙避北窗。C毛坯/A高/手机及镜像完整Cycles重算，A/B实际scene与旧完全相同仅刷共用hash。实黑结构标记按原矩形与墙段交集，图例结构待核，不认定承重。报告quality-report/c-redesign-debug/及context/C_REDESIGN_DEBUG_20261203.md，不发布release。
 
