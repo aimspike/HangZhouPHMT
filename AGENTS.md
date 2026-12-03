@@ -1,5 +1,8 @@
 # 项目工作指引
 
+- 2026-12-03接缝与调试：src/surface-ownership.js仅在绘制期间裁除可见建筑同向轴对齐共面覆盖，保留uv2/houseStaticUV，finally恢复源几何；相机移动复用缓存，不改建筑bake-source。模型调试在设置内，诊断不进曝光/反射，退出正常材质与平滑曝光；原始面只作调试对照。厨房吊轨顶盖80mm、避侧/端盖，不恢复重叠外顶面。验证verify-surface-ownership.cjs、verify-zfighting-motion.cjs、verify-debug-view.cjs。
+- 2026-12-03 65C覆盖旧布局：次卧1.20m床、0.40m深柜、无床头柜，床南0.55m/床尾0.79m、柜前0.38m仍受限；沙发背南墙朝北电视、西侧小餐吧。厨房原洞口保留，默认双片约0.554m房外吊轨向南收叠，允许平开；马桶背西墙朝东，北侧整宽淋浴区，花洒安装西实墙避北窗。C毛坯/A高/手机及镜像完整Cycles重算，A/B实际scene与旧完全相同仅刷共用hash。实黑结构标记按原矩形与墙段交集，图例结构待核，不认定承重。报告quality-report/c-redesign-debug/及context/C_REDESIGN_DEBUG_20261203.md，不发布release。
+
 - 2026-12-03默认家装与两户修正：没有显式decor且没有有效旧装修选择时，A/B/C默认家装A；decor=a/bare优先，A有效旧记录只读恢复，B/C不继承A旧设置。loader和UI共用初始选择，显式毛坯不下载家具，保存账号继续暂停。65C沙发改南墙两卧室门之间1.65m双人位，取消通道散椅/边几，电视上北墙；沙发前通道约0.918m、东侧1.08m，镜像同样。89B b-wall-09按W01第9页由低栏杆纠正为0.17m厚/2.96m高实墙，南设备平台外沿保持开放；不得恢复漏墙。B建筑/全部Cycles、C仅装修Cycles与两朝向重算，C毛坯和A室内烘焙保持。当前图册REV04同步，原件不改。验证verify-default-decor.cjs、verify-sofa-wall.cjs、verify-sofa-wall-sources.py及middle-decor；只推main。
 
 - 2026-12-03手机横屏：楼栋/小区入口横排放在缩放工具上方，与底部工具栏至少间隔8px；横屏时段/装修/灯控/场景与缩放保留44px触控高度，左右和底部避开safe-area。室内装修快捷按钮靠右，避开左下方向键；旋屏、低可视高度与设置面板检查须使用实际坐标点击及多点命中，不能只验无横向溢出。验证`verify-mobile-landscape.cjs`；CSS调整不改模型/光照/烘焙和资源包，不发布release。

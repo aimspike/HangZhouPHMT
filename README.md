@@ -1,5 +1,7 @@
 # HangZhouPHMT · 项目说明与制作规范
 
+2026-12-03：修复地坪、墙角、窗框的重复可见面及厨房吊轨接缝，新增“设置→模型调试”的归属/线框/法线/深度视图。65C次卧床改1.20米、客厅朝向与卫生间重排、玄关厨房入口改双片收叠门；原图实黑结构待核标记同步网页/图册。[实际画面与检查报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/c-redesign-debug/) · [修订和保留限制](context/C_REDESIGN_DEBUG_20261203.md)。
+
 2026-12-03 AUD-11夜景：小区道路与楼体加入室外专用天空散射及柔和暖光池，保留夜晚色调，复查总览/室内曝光平滑过渡；不改室内烘焙和曝光范围。[实际稳定画面对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/community-night/) · [修复记录](context/COMMUNITY_NIGHT_20261203.md)。
 
 2026-12-03：首次打开默认显示家装A，明确毛坯链接及有效旧设置仍按原选择。65C沙发移到卧室侧实墙，腾出玄关与客厅通道；89B补回主卧与设备平台之间的实墙，图纸/照明同步。[本轮修复记录](context/SOFA_WALL_DEFAULT_20261203.md) · [实际前后画面与报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/sofa-wall-20261203/)。

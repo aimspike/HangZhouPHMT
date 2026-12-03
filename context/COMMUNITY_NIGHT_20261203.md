@@ -21,3 +21,5 @@ verify-night-interior-parity.cjs隔离室外group和天空，在同机位/.85曝
 verify-night-site-budget.cjs：三户型×桌面/触屏/无实例9组，室外对象188，几何仍低于120k三角形；64地面样点/组无孔洞或重复所有者。预算不是实际手机帧率或发热验收。1543资源/40模型完整hash/字节往返及Pages11项检查通过。报告4宽×24选择检查、实际画面与hash一并核对。
 
 公开验收在功能推送后继续，验证记录独立保存。65C新增布局请求是本轮后续工作，未由此夜景修复代替。
+
+公开功能935ac9009a7712a922e4bd713495e3166df0b2e8已部署main；三shell按Pages隔离变换、worker/inventory与本地一致，新common314,319字节hash匹配，其余1542资源hash和上一轮完整公开验收相同。三户型PC/手机共12张稳定夜/正午画布与30次小区/室内/整栋往返通过，夜晚常亮、0设置写入/0错误/0站外依赖；报告38文件逐字节、四宽96次选择通过。AUD-11关闭。证据community-night-{deployment,deployment-assets,public,report-public}.json及public-samples.json.gz。release640878b保持。65C新布局继续，不能把后续模型变化回溯成此夜景提交内容。

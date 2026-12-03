@@ -13,7 +13,7 @@ def archive_bytes(p):
 def run():
     data=json.loads((LIB/'manifest.json').read_text(encoding='utf-8'));assert len(data['drawings'])==18 and data['reportPages']==21
     assert data['originalDataInReport'] is False and data['bearingConfirmed'] is False and data['runtimeChanged'] is True
-    assert data['drawingRevision']==4 and data['sourceDerivedFinalImages'] is True
+    assert data['drawingRevision']==5 and data['sourceDerivedFinalImages'] is True
     provenance=json.loads((LIB/'drawing-provenance.json').read_text(encoding='utf8'))
     art={a['name']:a for a in provenance['assets']};assert len(art)==13
     import sys
@@ -108,9 +108,11 @@ def run():
         if family=='b':
             wall=next(w for w in old['walls'] if w['id']=='b-wall-09')
             wall.update(t=.17,height=2.96);wall.pop('guard',None)
+        if family=='c':
+            next(d for d in old['doors'] if d['id']=='kitchen').update(allowSliding=True,defaultType='sliding',outside=-1,stack='right')
         assert old==current,path
     assert not subprocess.check_output(['git','diff',baseline,'--name-only','--','references/phmt/drawings/files','references/phmt/window-change-2025/files'],cwd=ROOT).strip()
     policy=json.loads((ROOT/'scripts/privacy-blocked-paths.json').read_text(encoding='utf-8'));assert all(not (ROOT/p).exists() for p in policy['paths']);assert sha(ROOT/policy['allowedAccountImage'])==policy['allowedAccountImageSha256']
-    report={'date':'2026-12-03','result':'passed','drawingRevision':4,'reportPages':21,'drawings':18,'inventoryEntries':len(entries),'sourceShortLinks':len(data['sources']),'pdfSourceAnnotations':len(links),'originalPagesOrHistoricAppendixInReport':False,'sourceDerivedFinalImages':13,'editableMillimetreCADFiles':6,'planGeometryMatchesCurrentSources':True,'threeIndependentFamiliesAndMirrors':True,'openPlatformsPreserved':True,'structuralBlackIsUnconfirmed':True,'fourBuildingsEach24Floors':True,'northFacadeMissingMarked':True,'hashedResources':len(hashes),'zipMembers':len(hashes)+1,'historicCatalogsAndArchivesLinked':5,'runtimeWallCorrection':'b-wall-09: full wall at master/platform boundary','officialDoorplateMappingConfirmed':False,'appreciationQrPreserved':True}
+    report={'date':'2026-12-03','result':'passed','drawingRevision':5,'reportPages':21,'drawings':18,'inventoryEntries':len(entries),'sourceShortLinks':len(data['sources']),'pdfSourceAnnotations':len(links),'originalPagesOrHistoricAppendixInReport':False,'sourceDerivedFinalImages':13,'editableMillimetreCADFiles':6,'planGeometryMatchesCurrentSources':True,'threeIndependentFamiliesAndMirrors':True,'openPlatformsPreserved':True,'structuralBlackIsUnconfirmed':True,'fourBuildingsEach24Floors':True,'northFacadeMissingMarked':True,'hashedResources':len(hashes),'zipMembers':len(hashes)+1,'historicCatalogsAndArchivesLinked':5,'runtimeWallCorrection':'B master/platform full wall retained; C kitchen sliding fit-out inside unchanged opening','officialDoorplateMappingConfirmed':False,'appreciationQrPreserved':True}
     (ROOT/'validation/current-atlas-archive.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8');print(json.dumps(report))
 if __name__=='__main__':run()

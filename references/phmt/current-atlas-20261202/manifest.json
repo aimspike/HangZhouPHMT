@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "title": "璞荟铭庭当前平面与外立面图册",
-  "baselineCommit": "d600547e693cfae94ee32bd751a078f5f0c11aa2",
+  "baselineCommit": "935ac9009a7712a922e4bd713495e3166df0b2e8",
   "reportPages": 21,
   "drawings": [
     {
@@ -806,9 +806,9 @@
       "title": "89A当前建筑墙线",
       "publisher": "本项目派生数据",
       "date": "2026-12-03",
-      "url": "https://github.com/aimspike/HangZhouPHMT/blob/d600547e693cfae94ee32bd751a078f5f0c11aa2/src/plan-layout.json",
+      "url": "https://github.com/aimspike/HangZhouPHMT/blob/935ac9009a7712a922e4bd713495e3166df0b2e8/src/plan-layout.json",
       "repo": "src/plan-layout.json",
-      "archive": "https://github.com/aimspike/HangZhouPHMT/blob/d600547e693cfae94ee32bd751a078f5f0c11aa2/src/plan-layout.json",
+      "archive": "https://github.com/aimspike/HangZhouPHMT/blob/935ac9009a7712a922e4bd713495e3166df0b2e8/src/plan-layout.json",
       "status": "当前项目表达",
       "privacy": "不含私人合同原照",
       "sha256": "5995d31fb9d89892b6adbb9e680217bd1e74fec5527f18a349c18f2381361347",
@@ -819,9 +819,9 @@
       "title": "89B当前建筑墙线",
       "publisher": "本项目派生数据",
       "date": "2026-12-03",
-      "url": "https://github.com/aimspike/HangZhouPHMT/blob/d600547e693cfae94ee32bd751a078f5f0c11aa2/src/apartments/b/plan-layout.json",
+      "url": "https://github.com/aimspike/HangZhouPHMT/blob/935ac9009a7712a922e4bd713495e3166df0b2e8/src/apartments/b/plan-layout.json",
       "repo": "src/apartments/b/plan-layout.json",
-      "archive": "https://github.com/aimspike/HangZhouPHMT/blob/d600547e693cfae94ee32bd751a078f5f0c11aa2/src/apartments/b/plan-layout.json",
+      "archive": "https://github.com/aimspike/HangZhouPHMT/blob/935ac9009a7712a922e4bd713495e3166df0b2e8/src/apartments/b/plan-layout.json",
       "status": "当前项目表达",
       "privacy": "不含私人合同原照",
       "sha256": "6bd7663766fac825f539919b0410cdd658d9acde7880adc91b54caf2492b371a",
@@ -832,13 +832,13 @@
       "title": "65C当前建筑墙线",
       "publisher": "本项目派生数据",
       "date": "2026-12-03",
-      "url": "https://github.com/aimspike/HangZhouPHMT/blob/d600547e693cfae94ee32bd751a078f5f0c11aa2/src/apartments/c/plan-layout.json",
+      "url": "https://github.com/aimspike/HangZhouPHMT/blob/935ac9009a7712a922e4bd713495e3166df0b2e8/src/apartments/c/plan-layout.json",
       "repo": "src/apartments/c/plan-layout.json",
-      "archive": "https://github.com/aimspike/HangZhouPHMT/blob/d600547e693cfae94ee32bd751a078f5f0c11aa2/src/apartments/c/plan-layout.json",
+      "archive": "https://github.com/aimspike/HangZhouPHMT/blob/935ac9009a7712a922e4bd713495e3166df0b2e8/src/apartments/c/plan-layout.json",
       "status": "当前项目表达",
       "privacy": "不含私人合同原照",
-      "sha256": "56171527dabe387722f37416a778703230882882a9a01dad1555741e4fe4d369",
-      "bytes": 11520
+      "sha256": "2fb45ddac7472463df2e67c2e9d84c2df0d01bb0ead570993d978c20187745a2",
+      "bytes": 10988
     },
     {
       "id": "M-S",
@@ -858,9 +858,9 @@
       "title": "三户型公示复审数据",
       "publisher": "本项目派生数据",
       "date": "2026-12-03",
-      "url": "https://github.com/aimspike/HangZhouPHMT/blob/d600547e693cfae94ee32bd751a078f5f0c11aa2/references/phmt/plan-review-20261201/review-data.json",
+      "url": "https://github.com/aimspike/HangZhouPHMT/blob/935ac9009a7712a922e4bd713495e3166df0b2e8/references/phmt/plan-review-20261201/review-data.json",
       "repo": "references/phmt/plan-review-20261201/review-data.json",
-      "archive": "https://github.com/aimspike/HangZhouPHMT/blob/d600547e693cfae94ee32bd751a078f5f0c11aa2/references/phmt/plan-review-20261201/review-data.json",
+      "archive": "https://github.com/aimspike/HangZhouPHMT/blob/935ac9009a7712a922e4bd713495e3166df0b2e8/references/phmt/plan-review-20261201/review-data.json",
       "status": "当前项目表达",
       "privacy": "不含私人合同原照",
       "sha256": "c6188c4a6597cf24e4a1ef63e7055fffe58a3017e43ffc6463de33b76bb4d9d5",
@@ -3432,7 +3432,11 @@
             "sideWall": 3.183951,
             "pivotNormal": -0.09,
             "parkingWall": "c-wall-08",
-            "parkingFace": "hall"
+            "parkingFace": "hall",
+            "allowSliding": true,
+            "defaultType": "sliding",
+            "outside": -1,
+            "stack": "right"
           },
           {
             "id": "bath",
@@ -3921,7 +3925,7 @@
         ]
       },
       "modelSource": "src/apartments/c/plan-layout.json",
-      "modelSha256": "56171527dabe387722f37416a778703230882882a9a01dad1555741e4fe4d369"
+      "modelSha256": "2fb45ddac7472463df2e67c2e9d84c2df0d01bb0ead570993d978c20187745a2"
     }
   ],
   "site": {
@@ -5603,12 +5607,12 @@
   "inventoryCount": 417,
   "originalDataInReport": false,
   "sourceDerivedFinalImages": true,
-  "drawingRevision": 4,
+  "drawingRevision": 5,
   "drawingMethod": "source image extraction + editable SVG/CAD linework; protected illustration and separate annotation zones",
   "sourceLinkStyle": "short identifiers with separate source landing pages",
   "bearingConfirmed": false,
   "buildingFloorCount": 24,
   "furnitureIncluded": false,
   "runtimeChanged": true,
-  "runtimeChangeScope": "B master/platform boundary b-wall-09 corrected from low guard to full wall; matching 3D and bakes updated; original sources unchanged"
+  "runtimeChangeScope": "B master/platform wall retained; C kitchen two-panel sliding fit-out follows unchanged opening; current 3D and C bakes updated; original sources unchanged"
 }

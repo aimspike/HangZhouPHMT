@@ -19,9 +19,26 @@ def floor_svg(config,layout):
         for op in sorted(wall.get('openings',[]),key=lambda o:o['a']):
             p=a.copy();q=a.copy();p[axis]+=previous;q[axis]+=op['a'];line(p,q,'#34443e',wall['t']);p[axis]=a[axis]+op['a'];q[axis]=a[axis]+op['b'];line(p,q,'#5b9fa8' if op['kind'] in ['window','sliding'] else '#b69a64',.025);previous=op['b']
         p=a.copy();p[axis]+=previous;line(p,b,'#34443e',wall['t'])
+    # Original solid-black patches are structural candidates, not a structural
+    # assessment. Clip them to current solid wall intervals and keep openings.
+    marker_count=0
+    for section in layout.get('bearing',[]):
+        along=section['a'][1]==section['b'][1];axis=0 if along else 1;cross=1-axis
+        slo,shi=sorted([section['a'][axis],section['b'][axis]]);fixed=section['a'][cross]
+        for wall in layout['walls']:
+            if (wall['a'][1]==wall['b'][1])!=along:continue
+            low=max(fixed-section['t']/2,wall['a'][cross]-wall['t']/2);high=min(fixed+section['t']/2,wall['a'][cross]+wall['t']/2)
+            if high-low<.002:continue
+            previous=0;end=wall['b'][axis]-wall['a'][axis]
+            for op in sorted(wall.get('openings',[]),key=lambda o:o['a'])+[{'a':end,'b':end}]:
+                start=max(slo,wall['a'][axis]+previous);stop=min(shi,wall['a'][axis]+op['a']);previous=op['b']
+                if stop-start<.002:continue
+                x,y=(start,low) if along else (low,start);width,height=(stop-start,high-low) if along else (high-low,stop-start)
+                elements.append(f'<rect data-source-black="unconfirmed" x="{x}" y="{y}" width="{width}" height="{height}" fill="#a75041"/>');marker_count+=1
     for r in config['rooms']:elements.append(f'<text x="{r["x"]+r["w"]/2}" y="{r["z"]+r["d"]/2}" text-anchor="middle" font-size=".18" fill="#34443e">{r["name"]}</text>')
     elements.append(f'<text x="{ox}" y="{oz-.40}" font-size=".25">{config["label"]} · W01 {layout["sourcePage"]}页 / 2025窗改</text>')
     elements.append(f'<text x="{ox}" y="{oz+d+.50}" font-size=".15">图面估算，非施工图；平台/阳台不封窗，卧室900mm内衬墙保留。</text>')
+    elements.append(f'<text x="{ox}" y="{oz+d+.73}" font-size=".15" fill="#974737">红色：原图实黑区域 · 结构待核，不能据此拆墙。</text>')
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{ox-.6} {oz-.8} {w+1.2} {d+1.6}" role="img" aria-label="{config["label"]}户型图"><rect x="{ox-.6}" y="{oz-.8}" width="{w+1.2}" height="{d+1.6}" fill="#f6f5ed"/>'+''.join(elements)+'</svg>'
 def write_variants(base,preview=False):
     for family in ['b','c']:

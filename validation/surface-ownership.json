@@ -1,0 +1,99 @@
+{
+  "result": "passed",
+  "scope": "Same-facing axis-aligned opaque architectural triangles, plane tolerance 20 micrometres and overlap area threshold 0.1 square millimetres; Float32 slivers up to 2 micrometres effective width reported separately. Not an assertion about every furniture triangle or every GPU.",
+  "cases": [
+    {
+      "family": "a",
+      "before": {
+        "total": 713.6445813683363,
+        "overlapArea": 1.3283908352497609,
+        "pairs": 690,
+        "roundingSlivers": 0,
+        "roundingArea": 0
+      },
+      "after": {
+        "total": 712.316187062253,
+        "overlapArea": 0,
+        "pairs": 0,
+        "roundingSlivers": 1,
+        "roundingArea": 5.837111005102535e-7
+      },
+      "diagnostics": {
+        "repairs": 297,
+        "removedArea": 1.3283934391224268,
+        "inputTriangles": 2674,
+        "outputTriangles": 3391,
+        "buildMs": 58.99610000000007,
+        "meshes": 56,
+        "sourceGeometryUnchanged": true,
+        "attributeInterpolation": true
+      },
+      "sourceRestored": true,
+      "uvInterpolation": true,
+      "cacheReused": true,
+      "mirror": true
+    },
+    {
+      "family": "b",
+      "before": {
+        "total": 734.866441894426,
+        "overlapArea": 0.8240876278413267,
+        "pairs": 665,
+        "roundingSlivers": 1,
+        "roundingArea": 0.000001411433737885659
+      },
+      "after": {
+        "total": 734.042351967301,
+        "overlapArea": 0,
+        "pairs": 0,
+        "roundingSlivers": 4,
+        "roundingArea": 0.0000027401493429835
+      },
+      "diagnostics": {
+        "repairs": 302,
+        "removedArea": 0.8240911748996189,
+        "inputTriangles": 2776,
+        "outputTriangles": 3517,
+        "buildMs": 52.41489999999999,
+        "meshes": 61,
+        "sourceGeometryUnchanged": true,
+        "attributeInterpolation": true
+      },
+      "sourceRestored": true,
+      "uvInterpolation": true,
+      "cacheReused": true,
+      "mirror": true
+    },
+    {
+      "family": "c",
+      "before": {
+        "total": 561.0804474348828,
+        "overlapArea": 0.7206698627610558,
+        "pairs": 494,
+        "roundingSlivers": 2,
+        "roundingArea": 4.1007984608043557e-7
+      },
+      "after": {
+        "total": 560.3597752180998,
+        "overlapArea": 0,
+        "pairs": 0,
+        "roundingSlivers": 5,
+        "roundingArea": 8.344627591139187e-7
+      },
+      "diagnostics": {
+        "repairs": 224,
+        "removedArea": 0.7206725345778484,
+        "inputTriangles": 1922,
+        "outputTriangles": 2440,
+        "buildMs": 32.01440000000002,
+        "meshes": 43,
+        "sourceGeometryUnchanged": true,
+        "attributeInterpolation": true
+      },
+      "sourceRestored": true,
+      "uvInterpolation": true,
+      "cacheReused": true,
+      "mirror": true
+    }
+  ]
+}

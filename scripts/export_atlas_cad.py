@@ -41,6 +41,11 @@ def export_cad(root,lib,plans,site):
             for b in p['layout']['bearing']:line(pt(*b['a']),pt(*b['b']),'SOURCE_BLACK_UNCONFIRMED')
             for door in p['layout']['doors']:
                 horizontal=door['axis']=='x';a=(door['start'],door['fixed']) if horizontal else (door['fixed'],door['start']);b=(door['end'],door['fixed']) if horizontal else (door['fixed'],door['end'])
+                if door.get('defaultType')=='sliding':
+                    line(pt(*a),pt(*b),'DOOR_OPENING');panel=(door['end']-door['start']-.056)/2+.02;park=door['end']+.04
+                    for i in range(2):
+                        normal=door.get('outside',1)*(door['depth']/2+.076+i*.035);x,z=(park,door['fixed']+normal) if horizontal else (door['fixed']-normal,park);end=(x+panel,z) if horizontal else (x,z+panel);line(pt(x,z),pt(*end),'DOOR_LEAF_MODEL')
+                    continue
                 line(pt(*a),pt(*b),'DOOR_OPENING');hinge=a if door['hingeSide']=='left' else b;free=b if door['hingeSide']=='left' else a;v=(free[0]-hinge[0],free[1]-hinge[1]);co,si=math.cos(door['angle']),math.sin(door['angle']);end=(hinge[0]+v[0]*co+v[1]*si,hinge[1]-v[0]*si+v[1]*co);line(pt(*hinge),pt(*end),'DOOR_LEAF_MODEL')
             for r in c['rooms']:
                 x,y=pt(r['x']+r['w']/2,r['z']+r['d']/2);text(x,y,r['name'],140 if r['w']<1.6 else 180,'ROOM',TextEntityAlignment.MIDDLE_CENTER)

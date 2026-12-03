@@ -12,7 +12,7 @@ PARKING={
  },
  'c':{
   'entry':dict(hingeSide='left',angle=pi,pivotNormal=-.12,parkingWall='c-wall-01',parkingFace='outside'),
-  'kitchen':dict(hingeSide='right',angle=-pi,pivotNormal=-.09,parkingWall='c-wall-08',parkingFace='hall'),
+  'kitchen':dict(hingeSide='right',angle=-pi,pivotNormal=-.09,parkingWall='c-wall-08',parkingFace='hall',allowSliding=True,defaultType='sliding',outside=-1,stack='right'),
   'bath':dict(hingeSide='right',angle=pi/2,parkingAxis=6.815,parkingWall='c-wall-11'),
   'master':dict(hingeSide='right',angle=pi/2,parkingAxis=3.065,parkingWall='c-wall-12'),
   'second':dict(hingeSide='right',angle=pi/2,parkingAxis=5.965,parkingWall='c-wall-02'),

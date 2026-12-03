@@ -43,11 +43,12 @@ html = html.replace('/*__SITE_ENVIRONMENT__*/', json.dumps(site_environment, ens
 html = html.replace('/*__SITE_CONTEXT__*/', (SOURCE/'building-envelope.js').read_text(encoding='utf-8')+'\n'+(SOURCE/'site-context.js').read_text(encoding='utf-8'))
 html = html.replace('/*__FALLBACK_PLAN__*/', (ROOT/'plans/restored-floor-plan.svg').read_text(encoding='utf-8'))
 html = html.replace('/*__APPRECIATION_IMAGE__*/', 'data:image/png;base64,' + base64.b64encode((ROOT/'assets/wechat-appreciation.png').read_bytes()).decode('ascii'))
-for marker, filename in [('THREE','three.min.js'),('ORBIT','OrbitControls.js'),('LUCIDE','lucide-lite.js'),('FXAA','FXAAShader.js'),('REBUILD_ASSETS','asset-rebuild.js'),('RENDER_QUALITY','render-quality.js'),('STATIC_LIGHTING','static-lighting.js'),('AUTO_EXPOSURE','auto-exposure.js'),('ENVIRONMENT','environment.js'),('INTERIOR','interior.js'),('DECOR_PRESET_A','decor-preset-a.js'),('APARTMENT_DECOR','apartment-decor.js'),('SETTINGS_STORAGE','settings-storage.js'),('APPRECIATION','appreciation.js')]:
+for marker, filename in [('THREE','three.min.js'),('ORBIT','OrbitControls.js'),('LUCIDE','lucide-lite.js'),('FXAA','FXAAShader.js'),('REBUILD_ASSETS','asset-rebuild.js'),('RENDER_QUALITY','render-quality.js'),('DEBUG_VIEW','debug-view.js'),('STATIC_LIGHTING','static-lighting.js'),('AUTO_EXPOSURE','auto-exposure.js'),('ENVIRONMENT','environment.js'),('INTERIOR','interior.js'),('DECOR_PRESET_A','decor-preset-a.js'),('APARTMENT_DECOR','apartment-decor.js'),('SETTINGS_STORAGE','settings-storage.js'),('APPRECIATION','appreciation.js')]:
     html = html.replace('/*__'+marker+'__*/', (SOURCE/filename).read_text(encoding='utf-8').replace('</script', '<' + chr(92) + '/script'))
 html = html.replace('/*__SITE__*/', (SOURCE/'solar-presets.json').read_text(encoding='utf-8'))
 html = html.replace('/*__PLAN_LAYOUT__*/', (SOURCE/'plan-layout.json').read_text(encoding='utf-8'))
 html = html.replace('/*__WALL_JUNCTIONS__*/', json.dumps(junction_fills(json.loads((SOURCE/'plan-layout.json').read_text(encoding='utf-8'))),separators=(',',':')))
+html = html.replace('/*__SURFACE_OWNERSHIP__*/', (SOURCE/'surface-ownership.js').read_text(encoding='utf-8'))
 html = html.replace('/*__CLOUD_CONFIG__*/', (SOURCE/'cloud-config.json').read_text(encoding='utf-8'))
 static_contents=(ROOT/'assets/static-bake/static-lighting.json').read_text(encoding='utf-8')
 static_data=json.loads(static_contents)

@@ -75,9 +75,14 @@ function createBearingMarkers(options){
   for(const wall of options.meshes){
    if(wall.userData.surface!=='wall')continue;
    const p=wall.geometry.parameters,center=alongX?wall.position.x:wall.position.z,wallFixed=alongX?wall.position.z:wall.position.x,width=alongX?p.width:p.depth,thickness=alongX?p.depth:p.width;
-   if(Math.abs(wallFixed-fixed)>.001||Math.abs(thickness-section.t)>.001)continue;
+   // Source-black strokes and model walls were calibrated independently.
+   // Intersect their actual rectangles instead of requiring identical width
+   // and centreline values (which discarded every B/C source marker).
+   const crossLow=Math.max(fixed-section.t/2,wallFixed-thickness/2),crossHigh=Math.min(fixed+section.t/2,wallFixed+thickness/2);
+   if(crossHigh-crossLow<.002)continue;
    const start=Math.max(a,center-width/2),end=Math.min(b,center+width/2);if(end-start<.002)continue;
-   const mesh=new THREE.Mesh(new THREE.BoxGeometry(alongX?end-start+.002:thickness+.004,1,alongX?thickness+.004:end-start+.002),material);mesh.position.set(alongX?(start+end)/2:fixed,0,alongX?fixed:(start+end)/2);group.add(mesh);pieces.push({mesh,wall,originalHeight:p.height});
+   const cross=(crossLow+crossHigh)/2,band=crossHigh-crossLow;
+   const mesh=new THREE.Mesh(new THREE.BoxGeometry(alongX?end-start:band,1,alongX?band:end-start),material);mesh.position.set(alongX?(start+end)/2:cross,0,alongX?cross:(start+end)/2);group.add(mesh);pieces.push({mesh,wall,originalHeight:p.height});
   }
  }
  return {update(mode){group.visible=mode!=='walk'&&document.getElementById('showBearing').checked;document.getElementById('bearingLegend').hidden=!group.visible;for(const {mesh,wall,originalHeight} of pieces){mesh.visible=wall.visible;if(!wall.visible)continue;const height=originalHeight*wall.scale.y,band=mode==='plan'?height:Math.min(.075,height),top=wall.position.y+height/2;mesh.scale.y=band;mesh.position.y=top-band/2+.004;}},get diagnostics(){return {source:'原图实黑区域',sections:options.sections.length,pieces:pieces.length,visible:group.visible};}};
@@ -126,7 +131,7 @@ function createHouseDoors(options){
   }
  }
  function add(config){
-  const item={...config,open:!config.entry,type:config.allowSliding&&options.defaultType==='sliding'?'sliding':'hinged',transparent:false};
+  const item={...config,open:!config.entry,type:config.allowSliding&&(config.defaultType||options.defaultType)==='sliding'?'sliding':'hinged',transparent:false};
   item.width=item.end-item.start;
   item.materials={wood:clone(normalWood),entry:clone(entryFinish),frame:clone(config.entry?entryFinish:frameFinish),bronze:clone(bronze),black:clone(black),seal:clone(seal)};for(const m of Object.values(item.materials)){m.userData.houseRoom=config.id==='entry'?'dining':config.id;m.userData.houseReflectionStrength=1;}
   const container=item.container=new THREE.Group();container.position.set(config.axis==='x'?config.start:config.fixed,0,config.axis==='x'?config.fixed:config.start);container.rotation.y=config.axis==='z'?-Math.PI/2:0;group.add(container);
@@ -183,8 +188,10 @@ function createHouseDoors(options){
   box(slidingFrame,W/2,2.089,0,W,.022,depth+.006,item.materials.frame);
   for(const face of [-1,1])box(slidingFrame,W/2,2.097,face*(depth/2+.008),W+.012,.038,.012,item.materials.frame);
   const railCenter=(railStart+railEnd)/2,railLength=railEnd-railStart,railZ=outside*(depth/2+.076);
-  box(slidingFrame,railCenter,2.163,railZ,railLength,.018,.096,item.materials.frame);
-  for(const face of [-1,1])box(slidingFrame,railCenter,2.14,railZ+face*.044,railLength,.064,.008,item.materials.frame);
+  // The cover fits between the side cheeks and the end caps. Their outer top
+  // faces previously coincided, so camera motion alternated between two faces.
+  box(slidingFrame,railCenter,2.163,railZ,railLength-.02,.018,.080,item.materials.frame);
+  for(const face of [-1,1])box(slidingFrame,railCenter,2.14,railZ+face*.044,railLength-.02,.064,.008,item.materials.frame);
   for(const x of [railStart+.005,railEnd-.005])box(slidingFrame,x,2.14,railZ,.01,.064,.096,item.materials.frame);
   for(let i=0;i<2;i++)box(slidingFrame,railCenter,2.119,outside*(depth/2+.0535+i*.035),railLength-.02,.01,.014,item.materials.black);
   for(const x of [railStart+.09,railCenter,railEnd-.09])box(slidingFrame,x,2.15,outside*(depth/2+.018),.04,.032,.046,item.materials.frame);

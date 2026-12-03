@@ -15,12 +15,31 @@ function createApartmentDecor(options){
  function bounds(node){root.updateMatrixWorld(true);return new THREE.Box3().setFromObject(node).applyMatrix4(root.matrixWorld.clone().invert());}
  function add(id,room,model,rect,angle=0,height=null,y=.0015,blocking=true){
   const g=new THREE.Group();g.name=id;layer(room).add(g);const meshes=assets.add(model,g,n=>material(n,room));if(!meshes)throw Error('Missing furniture '+model);const inner=meshes[0].parent;
+  if(apartment.id==='c'&&model==='shower'){
+   // The north side contains the real bathroom window. Mount the fixture set
+   // on the west solid wall, while retaining the south-facing glass entrance.
+   const fixtureNames=new Set(['shower pipe wall rosette','rain shower riser','overhead rain shower','rain head silicone nozzle','thermostatic mixer body','mixer end control','hand shower hose','hand shower handle','hand shower head','hand shower wall clip','wall soap shelf','shelf mounting bracket','shower bottle','bottle pump']);
+   const matrix=new THREE.Matrix4().makeScale(.78/rect[2],1,.819/rect[3]).multiply(new THREE.Matrix4().makeRotationY(Math.PI/2));matrix.setPosition(-.39+.4*.78/rect[2],0,.08);
+   const normal=new THREE.Matrix3().getNormalMatrix(matrix);
+   for(const mesh of meshes){mesh.geometry=mesh.geometry.clone();const geometry=mesh.geometry,vertices=new Set(),omit=new Set();for(const part of mesh.userData.houseParts||[]){const name=part.name.split(' / ').pop();for(let i=part.start;i<part.start+part.count;i++){if(fixtureNames.has(name))vertices.add(geometry.index?geometry.index.getX(i):i);if(name==='8 mm fixed side glass')omit.add(i);}}for(const i of vertices){const p=new THREE.Vector3().fromBufferAttribute(geometry.attributes.position,i).applyMatrix4(matrix),n=new THREE.Vector3().fromBufferAttribute(geometry.attributes.normal,i).applyMatrix3(normal).normalize();geometry.attributes.position.setXYZ(i,p.x,p.y,p.z);geometry.attributes.normal.setXYZ(i,n.x,n.y,n.z);}if(omit.size)geometry.setIndex(Array.from(geometry.index.array).filter((_,i)=>!omit.has(i)));geometry.attributes.position.needsUpdate=geometry.attributes.normal.needsUpdate=true;geometry.computeBoundingBox();geometry.computeBoundingSphere();}
+  }
   inner.rotation.y=angle;root.updateMatrixWorld(true);
   const box=new THREE.Box3().setFromObject(g).applyMatrix4(root.matrixWorld.clone().invert()),size=box.getSize(new THREE.Vector3()),center=box.getCenter(new THREE.Vector3());
   // Centre the rotated bounds, so asymmetric backs/handles cannot shift the
   // authored mounting rectangle after a 90-degree turn.
   inner.position.set(-center.x,-box.min.y,-center.z);g.scale.set(rect[2]/size.x,height?height/size.y:1,rect[3]/size.z);g.position.set(rect[0]+rect[2]/2+ox,y,rect[1]+rect[3]/2+oz);root.updateMatrixWorld(true);
   const b=bounds(g),item={id,room,min:b.min.toArray(),max:b.max.toArray(),blocking};
+  if(apartment.id==='c'&&model==='chair')item.frontDirection=[-Math.sin(angle),0,-Math.cos(angle)];
+  if(apartment.id==='c'&&model==='shower'){
+   const mounts=new THREE.Box3(),inverse=root.matrixWorld.clone().invert();for(const mesh of meshes)for(const part of mesh.userData.houseParts||[])if(part.name.endsWith(' / shower pipe wall rosette')){const geometry=mesh.geometry,matrix=inverse.clone().multiply(mesh.matrixWorld);for(let i=part.start;i<part.start+part.count;i++){const index=geometry.index?geometry.index.getX(i):i;mounts.expandByPoint(new THREE.Vector3().fromBufferAttribute(geometry.attributes.position,index).applyMatrix4(matrix));}}
+   item.fixtureMounts={min:mounts.min.toArray(),max:mounts.max.toArray()};
+  }
+  if(apartment.id==='c'&&['sofa','toilet'].includes(model)){
+   item.frontDirection=model==='sofa'?[-Math.sin(angle),0,-Math.cos(angle)]:[Math.sin(angle),0,Math.cos(angle)];
+   const back=new THREE.Box3(),inverse=root.matrixWorld.clone().invert();
+   for(const mesh of meshes)for(const part of mesh.userData.houseParts||[])if(model==='sofa'?part.name.endsWith(' / compressed back cushion'):part.name.endsWith(' / one piece cistern')){const geometry=mesh.geometry,matrix=inverse.clone().multiply(mesh.matrixWorld);for(let i=part.start;i<part.start+part.count;i++){const index=geometry.index?geometry.index.getX(i):i;back.expandByPoint(new THREE.Vector3().fromBufferAttribute(geometry.attributes.position,index).applyMatrix4(matrix));}}
+   item.backSurface={min:back.min.toArray(),max:back.max.toArray()};
+  }
   if(model==='master-bed'||model==='second-bed'){
    // Record the actual upholstered headboard vertices, rather than assuming
    // the whole bed's bounding edge is its head. Retain this before merging.
@@ -87,14 +106,20 @@ function createApartmentDecor(options){
    shelves('storage',9.285,3.585,.23,1.13);shelves('storage',8.45,3.585,.835,.23);shelves('storage',8.60,4.485,.685,.23);
    curtains('second',4.95,7.67,1.75);curtains('master',8.0,8.37,2.0);
   }else{
-   // The hall continues along the east side of the living room. Keep that
-   // route open and mount the compact sofa between the two bedroom doors.
-   add('living-sofa','living','sofa',[3.285,4.768,1.65,.847],Math.PI);add('tv-console','dining','console',[1.585,2.70,.32,1.40],Math.PI/2);tv('living',3.45,2.715,1.20,0,1.12);
-   bench('living',2.80,2.685,1.30,.42);add('dining-table','living','dining-table',[2.90,3.20,1.10,.65],0,.75);
+   // The model's back is +Z: angle zero puts its back against the bedroom
+   // wall and its seats towards the north-wall TV. Keep the east hall open.
+   add('living-sofa','living','sofa',[3.285,4.768,1.65,.847],0);
+   add('tv-console','living','console',[3.05,2.685,1.45,.32]);tv('living',3.775,2.735,1.20,0,.77);
+   add('dining-table','dining','dining-table',[1.585,2.785,.55,1.05],Math.PI/2,.75);
+   add('dining-chair-1','dining','chair',[2.185,2.82,.40,.40],Math.PI/2,.74);
+   add('dining-chair-2','dining','chair',[2.185,3.40,.40,.40],Math.PI/2,.74);
    add('kitchen-sink','kitchen','kitchen-north',[2.685,.75,.665,1.12],Math.PI/2);add('kitchen-cook','kitchen','kitchen-east',[3.35,.085,1.165,.665]);faucet(2.7525,1.31,Math.PI/2);hood(3.93,.085,0);add('fridge','kitchen','fridge',[2.685,1.87,.707,.62],-Math.PI/2);
-   add('bath-shower','bath','shower',[.085,2.685,.78,.819]);add('toilet','bath','toilet',[.085,3.77,.394,.736]);add('bath-vanity','bath','vanity',[.085,4.58,.44,.8],-Math.PI/2,null,.31,false);
+   add('bath-shower','bath','shower',[.085,2.685,1.33,.90]);
+   add('toilet','bath','toilet',[.085,3.87,.736,.394],Math.PI/2);
+   add('bath-vanity','bath','vanity',[.085,4.50,.44,.65],-Math.PI/2,null,.31,false);
    add('master-bed','master','master-bed',[.085,6.95,2.02,1.50],Math.PI/2);add('master-wardrobe','master','master-wardrobe',[.085,5.785,1.6,.58]);box('master-nightstand','master',[.085,8.54,.40,.35],.0015,.48,'oak','furniture',true);
-   add('second-bed','second','second-bed',[3.285,6.93,1.94,.90],Math.PI/2);add('second-wardrobe','second','second-wardrobe',[3.285,5.785,1.50,.50]);box('second-nightstand','second',[3.285,7.98,.35,.33],.0015,.48,'oak','furniture',true);
+   add('second-bed','second','second-bed',[3.285,6.565,1.94,1.20],Math.PI/2);
+   add('second-wardrobe','second','second-wardrobe',[3.285,5.785,1.40,.40]);
    add('balcony-laundry','balcony','laundry-stack',[5.319,9.10,.696,.68],Math.PI/2);add('balcony-vanity','balcony','balcony-vanity',[5.448,8.59,.567,.5],Math.PI/2);
    box('corner-base','kitchen',[2.685,.085,.665,.665],.0015,.9,'oak');box('corner-top','kitchen',[2.685,.085,.665,.665],.9015,.038,'stone');
    curtains('master',1.6,8.97,1.95);curtains('second',4.65,8.17,1.9);

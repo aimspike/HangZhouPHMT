@@ -1,0 +1,839 @@
+{
+  "url": "http://127.0.0.1:8891/docs/",
+  "cases": [
+    {
+      "spec": "pc",
+      "side": "west",
+      "state": "open",
+      "door": {
+        "id": "kitchen",
+        "name": "厨房入口",
+        "open": true,
+        "type": "sliding",
+        "frame": "suspended-double-track",
+        "frameFaceWidth": 0.046,
+        "floorTrack": false,
+        "overheadHangers": 4,
+        "raisedThreshold": false,
+        "transparent": false,
+        "angle": -3.141592653589793,
+        "hingeSide": "right",
+        "hinge": [
+          1.6400000000000006,
+          0,
+          -3.144049
+        ],
+        "opening": [
+          2.060769,
+          3.183951
+        ],
+        "effectiveOpening": [
+          2.060769,
+          3.183951
+        ],
+        "returnInset": 0,
+        "wallClearance": null,
+        "parkingWall": "c-wall-08",
+        "parkingAngle": 180,
+        "leafFrameOverlap": 0.022,
+        "slidingAllowed": true,
+        "mountedOutside": true,
+        "stackSide": "right",
+        "panelBounds": [
+          {
+            "min": [
+              1.6714999999739235,
+              0.0010000486373900053,
+              -3.0260490064773555
+            ],
+            "max": [
+              1.7055000000260776,
+              2.1449999999403953,
+              -2.4724579935226436
+            ]
+          },
+          {
+            "min": [
+              1.7064999999739234,
+              0.0010000486373900053,
+              -3.0260490064773555
+            ],
+            "max": [
+              1.7405000000260775,
+              2.1449999999403953,
+              -2.4724579935226436
+            ]
+          }
+        ]
+      },
+      "closure": [
+        {
+          "id": "entry",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "kitchen",
+          "type": "sliding",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "bath",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "master",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "second",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        }
+      ],
+      "lighting": "matched fixed state"
+    },
+    {
+      "spec": "pc",
+      "side": "west",
+      "state": "closed",
+      "door": {
+        "id": "kitchen",
+        "name": "厨房入口",
+        "open": false,
+        "type": "sliding",
+        "frame": "suspended-double-track",
+        "frameFaceWidth": 0.046,
+        "floorTrack": false,
+        "overheadHangers": 4,
+        "raisedThreshold": false,
+        "transparent": false,
+        "angle": 0,
+        "hingeSide": "right",
+        "hinge": [
+          1.6400000000000006,
+          0,
+          -3.144049
+        ],
+        "opening": [
+          2.060769,
+          3.183951
+        ],
+        "effectiveOpening": [
+          2.060769,
+          3.183951
+        ],
+        "returnInset": 0,
+        "wallClearance": null,
+        "parkingWall": "c-wall-08",
+        "parkingAngle": 180,
+        "leafFrameOverlap": 0.022,
+        "slidingAllowed": true,
+        "mountedOutside": true,
+        "stackSide": "right",
+        "panelBounds": [
+          {
+            "min": [
+              1.6714999999739233,
+              0.0010000486373900053,
+              -4.161231006477356
+            ],
+            "max": [
+              1.7055000000260774,
+              2.1449999999403953,
+              -3.607639993522644
+            ]
+          },
+          {
+            "min": [
+              1.7064999999739234,
+              0.0010000486373900053,
+              -3.6476400064773555
+            ],
+            "max": [
+              1.7405000000260775,
+              2.1449999999403953,
+              -3.0940489935226436
+            ]
+          }
+        ]
+      },
+      "closure": [
+        {
+          "id": "entry",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "kitchen",
+          "type": "sliding",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "bath",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "master",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "second",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        }
+      ],
+      "lighting": "door configuration changed"
+    },
+    {
+      "spec": "pc",
+      "side": "east",
+      "state": "open",
+      "door": {
+        "id": "kitchen",
+        "name": "厨房入口",
+        "open": true,
+        "type": "sliding",
+        "frame": "suspended-double-track",
+        "frameFaceWidth": 0.046,
+        "floorTrack": false,
+        "overheadHangers": 4,
+        "raisedThreshold": false,
+        "transparent": false,
+        "angle": -3.141592653589793,
+        "hingeSide": "right",
+        "hinge": [
+          -1.6400000000000006,
+          0,
+          -3.144049
+        ],
+        "opening": [
+          2.060769,
+          3.183951
+        ],
+        "effectiveOpening": [
+          2.060769,
+          3.183951
+        ],
+        "returnInset": 0,
+        "wallClearance": null,
+        "parkingWall": "c-wall-08",
+        "parkingAngle": 180,
+        "leafFrameOverlap": 0.022,
+        "slidingAllowed": true,
+        "mountedOutside": true,
+        "stackSide": "right",
+        "panelBounds": [
+          {
+            "min": [
+              -1.7055000000260776,
+              0.0010000486373900053,
+              -3.0260490064773555
+            ],
+            "max": [
+              -1.6714999999739235,
+              2.1449999999403953,
+              -2.4724579935226436
+            ]
+          },
+          {
+            "min": [
+              -1.7405000000260775,
+              0.0010000486373900053,
+              -3.0260490064773555
+            ],
+            "max": [
+              -1.7064999999739234,
+              2.1449999999403953,
+              -2.4724579935226436
+            ]
+          }
+        ]
+      },
+      "closure": [
+        {
+          "id": "entry",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "kitchen",
+          "type": "sliding",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "bath",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "master",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "second",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        }
+      ],
+      "lighting": "matched fixed state"
+    },
+    {
+      "spec": "pc",
+      "side": "east",
+      "state": "closed",
+      "door": {
+        "id": "kitchen",
+        "name": "厨房入口",
+        "open": false,
+        "type": "sliding",
+        "frame": "suspended-double-track",
+        "frameFaceWidth": 0.046,
+        "floorTrack": false,
+        "overheadHangers": 4,
+        "raisedThreshold": false,
+        "transparent": false,
+        "angle": 0,
+        "hingeSide": "right",
+        "hinge": [
+          -1.6400000000000006,
+          0,
+          -3.144049
+        ],
+        "opening": [
+          2.060769,
+          3.183951
+        ],
+        "effectiveOpening": [
+          2.060769,
+          3.183951
+        ],
+        "returnInset": 0,
+        "wallClearance": null,
+        "parkingWall": "c-wall-08",
+        "parkingAngle": 180,
+        "leafFrameOverlap": 0.022,
+        "slidingAllowed": true,
+        "mountedOutside": true,
+        "stackSide": "right",
+        "panelBounds": [
+          {
+            "min": [
+              -1.7055000000260774,
+              0.0010000486373900053,
+              -4.161231006477356
+            ],
+            "max": [
+              -1.6714999999739233,
+              2.1449999999403953,
+              -3.607639993522644
+            ]
+          },
+          {
+            "min": [
+              -1.7405000000260775,
+              0.0010000486373900053,
+              -3.6476400064773555
+            ],
+            "max": [
+              -1.7064999999739234,
+              2.1449999999403953,
+              -3.0940489935226436
+            ]
+          }
+        ]
+      },
+      "closure": [
+        {
+          "id": "entry",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "kitchen",
+          "type": "sliding",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "bath",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "master",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "second",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        }
+      ],
+      "lighting": "door configuration changed"
+    },
+    {
+      "spec": "mobile",
+      "side": "west",
+      "state": "open",
+      "door": {
+        "id": "kitchen",
+        "name": "厨房入口",
+        "open": true,
+        "type": "sliding",
+        "frame": "suspended-double-track",
+        "frameFaceWidth": 0.046,
+        "floorTrack": false,
+        "overheadHangers": 4,
+        "raisedThreshold": false,
+        "transparent": false,
+        "angle": -3.141592653589793,
+        "hingeSide": "right",
+        "hinge": [
+          1.6400000000000006,
+          0,
+          -3.144049
+        ],
+        "opening": [
+          2.060769,
+          3.183951
+        ],
+        "effectiveOpening": [
+          2.060769,
+          3.183951
+        ],
+        "returnInset": 0,
+        "wallClearance": null,
+        "parkingWall": "c-wall-08",
+        "parkingAngle": 180,
+        "leafFrameOverlap": 0.022,
+        "slidingAllowed": true,
+        "mountedOutside": true,
+        "stackSide": "right",
+        "panelBounds": [
+          {
+            "min": [
+              1.6714999999739235,
+              0.0010000486373900053,
+              -3.0260490064773555
+            ],
+            "max": [
+              1.7055000000260776,
+              2.1449999999403953,
+              -2.4724579935226436
+            ]
+          },
+          {
+            "min": [
+              1.7064999999739234,
+              0.0010000486373900053,
+              -3.0260490064773555
+            ],
+            "max": [
+              1.7405000000260775,
+              2.1449999999403953,
+              -2.4724579935226436
+            ]
+          }
+        ]
+      },
+      "closure": [
+        {
+          "id": "entry",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "kitchen",
+          "type": "sliding",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "bath",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "master",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "second",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        }
+      ],
+      "lighting": "matched fixed state"
+    },
+    {
+      "spec": "mobile",
+      "side": "west",
+      "state": "closed",
+      "door": {
+        "id": "kitchen",
+        "name": "厨房入口",
+        "open": false,
+        "type": "sliding",
+        "frame": "suspended-double-track",
+        "frameFaceWidth": 0.046,
+        "floorTrack": false,
+        "overheadHangers": 4,
+        "raisedThreshold": false,
+        "transparent": false,
+        "angle": 0,
+        "hingeSide": "right",
+        "hinge": [
+          1.6400000000000006,
+          0,
+          -3.144049
+        ],
+        "opening": [
+          2.060769,
+          3.183951
+        ],
+        "effectiveOpening": [
+          2.060769,
+          3.183951
+        ],
+        "returnInset": 0,
+        "wallClearance": null,
+        "parkingWall": "c-wall-08",
+        "parkingAngle": 180,
+        "leafFrameOverlap": 0.022,
+        "slidingAllowed": true,
+        "mountedOutside": true,
+        "stackSide": "right",
+        "panelBounds": [
+          {
+            "min": [
+              1.6714999999739233,
+              0.0010000486373900053,
+              -4.161231006477356
+            ],
+            "max": [
+              1.7055000000260774,
+              2.1449999999403953,
+              -3.607639993522644
+            ]
+          },
+          {
+            "min": [
+              1.7064999999739234,
+              0.0010000486373900053,
+              -3.6476400064773555
+            ],
+            "max": [
+              1.7405000000260775,
+              2.1449999999403953,
+              -3.0940489935226436
+            ]
+          }
+        ]
+      },
+      "closure": [
+        {
+          "id": "entry",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "kitchen",
+          "type": "sliding",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "bath",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "master",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "second",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        }
+      ],
+      "lighting": "door configuration changed"
+    },
+    {
+      "spec": "mobile",
+      "side": "east",
+      "state": "open",
+      "door": {
+        "id": "kitchen",
+        "name": "厨房入口",
+        "open": true,
+        "type": "sliding",
+        "frame": "suspended-double-track",
+        "frameFaceWidth": 0.046,
+        "floorTrack": false,
+        "overheadHangers": 4,
+        "raisedThreshold": false,
+        "transparent": false,
+        "angle": -3.141592653589793,
+        "hingeSide": "right",
+        "hinge": [
+          -1.6400000000000006,
+          0,
+          -3.144049
+        ],
+        "opening": [
+          2.060769,
+          3.183951
+        ],
+        "effectiveOpening": [
+          2.060769,
+          3.183951
+        ],
+        "returnInset": 0,
+        "wallClearance": null,
+        "parkingWall": "c-wall-08",
+        "parkingAngle": 180,
+        "leafFrameOverlap": 0.022,
+        "slidingAllowed": true,
+        "mountedOutside": true,
+        "stackSide": "right",
+        "panelBounds": [
+          {
+            "min": [
+              -1.7055000000260776,
+              0.0010000486373900053,
+              -3.0260490064773555
+            ],
+            "max": [
+              -1.6714999999739235,
+              2.1449999999403953,
+              -2.4724579935226436
+            ]
+          },
+          {
+            "min": [
+              -1.7405000000260775,
+              0.0010000486373900053,
+              -3.0260490064773555
+            ],
+            "max": [
+              -1.7064999999739234,
+              2.1449999999403953,
+              -2.4724579935226436
+            ]
+          }
+        ]
+      },
+      "closure": [
+        {
+          "id": "entry",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "kitchen",
+          "type": "sliding",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "bath",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "master",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "second",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        }
+      ],
+      "lighting": "matched fixed state"
+    },
+    {
+      "spec": "mobile",
+      "side": "east",
+      "state": "closed",
+      "door": {
+        "id": "kitchen",
+        "name": "厨房入口",
+        "open": false,
+        "type": "sliding",
+        "frame": "suspended-double-track",
+        "frameFaceWidth": 0.046,
+        "floorTrack": false,
+        "overheadHangers": 4,
+        "raisedThreshold": false,
+        "transparent": false,
+        "angle": 0,
+        "hingeSide": "right",
+        "hinge": [
+          -1.6400000000000006,
+          0,
+          -3.144049
+        ],
+        "opening": [
+          2.060769,
+          3.183951
+        ],
+        "effectiveOpening": [
+          2.060769,
+          3.183951
+        ],
+        "returnInset": 0,
+        "wallClearance": null,
+        "parkingWall": "c-wall-08",
+        "parkingAngle": 180,
+        "leafFrameOverlap": 0.022,
+        "slidingAllowed": true,
+        "mountedOutside": true,
+        "stackSide": "right",
+        "panelBounds": [
+          {
+            "min": [
+              -1.7055000000260774,
+              0.0010000486373900053,
+              -4.161231006477356
+            ],
+            "max": [
+              -1.6714999999739233,
+              2.1449999999403953,
+              -3.607639993522644
+            ]
+          },
+          {
+            "min": [
+              -1.7405000000260775,
+              0.0010000486373900053,
+              -3.6476400064773555
+            ],
+            "max": [
+              -1.7064999999739234,
+              2.1449999999403953,
+              -3.0940489935226436
+            ]
+          }
+        ]
+      },
+      "closure": [
+        {
+          "id": "entry",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "kitchen",
+          "type": "sliding",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "bath",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "master",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        },
+        {
+          "id": "second",
+          "type": "hinged",
+          "rays": 1426,
+          "gaps": 0,
+          "examples": []
+        }
+      ],
+      "lighting": "door configuration changed"
+    }
+  ],
+  "errors": [],
+  "result": "passed"
+}

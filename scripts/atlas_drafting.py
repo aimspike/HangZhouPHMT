@@ -26,7 +26,7 @@ class Plate:
         self.rect(24,24,1552,1052,'none',INK,1.7)
         self.text(52,53,'PHMT  /  建筑资料整理',15,GREY,role='title')
         self.text(52,95,title,29,INK,weight=600,role='title');self.text(1546,62,code,25,INK,anchor='end',weight=600,role='title')
-        self.text(1546,94,'REV.04  ·  2026.12.03',13,GREY,anchor='end',role='title')
+        self.text(1546,94,'REV.05  ·  2026.12.03',13,GREY,anchor='end',role='title')
         self.line((24,116),(1576,116),INK,1.2);self.text(52,146,subtitle,15,GREY,role='subtitle')
         if side:self.line((1190,170),(1190,934),LIGHT,.9)
         self.line((24,960),(1576,960),INK,1.2);self.line((24,1021),(1576,1021),LIGHT,.8)
@@ -34,7 +34,7 @@ class Plate:
         self.text(52,987,'项目  杭州 · 璞荟铭庭',15,role='titleblock')
         self.text(52,1009,'资料整理图；未标构造、净尺寸及结构属性待正式资料核实。',13,GREY,role='titleblock')
         self.text(1080,985,'图纸类型',12,GREY,role='titleblock');self.text(1080,1010,'资料复核 / 非施工图',16,role='titleblock')
-        self.text(1370,985,'图号 / 修订',12,GREY,role='titleblock');self.text(1370,1010,code+' / 04',19,weight=600,role='titleblock')
+        self.text(1370,985,'图号 / 修订',12,GREY,role='titleblock');self.text(1370,1010,code+' / 05',19,weight=600,role='titleblock')
         self.text(1080,1043,'尺寸按标注读取',13,GREY,role='titleblock');self.text(1080,1066,'页面缩放后不得量图',13,GREY,role='titleblock')
         self.text(1370,1043,'复核日期',12,GREY,role='titleblock');self.text(1370,1066,'2026-12-03',16,role='titleblock')
     def group(self,name):self.parts.append(f'<g id="{name}" data-layer="{name}" inkscape:groupmode="layer" inkscape:label="{name}">')
@@ -122,7 +122,7 @@ class Drafting:
           'features':{'individualTowerContours':4,'lowPodiumPolygons':sum(len(b['podiums']) for b in self.site['buildings']),'outdoorStairGroups':sum(len(b['stairs']) for b in self.site['buildings']),'tracedRoadEdges':len(self.site['roadEdges']),'firePlatforms':4,'ramps':2,'groundParking':15,'sourceIndicatedEntries':3,'facilities':8},
           'review':'Visually checked against the public redacted original raster. Tower/low podium/stairs/road edges are separate layers. F06 is outdoor cultural activity, F08 adds the source-indicated 300 square metre community cultural activity area. No separate southern pedestrian entrance is inferred.',
           'limits':'Manual image transcription, with paper skew orthogonalised for walls. Curves and connections remain approximate. No survey coordinates, measured areas, design turning radii or verified final doorplate mapping are claimed.'}
-        (self.lib/'drawing-provenance.json').write_text(json.dumps({'revision':4,'date':'2026-12-03','assets':self.records,'siteTrace':site_record,'note':'Only final-proposal image objects are used. Original pages and before schemes stay behind short source links. p15 xref76 is hidden by xref78 and deliberately excluded. Site plates use individually traced vector features from redacted G01.'},ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+        (self.lib/'drawing-provenance.json').write_text(json.dumps({'revision':5,'date':'2026-12-03','assets':self.records,'siteTrace':site_record,'note':'Only final-proposal image objects are used. Original pages and before schemes stay behind short source links. p15 xref76 is hidden by xref78 and deliberately excluded. Site plates use individually traced vector features from redacted G01.'},ensure_ascii=False,indent=2)+'\n',encoding='utf8')
     def plate(self,title,code,sub,side=True):return Plate(title,code,sub,self.url,side)
     def transform(self,p,mirror=False):
         c=p['config'];s=min(820/c['width'],610/c['depth']);left=600-c['width']*s/2;top=540-c['depth']*s/2;ox,oz=c['offset']
@@ -155,6 +155,16 @@ class Drafting:
         for door in p['layout']['doors']:
             horizontal=door['axis']=='x';a=(door['start'],door['fixed']) if horizontal else (door['fixed'],door['start']);b=(door['end'],door['fixed']) if horizontal else (door['fixed'],door['end'])
             aa,bb=pt(*a),pt(*b);d.line(aa,bb,GREY,.7,'4 3',extra=f'data-current-door="{door["id"]}"')
+            if door.get('defaultType')=='sliding':
+                length=door['end']-door['start'];panel=(length-.056)/2+.02;park=door['end']+.04;offset=door.get('outside',1)*(door['depth']/2+.076)
+                for i in range(2):
+                    normal=offset+door.get('outside',1)*i*.035
+                    x,z=(park,door['fixed']+normal) if horizontal else (door['fixed']-normal,park)
+                    end=(x+panel,z) if horizontal else (x,z+panel)
+                    d.line(pt(x,z),pt(*end),GREY,1.1,extra='data-door-style="sliding"',protect=True)
+                start=(door['start']-.045,door['fixed']+offset) if horizontal else (door['fixed']-offset,door['start']-.045)
+                end=(park+panel+.035,door['fixed']+offset) if horizontal else (door['fixed']-offset,park+panel+.035)
+                d.line(pt(*start),pt(*end),LIGHT,.7);continue
             # Display an opening/leaf symbol without promoting model swing to
             # developer delivery evidence. Current hinge/angle remains keyed.
             hinge=a if door['hingeSide']=='left' else b;free=b if door['hingeSide']=='left' else a
