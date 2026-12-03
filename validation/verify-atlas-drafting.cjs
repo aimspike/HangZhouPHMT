@@ -4,7 +4,7 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE);
 const root=path.resolve(__dirname,'..'),lib=path.join(root,'docs/library/current-atlas-20261202');
 const base=process.env.CURRENT_ATLAS_URL||'http://127.0.0.1:8882/docs/library/current-atlas-20261202/';
 const output=process.env.DRAFTING_REPORT||'validation/atlas-drafting-local.json';
-const report={date:'2026-12-02',url:base,drawings:[],errors:[],result:'running'};
+const report={date:'2026-12-03',url:base,drawings:[],errors:[],result:'running'};
 (async()=>{try{
  const data=JSON.parse(fs.readFileSync(path.join(lib,'manifest.json'))),provenance=JSON.parse(fs.readFileSync(path.join(lib,'drawing-provenance.json')));
  assert.equal(provenance.assets.length,13);
@@ -21,11 +21,12 @@ const report={date:'2026-12-02',url:base,drawings:[],errors:[],result:'running'}
    const geometry=[...document.querySelectorAll('[data-layer="walls"] [data-protected-content],[data-layer="windows"] [data-protected-content],[data-layer="source-black"] [data-protected-content],[data-layer="doors"] [data-protected-content]')];
    const roomGeometry=[];for(const t of texts.filter(t=>t.dataset.textRole==='room-label'))for(const g of geometry){const a=box(t),b=box(g);if(overlap(a,{left:b.left-1,top:b.top-1,right:b.right+1,bottom:b.bottom+1},1))roomGeometry.push([t.textContent,g.dataset.wall||g.dataset.sourceBlack||g.tagName]);}
    const outlineLabels=[];for(const t of texts)for(const g of document.querySelectorAll('polygon[data-protected-content]'))if(overlap(box(t),box(g),.5))outlineLabels.push(t.textContent);
+   const keyWall=[];for(const t of texts.filter(t=>t.dataset.textRole==='opening-key'))for(const w of document.querySelectorAll('[data-inset-wall]'))if(overlap(box(t),box(w),.5))keyWall.push(t.textContent);
    const outside=texts.filter(e=>{const b=box(e);return b.left<24||b.top<24||b.right>1576||b.bottom>1076}).map(e=>e.textContent);
-   return {texts:texts.length,sourceImages:images.map(e=>({name:e.dataset.sourceImage,page:Number(e.dataset.sourcePage),xref:Number(e.dataset.sourceXref),mirrored:e.dataset.imageMirrored==='true'})),textText,textImage,roomGeometry,outlineLabels,outside};
+   return {texts:texts.length,sourceImages:images.map(e=>({name:e.dataset.sourceImage,page:Number(e.dataset.sourcePage),xref:Number(e.dataset.sourceXref),mirrored:e.dataset.imageMirrored==='true'})),textText,textImage,roomGeometry,outlineLabels,keyWall,outside};
   });
   report.drawings.push({id:d.id,...check});
-  assert.deepEqual(check.textText,[],d.id+' text collisions');assert.deepEqual(check.textImage,[],d.id+' text over source artwork');assert.deepEqual(check.roomGeometry,[],d.id+' room label over wall/door');assert.deepEqual(check.outlineLabels,[],d.id+' annotation over building outline');assert.deepEqual(check.outside,[],d.id+' outside frame');
+  assert.deepEqual(check.textText,[],d.id+' text collisions');assert.deepEqual(check.textImage,[],d.id+' text over source artwork');assert.deepEqual(check.roomGeometry,[],d.id+' room label over wall/door');assert.deepEqual(check.outlineLabels,[],d.id+' annotation over building outline');assert.deepEqual(check.keyWall,[],d.id+' plan key over wall');assert.deepEqual(check.outside,[],d.id+' outside frame');
   for(const img of check.sourceImages){const asset=provenance.assets.find(a=>a.name===img.name);assert(asset);assert.equal(img.xref,asset.xref);assert.equal(img.page,asset.page)}
  }
  for(const width of [1280,390,320,740]){await p.setViewportSize({width,height:width===740?360:900});await p.goto(base);await p.evaluate(()=>document.fonts.ready);assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);assert.equal(await p.locator('.drawing-zoom').count(),18);assert.equal(await p.locator('a[download][href$=".dxf"]').count(),6)}

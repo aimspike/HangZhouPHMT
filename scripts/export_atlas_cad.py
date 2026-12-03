@@ -5,6 +5,7 @@ Site tracing has image-pixel coordinates, so it deliberately has no metric DXF.
 from pathlib import Path
 import hashlib,json,math,sys
 from atlas_drafting import segment
+from atlas_wall_geometry import wall_regions,wall_rectangles
 
 def export_cad(root,lib,plans,site):
     try:import ezdxf
@@ -25,14 +26,11 @@ def export_cad(root,lib,plans,site):
             def line(a,b,layer):return m.add_line(a,b,dxfattribs={'layer':layer})
             def text(x,y,value,size,layer='NOTES',align=TextEntityAlignment.LEFT):return m.add_text(value,dxfattribs={'height':size,'style':'PHMT-CJK','layer':layer}).set_placement((x,y),align=align)
             walls=windows=0
+            regions=wall_regions(p['layout'])
+            for kind,rings in regions.items():
+                for ring in rings:
+                    m.add_lwpolyline([pt(*q) for q in ring],close=True,dxfattribs={'layer':'OPEN_PLATFORM' if kind=='guard' else 'WALL'});walls+=1
             for w in p['layout']['walls']:
-                cursor=0;length=math.dist(w['a'],w['b'])
-                for o in sorted(w.get('openings',[]),key=lambda q:q['a'])+[{'a':length,'b':length}]:
-                    if o['a']>cursor:
-                        a,b=segment(w,cursor,o['a']);horizontal=a[1]==b[1];t=w['t']/2
-                        poly=[(a[0],a[1]-t),(b[0],b[1]-t),(b[0],b[1]+t),(a[0],a[1]+t)] if horizontal else [(a[0]-t,a[1]),(b[0]-t,b[1]),(b[0]+t,b[1]),(a[0]+t,a[1])]
-                        m.add_lwpolyline([pt(*q) for q in poly],close=True,dxfattribs={'layer':'OPEN_PLATFORM' if w.get('guard') else 'WALL'});walls+=1
-                    cursor=o['b']
                 for o in w.get('openings',[]):
                     a,b=segment(w,o['a'],o['b']);layer='CHANGE_WINDOW' if o.get('scheme') else 'WINDOW'
                     if o['kind'] in ['window','sliding']:
@@ -68,5 +66,5 @@ def export_cad(root,lib,plans,site):
             # Keep the catalog/archive hashes stable across Windows and GitHub.
             path.write_bytes(path.read_bytes().replace(b'\r\n',b'\n'))
             reopened=ezdxf.readfile(path);assert reopened.units==4 and not reopened.audit().errors
-            records.append(dict(id=code,path='cad/'+path.name,units='mm',family=p['id'],mirror=mirror,source=p['modelSource'],sourceSha256=p['modelSha256'],walls=walls,windows=windows,doors=len(p['layout']['doors']),blackMarks=len(p['layout']['bearing']),entities=len(reopened.modelspace()),layers=list(layers),sha256=hashlib.sha256(path.read_bytes()).hexdigest()))
+            records.append(dict(id=code,path='cad/'+path.name,units='mm',family=p['id'],mirror=mirror,source=p['modelSource'],sourceSha256=p['modelSha256'],walls=walls,wallMethod='orthogonal boolean union with existing shared junction infills; no opening buffer',junctionFills=sum('junction' in r for r in wall_rectangles(p['layout'])),windows=windows,doors=len(p['layout']['doors']),blackMarks=len(p['layout']['bearing']),entities=len(reopened.modelspace()),layers=list(layers),sha256=hashlib.sha256(path.read_bytes()).hexdigest()))
     (lib/'cad-provenance.json').write_text(json.dumps({'format':'AutoCAD DXF R2010 / millimetres','files':records,'siteExcluded':'G01 polygon transcription is in rectified image pixels, not survey metres. No falsely metric site CAD is exported.','notes':'SVG is the checked presentation master. DXF geometry is editable source linework; font substitution may vary by CAD application.'},ensure_ascii=False,indent=2)+'\n',encoding='utf8')

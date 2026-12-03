@@ -10,11 +10,18 @@ def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def run():
     data=json.loads((LIB/'manifest.json').read_text(encoding='utf-8'));assert len(data['drawings'])==18 and data['reportPages']==21
     assert data['originalDataInReport'] is False and data['bearingConfirmed'] is False and data['runtimeChanged'] is False
-    assert data['drawingRevision']==2 and data['sourceDerivedFinalImages'] is True
+    assert data['drawingRevision']==3 and data['sourceDerivedFinalImages'] is True
     provenance=json.loads((LIB/'drawing-provenance.json').read_text(encoding='utf8'))
     art={a['name']:a for a in provenance['assets']};assert len(art)==13
+    import sys
+    try:import pymupdf as fitz
+    except ImportError:
+        sys.path.insert(0,'C:/PHMT/work/privacy-runtime');import pymupdf as fitz
     assert {a['xref'] for a in art.values()}=={26,33,36,39,42,50,54,58,62,68,71,73,78}
-    for a in art.values():assert sha(LIB/a['path'])==a['sha256'] and sha(ROOT/a['source'])==a['sourceSha256']
+    for a in art.values():
+        assert sha(LIB/a['path'])==a['sha256'] and sha(ROOT/a['source'])==a['sourceSha256']
+        with fitz.open(ROOT/a['source']) as original:assert original.extract_image(a['xref'])['image']==(LIB/a['path']).read_bytes()
+    assert provenance['siteTrace']['sourceSha256']==sha(ROOT/provenance['siteTrace']['source'])
     assert [p['id'] for p in data['plans']]==['A','B','C']
     for plan in data['plans']:
         source=ROOT/plan['modelSource'];assert sha(source)==plan['modelSha256'];assert json.loads(source.read_text(encoding='utf-8'))==plan['layout']
@@ -95,6 +102,6 @@ def run():
     authored=subprocess.check_output(['git','log','-1','--format=%H','--','scripts/build_current_atlas.py'],cwd=ROOT,text=True).strip()
     if authored:assert not subprocess.check_output(['git','diff',authored+'^',authored,'--name-only','--',*protected],cwd=ROOT).strip()
     policy=json.loads((ROOT/'scripts/privacy-blocked-paths.json').read_text(encoding='utf-8'));assert all(not (ROOT/p).exists() for p in policy['paths']);assert sha(ROOT/policy['allowedAccountImage'])==policy['allowedAccountImageSha256']
-    report={'date':'2026-12-02','result':'passed','drawingRevision':2,'reportPages':21,'drawings':18,'inventoryEntries':len(entries),'sourceShortLinks':len(data['sources']),'pdfSourceAnnotations':len(links),'originalPagesOrHistoricAppendixInReport':False,'sourceDerivedFinalImages':13,'editableMillimetreCADFiles':6,'planGeometryMatchesCurrentSources':True,'threeIndependentFamiliesAndMirrors':True,'openPlatformsPreserved':True,'structuralBlackIsUnconfirmed':True,'fourBuildingsEach24Floors':True,'northFacadeMissingMarked':True,'hashedResources':len(hashes),'zipMembers':len(hashes)+1,'historicCatalogsAndArchivesLinked':5,'interiorAndBakeFilesUnchanged':True,'officialDoorplateMappingConfirmed':False,'appreciationQrPreserved':True}
+    report={'date':'2026-12-03','result':'passed','drawingRevision':3,'reportPages':21,'drawings':18,'inventoryEntries':len(entries),'sourceShortLinks':len(data['sources']),'pdfSourceAnnotations':len(links),'originalPagesOrHistoricAppendixInReport':False,'sourceDerivedFinalImages':13,'editableMillimetreCADFiles':6,'planGeometryMatchesCurrentSources':True,'threeIndependentFamiliesAndMirrors':True,'openPlatformsPreserved':True,'structuralBlackIsUnconfirmed':True,'fourBuildingsEach24Floors':True,'northFacadeMissingMarked':True,'hashedResources':len(hashes),'zipMembers':len(hashes)+1,'historicCatalogsAndArchivesLinked':5,'interiorAndBakeFilesUnchanged':True,'officialDoorplateMappingConfirmed':False,'appreciationQrPreserved':True}
     (ROOT/'validation/current-atlas-archive.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8');print(json.dumps(report))
 if __name__=='__main__':run()

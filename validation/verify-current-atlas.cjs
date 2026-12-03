@@ -2,11 +2,11 @@ const fs=require('fs'),path=require('path'),assert=require('assert/strict'),cryp
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE),root=path.resolve(__dirname,'..'),lib=path.join(root,'docs/library/current-atlas-20261202');
 const base=new URL(process.env.CURRENT_ATLAS_URL||'http://127.0.0.1:8882/docs/library/current-atlas-20261202/'),output=process.env.CURRENT_ATLAS_EVIDENCE||'validation/current-atlas-local.json';
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
-const report={date:'2026-12-02',url:base.href,resources:[],cases:[],errors:[],result:'running'};
+const report={date:'2026-12-03',url:base.href,resources:[],cases:[],errors:[],result:'running'};
 (async()=>{try{
  const data=JSON.parse(fs.readFileSync(path.join(lib,'manifest.json'))),hashes=JSON.parse(fs.readFileSync(path.join(lib,'assets.sha256.json')));
  const files=[...Object.entries(hashes),...['assets.sha256.json','current-atlas.zip'].map(n=>[n,hash(fs.readFileSync(path.join(lib,n)))])];
- for(let i=0;i<files.length;i+=4){const results=await Promise.allSettled(files.slice(i,i+4).map(async([n,h])=>{const r=await fetch(new URL(n,base),{signal:AbortSignal.timeout(60000)});assert.equal(r.status,200,n);const b=Buffer.from(await r.arrayBuffer()),local=fs.readFileSync(path.join(lib,n));if(/\.(html|md|json|svg)$/.test(n))assert.equal(b.toString().replace(/\r\n/g,'\n'),local.toString().replace(/\r\n/g,'\n'),n);else assert.equal(hash(b),h,n);return n}));for(const r of results){if(r.status==='rejected')throw r.reason;report.resources.push(r.value)}}
+ for(let i=0;i<files.length;i+=4){const results=await Promise.allSettled(files.slice(i,i+4).map(async([n,h])=>{const r=await fetch(new URL(n,base),{signal:AbortSignal.timeout(60000)});assert.equal(r.status,200,n);const b=Buffer.from(await r.arrayBuffer()),local=fs.readFileSync(path.join(lib,n));assert.equal(hash(b),h,n);return n}));for(const r of results){if(r.status==='rejected')throw r.reason;report.resources.push(r.value)}}
  const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
  try{
   for(const viewport of [{width:1280,height:900},{width:390,height:844},{width:320,height:740},{width:740,height:360}]){

@@ -1,6 +1,6 @@
 {
-  "revision": 2,
-  "date": "2026-12-02",
+  "revision": 3,
+  "date": "2026-12-03",
   "assets": [
     {
       "name": "tower-1",
@@ -276,5 +276,33 @@
       ]
     }
   ],
-  "note": "Only final-proposal image objects are used. Original pages and before schemes stay behind short source links. p15 xref76 is hidden by xref78 and deliberately excluded."
+  "siteTrace": {
+    "source": "references/phmt/drawings/files/G01-asbuilt-plan-redacted.pdf",
+    "sourceSha256": "aef24301fe642da7312c378db8a7498fba381a10265d386112eef4a165c53567",
+    "page": 1,
+    "basis": {
+      "source": "G01",
+      "page": 1,
+      "renderScale": 1.2,
+      "renderRotationDeg": 22.5,
+      "units": "rectified-source-pixel",
+      "surveyCoordinates": false,
+      "revision": 3,
+      "method": "manual raster transcription; tower/low podium/stair/road edges separately traced; no inferred dimensions"
+    },
+    "features": {
+      "individualTowerContours": 4,
+      "lowPodiumPolygons": 12,
+      "outdoorStairGroups": 5,
+      "tracedRoadEdges": 8,
+      "firePlatforms": 4,
+      "ramps": 2,
+      "groundParking": 15,
+      "sourceIndicatedEntries": 3,
+      "facilities": 8
+    },
+    "review": "Visually checked against the public redacted original raster. Tower/low podium/stairs/road edges are separate layers. F06 is outdoor cultural activity, F08 adds the source-indicated 300 square metre community cultural activity area. No separate southern pedestrian entrance is inferred.",
+    "limits": "Manual image transcription, with paper skew orthogonalised for walls. Curves and connections remain approximate. No survey coordinates, measured areas, design turning radii or verified final doorplate mapping are claimed."
+  },
+  "note": "Only final-proposal image objects are used. Original pages and before schemes stay behind short source links. p15 xref76 is hidden by xref78 and deliberately excluded. Site plates use individually traced vector features from redacted G01."
 }
