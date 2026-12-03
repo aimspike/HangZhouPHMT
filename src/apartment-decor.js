@@ -31,7 +31,7 @@ function createApartmentDecor(options){
   items.push(item);parts+=meshes.length;return g;
  }
  function box(id,room,rect,y,h,name='wood',kind='furniture',blocking=false){const m=new THREE.Mesh(new THREE.BoxGeometry(rect[2],h,rect[3]),material(name,room));m.name=id;m.position.set(ox+rect[0]+rect[2]/2,y+h/2,oz+rect[1]+rect[3]/2);m.castShadow=m.receiveShadow=true;layer(room,kind).add(m);parts++;if(blocking){const b=bounds(m);items.push({id,room,min:b.min.toArray(),max:b.max.toArray(),blocking});}return m;}
- function tv(room,x,z,w,angle){const g=new THREE.Group();layer(room,'wall').add(g);g.position.set(x+ox,.77,z+oz);g.rotation.y=angle;const body=new THREE.Mesh(new THREE.BoxGeometry(w,.7,.045),material('black',room));body.position.y=.35;g.add(body);const screen=new THREE.Mesh(new THREE.BoxGeometry(w-.035,.665,.002),material('smokeGlass',room));screen.position.set(0,.35,.0235);g.add(screen);parts+=2;}
+ function tv(room,x,z,w,angle,y=.77){const g=new THREE.Group();layer(room,'wall').add(g);g.position.set(x+ox,y,z+oz);g.rotation.y=angle;const body=new THREE.Mesh(new THREE.BoxGeometry(w,.7,.045),material('black',room));body.position.y=.35;g.add(body);const screen=new THREE.Mesh(new THREE.BoxGeometry(w-.035,.665,.002),material('smokeGlass',room));screen.position.set(0,.35,.0235);g.add(screen);parts+=2;}
  function shelves(room,x,z,w,d){for(let i=0;i<6;i++)box('rack-shelf-'+i,room,[x,z,w,d],.20+i*.43,.018,'oak');for(const a of [x,x+w-.024])for(const b of [z,z+d-.024])box('rack-post',room,[a,b,.024,.024],.0015,2.43,'steel');}
  function faucet(x,z,angle){
   const g=new THREE.Group();g.name='kitchen mixer';g.position.set(x+ox,0,z+oz);g.rotation.y=angle;layer('kitchen').add(g);
@@ -87,8 +87,10 @@ function createApartmentDecor(options){
    shelves('storage',9.285,3.585,.23,1.13);shelves('storage',8.45,3.585,.835,.23);shelves('storage',8.60,4.485,.685,.23);
    curtains('second',4.95,7.67,1.75);curtains('master',8.0,8.37,2.0);
   }else{
-   add('living-sofa','living','sofa',[5.168,2.85,.847,1.90],Math.PI/2);add('coffee-table','living','coffee',[5.465,4.75,.55,.50]);add('tv-console','dining','console',[1.585,2.70,.32,1.40],Math.PI/2);tv('dining',1.75,3.40,1.20,Math.PI/2);
-   bench('living',2.80,2.685,1.30,.42);add('dining-table','living','dining-table',[2.90,3.20,1.10,.65],0,.75);add('chair-left','living','chair',[3.22,3.98,.436,.563]);
+   // The hall continues along the east side of the living room. Keep that
+   // route open and mount the compact sofa between the two bedroom doors.
+   add('living-sofa','living','sofa',[3.285,4.768,1.65,.847],Math.PI);add('tv-console','dining','console',[1.585,2.70,.32,1.40],Math.PI/2);tv('living',3.45,2.715,1.20,0,1.12);
+   bench('living',2.80,2.685,1.30,.42);add('dining-table','living','dining-table',[2.90,3.20,1.10,.65],0,.75);
    add('kitchen-sink','kitchen','kitchen-north',[2.685,.75,.665,1.12],Math.PI/2);add('kitchen-cook','kitchen','kitchen-east',[3.35,.085,1.165,.665]);faucet(2.7525,1.31,Math.PI/2);hood(3.93,.085,0);add('fridge','kitchen','fridge',[2.685,1.87,.707,.62],-Math.PI/2);
    add('bath-shower','bath','shower',[.085,2.685,.78,.819]);add('toilet','bath','toilet',[.085,3.77,.394,.736]);add('bath-vanity','bath','vanity',[.085,4.58,.44,.8],-Math.PI/2,null,.31,false);
    add('master-bed','master','master-bed',[.085,6.95,2.02,1.50],Math.PI/2);add('master-wardrobe','master','master-wardrobe',[.085,5.785,1.6,.58]);box('master-nightstand','master',[.085,8.54,.40,.35],.0015,.48,'oak','furniture',true);

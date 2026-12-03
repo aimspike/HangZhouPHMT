@@ -60,6 +60,10 @@ def generate(key):
     for i,(aa,bb,guard) in enumerate(raw):
         a,b=coord(aa),coord(bb)
         if a==b:continue
+        # W01 p9: the master-bedroom side of the south equipment platform is
+        # a solid exterior wall. Keep the source segment/id and open platform
+        # perimeter, correcting only the reviewed guard classification.
+        if key=='B' and a==[round(6.4+ox,6),round(7.9+oz,6)] and b==[round(6.4+ox,6),round(8.6+oz,6)]:guard=False
         wall={'id':f'{key.lower()}-wall-{i:02d}','a':a,'b':b,'t':.08 if guard else .17,'height':.95 if guard else 2.96}
         if guard:wall['guard']=True
         walls.append(wall)

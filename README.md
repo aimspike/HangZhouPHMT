@@ -1,5 +1,7 @@
 # HangZhouPHMT · 项目说明与制作规范
 
+2026-12-03：首次打开默认显示家装A，明确毛坯链接及有效旧设置仍按原选择。65C沙发移到卧室侧实墙，腾出玄关与客厅通道；89B补回主卧与设备平台之间的实墙，图纸/照明同步。[本轮修复记录](context/SOFA_WALL_DEFAULT_20261203.md) · [实际前后画面与报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/sofa-wall-20261203/)。
+
 2026-12-03图册复核：重新对照原总平修订S01—S03，补低层配套、楼外梯、停车、坡道及消防场地；平面墙接点闭合，四向门窗增加平面索引与编号。[查看当前图册](https://aimspike.github.io/HangZhouPHMT/preview/main/library/current-atlas-20261202/) · [复核说明](context/ATLAS_REVISION_20261203.md)。
 
 2026-12-02 P1修复：改门、隐藏顶面或调整墙材后，兼容照明保留可用的天空/灯光间接传输，修正分房间材质仍读取黑色占位贴图的问题；正常固定态画面保持。新增实际鼠标拖动/松手/键盘平移、逐房间及地面深度复核：[P1照明修复与移动镜头证据](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/p1-lighting-motion/)。任意门态/材质的间接反弹仍是近似，不代表浏览器内完整重烘焙；当前状态见[TodoList](context/TODO.md)。

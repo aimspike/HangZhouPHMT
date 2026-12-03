@@ -1,0 +1,20 @@
+{
+  "result": "passed",
+  "baseline": "d600547e693cfae94ee32bd751a078f5f0c11aa2",
+  "aArchitectureAndBakesUnchanged": true,
+  "cBareArchitectureAndLightingUnchanged": true,
+  "bFurnitureAndDoorsUnchanged": true,
+  "bPlanOnlyChange": "b-wall-09: .08 x .95m guard to .17 x 2.96m wall",
+  "bSnapshotChangedMeshes": {
+    "removed": 3,
+    "added": 2,
+    "scope": "wall and adjacent orthogonal junction patches"
+  },
+  "cycles": {
+    "samples": 2048,
+    "furnitureSamples": 1024,
+    "aoSamples": 256,
+    "bounces": 4,
+    "gutter": 4
+  }
+}

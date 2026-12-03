@@ -1,0 +1,2301 @@
+{
+  "url": "http://127.0.0.1:8887/docs/",
+  "scope": "Actual WebGL. The matrix holds exposure for same-camera comparisons; live adaptation is checked separately. Phone/WebKit/missing-extension runs are simulations.",
+  "cases": [
+    {
+      "spec": "pc",
+      "family": "b",
+      "states": [
+        {
+          "side": "west",
+          "time": "noon",
+          "lights": false,
+          "mutation": "door",
+          "before": {
+            "mean": 138.37494547499972,
+            "dark": 0.0163125,
+            "exposure": 1.6921751503892022
+          },
+          "after": {
+            "mean": 143.40662555000307,
+            "dark": 0.019625,
+            "camera": [
+              -2.2,
+              1.5,
+              0.40000000000000036
+            ],
+            "angles": [
+              2.0152155366959956,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "west",
+              "reason": "door configuration changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 72,
+              "furnitureMeshes": 80,
+              "matchedVertices": 641724,
+              "decodedImages": 12,
+              "decodeCacheBytes": 44335104,
+              "updates": 4,
+              "reflectionBakes": 2,
+              "error": null,
+              "composeMs": 102.1000000089407,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 1.6921751503892022,
+            "lamp": 0,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "west",
+          "time": "noon",
+          "lights": false,
+          "mutation": "ceiling",
+          "before": {
+            "mean": 138.37494547499972,
+            "dark": 0.0163125,
+            "exposure": 1.6921751503892022
+          },
+          "after": {
+            "mean": 141.45879990000427,
+            "dark": 0.02175,
+            "camera": [
+              -2.2,
+              1.5,
+              0.40000000000000036
+            ],
+            "angles": [
+              2.0152155366959956,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "west",
+              "reason": "ceiling hidden",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 72,
+              "furnitureMeshes": 80,
+              "matchedVertices": 641724,
+              "decodedImages": 12,
+              "decodeCacheBytes": 44335104,
+              "updates": 6,
+              "reflectionBakes": 3,
+              "error": null,
+              "composeMs": 67.29999999701977,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 1.6921751503892022,
+            "lamp": 0,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "west",
+          "time": "noon",
+          "lights": false,
+          "mutation": "finish",
+          "before": {
+            "mean": 138.37494547499972,
+            "dark": 0.0163125,
+            "exposure": 1.6921751503892022
+          },
+          "after": {
+            "mean": 141.64652955000358,
+            "dark": 0.0198125,
+            "camera": [
+              -2.2,
+              1.5,
+              0.40000000000000036
+            ],
+            "angles": [
+              2.0152155366959956,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "west",
+              "reason": "surface finishes changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 72,
+              "furnitureMeshes": 80,
+              "matchedVertices": 641724,
+              "decodedImages": 12,
+              "decodeCacheBytes": 44335104,
+              "updates": 8,
+              "reflectionBakes": 4,
+              "error": null,
+              "composeMs": 31.900000005960464,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 1.6921751503892022,
+            "lamp": 0,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "west",
+          "time": "noon",
+          "lights": true,
+          "mutation": "door",
+          "before": {
+            "mean": 134.14878789999977,
+            "dark": 0.0211875,
+            "exposure": 0.3113129778086223
+          },
+          "after": {
+            "mean": 137.1207831499997,
+            "dark": 0.0220625,
+            "camera": [
+              -2.2,
+              1.5,
+              0.40000000000000036
+            ],
+            "angles": [
+              2.0152155366959956,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "west",
+              "reason": "door configuration changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 72,
+              "furnitureMeshes": 80,
+              "matchedVertices": 641724,
+              "decodedImages": 17,
+              "decodeCacheBytes": 43548672,
+              "updates": 11,
+              "reflectionBakes": 6,
+              "error": null,
+              "composeMs": 107.59999999403954,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.3113129778086223,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "west",
+          "time": "noon",
+          "lights": true,
+          "mutation": "ceiling",
+          "before": {
+            "mean": 134.14878789999977,
+            "dark": 0.0211875,
+            "exposure": 0.3113129778086223
+          },
+          "after": {
+            "mean": 125.68578984999813,
+            "dark": 0.039,
+            "camera": [
+              -2.2,
+              1.5,
+              0.40000000000000036
+            ],
+            "angles": [
+              2.0152155366959956,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "west",
+              "reason": "ceiling hidden",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 72,
+              "furnitureMeshes": 80,
+              "matchedVertices": 641724,
+              "decodedImages": 23,
+              "decodeCacheBytes": 44335104,
+              "updates": 13,
+              "reflectionBakes": 7,
+              "error": null,
+              "composeMs": 106.79999999701977,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.3113129778086223,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "west",
+          "time": "noon",
+          "lights": true,
+          "mutation": "finish",
+          "before": {
+            "mean": 134.14878789999977,
+            "dark": 0.0211875,
+            "exposure": 0.3113129778086223
+          },
+          "after": {
+            "mean": 135.29876472500086,
+            "dark": 0.0221875,
+            "camera": [
+              -2.2,
+              1.5,
+              0.40000000000000036
+            ],
+            "angles": [
+              2.0152155366959956,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "west",
+              "reason": "surface finishes changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 72,
+              "furnitureMeshes": 80,
+              "matchedVertices": 641724,
+              "decodedImages": 28,
+              "decodeCacheBytes": 44335104,
+              "updates": 15,
+              "reflectionBakes": 8,
+              "error": null,
+              "composeMs": 102.30000001192093,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.3113129778086223,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "west",
+          "time": "night",
+          "lights": true,
+          "mutation": "door",
+          "before": {
+            "mean": 127.62951856250227,
+            "dark": 0.031875,
+            "exposure": 0.4414376444699847
+          },
+          "after": {
+            "mean": 126.51149015000351,
+            "dark": 0.037625,
+            "camera": [
+              -2.2,
+              1.5,
+              0.40000000000000036
+            ],
+            "angles": [
+              2.0152155366959956,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "night",
+              "side": "west",
+              "reason": "door configuration changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 72,
+              "furnitureMeshes": 80,
+              "matchedVertices": 641724,
+              "decodedImages": 35,
+              "decodeCacheBytes": 44335104,
+              "updates": 18,
+              "reflectionBakes": 10,
+              "error": null,
+              "composeMs": 93.79999999701977,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.4414376444699847,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "west",
+          "time": "night",
+          "lights": true,
+          "mutation": "ceiling",
+          "before": {
+            "mean": 127.62951856250227,
+            "dark": 0.031875,
+            "exposure": 0.4414376444699847
+          },
+          "after": {
+            "mean": 104.5684391250007,
+            "dark": 0.1950625,
+            "camera": [
+              -2.2,
+              1.5,
+              0.40000000000000036
+            ],
+            "angles": [
+              2.0152155366959956,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "night",
+              "side": "west",
+              "reason": "ceiling hidden",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 72,
+              "furnitureMeshes": 80,
+              "matchedVertices": 641724,
+              "decodedImages": 39,
+              "decodeCacheBytes": 44335104,
+              "updates": 20,
+              "reflectionBakes": 11,
+              "error": null,
+              "composeMs": 38.5,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.4414376444699847,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "west",
+          "time": "night",
+          "lights": true,
+          "mutation": "finish",
+          "before": {
+            "mean": 127.62951856250227,
+            "dark": 0.031875,
+            "exposure": 0.4414376444699847
+          },
+          "after": {
+            "mean": 124.73746045000382,
+            "dark": 0.03775,
+            "camera": [
+              -2.2,
+              1.5,
+              0.40000000000000036
+            ],
+            "angles": [
+              2.0152155366959956,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "night",
+              "side": "west",
+              "reason": "surface finishes changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 72,
+              "furnitureMeshes": 80,
+              "matchedVertices": 641724,
+              "decodedImages": 39,
+              "decodeCacheBytes": 44335104,
+              "updates": 22,
+              "reflectionBakes": 12,
+              "error": null,
+              "composeMs": 41.599999994039536,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.4414376444699847,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "east",
+          "time": "noon",
+          "lights": false,
+          "mutation": "door",
+          "before": {
+            "mean": 137.99456997500133,
+            "dark": 0.01625,
+            "exposure": 1.7014870557508575
+          },
+          "after": {
+            "mean": 142.1880841500028,
+            "dark": 0.0195,
+            "camera": [
+              2.2,
+              1.5,
+              0.40000000000000036
+            ],
+            "angles": [
+              -2.0152155366959956,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "east",
+              "reason": "door configuration changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 72,
+              "furnitureMeshes": 80,
+              "matchedVertices": 641724,
+              "decodedImages": 44,
+              "decodeCacheBytes": 43941888,
+              "updates": 26,
+              "reflectionBakes": 14,
+              "error": null,
+              "composeMs": 80.29999999701977,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 1.7014870557508575,
+            "lamp": 0,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "east",
+          "time": "noon",
+          "lights": false,
+          "mutation": "ceiling",
+          "before": {
+            "mean": 137.99456997500133,
+            "dark": 0.01625,
+            "exposure": 1.7014870557508575
+          },
+          "after": {
+            "mean": 140.50908620000368,
+            "dark": 0.02125,
+            "camera": [
+              2.2,
+              1.5,
+              0.40000000000000036
+            ],
+            "angles": [
+              -2.0152155366959956,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "east",
+              "reason": "ceiling hidden",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 72,
+              "furnitureMeshes": 80,
+              "matchedVertices": 641724,
+              "decodedImages": 44,
+              "decodeCacheBytes": 43941888,
+              "updates": 28,
+              "reflectionBakes": 15,
+              "error": null,
+              "composeMs": 34.79999999701977,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 1.7014870557508575,
+            "lamp": 0,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "east",
+          "time": "noon",
+          "lights": false,
+          "mutation": "finish",
+          "before": {
+            "mean": 137.99456997500133,
+            "dark": 0.01625,
+            "exposure": 1.7014870557508575
+          },
+          "after": {
+            "mean": 140.42162700000182,
+            "dark": 0.0196875,
+            "camera": [
+              2.2,
+              1.5,
+              0.40000000000000036
+            ],
+            "angles": [
+              -2.0152155366959956,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "east",
+              "reason": "surface finishes changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 72,
+              "furnitureMeshes": 80,
+              "matchedVertices": 641724,
+              "decodedImages": 44,
+              "decodeCacheBytes": 43941888,
+              "updates": 30,
+              "reflectionBakes": 16,
+              "error": null,
+              "composeMs": 30.600000008940697,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 1.7014870557508575,
+            "lamp": 0,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "east",
+          "time": "noon",
+          "lights": true,
+          "mutation": "door",
+          "before": {
+            "mean": 133.55916198749952,
+            "dark": 0.0215,
+            "exposure": 0.3112876347329151
+          },
+          "after": {
+            "mean": 136.10891014999987,
+            "dark": 0.0233125,
+            "camera": [
+              2.2,
+              1.5,
+              0.40000000000000036
+            ],
+            "angles": [
+              -2.0152155366959956,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "east",
+              "reason": "door configuration changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 72,
+              "furnitureMeshes": 80,
+              "matchedVertices": 641724,
+              "decodedImages": 50,
+              "decodeCacheBytes": 44335104,
+              "updates": 33,
+              "reflectionBakes": 18,
+              "error": null,
+              "composeMs": 111.1000000089407,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.3112876347329151,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "east",
+          "time": "noon",
+          "lights": true,
+          "mutation": "ceiling",
+          "before": {
+            "mean": 133.55916198749952,
+            "dark": 0.0215,
+            "exposure": 0.3112876347329151
+          },
+          "after": {
+            "mean": 124.79947059999849,
+            "dark": 0.0401875,
+            "camera": [
+              2.2,
+              1.5,
+              0.40000000000000036
+            ],
+            "angles": [
+              -2.0152155366959956,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "east",
+              "reason": "ceiling hidden",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 72,
+              "furnitureMeshes": 80,
+              "matchedVertices": 641724,
+              "decodedImages": 55,
+              "decodeCacheBytes": 44335104,
+              "updates": 35,
+              "reflectionBakes": 19,
+              "error": null,
+              "composeMs": 102.59999999403954,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.3112876347329151,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "east",
+          "time": "noon",
+          "lights": true,
+          "mutation": "finish",
+          "before": {
+            "mean": 133.55916198749952,
+            "dark": 0.0215,
+            "exposure": 0.3112876347329151
+          },
+          "after": {
+            "mean": 134.28264102500083,
+            "dark": 0.023375,
+            "camera": [
+              2.2,
+              1.5,
+              0.40000000000000036
+            ],
+            "angles": [
+              -2.0152155366959956,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "east",
+              "reason": "surface finishes changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 72,
+              "furnitureMeshes": 80,
+              "matchedVertices": 641724,
+              "decodedImages": 61,
+              "decodeCacheBytes": 44335104,
+              "updates": 37,
+              "reflectionBakes": 20,
+              "error": null,
+              "composeMs": 103.59999999403954,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.3112876347329151,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "east",
+          "time": "night",
+          "lights": true,
+          "mutation": "door",
+          "before": {
+            "mean": 127.46720885000244,
+            "dark": 0.0333125,
+            "exposure": 0.44127312549577163
+          },
+          "after": {
+            "mean": 126.35151823750296,
+            "dark": 0.0389375,
+            "camera": [
+              2.2,
+              1.5,
+              0.40000000000000036
+            ],
+            "angles": [
+              -2.0152155366959956,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "night",
+              "side": "east",
+              "reason": "door configuration changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 72,
+              "furnitureMeshes": 80,
+              "matchedVertices": 641724,
+              "decodedImages": 67,
+              "decodeCacheBytes": 43941888,
+              "updates": 40,
+              "reflectionBakes": 22,
+              "error": null,
+              "composeMs": 93.79999999701977,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.44127312549577163,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "east",
+          "time": "night",
+          "lights": true,
+          "mutation": "ceiling",
+          "before": {
+            "mean": 127.46720885000244,
+            "dark": 0.0333125,
+            "exposure": 0.44127312549577163
+          },
+          "after": {
+            "mean": 104.40745265000041,
+            "dark": 0.196375,
+            "camera": [
+              2.2,
+              1.5,
+              0.40000000000000036
+            ],
+            "angles": [
+              -2.0152155366959956,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "night",
+              "side": "east",
+              "reason": "ceiling hidden",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 72,
+              "furnitureMeshes": 80,
+              "matchedVertices": 641724,
+              "decodedImages": 72,
+              "decodeCacheBytes": 44335104,
+              "updates": 42,
+              "reflectionBakes": 23,
+              "error": null,
+              "composeMs": 34.5,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.44127312549577163,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "east",
+          "time": "night",
+          "lights": true,
+          "mutation": "finish",
+          "before": {
+            "mean": 127.46720885000244,
+            "dark": 0.0333125,
+            "exposure": 0.44127312549577163
+          },
+          "after": {
+            "mean": 124.57660701250335,
+            "dark": 0.039,
+            "camera": [
+              2.2,
+              1.5,
+              0.40000000000000036
+            ],
+            "angles": [
+              -2.0152155366959956,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "night",
+              "side": "east",
+              "reason": "surface finishes changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 72,
+              "furnitureMeshes": 80,
+              "matchedVertices": 641724,
+              "decodedImages": 72,
+              "decodeCacheBytes": 44335104,
+              "updates": 44,
+              "reflectionBakes": 24,
+              "error": null,
+              "composeMs": 34,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.44127312549577163,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        }
+      ],
+      "stable": {
+        "mean": 126.35111741250293,
+        "dark": 0.0389375,
+        "camera": [
+          2.2,
+          1.5,
+          0.40000000000000036
+        ],
+        "angles": [
+          -2.0152155366959956,
+          -0.12
+        ],
+        "lighting": {
+          "enabled": false,
+          "ready": true,
+          "layout": "a",
+          "time": "night",
+          "side": "east",
+          "reason": "door configuration changed",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 72,
+          "furnitureMeshes": 80,
+          "matchedVertices": 641724,
+          "decodedImages": 72,
+          "decodeCacheBytes": 44335104,
+          "updates": 46,
+          "reflectionBakes": 25,
+          "error": null,
+          "composeMs": 36.400000005960464,
+          "compatible": true,
+          "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+          "irradianceBits": 16,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 2048,
+          "bounces": 4,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "exposure": 0.44127312549577163,
+        "lamp": 0.5,
+        "bindings": 0
+      },
+      "repeat": {
+        "mean": 126.35118868750293,
+        "dark": 0.0389375,
+        "camera": [
+          2.2,
+          1.5,
+          0.40000000000000036
+        ],
+        "angles": [
+          -2.0152155366959956,
+          -0.12
+        ],
+        "lighting": {
+          "enabled": false,
+          "ready": true,
+          "layout": "a",
+          "time": "night",
+          "side": "east",
+          "reason": "door configuration changed",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 72,
+          "furnitureMeshes": 80,
+          "matchedVertices": 641724,
+          "decodedImages": 72,
+          "decodeCacheBytes": 44335104,
+          "updates": 46,
+          "reflectionBakes": 25,
+          "error": null,
+          "composeMs": 36.400000005960464,
+          "compatible": true,
+          "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+          "irradianceBits": 16,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 2048,
+          "bounces": 4,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "exposure": 0.44127312549577163,
+        "lamp": 0.5,
+        "bindings": 0
+      },
+      "noWrites": true,
+      "snapshotUnchanged": true
+    },
+    {
+      "spec": "pc",
+      "family": "c",
+      "states": [
+        {
+          "side": "west",
+          "time": "noon",
+          "lights": false,
+          "mutation": "door",
+          "before": {
+            "mean": 95.53632937500053,
+            "dark": 0.154,
+            "exposure": 1.7341111565024236
+          },
+          "after": {
+            "mean": 93.52288466249891,
+            "dark": 0.155,
+            "camera": [
+              1.5500000000000003,
+              1.5,
+              -1.1500000000000004
+            ],
+            "angles": [
+              1.4677147182721964,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "west",
+              "reason": "door configuration changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 53,
+              "furnitureMeshes": 70,
+              "matchedVertices": 604188,
+              "decodedImages": 12,
+              "decodeCacheBytes": 44015616,
+              "updates": 4,
+              "reflectionBakes": 2,
+              "error": null,
+              "composeMs": 128.40000000596046,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 1.7341111565024236,
+            "lamp": 0,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "west",
+          "time": "noon",
+          "lights": false,
+          "mutation": "ceiling",
+          "before": {
+            "mean": 95.53632937500053,
+            "dark": 0.154,
+            "exposure": 1.7341111565024236
+          },
+          "after": {
+            "mean": 97.30159473749927,
+            "dark": 0.1646875,
+            "camera": [
+              1.5500000000000003,
+              1.5,
+              -1.1500000000000004
+            ],
+            "angles": [
+              1.4677147182721964,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "west",
+              "reason": "ceiling hidden",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 53,
+              "furnitureMeshes": 70,
+              "matchedVertices": 604188,
+              "decodedImages": 12,
+              "decodeCacheBytes": 44015616,
+              "updates": 6,
+              "reflectionBakes": 3,
+              "error": null,
+              "composeMs": 37.1000000089407,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 1.7341111565024236,
+            "lamp": 0,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "west",
+          "time": "noon",
+          "lights": false,
+          "mutation": "finish",
+          "before": {
+            "mean": 95.53632937500053,
+            "dark": 0.154,
+            "exposure": 1.7341111565024236
+          },
+          "after": {
+            "mean": 91.14299203749732,
+            "dark": 0.1550625,
+            "camera": [
+              1.5500000000000003,
+              1.5,
+              -1.1500000000000004
+            ],
+            "angles": [
+              1.4677147182721964,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "west",
+              "reason": "surface finishes changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 53,
+              "furnitureMeshes": 70,
+              "matchedVertices": 604188,
+              "decodedImages": 12,
+              "decodeCacheBytes": 44015616,
+              "updates": 8,
+              "reflectionBakes": 4,
+              "error": null,
+              "composeMs": 36,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 1.7341111565024236,
+            "lamp": 0,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "west",
+          "time": "noon",
+          "lights": true,
+          "mutation": "door",
+          "before": {
+            "mean": 123.00647751250494,
+            "dark": 0.1030625,
+            "exposure": 0.39154910602588106
+          },
+          "after": {
+            "mean": 121.95445582500444,
+            "dark": 0.1069375,
+            "camera": [
+              1.5500000000000003,
+              1.5,
+              -1.1500000000000004
+            ],
+            "angles": [
+              1.4677147182721964,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "west",
+              "reason": "door configuration changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 53,
+              "furnitureMeshes": 70,
+              "matchedVertices": 604188,
+              "decodedImages": 17,
+              "decodeCacheBytes": 43229184,
+              "updates": 11,
+              "reflectionBakes": 6,
+              "error": null,
+              "composeMs": 125.09999999403954,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.39154910602588106,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "west",
+          "time": "noon",
+          "lights": true,
+          "mutation": "ceiling",
+          "before": {
+            "mean": 123.00647751250494,
+            "dark": 0.1030625,
+            "exposure": 0.39154910602588106
+          },
+          "after": {
+            "mean": 113.01053752500461,
+            "dark": 0.116875,
+            "camera": [
+              1.5500000000000003,
+              1.5,
+              -1.1500000000000004
+            ],
+            "angles": [
+              1.4677147182721964,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "west",
+              "reason": "ceiling hidden",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 53,
+              "furnitureMeshes": 70,
+              "matchedVertices": 604188,
+              "decodedImages": 23,
+              "decodeCacheBytes": 44015616,
+              "updates": 13,
+              "reflectionBakes": 7,
+              "error": null,
+              "composeMs": 130.90000000596046,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.39154910602588106,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "west",
+          "time": "noon",
+          "lights": true,
+          "mutation": "finish",
+          "before": {
+            "mean": 123.00647751250494,
+            "dark": 0.1030625,
+            "exposure": 0.39154910602588106
+          },
+          "after": {
+            "mean": 119.48843705000458,
+            "dark": 0.1075625,
+            "camera": [
+              1.5500000000000003,
+              1.5,
+              -1.1500000000000004
+            ],
+            "angles": [
+              1.4677147182721964,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "west",
+              "reason": "surface finishes changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 53,
+              "furnitureMeshes": 70,
+              "matchedVertices": 604188,
+              "decodedImages": 28,
+              "decodeCacheBytes": 44015616,
+              "updates": 15,
+              "reflectionBakes": 8,
+              "error": null,
+              "composeMs": 221.5,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.39154910602588106,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "west",
+          "time": "night",
+          "lights": true,
+          "mutation": "door",
+          "before": {
+            "mean": 128.12235672500563,
+            "dark": 0.0278125,
+            "exposure": 0.5313838620776699
+          },
+          "after": {
+            "mean": 127.18268092500523,
+            "dark": 0.031125,
+            "camera": [
+              1.5500000000000003,
+              1.5,
+              -1.1500000000000004
+            ],
+            "angles": [
+              1.4677147182721964,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "night",
+              "side": "west",
+              "reason": "door configuration changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 53,
+              "furnitureMeshes": 70,
+              "matchedVertices": 604188,
+              "decodedImages": 35,
+              "decodeCacheBytes": 44015616,
+              "updates": 18,
+              "reflectionBakes": 10,
+              "error": null,
+              "composeMs": 89.8999999910593,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.5313838620776699,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "west",
+          "time": "night",
+          "lights": true,
+          "mutation": "ceiling",
+          "before": {
+            "mean": 128.12235672500563,
+            "dark": 0.0278125,
+            "exposure": 0.5313838620776699
+          },
+          "after": {
+            "mean": 106.01315797500247,
+            "dark": 0.1646875,
+            "camera": [
+              1.5500000000000003,
+              1.5,
+              -1.1500000000000004
+            ],
+            "angles": [
+              1.4677147182721964,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "night",
+              "side": "west",
+              "reason": "ceiling hidden",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 53,
+              "furnitureMeshes": 70,
+              "matchedVertices": 604188,
+              "decodedImages": 39,
+              "decodeCacheBytes": 44015616,
+              "updates": 20,
+              "reflectionBakes": 11,
+              "error": null,
+              "composeMs": 36.5,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.5313838620776699,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "west",
+          "time": "night",
+          "lights": true,
+          "mutation": "finish",
+          "before": {
+            "mean": 128.12235672500563,
+            "dark": 0.0278125,
+            "exposure": 0.5313838620776699
+          },
+          "after": {
+            "mean": 124.87073602500466,
+            "dark": 0.0325625,
+            "camera": [
+              1.5500000000000003,
+              1.5,
+              -1.1500000000000004
+            ],
+            "angles": [
+              1.4677147182721964,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "night",
+              "side": "west",
+              "reason": "surface finishes changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 53,
+              "furnitureMeshes": 70,
+              "matchedVertices": 604188,
+              "decodedImages": 39,
+              "decodeCacheBytes": 44015616,
+              "updates": 22,
+              "reflectionBakes": 12,
+              "error": null,
+              "composeMs": 35.099999994039536,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.5313838620776699,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "east",
+          "time": "noon",
+          "lights": false,
+          "mutation": "door",
+          "before": {
+            "mean": 95.75308196250087,
+            "dark": 0.1540625,
+            "exposure": 1.7341353637660222
+          },
+          "after": {
+            "mean": 93.38026017499861,
+            "dark": 0.155,
+            "camera": [
+              -1.5500000000000003,
+              1.5,
+              -1.1500000000000004
+            ],
+            "angles": [
+              -1.4677147182721964,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "east",
+              "reason": "door configuration changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 53,
+              "furnitureMeshes": 70,
+              "matchedVertices": 604188,
+              "decodedImages": 44,
+              "decodeCacheBytes": 43622400,
+              "updates": 26,
+              "reflectionBakes": 14,
+              "error": null,
+              "composeMs": 101.5,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 1.7341353637660222,
+            "lamp": 0,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "east",
+          "time": "noon",
+          "lights": false,
+          "mutation": "ceiling",
+          "before": {
+            "mean": 95.75308196250087,
+            "dark": 0.1540625,
+            "exposure": 1.7341353637660222
+          },
+          "after": {
+            "mean": 97.16257688749901,
+            "dark": 0.1646875,
+            "camera": [
+              -1.5500000000000003,
+              1.5,
+              -1.1500000000000004
+            ],
+            "angles": [
+              -1.4677147182721964,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "east",
+              "reason": "ceiling hidden",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 53,
+              "furnitureMeshes": 70,
+              "matchedVertices": 604188,
+              "decodedImages": 44,
+              "decodeCacheBytes": 43622400,
+              "updates": 28,
+              "reflectionBakes": 15,
+              "error": null,
+              "composeMs": 32.3999999910593,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 1.7341353637660222,
+            "lamp": 0,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "east",
+          "time": "noon",
+          "lights": false,
+          "mutation": "finish",
+          "before": {
+            "mean": 95.75308196250087,
+            "dark": 0.1540625,
+            "exposure": 1.7341353637660222
+          },
+          "after": {
+            "mean": 91.00159221249751,
+            "dark": 0.1550625,
+            "camera": [
+              -1.5500000000000003,
+              1.5,
+              -1.1500000000000004
+            ],
+            "angles": [
+              -1.4677147182721964,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "east",
+              "reason": "surface finishes changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 53,
+              "furnitureMeshes": 70,
+              "matchedVertices": 604188,
+              "decodedImages": 44,
+              "decodeCacheBytes": 43622400,
+              "updates": 30,
+              "reflectionBakes": 16,
+              "error": null,
+              "composeMs": 33.3999999910593,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 1.7341353637660222,
+            "lamp": 0,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "east",
+          "time": "noon",
+          "lights": true,
+          "mutation": "door",
+          "before": {
+            "mean": 123.16647008750485,
+            "dark": 0.10225,
+            "exposure": 0.39288554898125894
+          },
+          "after": {
+            "mean": 122.02749813750472,
+            "dark": 0.106875,
+            "camera": [
+              -1.5500000000000003,
+              1.5,
+              -1.1500000000000004
+            ],
+            "angles": [
+              -1.4677147182721964,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "east",
+              "reason": "door configuration changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 53,
+              "furnitureMeshes": 70,
+              "matchedVertices": 604188,
+              "decodedImages": 50,
+              "decodeCacheBytes": 44015616,
+              "updates": 33,
+              "reflectionBakes": 18,
+              "error": null,
+              "composeMs": 103.30000001192093,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.39288554898125894,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "east",
+          "time": "noon",
+          "lights": true,
+          "mutation": "ceiling",
+          "before": {
+            "mean": 123.16647008750485,
+            "dark": 0.10225,
+            "exposure": 0.39288554898125894
+          },
+          "after": {
+            "mean": 113.07347993750317,
+            "dark": 0.1168125,
+            "camera": [
+              -1.5500000000000003,
+              1.5,
+              -1.1500000000000004
+            ],
+            "angles": [
+              -1.4677147182721964,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "east",
+              "reason": "ceiling hidden",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 53,
+              "furnitureMeshes": 70,
+              "matchedVertices": 604188,
+              "decodedImages": 55,
+              "decodeCacheBytes": 44015616,
+              "updates": 35,
+              "reflectionBakes": 19,
+              "error": null,
+              "composeMs": 83.70000000298023,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.39288554898125894,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "east",
+          "time": "noon",
+          "lights": true,
+          "mutation": "finish",
+          "before": {
+            "mean": 123.16647008750485,
+            "dark": 0.10225,
+            "exposure": 0.39288554898125894
+          },
+          "after": {
+            "mean": 119.56386211250437,
+            "dark": 0.1075,
+            "camera": [
+              -1.5500000000000003,
+              1.5,
+              -1.1500000000000004
+            ],
+            "angles": [
+              -1.4677147182721964,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "noon",
+              "side": "east",
+              "reason": "surface finishes changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 53,
+              "furnitureMeshes": 70,
+              "matchedVertices": 604188,
+              "decodedImages": 61,
+              "decodeCacheBytes": 44015616,
+              "updates": 37,
+              "reflectionBakes": 20,
+              "error": null,
+              "composeMs": 95.70000000298023,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.39288554898125894,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "east",
+          "time": "night",
+          "lights": true,
+          "mutation": "door",
+          "before": {
+            "mean": 128.16720330000544,
+            "dark": 0.0276875,
+            "exposure": 0.5317925643923578
+          },
+          "after": {
+            "mean": 127.2198269750058,
+            "dark": 0.0311875,
+            "camera": [
+              -1.5500000000000003,
+              1.5,
+              -1.1500000000000004
+            ],
+            "angles": [
+              -1.4677147182721964,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "night",
+              "side": "east",
+              "reason": "door configuration changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 53,
+              "furnitureMeshes": 70,
+              "matchedVertices": 604188,
+              "decodedImages": 67,
+              "decodeCacheBytes": 43622400,
+              "updates": 40,
+              "reflectionBakes": 22,
+              "error": null,
+              "composeMs": 82,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.5317925643923578,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "east",
+          "time": "night",
+          "lights": true,
+          "mutation": "ceiling",
+          "before": {
+            "mean": 128.16720330000544,
+            "dark": 0.0276875,
+            "exposure": 0.5317925643923578
+          },
+          "after": {
+            "mean": 106.04313092500236,
+            "dark": 0.1646875,
+            "camera": [
+              -1.5500000000000003,
+              1.5,
+              -1.1500000000000004
+            ],
+            "angles": [
+              -1.4677147182721964,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "night",
+              "side": "east",
+              "reason": "ceiling hidden",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 53,
+              "furnitureMeshes": 70,
+              "matchedVertices": 604188,
+              "decodedImages": 72,
+              "decodeCacheBytes": 44015616,
+              "updates": 42,
+              "reflectionBakes": 23,
+              "error": null,
+              "composeMs": 30.700000002980232,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.5317925643923578,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        },
+        {
+          "side": "east",
+          "time": "night",
+          "lights": true,
+          "mutation": "finish",
+          "before": {
+            "mean": 128.16720330000544,
+            "dark": 0.0276875,
+            "exposure": 0.5317925643923578
+          },
+          "after": {
+            "mean": 124.90703807500437,
+            "dark": 0.0326875,
+            "camera": [
+              -1.5500000000000003,
+              1.5,
+              -1.1500000000000004
+            ],
+            "angles": [
+              -1.4677147182721964,
+              -0.12
+            ],
+            "lighting": {
+              "enabled": false,
+              "ready": true,
+              "layout": "a",
+              "time": "night",
+              "side": "east",
+              "reason": "surface finishes changed",
+              "atlasSize": 1024,
+              "states": 16,
+              "architectureMeshes": 53,
+              "furnitureMeshes": 70,
+              "matchedVertices": 604188,
+              "decodedImages": 72,
+              "decodeCacheBytes": 44015616,
+              "updates": 44,
+              "reflectionBakes": 24,
+              "error": null,
+              "composeMs": 35,
+              "compatible": true,
+              "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+              "irradianceBits": 16,
+              "atlasTextureSize": [
+                1024,
+                2048
+              ],
+              "engine": "Blender 5.3 / Cycles OptiX offline bake",
+              "samples": 2048,
+              "bounces": 4,
+              "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+              "runtimePathTracing": false
+            },
+            "exposure": 0.5317925643923578,
+            "lamp": 0.5,
+            "bindings": 0
+          }
+        }
+      ],
+      "stable": {
+        "mean": 127.2198269750058,
+        "dark": 0.0311875,
+        "camera": [
+          -1.5500000000000003,
+          1.5,
+          -1.1500000000000004
+        ],
+        "angles": [
+          -1.4677147182721964,
+          -0.12
+        ],
+        "lighting": {
+          "enabled": false,
+          "ready": true,
+          "layout": "a",
+          "time": "night",
+          "side": "east",
+          "reason": "door configuration changed",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 53,
+          "furnitureMeshes": 70,
+          "matchedVertices": 604188,
+          "decodedImages": 72,
+          "decodeCacheBytes": 44015616,
+          "updates": 46,
+          "reflectionBakes": 25,
+          "error": null,
+          "composeMs": 36.8999999910593,
+          "compatible": true,
+          "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+          "irradianceBits": 16,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 2048,
+          "bounces": 4,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "exposure": 0.5317925643923578,
+        "lamp": 0.5,
+        "bindings": 0
+      },
+      "repeat": {
+        "mean": 127.2198269750058,
+        "dark": 0.0311875,
+        "camera": [
+          -1.5500000000000003,
+          1.5,
+          -1.1500000000000004
+        ],
+        "angles": [
+          -1.4677147182721964,
+          -0.12
+        ],
+        "lighting": {
+          "enabled": false,
+          "ready": true,
+          "layout": "a",
+          "time": "night",
+          "side": "east",
+          "reason": "door configuration changed",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 53,
+          "furnitureMeshes": 70,
+          "matchedVertices": 604188,
+          "decodedImages": 72,
+          "decodeCacheBytes": 44015616,
+          "updates": 46,
+          "reflectionBakes": 25,
+          "error": null,
+          "composeMs": 36.8999999910593,
+          "compatible": true,
+          "transport": "Cycles sky/lamp basis + live solar blockers and scene reflections",
+          "irradianceBits": 16,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 2048,
+          "bounces": 4,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "exposure": 0.5317925643923578,
+        "lamp": 0.5,
+        "bindings": 0
+      },
+      "noWrites": true,
+      "snapshotUnchanged": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "result": "passed"
+}

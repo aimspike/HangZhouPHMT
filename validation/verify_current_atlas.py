@@ -7,10 +7,13 @@ ROOT=Path(__file__).resolve().parents[1]
 LIB=ROOT/'references/phmt/current-atlas-20261202';PUBLIC=ROOT/'docs/library/current-atlas-20261202'
 NS={'s':'http://www.w3.org/2000/svg'}
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def archive_bytes(p):
+    raw=p.read_bytes()
+    return raw.replace(b'\r\n',b'\n') if p.suffix in ['.csv','.svg','.html','.md','.json','.txt'] else raw
 def run():
     data=json.loads((LIB/'manifest.json').read_text(encoding='utf-8'));assert len(data['drawings'])==18 and data['reportPages']==21
-    assert data['originalDataInReport'] is False and data['bearingConfirmed'] is False and data['runtimeChanged'] is False
-    assert data['drawingRevision']==3 and data['sourceDerivedFinalImages'] is True
+    assert data['originalDataInReport'] is False and data['bearingConfirmed'] is False and data['runtimeChanged'] is True
+    assert data['drawingRevision']==4 and data['sourceDerivedFinalImages'] is True
     provenance=json.loads((LIB/'drawing-provenance.json').read_text(encoding='utf8'))
     art={a['name']:a for a in provenance['assets']};assert len(art)==13
     import sys
@@ -88,20 +91,26 @@ def run():
         lib=ROOT/'references/phmt'/name;pub=ROOT/'docs/library'/pubname
         assert 'data-current-atlas' in (lib/'index.html').read_text(encoding='utf-8')
         hs=json.loads((pub/'assets.sha256.json').read_text(encoding='utf-8'))
-        for n,h in hs.items():assert sha(lib/n)==h and (lib/n).read_bytes()==(pub/n).read_bytes(),(name,n)
+        for n,h in hs.items():assert hashlib.sha256(archive_bytes(lib/n)).hexdigest()==h and archive_bytes(lib/n)==archive_bytes(pub/n),(name,n)
         with zipfile.ZipFile(lib/archive) as z:
             assert z.testzip() is None
             for n in z.namelist():
                 path=lib/n.split('/',1)[1];a=z.read(n);b=path.read_bytes()
                 if path.suffix in ['.csv','.svg','.html','.md','.json']:a=a.replace(b'\r\n',b'\n');b=b.replace(b'\r\n',b'\n')
                 assert a==b,(name,n)
-    protected=['assets','plans','src/plan-layout.json','src/apartments/b/plan-layout.json','src/apartments/c/plan-layout.json','references/phmt/drawings/files','references/phmt/window-change-2025/files']
-    # Main can advance with other authorized tasks while this atlas is reviewed.
-    # Inspect the atlas implementation commit itself, and compare all plan
-    # source hashes above, instead of attributing unrelated merged bakes here.
-    authored=subprocess.check_output(['git','log','-1','--format=%H','--','scripts/build_current_atlas.py'],cwd=ROOT,text=True).strip()
-    if authored:assert not subprocess.check_output(['git','diff',authored+'^',authored,'--name-only','--',*protected],cwd=ROOT).strip()
+    # The new atlas follows the authorized 3D wall repair. Source originals
+    # stay byte-identical; A/C wall data and all B doors/openings stay intact.
+    baseline=data['baselineCommit']
+    for family in ['a','b','c']:
+        path='src/plan-layout.json' if family=='a' else f'src/apartments/{family}/plan-layout.json'
+        old=json.loads(subprocess.check_output(['git','show',baseline+':'+path],cwd=ROOT))
+        current=json.loads((ROOT/path).read_text(encoding='utf-8'))
+        if family=='b':
+            wall=next(w for w in old['walls'] if w['id']=='b-wall-09')
+            wall.update(t=.17,height=2.96);wall.pop('guard',None)
+        assert old==current,path
+    assert not subprocess.check_output(['git','diff',baseline,'--name-only','--','references/phmt/drawings/files','references/phmt/window-change-2025/files'],cwd=ROOT).strip()
     policy=json.loads((ROOT/'scripts/privacy-blocked-paths.json').read_text(encoding='utf-8'));assert all(not (ROOT/p).exists() for p in policy['paths']);assert sha(ROOT/policy['allowedAccountImage'])==policy['allowedAccountImageSha256']
-    report={'date':'2026-12-03','result':'passed','drawingRevision':3,'reportPages':21,'drawings':18,'inventoryEntries':len(entries),'sourceShortLinks':len(data['sources']),'pdfSourceAnnotations':len(links),'originalPagesOrHistoricAppendixInReport':False,'sourceDerivedFinalImages':13,'editableMillimetreCADFiles':6,'planGeometryMatchesCurrentSources':True,'threeIndependentFamiliesAndMirrors':True,'openPlatformsPreserved':True,'structuralBlackIsUnconfirmed':True,'fourBuildingsEach24Floors':True,'northFacadeMissingMarked':True,'hashedResources':len(hashes),'zipMembers':len(hashes)+1,'historicCatalogsAndArchivesLinked':5,'interiorAndBakeFilesUnchanged':True,'officialDoorplateMappingConfirmed':False,'appreciationQrPreserved':True}
+    report={'date':'2026-12-03','result':'passed','drawingRevision':4,'reportPages':21,'drawings':18,'inventoryEntries':len(entries),'sourceShortLinks':len(data['sources']),'pdfSourceAnnotations':len(links),'originalPagesOrHistoricAppendixInReport':False,'sourceDerivedFinalImages':13,'editableMillimetreCADFiles':6,'planGeometryMatchesCurrentSources':True,'threeIndependentFamiliesAndMirrors':True,'openPlatformsPreserved':True,'structuralBlackIsUnconfirmed':True,'fourBuildingsEach24Floors':True,'northFacadeMissingMarked':True,'hashedResources':len(hashes),'zipMembers':len(hashes)+1,'historicCatalogsAndArchivesLinked':5,'runtimeWallCorrection':'b-wall-09: full wall at master/platform boundary','officialDoorplateMappingConfirmed':False,'appreciationQrPreserved':True}
     (ROOT/'validation/current-atlas-archive.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8');print(json.dumps(report))
 if __name__=='__main__':run()

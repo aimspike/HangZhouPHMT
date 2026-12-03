@@ -1,3 +1,26 @@
+// Read the suspended settings with the same validation in the loader and UI.
+// This does not refresh credentials, write storage or make cloud requests.
+function readHouseSettingsCache(){
+ const prefix='house89a.settings.v1.';let localAvailable=true;
+ const read=key=>{let value;try{value=localStorage.getItem(prefix+key)}catch{localAvailable=false;return null}try{return JSON.parse(value||'null')}catch{return null}};
+ const usable=r=>r?.payload?.schema===1&&r.payload.finishes&&typeof r.payload.finishes==='object'&&Array.isArray(r.payload.doors)&&r.payload.controls&&typeof r.payload.controls==='object'&&JSON.stringify(r.payload).length<64000&&Number.isSafeInteger(r.revision)&&r.revision>=0;
+ let record=read('guest'),source='defaults';if(usable(record))source='guest';else record=null;
+ try{const config=validateHouseCloudConfig(window.HOUSE_CLOUD_CONFIG)||validateHouseCloudConfig(read('config')),session=read('session');if(config&&session?.project===config.url&&typeof session.user?.id==='string'){const account=read(config.url+'|'+session.user.id);if(usable(account)){record=account;source='account';}}}catch{}
+ return {record,source,localAvailable};
+}
+function readHouseInitialDecor(family='a'){
+ const explicit=new URLSearchParams(location.search).get('decor');if(['a','bare'].includes(explicit))return explicit;
+ const saved=family==='a'?readHouseSettingsCache().record?.payload.decor?.preset:null;
+ return ['a','bare'].includes(saved)?saved:'a';
+}
+function validateHouseCloudConfig(candidate){
+ if(!candidate?.url||!candidate?.publishableKey)return null;
+ const url=new URL(candidate.url);if(url.protocol!=='https:'||url.username||url.password||url.search||url.hash||!['','/'].includes(url.pathname))throw Error('项目地址应为不带路径的 HTTPS URL。');
+ const key=String(candidate.publishableKey).trim();let allowed=/^sb_publishable_[A-Za-z0-9_-]+$/.test(key);
+ if(!allowed){try{const body=JSON.parse(atob(key.split('.')[1].replace(/-/g,'+').replace(/_/g,'/')));allowed=body.role==='anon';}catch{}}
+ if(!allowed)throw Error('仅接受公开 publishable / anon key，不能使用服务端密钥。');
+ return {url:url.origin,publishableKey:key};
+}
 // Optional account sync uses Supabase HTTPS REST; the offline HTML has no SDK dependency.
 function createHouseSettingsStorage(options){
  const $=id=>document.getElementById(id),prefix='house89a.settings.v1.',defaults=options.read(),preview=!!options.preview;
@@ -16,28 +39,14 @@ function createHouseSettingsStorage(options){
  // T06: suspend the feature before binding UI, persistence or network events.
  // Read existing settings once; never refresh a session or alter stored data.
  if(options.enabled===false){
-  let source='defaults',cachedRecord=readLocal('guest');
-  const usable=r=>r&&validPayload(r.payload)&&Number.isSafeInteger(r.revision)&&r.revision>=0;
-  if(usable(cachedRecord))source='guest';else cachedRecord=null;
-  try{
-   const savedConfig=validateConfig(window.HOUSE_CLOUD_CONFIG)||validateConfig(readLocal('config')),cachedSession=readLocal('session');
-   if(savedConfig&&cachedSession?.project===savedConfig.url&&typeof cachedSession.user?.id==='string'){
-    const accountRecord=readLocal(savedConfig.url+'|'+cachedSession.user.id);
-    if(usable(accountRecord)){cachedRecord=accountRecord;source='account';}
-   }
-  }catch{}
+  const {record:cachedRecord,source,localAvailable:available}=readHouseSettingsCache();localAvailable=available;
   restore(cachedRecord?.payload||defaults);
   return {get diagnostics(){return {enabled:false,suspended:true,preview,restoredExisting:!!cachedRecord,restoredFrom:source,localAvailable,cloudConfigured:false,signedIn:false,pending:false,revision:0,conflict:false};}};
  }
  function save(){if(preview||applying||!ready)return;const payload=options.read();if(same(payload,record.payload))return;record.payload=payload;record.pending=true;record.savedAt=new Date().toISOString();persist();clearTimeout(cloudTimer);if(session)cloudTimer=setTimeout(()=>sync(),900);}
  function schedule(){if(applying)return;clearTimeout(timer);timer=setTimeout(save,150);}
  function validateConfig(candidate){
-  if(!candidate?.url||!candidate?.publishableKey)return null;
-  const url=new URL(candidate.url);if(url.protocol!=='https:'||url.username||url.password||url.search||url.hash||!['','/'].includes(url.pathname))throw Error('项目地址应为不带路径的 HTTPS URL。');
-  const key=String(candidate.publishableKey).trim();let allowed=/^sb_publishable_[A-Za-z0-9_-]+$/.test(key);
-  if(!allowed){try{const body=JSON.parse(atob(key.split('.')[1].replace(/-/g,'+').replace(/_/g,'/')));allowed=body.role==='anon';}catch{}}
-  if(!allowed)throw Error('仅接受公开 publishable / anon key，不能使用服务端密钥。');
-  return {url:url.origin,publishableKey:key};
+  return validateHouseCloudConfig(candidate);
  }
  function setSession(data){session=data?{access_token:data.access_token,refresh_token:data.refresh_token,expires_at:data.expires_at||Math.floor(Date.now()/1000)+(data.expires_in||3600),user:{id:data.user.id,email:data.user.email||''},project:config.url}:null;if(session)writeLocal('session',session);else removeLocal('session');}
  async function request(path,{method='GET',body,auth=true,retry=true}={}){

@@ -1,0 +1,511 @@
+{
+  "url": "http://127.0.0.1:8887/docs/",
+  "cases": [
+    {
+      "family": "c",
+      "mobile": false,
+      "views": [
+        "pc-c-east-noon.webp",
+        "pc-c-overview.webp",
+        "pc-c-night.webp"
+      ],
+      "checks": [
+        {
+          "side": "east",
+          "sofa": {
+            "id": "living-sofa",
+            "room": "living",
+            "min": [
+              3.335,
+              0.0014999999999999996,
+              6.068
+            ],
+            "max": [
+              4.984999999999999,
+              0.9970179912503808,
+              6.914999999999999
+            ],
+            "blocking": true
+          },
+          "axisSamples": 184,
+          "axisClear": true,
+          "noLooseChair": true,
+          "noSideTable": true,
+          "wallGap": 8.881784197001252e-16
+        },
+        {
+          "side": "west",
+          "sofa": {
+            "id": "living-sofa",
+            "room": "living",
+            "min": [
+              3.335,
+              0.0014999999999999996,
+              6.068
+            ],
+            "max": [
+              4.984999999999999,
+              0.9970179912503808,
+              6.914999999999999
+            ],
+            "blocking": true
+          },
+          "axisSamples": 184,
+          "axisClear": true,
+          "noLooseChair": true,
+          "noSideTable": true,
+          "wallGap": 8.881784197001252e-16
+        }
+      ]
+    },
+    {
+      "family": "b",
+      "mobile": false,
+      "views": [
+        "pc-b-east-noon.webp",
+        "pc-b-overview.webp",
+        "pc-b-night.webp"
+      ],
+      "checks": [
+        {
+          "side": "east",
+          "results": [
+            {
+              "z": 9.95,
+              "y": 0.4,
+              "blocked": true
+            },
+            {
+              "z": 9.95,
+              "y": 1.2,
+              "blocked": true
+            },
+            {
+              "z": 9.95,
+              "y": 2.2,
+              "blocked": true
+            },
+            {
+              "z": 9.95,
+              "y": 2.75,
+              "blocked": true
+            },
+            {
+              "z": 10.15,
+              "y": 0.4,
+              "blocked": true
+            },
+            {
+              "z": 10.15,
+              "y": 1.2,
+              "blocked": true
+            },
+            {
+              "z": 10.15,
+              "y": 2.2,
+              "blocked": true
+            },
+            {
+              "z": 10.15,
+              "y": 2.75,
+              "blocked": true
+            },
+            {
+              "z": 10.4,
+              "y": 0.4,
+              "blocked": true
+            },
+            {
+              "z": 10.4,
+              "y": 1.2,
+              "blocked": true
+            },
+            {
+              "z": 10.4,
+              "y": 2.2,
+              "blocked": true
+            },
+            {
+              "z": 10.4,
+              "y": 2.75,
+              "blocked": true
+            }
+          ],
+          "repeatedWall": {
+            "id": "b-wall-09",
+            "a": [
+              6.4,
+              7.9
+            ],
+            "b": [
+              6.4,
+              8.6
+            ],
+            "t": 0.17,
+            "height": 2.96
+          },
+          "wall": {
+            "id": "b-wall-09",
+            "a": [
+              4.7,
+              9.85
+            ],
+            "b": [
+              4.7,
+              10.55
+            ],
+            "t": 0.17,
+            "height": 2.96
+          },
+          "platformOpen": true
+        },
+        {
+          "side": "west",
+          "results": [
+            {
+              "z": 9.95,
+              "y": 0.4,
+              "blocked": true
+            },
+            {
+              "z": 9.95,
+              "y": 1.2,
+              "blocked": true
+            },
+            {
+              "z": 9.95,
+              "y": 2.2,
+              "blocked": true
+            },
+            {
+              "z": 9.95,
+              "y": 2.75,
+              "blocked": true
+            },
+            {
+              "z": 10.15,
+              "y": 0.4,
+              "blocked": true
+            },
+            {
+              "z": 10.15,
+              "y": 1.2,
+              "blocked": true
+            },
+            {
+              "z": 10.15,
+              "y": 2.2,
+              "blocked": true
+            },
+            {
+              "z": 10.15,
+              "y": 2.75,
+              "blocked": true
+            },
+            {
+              "z": 10.4,
+              "y": 0.4,
+              "blocked": true
+            },
+            {
+              "z": 10.4,
+              "y": 1.2,
+              "blocked": true
+            },
+            {
+              "z": 10.4,
+              "y": 2.2,
+              "blocked": true
+            },
+            {
+              "z": 10.4,
+              "y": 2.75,
+              "blocked": true
+            }
+          ],
+          "repeatedWall": {
+            "id": "b-wall-09",
+            "a": [
+              6.4,
+              7.9
+            ],
+            "b": [
+              6.4,
+              8.6
+            ],
+            "t": 0.17,
+            "height": 2.96
+          },
+          "wall": {
+            "id": "b-wall-09",
+            "a": [
+              4.7,
+              9.85
+            ],
+            "b": [
+              4.7,
+              10.55
+            ],
+            "t": 0.17,
+            "height": 2.96
+          },
+          "platformOpen": true
+        }
+      ]
+    },
+    {
+      "family": "c",
+      "mobile": true,
+      "views": [
+        "mobile-c-east-noon.webp",
+        "mobile-c-overview.webp",
+        "mobile-c-night.webp"
+      ],
+      "checks": [
+        {
+          "side": "east",
+          "sofa": {
+            "id": "living-sofa",
+            "room": "living",
+            "min": [
+              3.335,
+              0.0014999999999999996,
+              6.068
+            ],
+            "max": [
+              4.985,
+              0.9970179912503808,
+              6.914999999999999
+            ],
+            "blocking": true
+          },
+          "axisSamples": 184,
+          "axisClear": true,
+          "noLooseChair": true,
+          "noSideTable": true,
+          "wallGap": 8.881784197001252e-16
+        },
+        {
+          "side": "west",
+          "sofa": {
+            "id": "living-sofa",
+            "room": "living",
+            "min": [
+              3.335,
+              0.0014999999999999996,
+              6.068
+            ],
+            "max": [
+              4.985,
+              0.9970179912503808,
+              6.914999999999999
+            ],
+            "blocking": true
+          },
+          "axisSamples": 184,
+          "axisClear": true,
+          "noLooseChair": true,
+          "noSideTable": true,
+          "wallGap": 8.881784197001252e-16
+        }
+      ]
+    },
+    {
+      "family": "b",
+      "mobile": true,
+      "views": [
+        "mobile-b-east-noon.webp",
+        "mobile-b-overview.webp",
+        "mobile-b-night.webp"
+      ],
+      "checks": [
+        {
+          "side": "east",
+          "results": [
+            {
+              "z": 9.95,
+              "y": 0.4,
+              "blocked": true
+            },
+            {
+              "z": 9.95,
+              "y": 1.2,
+              "blocked": true
+            },
+            {
+              "z": 9.95,
+              "y": 2.2,
+              "blocked": true
+            },
+            {
+              "z": 9.95,
+              "y": 2.75,
+              "blocked": true
+            },
+            {
+              "z": 10.15,
+              "y": 0.4,
+              "blocked": true
+            },
+            {
+              "z": 10.15,
+              "y": 1.2,
+              "blocked": true
+            },
+            {
+              "z": 10.15,
+              "y": 2.2,
+              "blocked": true
+            },
+            {
+              "z": 10.15,
+              "y": 2.75,
+              "blocked": true
+            },
+            {
+              "z": 10.4,
+              "y": 0.4,
+              "blocked": true
+            },
+            {
+              "z": 10.4,
+              "y": 1.2,
+              "blocked": true
+            },
+            {
+              "z": 10.4,
+              "y": 2.2,
+              "blocked": true
+            },
+            {
+              "z": 10.4,
+              "y": 2.75,
+              "blocked": true
+            }
+          ],
+          "repeatedWall": {
+            "id": "b-wall-09",
+            "a": [
+              6.4,
+              7.9
+            ],
+            "b": [
+              6.4,
+              8.6
+            ],
+            "t": 0.17,
+            "height": 2.96
+          },
+          "wall": {
+            "id": "b-wall-09",
+            "a": [
+              4.7,
+              9.85
+            ],
+            "b": [
+              4.7,
+              10.55
+            ],
+            "t": 0.17,
+            "height": 2.96
+          },
+          "platformOpen": true
+        },
+        {
+          "side": "west",
+          "results": [
+            {
+              "z": 9.95,
+              "y": 0.4,
+              "blocked": true
+            },
+            {
+              "z": 9.95,
+              "y": 1.2,
+              "blocked": true
+            },
+            {
+              "z": 9.95,
+              "y": 2.2,
+              "blocked": true
+            },
+            {
+              "z": 9.95,
+              "y": 2.75,
+              "blocked": true
+            },
+            {
+              "z": 10.15,
+              "y": 0.4,
+              "blocked": true
+            },
+            {
+              "z": 10.15,
+              "y": 1.2,
+              "blocked": true
+            },
+            {
+              "z": 10.15,
+              "y": 2.2,
+              "blocked": true
+            },
+            {
+              "z": 10.15,
+              "y": 2.75,
+              "blocked": true
+            },
+            {
+              "z": 10.4,
+              "y": 0.4,
+              "blocked": true
+            },
+            {
+              "z": 10.4,
+              "y": 1.2,
+              "blocked": true
+            },
+            {
+              "z": 10.4,
+              "y": 2.2,
+              "blocked": true
+            },
+            {
+              "z": 10.4,
+              "y": 2.75,
+              "blocked": true
+            }
+          ],
+          "repeatedWall": {
+            "id": "b-wall-09",
+            "a": [
+              6.4,
+              7.9
+            ],
+            "b": [
+              6.4,
+              8.6
+            ],
+            "t": 0.17,
+            "height": 2.96
+          },
+          "wall": {
+            "id": "b-wall-09",
+            "a": [
+              4.7,
+              9.85
+            ],
+            "b": [
+              4.7,
+              10.55
+            ],
+            "t": 0.17,
+            "height": 2.96
+          },
+          "platformOpen": true
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "result": "passed"
+}

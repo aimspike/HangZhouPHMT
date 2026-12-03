@@ -1,5 +1,7 @@
 # 项目工作指引
 
+- 2026-12-03默认家装与两户修正：没有显式decor且没有有效旧装修选择时，A/B/C默认家装A；decor=a/bare优先，A有效旧记录只读恢复，B/C不继承A旧设置。loader和UI共用初始选择，显式毛坯不下载家具，保存账号继续暂停。65C沙发改南墙两卧室门之间1.65m双人位，取消通道散椅/边几，电视上北墙；沙发前通道约0.918m、东侧1.08m，镜像同样。89B b-wall-09按W01第9页由低栏杆纠正为0.17m厚/2.96m高实墙，南设备平台外沿保持开放；不得恢复漏墙。B建筑/全部Cycles、C仅装修Cycles与两朝向重算，C毛坯和A室内烘焙保持。当前图册REV04同步，原件不改。验证verify-default-decor.cjs、verify-sofa-wall.cjs、verify-sofa-wall-sources.py及middle-decor；只推main。
+
 - 2026-12-03手机横屏：楼栋/小区入口横排放在缩放工具上方，与底部工具栏至少间隔8px；横屏时段/装修/灯控/场景与缩放保留44px触控高度，左右和底部避开safe-area。室内装修快捷按钮靠右，避开左下方向键；旋屏、低可视高度与设置面板检查须使用实际坐标点击及多点命中，不能只验无横向溢出。验证`verify-mobile-landscape.cjs`；CSS调整不改模型/光照/烘焙和资源包，不发布release。
 
 - 2026-12-02 AUD-09兼容照明：门态/材质/顶面失配仍标记非固定匹配，但保留当前装修Cycles天光/灯光间接基底，太阳用当前门段遮挡、反射从当前场景生成；不得恢复全黑的占位贴图或靠扩大曝光范围掩盖。兼容资源下载与实际分房间材质绑定分开，整组完成且当前请求仍有效才apply；加载期间保留上一套可用光照，旧请求不提交。原墙线/模型/烘焙不变。验证`verify-compatible-lighting.cjs`、`verify-compatible-transitions.cjs`、`verify-camera-motion.cjs`，对应报告`quality-report/p1-lighting-motion/`。回退是近似传输，不宣称任意改门/材质后全量重烘焙。
