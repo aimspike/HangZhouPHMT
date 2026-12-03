@@ -1,5 +1,7 @@
 # HangZhouPHMT · 项目说明与制作规范
 
+2026-12-03 AUD-11夜景：小区道路与楼体加入室外专用天空散射及柔和暖光池，保留夜晚色调，复查总览/室内曝光平滑过渡；不改室内烘焙和曝光范围。[实际稳定画面对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/community-night/) · [修复记录](context/COMMUNITY_NIGHT_20261203.md)。
+
 2026-12-03：首次打开默认显示家装A，明确毛坯链接及有效旧设置仍按原选择。65C沙发移到卧室侧实墙，腾出玄关与客厅通道；89B补回主卧与设备平台之间的实墙，图纸/照明同步。[本轮修复记录](context/SOFA_WALL_DEFAULT_20261203.md) · [实际前后画面与报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/sofa-wall-20261203/)。
 
 2026-12-03图册复核：重新对照原总平修订S01—S03，补低层配套、楼外梯、停车、坡道及消防场地；平面墙接点闭合，四向门窗增加平面索引与编号。[查看当前图册](https://aimspike.github.io/HangZhouPHMT/preview/main/library/current-atlas-20261202/) · [复核说明](context/ATLAS_REVISION_20261203.md)。

@@ -1,0 +1,169 @@
+{
+  "scope": "Actual outdoor geometry, terrain ownership and missing-instancing fallback; no physical-device performance claim",
+  "cases": [
+    {
+      "spec": "pc",
+      "family": "a",
+      "triangles": 90878,
+      "objects": 188,
+      "holes": 0,
+      "duplicateOwners": 0,
+      "terrainSamples": 64,
+      "lighting": {
+        "outdoorFill": 1,
+        "luminaireCount": 78,
+        "groundPools": "shared terrain emissive texture",
+        "illustrative": true,
+        "affectsApartmentMaterials": false
+      },
+      "instancing": true,
+      "programs": 45
+    },
+    {
+      "spec": "pc",
+      "family": "b",
+      "triangles": 97176,
+      "objects": 188,
+      "holes": 0,
+      "duplicateOwners": 0,
+      "terrainSamples": 64,
+      "lighting": {
+        "outdoorFill": 1,
+        "luminaireCount": 78,
+        "groundPools": "shared terrain emissive texture",
+        "illustrative": true,
+        "affectsApartmentMaterials": false
+      },
+      "instancing": true,
+      "programs": 46
+    },
+    {
+      "spec": "pc",
+      "family": "c",
+      "triangles": 91084,
+      "objects": 188,
+      "holes": 0,
+      "duplicateOwners": 0,
+      "terrainSamples": 64,
+      "lighting": {
+        "outdoorFill": 1,
+        "luminaireCount": 78,
+        "groundPools": "shared terrain emissive texture",
+        "illustrative": true,
+        "affectsApartmentMaterials": false
+      },
+      "instancing": true,
+      "programs": 40
+    },
+    {
+      "spec": "mobile",
+      "family": "a",
+      "triangles": 76058,
+      "objects": 188,
+      "holes": 0,
+      "duplicateOwners": 0,
+      "terrainSamples": 64,
+      "lighting": {
+        "outdoorFill": 1,
+        "luminaireCount": 78,
+        "groundPools": "shared terrain emissive texture",
+        "illustrative": true,
+        "affectsApartmentMaterials": false
+      },
+      "instancing": true,
+      "programs": 45
+    },
+    {
+      "spec": "mobile",
+      "family": "b",
+      "triangles": 82356,
+      "objects": 188,
+      "holes": 0,
+      "duplicateOwners": 0,
+      "terrainSamples": 64,
+      "lighting": {
+        "outdoorFill": 1,
+        "luminaireCount": 78,
+        "groundPools": "shared terrain emissive texture",
+        "illustrative": true,
+        "affectsApartmentMaterials": false
+      },
+      "instancing": true,
+      "programs": 46
+    },
+    {
+      "spec": "mobile",
+      "family": "c",
+      "triangles": 76264,
+      "objects": 188,
+      "holes": 0,
+      "duplicateOwners": 0,
+      "terrainSamples": 64,
+      "lighting": {
+        "outdoorFill": 1,
+        "luminaireCount": 78,
+        "groundPools": "shared terrain emissive texture",
+        "illustrative": true,
+        "affectsApartmentMaterials": false
+      },
+      "instancing": true,
+      "programs": 40
+    },
+    {
+      "spec": "fallback",
+      "family": "a",
+      "triangles": 76058,
+      "objects": 188,
+      "holes": 0,
+      "duplicateOwners": 0,
+      "terrainSamples": 64,
+      "lighting": {
+        "outdoorFill": 1,
+        "luminaireCount": 78,
+        "groundPools": "shared terrain emissive texture",
+        "illustrative": true,
+        "affectsApartmentMaterials": false
+      },
+      "instancing": false,
+      "programs": 41
+    },
+    {
+      "spec": "fallback",
+      "family": "b",
+      "triangles": 82356,
+      "objects": 188,
+      "holes": 0,
+      "duplicateOwners": 0,
+      "terrainSamples": 64,
+      "lighting": {
+        "outdoorFill": 1,
+        "luminaireCount": 78,
+        "groundPools": "shared terrain emissive texture",
+        "illustrative": true,
+        "affectsApartmentMaterials": false
+      },
+      "instancing": false,
+      "programs": 43
+    },
+    {
+      "spec": "fallback",
+      "family": "c",
+      "triangles": 76264,
+      "objects": 188,
+      "holes": 0,
+      "duplicateOwners": 0,
+      "terrainSamples": 64,
+      "lighting": {
+        "outdoorFill": 1,
+        "luminaireCount": 78,
+        "groundPools": "shared terrain emissive texture",
+        "illustrative": true,
+        "affectsApartmentMaterials": false
+      },
+      "instancing": false,
+      "programs": 37
+    }
+  ],
+  "errors": [],
+  "result": "passed"
+}
