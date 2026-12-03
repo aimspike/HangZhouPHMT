@@ -37,4 +37,4 @@
 
 本地已完成21页渲染目视及重点整幅检查，18图实际字体互撞/图像覆盖/墙门覆盖/楼栋覆盖/平面索引压墙均为0；6CAD可重读审计，四宽浏览及Pages装配11项通过。图册打包前统一文本LF，并在暂存Git字节及公开下载逐项核hash。
 
-本地与公开验收结果见`validation/atlas-geometry-local.json`、`atlas-drafting-{local,public,scope,deployment}.json`及`current-atlas-{archive,local,public}.json`。公开验证尚需在本轮push后完成；不能以本地检查替代部署验收。
+本地与公开验收结果见`validation/atlas-geometry-local.json`、`atlas-drafting-{local,public,scope,deployment}.json`及`current-atlas-{archive,local,public}.json`。公开验收完成：9bf326d08d50f16efd5d3d776b7d3f6ddf23f945已部署main；104个公开文件逐字节hash与本地一致，21页/18图、417目录/38来源、六CAD、四视口及页码来源入口通过。公开实际字体互撞、图像覆盖、墙门覆盖、楼栋覆盖及索引压墙均为0。公开三应用入口与合并后的最新main装配一致，release仍640878b。证据atlas-drafting-{public,deployment}.json、current-atlas-public.json；后续记录提交不改图册或应用字节。
