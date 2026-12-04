@@ -35,6 +35,16 @@ git switch main
 
 按时间倒序，记录 2026-12-01 及之后的部署。更早的记录见 [archive/DEPLOYMENT_2026-11.md](archive/DEPLOYMENT_2026-11.md)。
 
+## 文档整理与报告索引（2026-12-04，仅文档/展示层）
+
+四次提交推送main：`87bf2ed` P0 事实错误、`ea1376d` 报告索引与入口标题、`1e20072` 文档结构拆分、`24d7077` 体积清单，`4cfca49` 补 DEVELOPMENT 链接。本轮不改模型、烘焙与应用逻辑，release 仍为 `640878b81259a5eceeb9f7caa5a9b27c6b33ae07`。
+
+应用字节仅因入口标题缩短而变：三个 shell 各减 17 字节（a 186807→186790、b 152658→152641、c 150320），与标题字节差一致。`verify_resource_packages.py --content-only` 仍为 2063 项 426,166,916 字节、40 模型 LOD；`test_pages_assembly.py` 11 项通过；155 个文档相对链接零失效。
+
+`docs/quality-report/index.html` 由 11-25 的资产重建报告改为 37 份报告的索引，原报告移至 `rebuild-20261125.html`；引用该路径的 `context/DEVELOPMENT.md` 已同步。`validation/` 下既有证据未改动——`verify_resource_packages.py` 写入的 `middle-decor-resource-packages.json` 已复原。
+
+GitHub 仓库首页取默认分支 `release` 的 `.github/README.md`，本轮新版在 main，须等正式发布合入后才会在首页生效。
+
 ## 发布前审核与准备（2026-12-04，不推进release）
 
 公开验收已完成：报告提交b6284d5经Actions47247630357成功部署，438内容文件全hash及1440/390/320/740四宽筛选、翻页、海报和36秒视频播放/每宽7点跳转通过，零页面错误。公开三应用入口按Pages隔离转换与冻结候选44158a6一致，worker/inventory保持；Git远程及正式站release仍640878b。证据validation/release-review-20261204-{public,deployment}.json。后续验收记录提交不改应用、报告或媒体字节。

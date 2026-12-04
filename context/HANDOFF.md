@@ -2,6 +2,22 @@
 
 本文件记录 **2026-12-01 及之后**的实现、决策与验证结果。更早的记录已移入 [archive/HANDOFF_2026-11.md](archive/HANDOFF_2026-11.md)，其中的版本号、纹理数量和资源形态只反映当时。
 
+## 文档整理与报告索引（2026-12-04，仅文档/展示层）
+
+按用户审查要求分四批整理仓库文档，不改模型、烘焙与应用逻辑。
+
+P0 事实错误（`87bf2ed`）：README 三处与 TODO 两处的"单 HTML 自包含"改为同站按需 hash 资源（`context/RESOURCE_STANDARD.md` 已覆盖该历史要求）；删除"本轮用户已要求正式发布"，改记 release 仍为 `640878b`、候选 `44158a6` 待发布指令；删除过时的 V16.2 版本行；219 张纹理注明为 89A 入口口径，`assets/static-bake/` 目录实有 236 张。
+
+展示层（`ea1376d`）：`docs/quality-report/index.html` 原本是 11-25 的资产重建报告占位，37 份报告没有索引。该页移为 `rebuild-20261125.html`（`scripts/build_rebuild_report.py` 输出同步改名），新增 `scripts/build_report_index.py` 扫描目录生成索引，日期取各报告首次进入仓库的提交日期，并输出 `report-index.json`。三处入口标题去掉 "V16 · 家装 A 资产重建"后缀——B/C 标题由模板的 `89-A` 替换而来，故只改 `src/house.template.html` 一处；三个 shell 各减 17 字节，与标题字节差一致，无其他变化。`.github/README.md` 重写，补 89B/65C 入口、房间选择与三维常亮，并标明正式站只有 89-A。
+
+结构拆分（`1e20072`）：AGENTS.md 改为按主题归类的现行规则，39 条带日期决议原文移入 `context/archive/AGENTS_DECISIONS.md`；HANDOFF 保留 12-01 及以后，DEPLOYMENT 保留 runbook 与 12 月部署，其余入 `context/archive/`；README 顶部 25 条日期新闻移入 `CHANGELOG.md`，换为当前状态表。修正 DEPLOYMENT 中 `8137572` 那条 12-03 验收记录被错置于 12-04 章节下的顺序问题——原位置是"公开部署验收在push后另记录"的占位句。HANDOFF 标题由"Codex 续接上下文"改为"续接上下文 · 当前实现"。
+
+体积清单（`24d7077`）：`context/CLEANUP_INVENTORY.md` 记录 docs 1.4GB 超 Pages 约 1GB 软限制、`docs/runtime` 1616 个未被 `resource-inventory.json` 引用的文件共 215.4MB、`docs/library` 与 `references/phmt` 重复 273MB 及各报告体积。**只测量不删除**，范围待用户划定。
+
+验证：155 个文档相对链接零失效（归档下沉一层后已补 `../`）；重建三入口、`test_pages_assembly.py` 11 项通过；`verify_resource_packages.py --content-only` 为 2063 项 426,166,916 字节，与 12-04 审核一致。该脚本会改写 `validation/middle-decor-resource-packages.json` 的 shell 字节，属 12-02 轮证据，已复原不提交。本机无系统 Python，构建用 Blender 5.3 自带 3.13 在 `work/buildenv` 建隔离 venv，未改系统环境。
+
+注意：GitHub 仓库首页取默认分支 `release` 上的 `.github/README.md`，当前仍是 66 行旧版；本轮新版在 main，须等正式发布合入才会生效。
+
 ## 发布前独立审核与准备（2026-12-04，未正式发布）
 
 已等待「效果提升 功能开发 问题修复」完成门/支撑与光照v2并公开验收；应用候选44158a6aebac872b1078add152219e889ff44753，干净main pull --ff-only后Git archive固定快照。本轮独立576请求组合、388稳定画布、84布局、6调试组、14缓存/故障、公开6页/12状态、scope和当前图册104资源/四宽复核通过。2063本地hash/版本契约及11项Pages装配通过；继承最终任务2063公开hash证明与当前inventory完全相同，没有重复下载426MB。门覆盖最终已补allStates及数量断言，76实例1900位置/208门对130000组合非空通过；等待期间发现风险不当成最终模型缺陷。
