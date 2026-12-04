@@ -66,4 +66,10 @@
 
 旧缺反射脚本最初阻断电脑URL，而手机只请求mobileReflections，因此超时；改为手机档实际URL后提示/重试路径通过，原resources.json与reflection-retest.json均保留。初次公开smoke选择器同时匹配body和button，限定button后重跑；视频工具路径最初漏配工作区浏览器目录，补环境后采集成功。这些是审核工具修正，不算产品缺陷，也没有修改应用来让测试通过。
 
-本地报告全部内容hash、图片解码、四视口筛选/翻页、六宫格与视频播放/跳转均通过。公开部署验收在推送后补记录。原始脚本、不可变快照及额外探索截图在`C:/PHMT/work/release-review-20261203/`，不作为应用运行资源发布。
+本地报告全部内容hash、图片解码、四视口筛选/翻页、六宫格与视频播放/跳转均通过。原始脚本、不可变快照及额外探索截图在`C:/PHMT/work/release-review-20261203/`，不作为应用运行资源发布。
+
+## 公开部署验收（2026-12-04）
+
+报告提交`b6284d5a8f91d6d12b66acb672fe59c9c1d6fbdf`经[Actions 47247630357](https://github.com/aimspike/HangZhouPHMT/actions/runs/47247630357)构建与部署成功。公开438个内容文件全部SHA256匹配；1440/390/320/740四宽无横向溢出，六类筛选的全部选项、翻页、1800像素六宫格、36秒720×1280视频播放及每宽7个跳转位置通过，零页面错误。证据为`validation/release-review-20261204-public.json`。
+
+公开main部署元数据与报告提交一致；A/B/C入口按Pages隔离转换后与不可变应用候选44158a6逐字节一致，worker与inventory保持，Git远程release及正式站部署元数据仍为640878b。证据为`validation/release-review-20261204-deployment.json`。没有重复下载完整426MB运行资源库；沿用的2063项公开证明与当前inventory一致。后续验收记录提交仅新增证据与文档，不改变已验报告、媒体或应用字节。本轮发布前审核与准备完成，正式发布条件继续保留。
