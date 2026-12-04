@@ -1,0 +1,4808 @@
+{
+  "stage": "before",
+  "encoding": "gzip level 6 for HTML/JS/JSON/SVG, actual PNG and binary bodies; server sent-body log, HTTP cache disabled; headers excluded",
+  "cases": [
+    {
+      "family": "a",
+      "mobile": false,
+      "scene": "orbit-night",
+      "cold": {
+        "bodyBytes": 8619067,
+        "sourceBytes": 14100637,
+        "requests": 56,
+        "resources": [
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/?decor=a&side=west&time=night&mode=orbit",
+            "wire": 52315,
+            "raw": 186807,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-environment-83f469459309c25d3754.json",
+            "wire": 7256,
+            "raw": 34773,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/common-13f1cb42a998fdc775d8.js",
+            "wire": 98986,
+            "raw": 336558,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/plan-layout-1109cf0364a7ff1226cb.json",
+            "wire": 2621,
+            "raw": 7047,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/wall-junctions-3224e0f1bb0857998342.json",
+            "wire": 360,
+            "raw": 1399,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/static-lighting-0466660de3618b40f120.json",
+            "wire": 10240,
+            "raw": 66851,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/apartment-74234e98afe7498fb5da.json",
+            "wire": 24,
+            "raw": 4,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/east-solar-42556b4360157b56aa0f.json",
+            "wire": 3961,
+            "raw": 11876,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/baked-lighting-8b36e6fb2bc33e2226ac.json",
+            "wire": 7048,
+            "raw": 25176,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-coffee-high-a7137012b58680453751.bin",
+            "wire": 22094,
+            "raw": 22094,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-console-high-4479d29d03318901e0da.bin",
+            "wire": 31541,
+            "raw": 31541,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-sofa-high-66707e842af75d29f315.bin",
+            "wire": 421439,
+            "raw": 421439,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-dining-table-high-8113831101a5fd6f8b09.bin",
+            "wire": 21300,
+            "raw": 21300,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-chair-high-8807c9141cbddf89d1ea.bin",
+            "wire": 78983,
+            "raw": 78983,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-pendant-high-fdbe90532b1a74dd6193.bin",
+            "wire": 36526,
+            "raw": 36526,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-bed-high-f3c720016a55e7e49c82.bin",
+            "wire": 116753,
+            "raw": 116753,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-bed-high-66dcd95f4a03eddd6f4c.bin",
+            "wire": 117576,
+            "raw": 117576,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-wardrobe-high-d717ed97ef80fbb6001a.bin",
+            "wire": 34645,
+            "raw": 34645,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/furniture-a-high-bba607551588cff3a8f8.json",
+            "wire": 180092,
+            "raw": 4712675,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-wardrobe-high-fc90b50b4524784cd444.bin",
+            "wire": 31729,
+            "raw": 31729,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-sideboard-high-cf106e96a6f411e37808.bin",
+            "wire": 26159,
+            "raw": 26159,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-fridge-high-bfac03c7aa9b1534c170.bin",
+            "wire": 35647,
+            "raw": 35647,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-east-high-ab7fab4cf1500f046819.bin",
+            "wire": 135203,
+            "raw": 135203,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-north-high-f65451500b186aed6031.bin",
+            "wire": 189571,
+            "raw": 189571,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-study-desk-high-80e03c6b7b72370f7848.bin",
+            "wire": 13689,
+            "raw": 13689,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-vanity-high-c8f961682a3c313a79d8.bin",
+            "wire": 78904,
+            "raw": 78904,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-toilet-high-bcaf832a855d05448676.bin",
+            "wire": 85279,
+            "raw": 85279,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-shower-high-30b49a6c10bca34cb778.bin",
+            "wire": 99553,
+            "raw": 99553,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-laundry-stack-high-f2e61c9fca5c88fcec19.bin",
+            "wire": 93463,
+            "raw": 93463,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-balcony-vanity-high-0789cc4cd6289bfeda8e.bin",
+            "wire": 87937,
+            "raw": 87937,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-340430ac90d61e6cc9d2.jpg",
+            "wire": 173206,
+            "raw": 173206,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-8cc38aab6ecbc51aa995.jpg",
+            "wire": 159674,
+            "raw": 159674,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-bd53520796bcf3136e39.jpg",
+            "wire": 175898,
+            "raw": 175898,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2ff190b4d47e4672281a.jpg",
+            "wire": 279062,
+            "raw": 279062,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-e5966e9224534171c842.jpg",
+            "wire": 100367,
+            "raw": 100367,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-c51f7f770a730083e459.jpg",
+            "wire": 46299,
+            "raw": 46299,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-717867087a52bb1024ad.jpg",
+            "wire": 138844,
+            "raw": 138844,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-21233c3cab3bb2df29db.jpg",
+            "wire": 288620,
+            "raw": 288620,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-f5d4d3981f295eb597b4.jpg",
+            "wire": 64216,
+            "raw": 64216,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-30aa14df97b6bce7a914.jpg",
+            "wire": 130217,
+            "raw": 130217,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-99d0665af72c64b77241.jpg",
+            "wire": 56261,
+            "raw": 56261,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-7eb96c13b0a85cace3ef.jpg",
+            "wire": 12972,
+            "raw": 12972,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-fedf2652cc3e3017a738.jpg",
+            "wire": 49178,
+            "raw": 49178,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-fd7f7f54506199907062.png",
+            "wire": 1352986,
+            "raw": 1352986,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-fd1bac9a66782441d98f.png",
+            "wire": 316834,
+            "raw": 316834,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-a75c448734c133e69e1d.png",
+            "wire": 1536547,
+            "raw": 1536547,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-d7b57d149bfdf355f34d.png",
+            "wire": 572582,
+            "raw": 572582,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-4d9b5a4f71ecdc4c38e6.png",
+            "wire": 175452,
+            "raw": 175452,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-d4a949878a95e9443545.png",
+            "wire": 713880,
+            "raw": 713880,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 52315,
+        "requests": 1,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "night",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 73,
+          "furnitureMeshes": 136,
+          "matchedVertices": 882516,
+          "decodedImages": 6,
+          "decodeCacheBytes": 43757568,
+          "updates": 1,
+          "reflectionBakes": 0,
+          "error": null,
+          "composeMs": 1923.1000000089407,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "irradianceBits": 16,
+          "qualityProfile": "cycles-v1",
+          "atlasProfile": "desktop",
+          "reflectionBits": 8,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 2048,
+          "bounces": 4,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 35,
+          "bytes": 7566483,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/work/lighting-quality-20261203/baseline/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "a",
+      "mobile": false,
+      "scene": "walk-noon",
+      "cold": {
+        "bodyBytes": 7385778,
+        "sourceBytes": 12867348,
+        "requests": 58,
+        "resources": [
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/?decor=a&side=west&time=noon&mode=walk&lights=0",
+            "wire": 52315,
+            "raw": 186807,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/common-13f1cb42a998fdc775d8.js",
+            "wire": 98986,
+            "raw": 336558,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-environment-83f469459309c25d3754.json",
+            "wire": 7256,
+            "raw": 34773,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/plan-layout-1109cf0364a7ff1226cb.json",
+            "wire": 2621,
+            "raw": 7047,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/wall-junctions-3224e0f1bb0857998342.json",
+            "wire": 360,
+            "raw": 1399,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/static-lighting-0466660de3618b40f120.json",
+            "wire": 10240,
+            "raw": 66851,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/apartment-74234e98afe7498fb5da.json",
+            "wire": 24,
+            "raw": 4,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/east-solar-42556b4360157b56aa0f.json",
+            "wire": 3961,
+            "raw": 11876,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/baked-lighting-8b36e6fb2bc33e2226ac.json",
+            "wire": 7048,
+            "raw": 25176,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-coffee-high-a7137012b58680453751.bin",
+            "wire": 22094,
+            "raw": 22094,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-console-high-4479d29d03318901e0da.bin",
+            "wire": 31541,
+            "raw": 31541,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-sofa-high-66707e842af75d29f315.bin",
+            "wire": 421439,
+            "raw": 421439,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-dining-table-high-8113831101a5fd6f8b09.bin",
+            "wire": 21300,
+            "raw": 21300,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-chair-high-8807c9141cbddf89d1ea.bin",
+            "wire": 78983,
+            "raw": 78983,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-pendant-high-fdbe90532b1a74dd6193.bin",
+            "wire": 36526,
+            "raw": 36526,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-bed-high-f3c720016a55e7e49c82.bin",
+            "wire": 116753,
+            "raw": 116753,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-bed-high-66dcd95f4a03eddd6f4c.bin",
+            "wire": 117576,
+            "raw": 117576,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/furniture-a-high-bba607551588cff3a8f8.json",
+            "wire": 180092,
+            "raw": 4712675,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-wardrobe-high-d717ed97ef80fbb6001a.bin",
+            "wire": 34645,
+            "raw": 34645,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-wardrobe-high-fc90b50b4524784cd444.bin",
+            "wire": 31729,
+            "raw": 31729,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-sideboard-high-cf106e96a6f411e37808.bin",
+            "wire": 26159,
+            "raw": 26159,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-fridge-high-bfac03c7aa9b1534c170.bin",
+            "wire": 35647,
+            "raw": 35647,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-east-high-ab7fab4cf1500f046819.bin",
+            "wire": 135203,
+            "raw": 135203,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-north-high-f65451500b186aed6031.bin",
+            "wire": 189571,
+            "raw": 189571,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-study-desk-high-80e03c6b7b72370f7848.bin",
+            "wire": 13689,
+            "raw": 13689,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-vanity-high-c8f961682a3c313a79d8.bin",
+            "wire": 78904,
+            "raw": 78904,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-toilet-high-bcaf832a855d05448676.bin",
+            "wire": 85279,
+            "raw": 85279,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-shower-high-30b49a6c10bca34cb778.bin",
+            "wire": 99553,
+            "raw": 99553,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-laundry-stack-high-f2e61c9fca5c88fcec19.bin",
+            "wire": 93463,
+            "raw": 93463,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-balcony-vanity-high-0789cc4cd6289bfeda8e.bin",
+            "wire": 87937,
+            "raw": 87937,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-340430ac90d61e6cc9d2.jpg",
+            "wire": 173206,
+            "raw": 173206,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-bd53520796bcf3136e39.jpg",
+            "wire": 175898,
+            "raw": 175898,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-8cc38aab6ecbc51aa995.jpg",
+            "wire": 159674,
+            "raw": 159674,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2ff190b4d47e4672281a.jpg",
+            "wire": 279062,
+            "raw": 279062,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-e5966e9224534171c842.jpg",
+            "wire": 100367,
+            "raw": 100367,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-c51f7f770a730083e459.jpg",
+            "wire": 46299,
+            "raw": 46299,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-717867087a52bb1024ad.jpg",
+            "wire": 138844,
+            "raw": 138844,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-21233c3cab3bb2df29db.jpg",
+            "wire": 288620,
+            "raw": 288620,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-f5d4d3981f295eb597b4.jpg",
+            "wire": 64216,
+            "raw": 64216,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-30aa14df97b6bce7a914.jpg",
+            "wire": 130217,
+            "raw": 130217,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-99d0665af72c64b77241.jpg",
+            "wire": 56261,
+            "raw": 56261,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-fedf2652cc3e3017a738.jpg",
+            "wire": 49178,
+            "raw": 49178,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-7eb96c13b0a85cace3ef.jpg",
+            "wire": 12972,
+            "raw": 12972,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-fd7f7f54506199907062.png",
+            "wire": 1352986,
+            "raw": 1352986,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-fd1bac9a66782441d98f.png",
+            "wire": 316834,
+            "raw": 316834,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-936710699c90123e8137.png",
+            "wire": 781342,
+            "raw": 781342,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-d7b57d149bfdf355f34d.png",
+            "wire": 572582,
+            "raw": 572582,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-4d9b5a4f71ecdc4c38e6.png",
+            "wire": 175452,
+            "raw": 175452,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-fe98b22c468fb492b9ea.png",
+            "wire": 217737,
+            "raw": 217737,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-277168739200241a9597.png",
+            "wire": 16449,
+            "raw": 16449,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-ebd7017cac53a8f90103.png",
+            "wire": 1610,
+            "raw": 1610,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 54000,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "noon",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 73,
+          "furnitureMeshes": 136,
+          "matchedVertices": 882516,
+          "decodedImages": 8,
+          "decodeCacheBytes": 44544000,
+          "updates": 1,
+          "reflectionBakes": 1,
+          "error": null,
+          "composeMs": 7257.70000000298,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "reflectionTextureSize": [
+            256,
+            128
+          ],
+          "irradianceBits": 16,
+          "qualityProfile": "cycles-v1",
+          "atlasProfile": "desktop",
+          "reflectionBits": 8,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 2048,
+          "bounces": 4,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 35,
+          "bytes": 7566483,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/work/lighting-quality-20261203/baseline/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "b",
+      "mobile": false,
+      "scene": "orbit-night",
+      "cold": {
+        "bodyBytes": 8415858,
+        "sourceBytes": 12629643,
+        "requests": 54,
+        "resources": [
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/apartments/b/?decor=a&side=west&time=night&mode=orbit",
+            "wire": 45410,
+            "raw": 152658,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/common-13f1cb42a998fdc775d8.js",
+            "wire": 98986,
+            "raw": 336558,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-environment-a1ddce16ac516a9dea6c.json",
+            "wire": 7283,
+            "raw": 35354,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/plan-layout-50b9b5d8a2b382153a8f.json",
+            "wire": 2106,
+            "raw": 7477,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/wall-junctions-bd921437270b5e9f501b.json",
+            "wire": 368,
+            "raw": 1834,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/static-lighting-609f5ebe42eb58a4cb78.json",
+            "wire": 10634,
+            "raw": 70796,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/apartment-6dc8a7fe389c77c8207f.json",
+            "wire": 889,
+            "raw": 1802,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/east-solar-d208f6972da78f32dd62.json",
+            "wire": 2233,
+            "raw": 8541,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/baked-lighting-dd2a80c993eae423e672.json",
+            "wire": 6746,
+            "raw": 25056,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-coffee-high-a7137012b58680453751.bin",
+            "wire": 22094,
+            "raw": 22094,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-console-high-4479d29d03318901e0da.bin",
+            "wire": 31541,
+            "raw": 31541,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-sofa-high-66707e842af75d29f315.bin",
+            "wire": 421439,
+            "raw": 421439,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-dining-table-high-8113831101a5fd6f8b09.bin",
+            "wire": 21300,
+            "raw": 21300,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-chair-high-8807c9141cbddf89d1ea.bin",
+            "wire": 78983,
+            "raw": 78983,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/furniture-b-high-e50fecf8c2739efab408.json",
+            "wire": 140548,
+            "raw": 3427605,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-bed-high-f3c720016a55e7e49c82.bin",
+            "wire": 116753,
+            "raw": 116753,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-bed-high-66dcd95f4a03eddd6f4c.bin",
+            "wire": 117576,
+            "raw": 117576,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-wardrobe-high-d717ed97ef80fbb6001a.bin",
+            "wire": 34645,
+            "raw": 34645,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-wardrobe-high-fc90b50b4524784cd444.bin",
+            "wire": 31729,
+            "raw": 31729,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-fridge-high-bfac03c7aa9b1534c170.bin",
+            "wire": 35647,
+            "raw": 35647,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-east-high-ab7fab4cf1500f046819.bin",
+            "wire": 135203,
+            "raw": 135203,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-north-high-f65451500b186aed6031.bin",
+            "wire": 189571,
+            "raw": 189571,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-study-desk-high-80e03c6b7b72370f7848.bin",
+            "wire": 13689,
+            "raw": 13689,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-vanity-high-c8f961682a3c313a79d8.bin",
+            "wire": 78904,
+            "raw": 78904,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-toilet-high-bcaf832a855d05448676.bin",
+            "wire": 85279,
+            "raw": 85279,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-shower-high-30b49a6c10bca34cb778.bin",
+            "wire": 99553,
+            "raw": 99553,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-laundry-stack-high-f2e61c9fca5c88fcec19.bin",
+            "wire": 93463,
+            "raw": 93463,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-balcony-vanity-high-0789cc4cd6289bfeda8e.bin",
+            "wire": 87937,
+            "raw": 87937,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-340430ac90d61e6cc9d2.jpg",
+            "wire": 173206,
+            "raw": 173206,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-bd53520796bcf3136e39.jpg",
+            "wire": 175898,
+            "raw": 175898,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-8cc38aab6ecbc51aa995.jpg",
+            "wire": 159674,
+            "raw": 159674,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2ff190b4d47e4672281a.jpg",
+            "wire": 279062,
+            "raw": 279062,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-e5966e9224534171c842.jpg",
+            "wire": 100367,
+            "raw": 100367,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-c51f7f770a730083e459.jpg",
+            "wire": 46299,
+            "raw": 46299,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-717867087a52bb1024ad.jpg",
+            "wire": 138844,
+            "raw": 138844,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-f5d4d3981f295eb597b4.jpg",
+            "wire": 64216,
+            "raw": 64216,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-21233c3cab3bb2df29db.jpg",
+            "wire": 288620,
+            "raw": 288620,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-30aa14df97b6bce7a914.jpg",
+            "wire": 130217,
+            "raw": 130217,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-99d0665af72c64b77241.jpg",
+            "wire": 56261,
+            "raw": 56261,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-fedf2652cc3e3017a738.jpg",
+            "wire": 49178,
+            "raw": 49178,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-7eb96c13b0a85cace3ef.jpg",
+            "wire": 12972,
+            "raw": 12972,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-54617ec83a66fab470bf.png",
+            "wire": 1498596,
+            "raw": 1498596,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-80cf7b781ea5073ceec7.png",
+            "wire": 343629,
+            "raw": 343629,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-f16fbb6bdaea270dfc71.png",
+            "wire": 1778293,
+            "raw": 1778293,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-90380070a19fe65fb70b.png",
+            "wire": 366601,
+            "raw": 366601,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-cce15e83dc8718d2cdad.png",
+            "wire": 115993,
+            "raw": 115993,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-0bd82ebfb1e649cdf52f.png",
+            "wire": 472345,
+            "raw": 472345,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 47095,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "night",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 72,
+          "furnitureMeshes": 80,
+          "matchedVertices": 642012,
+          "decodedImages": 6,
+          "decodeCacheBytes": 41822208,
+          "updates": 1,
+          "reflectionBakes": 0,
+          "error": null,
+          "composeMs": 727,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "irradianceBits": 16,
+          "qualityProfile": "cycles-v1",
+          "atlasProfile": "desktop",
+          "reflectionBits": 8,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 2048,
+          "bounces": 4,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 33,
+          "bytes": 6222462,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/work/lighting-quality-20261203/baseline/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "b",
+      "mobile": false,
+      "scene": "walk-noon",
+      "cold": {
+        "bodyBytes": 7709763,
+        "sourceBytes": 11923548,
+        "requests": 56,
+        "resources": [
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/apartments/b/?decor=a&side=west&time=noon&mode=walk&lights=0",
+            "wire": 45410,
+            "raw": 152658,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-environment-a1ddce16ac516a9dea6c.json",
+            "wire": 7283,
+            "raw": 35354,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/common-13f1cb42a998fdc775d8.js",
+            "wire": 98986,
+            "raw": 336558,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/plan-layout-50b9b5d8a2b382153a8f.json",
+            "wire": 2106,
+            "raw": 7477,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/wall-junctions-bd921437270b5e9f501b.json",
+            "wire": 368,
+            "raw": 1834,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/static-lighting-609f5ebe42eb58a4cb78.json",
+            "wire": 10634,
+            "raw": 70796,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/apartment-6dc8a7fe389c77c8207f.json",
+            "wire": 889,
+            "raw": 1802,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/east-solar-d208f6972da78f32dd62.json",
+            "wire": 2233,
+            "raw": 8541,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/baked-lighting-dd2a80c993eae423e672.json",
+            "wire": 6746,
+            "raw": 25056,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-coffee-high-a7137012b58680453751.bin",
+            "wire": 22094,
+            "raw": 22094,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-console-high-4479d29d03318901e0da.bin",
+            "wire": 31541,
+            "raw": 31541,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-sofa-high-66707e842af75d29f315.bin",
+            "wire": 421439,
+            "raw": 421439,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-dining-table-high-8113831101a5fd6f8b09.bin",
+            "wire": 21300,
+            "raw": 21300,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-chair-high-8807c9141cbddf89d1ea.bin",
+            "wire": 78983,
+            "raw": 78983,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/furniture-b-high-e50fecf8c2739efab408.json",
+            "wire": 140548,
+            "raw": 3427605,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-bed-high-f3c720016a55e7e49c82.bin",
+            "wire": 116753,
+            "raw": 116753,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-bed-high-66dcd95f4a03eddd6f4c.bin",
+            "wire": 117576,
+            "raw": 117576,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-wardrobe-high-d717ed97ef80fbb6001a.bin",
+            "wire": 34645,
+            "raw": 34645,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-wardrobe-high-fc90b50b4524784cd444.bin",
+            "wire": 31729,
+            "raw": 31729,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-fridge-high-bfac03c7aa9b1534c170.bin",
+            "wire": 35647,
+            "raw": 35647,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-east-high-ab7fab4cf1500f046819.bin",
+            "wire": 135203,
+            "raw": 135203,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-north-high-f65451500b186aed6031.bin",
+            "wire": 189571,
+            "raw": 189571,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-study-desk-high-80e03c6b7b72370f7848.bin",
+            "wire": 13689,
+            "raw": 13689,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-vanity-high-c8f961682a3c313a79d8.bin",
+            "wire": 78904,
+            "raw": 78904,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-toilet-high-bcaf832a855d05448676.bin",
+            "wire": 85279,
+            "raw": 85279,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-shower-high-30b49a6c10bca34cb778.bin",
+            "wire": 99553,
+            "raw": 99553,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-laundry-stack-high-f2e61c9fca5c88fcec19.bin",
+            "wire": 93463,
+            "raw": 93463,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-balcony-vanity-high-0789cc4cd6289bfeda8e.bin",
+            "wire": 87937,
+            "raw": 87937,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-340430ac90d61e6cc9d2.jpg",
+            "wire": 173206,
+            "raw": 173206,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-8cc38aab6ecbc51aa995.jpg",
+            "wire": 159674,
+            "raw": 159674,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2ff190b4d47e4672281a.jpg",
+            "wire": 279062,
+            "raw": 279062,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-bd53520796bcf3136e39.jpg",
+            "wire": 175898,
+            "raw": 175898,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-e5966e9224534171c842.jpg",
+            "wire": 100367,
+            "raw": 100367,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-c51f7f770a730083e459.jpg",
+            "wire": 46299,
+            "raw": 46299,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-717867087a52bb1024ad.jpg",
+            "wire": 138844,
+            "raw": 138844,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-21233c3cab3bb2df29db.jpg",
+            "wire": 288620,
+            "raw": 288620,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-f5d4d3981f295eb597b4.jpg",
+            "wire": 64216,
+            "raw": 64216,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-30aa14df97b6bce7a914.jpg",
+            "wire": 130217,
+            "raw": 130217,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-99d0665af72c64b77241.jpg",
+            "wire": 56261,
+            "raw": 56261,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-fedf2652cc3e3017a738.jpg",
+            "wire": 49178,
+            "raw": 49178,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-7eb96c13b0a85cace3ef.jpg",
+            "wire": 12972,
+            "raw": 12972,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-80cf7b781ea5073ceec7.png",
+            "wire": 343629,
+            "raw": 343629,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-5b018484f24be5d87d6a.png",
+            "wire": 1285289,
+            "raw": 1285289,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-54617ec83a66fab470bf.png",
+            "wire": 1498596,
+            "raw": 1498596,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-90380070a19fe65fb70b.png",
+            "wire": 366601,
+            "raw": 366601,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-3a469d9b5fdcc98cb303.png",
+            "wire": 238111,
+            "raw": 238111,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-cce15e83dc8718d2cdad.png",
+            "wire": 115993,
+            "raw": 115993,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2cbd25c0426020ca3d10.png",
+            "wire": 12419,
+            "raw": 12419,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-03917b5874e156f07eca.png",
+            "wire": 8724,
+            "raw": 8724,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 47095,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "noon",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 72,
+          "furnitureMeshes": 80,
+          "matchedVertices": 642012,
+          "decodedImages": 8,
+          "decodeCacheBytes": 42608640,
+          "updates": 1,
+          "reflectionBakes": 1,
+          "error": null,
+          "composeMs": 1516,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "reflectionTextureSize": [
+            256,
+            128
+          ],
+          "irradianceBits": 16,
+          "qualityProfile": "cycles-v1",
+          "atlasProfile": "desktop",
+          "reflectionBits": 8,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 2048,
+          "bounces": 4,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 33,
+          "bytes": 6222462,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/work/lighting-quality-20261203/baseline/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "c",
+      "mobile": false,
+      "scene": "orbit-night",
+      "cold": {
+        "bodyBytes": 7625425,
+        "sourceBytes": 11870574,
+        "requests": 53,
+        "resources": [
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/apartments/c/?decor=a&side=west&time=night&mode=orbit",
+            "wire": 45111,
+            "raw": 150337,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-environment-8abe1d1023c8b0a5d166.json",
+            "wire": 7300,
+            "raw": 35021,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/common-13f1cb42a998fdc775d8.js",
+            "wire": 98986,
+            "raw": 336558,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/plan-layout-c294bdfc8471855406c5.json",
+            "wire": 1803,
+            "raw": 5847,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/wall-junctions-eee62ea90405e723cb60.json",
+            "wire": 328,
+            "raw": 1545,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/apartment-db695c0aeac2928a80b5.json",
+            "wire": 779,
+            "raw": 1459,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/static-lighting-a65fc7d044557717f8ae.json",
+            "wire": 8413,
+            "raw": 54338,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/east-solar-63b1c49a6efeabcaae00.json",
+            "wire": 1738,
+            "raw": 6293,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/baked-lighting-23b2668298a27fba347f.json",
+            "wire": 5406,
+            "raw": 18910,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-console-high-4479d29d03318901e0da.bin",
+            "wire": 31541,
+            "raw": 31541,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-coffee-high-a7137012b58680453751.bin",
+            "wire": 22094,
+            "raw": 22094,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-sofa-high-66707e842af75d29f315.bin",
+            "wire": 421439,
+            "raw": 421439,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-dining-table-high-8113831101a5fd6f8b09.bin",
+            "wire": 21300,
+            "raw": 21300,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-chair-high-8807c9141cbddf89d1ea.bin",
+            "wire": 78983,
+            "raw": 78983,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-bed-high-f3c720016a55e7e49c82.bin",
+            "wire": 116753,
+            "raw": 116753,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/furniture-c-high-7cf5c4170880008aaaf9.json",
+            "wire": 141849,
+            "raw": 3485247,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-bed-high-66dcd95f4a03eddd6f4c.bin",
+            "wire": 117576,
+            "raw": 117576,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-wardrobe-high-d717ed97ef80fbb6001a.bin",
+            "wire": 34645,
+            "raw": 34645,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-wardrobe-high-fc90b50b4524784cd444.bin",
+            "wire": 31729,
+            "raw": 31729,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-fridge-high-bfac03c7aa9b1534c170.bin",
+            "wire": 35647,
+            "raw": 35647,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-east-high-ab7fab4cf1500f046819.bin",
+            "wire": 135203,
+            "raw": 135203,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-north-high-f65451500b186aed6031.bin",
+            "wire": 189571,
+            "raw": 189571,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-vanity-high-c8f961682a3c313a79d8.bin",
+            "wire": 78904,
+            "raw": 78904,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-toilet-high-bcaf832a855d05448676.bin",
+            "wire": 85279,
+            "raw": 85279,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-shower-high-30b49a6c10bca34cb778.bin",
+            "wire": 99553,
+            "raw": 99553,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-laundry-stack-high-f2e61c9fca5c88fcec19.bin",
+            "wire": 93463,
+            "raw": 93463,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-balcony-vanity-high-0789cc4cd6289bfeda8e.bin",
+            "wire": 87937,
+            "raw": 87937,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-340430ac90d61e6cc9d2.jpg",
+            "wire": 173206,
+            "raw": 173206,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-8cc38aab6ecbc51aa995.jpg",
+            "wire": 159674,
+            "raw": 159674,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-bd53520796bcf3136e39.jpg",
+            "wire": 175898,
+            "raw": 175898,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-e5966e9224534171c842.jpg",
+            "wire": 100367,
+            "raw": 100367,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2ff190b4d47e4672281a.jpg",
+            "wire": 279062,
+            "raw": 279062,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-c51f7f770a730083e459.jpg",
+            "wire": 46299,
+            "raw": 46299,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-717867087a52bb1024ad.jpg",
+            "wire": 138844,
+            "raw": 138844,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-21233c3cab3bb2df29db.jpg",
+            "wire": 288620,
+            "raw": 288620,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-f5d4d3981f295eb597b4.jpg",
+            "wire": 64216,
+            "raw": 64216,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-30aa14df97b6bce7a914.jpg",
+            "wire": 130217,
+            "raw": 130217,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-99d0665af72c64b77241.jpg",
+            "wire": 56261,
+            "raw": 56261,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-fedf2652cc3e3017a738.jpg",
+            "wire": 49178,
+            "raw": 49178,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-7eb96c13b0a85cace3ef.jpg",
+            "wire": 12972,
+            "raw": 12972,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-1bdbd8d440e71f93c5ae.png",
+            "wire": 1175485,
+            "raw": 1175485,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-26f766a15c165eac7057.png",
+            "wire": 269363,
+            "raw": 269363,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2d2bd745f6c28446b23b.png",
+            "wire": 1393637,
+            "raw": 1393637,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-34c0fa7699ceeecca847.png",
+            "wire": 364890,
+            "raw": 364890,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-4dbfdeb0a31840e770a4.png",
+            "wire": 118238,
+            "raw": 118238,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-e280ffeb0f0793f5a413.png",
+            "wire": 480590,
+            "raw": 480590,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 46796,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "night",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 53,
+          "furnitureMeshes": 72,
+          "matchedVertices": 652884,
+          "decodedImages": 6,
+          "decodeCacheBytes": 41859072,
+          "updates": 1,
+          "reflectionBakes": 0,
+          "error": null,
+          "composeMs": 549.8999999910593,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "irradianceBits": 16,
+          "qualityProfile": "cycles-v1",
+          "atlasProfile": "desktop",
+          "reflectionBits": 8,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 2048,
+          "bounces": 4,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 32,
+          "bytes": 6238968,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/work/lighting-quality-20261203/baseline/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "c",
+      "mobile": false,
+      "scene": "walk-noon",
+      "cold": {
+        "bodyBytes": 6744980,
+        "sourceBytes": 10990129,
+        "requests": 55,
+        "resources": [
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/apartments/c/?decor=a&side=west&time=noon&mode=walk&lights=0",
+            "wire": 45111,
+            "raw": 150337,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-environment-8abe1d1023c8b0a5d166.json",
+            "wire": 7300,
+            "raw": 35021,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/common-13f1cb42a998fdc775d8.js",
+            "wire": 98986,
+            "raw": 336558,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/wall-junctions-eee62ea90405e723cb60.json",
+            "wire": 328,
+            "raw": 1545,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/plan-layout-c294bdfc8471855406c5.json",
+            "wire": 1803,
+            "raw": 5847,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/static-lighting-a65fc7d044557717f8ae.json",
+            "wire": 8413,
+            "raw": 54338,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/apartment-db695c0aeac2928a80b5.json",
+            "wire": 779,
+            "raw": 1459,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/east-solar-63b1c49a6efeabcaae00.json",
+            "wire": 1738,
+            "raw": 6293,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/baked-lighting-23b2668298a27fba347f.json",
+            "wire": 5406,
+            "raw": 18910,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-console-high-4479d29d03318901e0da.bin",
+            "wire": 31541,
+            "raw": 31541,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-coffee-high-a7137012b58680453751.bin",
+            "wire": 22094,
+            "raw": 22094,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-sofa-high-66707e842af75d29f315.bin",
+            "wire": 421439,
+            "raw": 421439,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-dining-table-high-8113831101a5fd6f8b09.bin",
+            "wire": 21300,
+            "raw": 21300,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-chair-high-8807c9141cbddf89d1ea.bin",
+            "wire": 78983,
+            "raw": 78983,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/furniture-c-high-7cf5c4170880008aaaf9.json",
+            "wire": 141849,
+            "raw": 3485247,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-bed-high-f3c720016a55e7e49c82.bin",
+            "wire": 116753,
+            "raw": 116753,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-bed-high-66dcd95f4a03eddd6f4c.bin",
+            "wire": 117576,
+            "raw": 117576,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-wardrobe-high-d717ed97ef80fbb6001a.bin",
+            "wire": 34645,
+            "raw": 34645,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-wardrobe-high-fc90b50b4524784cd444.bin",
+            "wire": 31729,
+            "raw": 31729,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-fridge-high-bfac03c7aa9b1534c170.bin",
+            "wire": 35647,
+            "raw": 35647,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-east-high-ab7fab4cf1500f046819.bin",
+            "wire": 135203,
+            "raw": 135203,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-north-high-f65451500b186aed6031.bin",
+            "wire": 189571,
+            "raw": 189571,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-vanity-high-c8f961682a3c313a79d8.bin",
+            "wire": 78904,
+            "raw": 78904,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-toilet-high-bcaf832a855d05448676.bin",
+            "wire": 85279,
+            "raw": 85279,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-shower-high-30b49a6c10bca34cb778.bin",
+            "wire": 99553,
+            "raw": 99553,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-laundry-stack-high-f2e61c9fca5c88fcec19.bin",
+            "wire": 93463,
+            "raw": 93463,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-balcony-vanity-high-0789cc4cd6289bfeda8e.bin",
+            "wire": 87937,
+            "raw": 87937,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-340430ac90d61e6cc9d2.jpg",
+            "wire": 173206,
+            "raw": 173206,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-bd53520796bcf3136e39.jpg",
+            "wire": 175898,
+            "raw": 175898,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-8cc38aab6ecbc51aa995.jpg",
+            "wire": 159674,
+            "raw": 159674,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2ff190b4d47e4672281a.jpg",
+            "wire": 279062,
+            "raw": 279062,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-e5966e9224534171c842.jpg",
+            "wire": 100367,
+            "raw": 100367,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-c51f7f770a730083e459.jpg",
+            "wire": 46299,
+            "raw": 46299,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-717867087a52bb1024ad.jpg",
+            "wire": 138844,
+            "raw": 138844,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-21233c3cab3bb2df29db.jpg",
+            "wire": 288620,
+            "raw": 288620,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-f5d4d3981f295eb597b4.jpg",
+            "wire": 64216,
+            "raw": 64216,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-30aa14df97b6bce7a914.jpg",
+            "wire": 130217,
+            "raw": 130217,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-99d0665af72c64b77241.jpg",
+            "wire": 56261,
+            "raw": 56261,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-fedf2652cc3e3017a738.jpg",
+            "wire": 49178,
+            "raw": 49178,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-7eb96c13b0a85cace3ef.jpg",
+            "wire": 12972,
+            "raw": 12972,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-1bdbd8d440e71f93c5ae.png",
+            "wire": 1175485,
+            "raw": 1175485,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-26f766a15c165eac7057.png",
+            "wire": 269363,
+            "raw": 269363,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-104b5bac01fd97a3a7c9.png",
+            "wire": 822903,
+            "raw": 822903,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-34c0fa7699ceeecca847.png",
+            "wire": 364890,
+            "raw": 364890,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-fade872cd52702b97fb7.png",
+            "wire": 158839,
+            "raw": 158839,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-4dbfdeb0a31840e770a4.png",
+            "wire": 118238,
+            "raw": 118238,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-f5aadf2ed5022ed11a50.png",
+            "wire": 9678,
+            "raw": 9678,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-757d9c091c5d11ec21b3.png",
+            "wire": 2362,
+            "raw": 2362,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 46796,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "noon",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 53,
+          "furnitureMeshes": 72,
+          "matchedVertices": 652884,
+          "decodedImages": 8,
+          "decodeCacheBytes": 42645504,
+          "updates": 1,
+          "reflectionBakes": 1,
+          "error": null,
+          "composeMs": 1200.2999999970198,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "reflectionTextureSize": [
+            256,
+            128
+          ],
+          "irradianceBits": 16,
+          "qualityProfile": "cycles-v1",
+          "atlasProfile": "desktop",
+          "reflectionBits": 8,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 2048,
+          "bounces": 4,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 32,
+          "bytes": 6238968,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/work/lighting-quality-20261203/baseline/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "a",
+      "mobile": true,
+      "scene": "orbit-night",
+      "cold": {
+        "bodyBytes": 6725660,
+        "sourceBytes": 11022480,
+        "requests": 56,
+        "resources": [
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/?decor=a&side=west&time=night&mode=orbit",
+            "wire": 52315,
+            "raw": 186807,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-environment-83f469459309c25d3754.json",
+            "wire": 7256,
+            "raw": 34773,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/common-13f1cb42a998fdc775d8.js",
+            "wire": 98986,
+            "raw": 336558,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/plan-layout-1109cf0364a7ff1226cb.json",
+            "wire": 2621,
+            "raw": 7047,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/wall-junctions-3224e0f1bb0857998342.json",
+            "wire": 360,
+            "raw": 1399,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/static-lighting-0466660de3618b40f120.json",
+            "wire": 10240,
+            "raw": 66851,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/apartment-74234e98afe7498fb5da.json",
+            "wire": 24,
+            "raw": 4,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/east-solar-42556b4360157b56aa0f.json",
+            "wire": 3961,
+            "raw": 11876,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/baked-lighting-8b36e6fb2bc33e2226ac.json",
+            "wire": 7048,
+            "raw": 25176,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-coffee-mobile-8bed06bb3934d98da9bc.bin",
+            "wire": 16565,
+            "raw": 16565,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-console-mobile-5c78facaec6bd295db2f.bin",
+            "wire": 26040,
+            "raw": 26040,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-sofa-mobile-71298d457326d68cb40c.bin",
+            "wire": 226170,
+            "raw": 226170,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-dining-table-mobile-2dde9156d87174393454.bin",
+            "wire": 13084,
+            "raw": 13084,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-chair-mobile-07f845c760a40a7fcb74.bin",
+            "wire": 53804,
+            "raw": 53804,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-pendant-mobile-81b2aa1697248f95b583.bin",
+            "wire": 23037,
+            "raw": 23037,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-bed-mobile-9cc1b1a1c7f35c4a1b79.bin",
+            "wire": 86625,
+            "raw": 86625,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-wardrobe-mobile-4c8dfb957cfed98c170d.bin",
+            "wire": 34535,
+            "raw": 34535,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-bed-mobile-3f4345602851c9bca60e.bin",
+            "wire": 86666,
+            "raw": 86666,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-wardrobe-mobile-8acd7581babd72ba80bd.bin",
+            "wire": 31632,
+            "raw": 31632,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-sideboard-mobile-131d5ba809b7e72c5497.bin",
+            "wire": 26140,
+            "raw": 26140,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/furniture-a-mobile-accaa8c14a29ca506ed7.json",
+            "wire": 180984,
+            "raw": 3528817,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-fridge-mobile-ac9c10075853bde48a39.bin",
+            "wire": 33776,
+            "raw": 33776,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-east-mobile-c9b2d321514740936557.bin",
+            "wire": 135087,
+            "raw": 135087,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-study-desk-mobile-59235c981428685cdd61.bin",
+            "wire": 13648,
+            "raw": 13648,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-north-mobile-8f84d9de51705749a54f.bin",
+            "wire": 184532,
+            "raw": 184532,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-vanity-mobile-57ffe385088b28001b0d.bin",
+            "wire": 72873,
+            "raw": 72873,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-toilet-mobile-e0a1d27cf81ed8162dd9.bin",
+            "wire": 77958,
+            "raw": 77958,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-shower-mobile-148b3157fbfcf601d3c1.bin",
+            "wire": 89977,
+            "raw": 89977,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-laundry-stack-mobile-1114fe24c3c7c2b09996.bin",
+            "wire": 77422,
+            "raw": 77422,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-balcony-vanity-mobile-250583498a762efb759b.bin",
+            "wire": 84666,
+            "raw": 84666,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-4425a9d334d42e52f4b8.jpg",
+            "wire": 41968,
+            "raw": 41968,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-9f4ac373fc54e6c6e768.jpg",
+            "wire": 25686,
+            "raw": 25686,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-e8fcb59685e0f0f3af1c.jpg",
+            "wire": 40378,
+            "raw": 40378,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-a43c5c2401f3a9b0c199.jpg",
+            "wire": 65462,
+            "raw": 65462,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-9764bf43979a82a07944.jpg",
+            "wire": 23882,
+            "raw": 23882,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-b8aaa2871fb7a43f5bfc.jpg",
+            "wire": 10851,
+            "raw": 10851,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2222c69ceaf1dfcd1086.jpg",
+            "wire": 55273,
+            "raw": 55273,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-b8c3c753fc7fc0adf86b.jpg",
+            "wire": 108764,
+            "raw": 108764,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-aaf4b4e2c0d19c68a47e.jpg",
+            "wire": 25516,
+            "raw": 25516,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-72a8ed6d1f9bacaf85fa.jpg",
+            "wire": 52936,
+            "raw": 52936,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2713a64244327e2ba67b.jpg",
+            "wire": 17298,
+            "raw": 17298,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-6cd686531890c3977a37.jpg",
+            "wire": 15047,
+            "raw": 15047,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-19362e4321829b5cf186.jpg",
+            "wire": 4463,
+            "raw": 4463,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-fd7f7f54506199907062.png",
+            "wire": 1352986,
+            "raw": 1352986,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-fd1bac9a66782441d98f.png",
+            "wire": 316834,
+            "raw": 316834,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-a75c448734c133e69e1d.png",
+            "wire": 1536547,
+            "raw": 1536547,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-8f72729dfa457f688354.png",
+            "wire": 432027,
+            "raw": 432027,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-1a33963dbd1f7ccdbcc8.png",
+            "wire": 133658,
+            "raw": 133658,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-f3c6ef4a45babfcc5a1b.png",
+            "wire": 552974,
+            "raw": 552974,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 54000,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "night",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 73,
+          "furnitureMeshes": 136,
+          "matchedVertices": 660546,
+          "decodedImages": 6,
+          "decodeCacheBytes": 42430464,
+          "updates": 1,
+          "reflectionBakes": 0,
+          "error": null,
+          "composeMs": 542.5,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "irradianceBits": 16,
+          "qualityProfile": "cycles-v1",
+          "atlasProfile": "desktop",
+          "reflectionBits": 8,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 2048,
+          "bounces": 4,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 35,
+          "bytes": 6018871,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/work/lighting-quality-20261203/baseline/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "a",
+      "mobile": true,
+      "scene": "walk-noon",
+      "cold": {
+        "bodyBytes": 5592450,
+        "sourceBytes": 9889270,
+        "requests": 58,
+        "resources": [
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/?decor=a&side=west&time=noon&mode=walk&lights=0",
+            "wire": 52315,
+            "raw": 186807,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-environment-83f469459309c25d3754.json",
+            "wire": 7256,
+            "raw": 34773,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/common-13f1cb42a998fdc775d8.js",
+            "wire": 98986,
+            "raw": 336558,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/plan-layout-1109cf0364a7ff1226cb.json",
+            "wire": 2621,
+            "raw": 7047,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/wall-junctions-3224e0f1bb0857998342.json",
+            "wire": 360,
+            "raw": 1399,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/static-lighting-0466660de3618b40f120.json",
+            "wire": 10240,
+            "raw": 66851,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/apartment-74234e98afe7498fb5da.json",
+            "wire": 24,
+            "raw": 4,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/east-solar-42556b4360157b56aa0f.json",
+            "wire": 3961,
+            "raw": 11876,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/baked-lighting-8b36e6fb2bc33e2226ac.json",
+            "wire": 7048,
+            "raw": 25176,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-console-mobile-5c78facaec6bd295db2f.bin",
+            "wire": 26040,
+            "raw": 26040,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-sofa-mobile-71298d457326d68cb40c.bin",
+            "wire": 226170,
+            "raw": 226170,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-coffee-mobile-8bed06bb3934d98da9bc.bin",
+            "wire": 16565,
+            "raw": 16565,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-dining-table-mobile-2dde9156d87174393454.bin",
+            "wire": 13084,
+            "raw": 13084,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-chair-mobile-07f845c760a40a7fcb74.bin",
+            "wire": 53804,
+            "raw": 53804,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-pendant-mobile-81b2aa1697248f95b583.bin",
+            "wire": 23037,
+            "raw": 23037,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-bed-mobile-9cc1b1a1c7f35c4a1b79.bin",
+            "wire": 86625,
+            "raw": 86625,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-bed-mobile-3f4345602851c9bca60e.bin",
+            "wire": 86666,
+            "raw": 86666,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-wardrobe-mobile-4c8dfb957cfed98c170d.bin",
+            "wire": 34535,
+            "raw": 34535,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-wardrobe-mobile-8acd7581babd72ba80bd.bin",
+            "wire": 31632,
+            "raw": 31632,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-sideboard-mobile-131d5ba809b7e72c5497.bin",
+            "wire": 26140,
+            "raw": 26140,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-fridge-mobile-ac9c10075853bde48a39.bin",
+            "wire": 33776,
+            "raw": 33776,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-east-mobile-c9b2d321514740936557.bin",
+            "wire": 135087,
+            "raw": 135087,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-north-mobile-8f84d9de51705749a54f.bin",
+            "wire": 184532,
+            "raw": 184532,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-study-desk-mobile-59235c981428685cdd61.bin",
+            "wire": 13648,
+            "raw": 13648,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/furniture-a-mobile-accaa8c14a29ca506ed7.json",
+            "wire": 180984,
+            "raw": 3528817,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-vanity-mobile-57ffe385088b28001b0d.bin",
+            "wire": 72873,
+            "raw": 72873,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-toilet-mobile-e0a1d27cf81ed8162dd9.bin",
+            "wire": 77958,
+            "raw": 77958,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-shower-mobile-148b3157fbfcf601d3c1.bin",
+            "wire": 89977,
+            "raw": 89977,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-laundry-stack-mobile-1114fe24c3c7c2b09996.bin",
+            "wire": 77422,
+            "raw": 77422,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-balcony-vanity-mobile-250583498a762efb759b.bin",
+            "wire": 84666,
+            "raw": 84666,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-4425a9d334d42e52f4b8.jpg",
+            "wire": 41968,
+            "raw": 41968,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-9f4ac373fc54e6c6e768.jpg",
+            "wire": 25686,
+            "raw": 25686,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-e8fcb59685e0f0f3af1c.jpg",
+            "wire": 40378,
+            "raw": 40378,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-a43c5c2401f3a9b0c199.jpg",
+            "wire": 65462,
+            "raw": 65462,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-9764bf43979a82a07944.jpg",
+            "wire": 23882,
+            "raw": 23882,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-b8aaa2871fb7a43f5bfc.jpg",
+            "wire": 10851,
+            "raw": 10851,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2222c69ceaf1dfcd1086.jpg",
+            "wire": 55273,
+            "raw": 55273,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-b8c3c753fc7fc0adf86b.jpg",
+            "wire": 108764,
+            "raw": 108764,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-aaf4b4e2c0d19c68a47e.jpg",
+            "wire": 25516,
+            "raw": 25516,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-72a8ed6d1f9bacaf85fa.jpg",
+            "wire": 52936,
+            "raw": 52936,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2713a64244327e2ba67b.jpg",
+            "wire": 17298,
+            "raw": 17298,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-6cd686531890c3977a37.jpg",
+            "wire": 15047,
+            "raw": 15047,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-19362e4321829b5cf186.jpg",
+            "wire": 4463,
+            "raw": 4463,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-fd7f7f54506199907062.png",
+            "wire": 1352986,
+            "raw": 1352986,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-fd1bac9a66782441d98f.png",
+            "wire": 316834,
+            "raw": 316834,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-936710699c90123e8137.png",
+            "wire": 781342,
+            "raw": 781342,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-1a33963dbd1f7ccdbcc8.png",
+            "wire": 133658,
+            "raw": 133658,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-fceba1673aee18e5515d.png",
+            "wire": 156910,
+            "raw": 156910,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-8f72729dfa457f688354.png",
+            "wire": 432027,
+            "raw": 432027,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-ebd7017cac53a8f90103.png",
+            "wire": 1610,
+            "raw": 1610,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-277168739200241a9597.png",
+            "wire": 16449,
+            "raw": 16449,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 54000,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "noon",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 73,
+          "furnitureMeshes": 136,
+          "matchedVertices": 660546,
+          "decodedImages": 8,
+          "decodeCacheBytes": 43216896,
+          "updates": 1,
+          "reflectionBakes": 1,
+          "error": null,
+          "composeMs": 999.9000000059605,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "reflectionTextureSize": [
+            256,
+            128
+          ],
+          "irradianceBits": 16,
+          "qualityProfile": "cycles-v1",
+          "atlasProfile": "desktop",
+          "reflectionBits": 8,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 2048,
+          "bounces": 4,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 35,
+          "bytes": 6018871,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/work/lighting-quality-20261203/baseline/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "b",
+      "mobile": true,
+      "scene": "orbit-night",
+      "cold": {
+        "bodyBytes": 6705380,
+        "sourceBytes": 10177778,
+        "requests": 54,
+        "resources": [
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/apartments/b/?decor=a&side=west&time=night&mode=orbit",
+            "wire": 45410,
+            "raw": 152658,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-environment-a1ddce16ac516a9dea6c.json",
+            "wire": 7283,
+            "raw": 35354,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/common-13f1cb42a998fdc775d8.js",
+            "wire": 98986,
+            "raw": 336558,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/plan-layout-50b9b5d8a2b382153a8f.json",
+            "wire": 2106,
+            "raw": 7477,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/wall-junctions-bd921437270b5e9f501b.json",
+            "wire": 368,
+            "raw": 1834,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/static-lighting-609f5ebe42eb58a4cb78.json",
+            "wire": 10634,
+            "raw": 70796,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/apartment-6dc8a7fe389c77c8207f.json",
+            "wire": 889,
+            "raw": 1802,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/east-solar-d208f6972da78f32dd62.json",
+            "wire": 2233,
+            "raw": 8541,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/baked-lighting-dd2a80c993eae423e672.json",
+            "wire": 6746,
+            "raw": 25056,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-console-mobile-5c78facaec6bd295db2f.bin",
+            "wire": 26040,
+            "raw": 26040,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-coffee-mobile-8bed06bb3934d98da9bc.bin",
+            "wire": 16565,
+            "raw": 16565,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-sofa-mobile-71298d457326d68cb40c.bin",
+            "wire": 226170,
+            "raw": 226170,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-dining-table-mobile-2dde9156d87174393454.bin",
+            "wire": 13084,
+            "raw": 13084,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-chair-mobile-07f845c760a40a7fcb74.bin",
+            "wire": 53804,
+            "raw": 53804,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-bed-mobile-9cc1b1a1c7f35c4a1b79.bin",
+            "wire": 86625,
+            "raw": 86625,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-bed-mobile-3f4345602851c9bca60e.bin",
+            "wire": 86666,
+            "raw": 86666,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-wardrobe-mobile-4c8dfb957cfed98c170d.bin",
+            "wire": 34535,
+            "raw": 34535,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-wardrobe-mobile-8acd7581babd72ba80bd.bin",
+            "wire": 31632,
+            "raw": 31632,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-fridge-mobile-ac9c10075853bde48a39.bin",
+            "wire": 33776,
+            "raw": 33776,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-east-mobile-c9b2d321514740936557.bin",
+            "wire": 135087,
+            "raw": 135087,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-north-mobile-8f84d9de51705749a54f.bin",
+            "wire": 184532,
+            "raw": 184532,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/furniture-b-mobile-0f2a8716cbee7fd016e7.json",
+            "wire": 152861,
+            "raw": 2698531,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-study-desk-mobile-59235c981428685cdd61.bin",
+            "wire": 13648,
+            "raw": 13648,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-vanity-mobile-57ffe385088b28001b0d.bin",
+            "wire": 72873,
+            "raw": 72873,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-toilet-mobile-e0a1d27cf81ed8162dd9.bin",
+            "wire": 77958,
+            "raw": 77958,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-shower-mobile-148b3157fbfcf601d3c1.bin",
+            "wire": 89977,
+            "raw": 89977,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-laundry-stack-mobile-1114fe24c3c7c2b09996.bin",
+            "wire": 77422,
+            "raw": 77422,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-balcony-vanity-mobile-250583498a762efb759b.bin",
+            "wire": 84666,
+            "raw": 84666,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-4425a9d334d42e52f4b8.jpg",
+            "wire": 41968,
+            "raw": 41968,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-9f4ac373fc54e6c6e768.jpg",
+            "wire": 25686,
+            "raw": 25686,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-e8fcb59685e0f0f3af1c.jpg",
+            "wire": 40378,
+            "raw": 40378,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-a43c5c2401f3a9b0c199.jpg",
+            "wire": 65462,
+            "raw": 65462,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-9764bf43979a82a07944.jpg",
+            "wire": 23882,
+            "raw": 23882,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-b8aaa2871fb7a43f5bfc.jpg",
+            "wire": 10851,
+            "raw": 10851,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2222c69ceaf1dfcd1086.jpg",
+            "wire": 55273,
+            "raw": 55273,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-b8c3c753fc7fc0adf86b.jpg",
+            "wire": 108764,
+            "raw": 108764,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-aaf4b4e2c0d19c68a47e.jpg",
+            "wire": 25516,
+            "raw": 25516,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2713a64244327e2ba67b.jpg",
+            "wire": 17298,
+            "raw": 17298,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-72a8ed6d1f9bacaf85fa.jpg",
+            "wire": 52936,
+            "raw": 52936,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-6cd686531890c3977a37.jpg",
+            "wire": 15047,
+            "raw": 15047,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-19362e4321829b5cf186.jpg",
+            "wire": 4463,
+            "raw": 4463,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-80cf7b781ea5073ceec7.png",
+            "wire": 343629,
+            "raw": 343629,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-54617ec83a66fab470bf.png",
+            "wire": 1498596,
+            "raw": 1498596,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-f16fbb6bdaea270dfc71.png",
+            "wire": 1778293,
+            "raw": 1778293,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-acfe98cc69446c3d24d6.png",
+            "wire": 293354,
+            "raw": 293354,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-3b8185d40bffcd0b05c6.png",
+            "wire": 92829,
+            "raw": 92829,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-cfd466fcbe83e6ec852e.png",
+            "wire": 383501,
+            "raw": 383501,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 47095,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "night",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 72,
+          "furnitureMeshes": 80,
+          "matchedVertices": 505314,
+          "decodedImages": 6,
+          "decodeCacheBytes": 40992768,
+          "updates": 1,
+          "reflectionBakes": 0,
+          "error": null,
+          "composeMs": 499.79999999701977,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "irradianceBits": 16,
+          "qualityProfile": "cycles-v1",
+          "atlasProfile": "desktop",
+          "reflectionBits": 8,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 2048,
+          "bounces": 4,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 33,
+          "bytes": 5143142,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/work/lighting-quality-20261203/baseline/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "b",
+      "mobile": true,
+      "scene": "walk-noon",
+      "cold": {
+        "bodyBytes": 6030449,
+        "sourceBytes": 9502847,
+        "requests": 56,
+        "resources": [
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/apartments/b/?decor=a&side=west&time=noon&mode=walk&lights=0",
+            "wire": 45410,
+            "raw": 152658,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-environment-a1ddce16ac516a9dea6c.json",
+            "wire": 7283,
+            "raw": 35354,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/common-13f1cb42a998fdc775d8.js",
+            "wire": 98986,
+            "raw": 336558,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/plan-layout-50b9b5d8a2b382153a8f.json",
+            "wire": 2106,
+            "raw": 7477,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/wall-junctions-bd921437270b5e9f501b.json",
+            "wire": 368,
+            "raw": 1834,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/static-lighting-609f5ebe42eb58a4cb78.json",
+            "wire": 10634,
+            "raw": 70796,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/apartment-6dc8a7fe389c77c8207f.json",
+            "wire": 889,
+            "raw": 1802,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/east-solar-d208f6972da78f32dd62.json",
+            "wire": 2233,
+            "raw": 8541,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/baked-lighting-dd2a80c993eae423e672.json",
+            "wire": 6746,
+            "raw": 25056,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-coffee-mobile-8bed06bb3934d98da9bc.bin",
+            "wire": 16565,
+            "raw": 16565,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-console-mobile-5c78facaec6bd295db2f.bin",
+            "wire": 26040,
+            "raw": 26040,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-sofa-mobile-71298d457326d68cb40c.bin",
+            "wire": 226170,
+            "raw": 226170,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-dining-table-mobile-2dde9156d87174393454.bin",
+            "wire": 13084,
+            "raw": 13084,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-chair-mobile-07f845c760a40a7fcb74.bin",
+            "wire": 53804,
+            "raw": 53804,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-bed-mobile-9cc1b1a1c7f35c4a1b79.bin",
+            "wire": 86625,
+            "raw": 86625,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-bed-mobile-3f4345602851c9bca60e.bin",
+            "wire": 86666,
+            "raw": 86666,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-wardrobe-mobile-4c8dfb957cfed98c170d.bin",
+            "wire": 34535,
+            "raw": 34535,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-wardrobe-mobile-8acd7581babd72ba80bd.bin",
+            "wire": 31632,
+            "raw": 31632,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-fridge-mobile-ac9c10075853bde48a39.bin",
+            "wire": 33776,
+            "raw": 33776,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-east-mobile-c9b2d321514740936557.bin",
+            "wire": 135087,
+            "raw": 135087,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/furniture-b-mobile-0f2a8716cbee7fd016e7.json",
+            "wire": 152861,
+            "raw": 2698531,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-north-mobile-8f84d9de51705749a54f.bin",
+            "wire": 184532,
+            "raw": 184532,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-study-desk-mobile-59235c981428685cdd61.bin",
+            "wire": 13648,
+            "raw": 13648,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-vanity-mobile-57ffe385088b28001b0d.bin",
+            "wire": 72873,
+            "raw": 72873,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-toilet-mobile-e0a1d27cf81ed8162dd9.bin",
+            "wire": 77958,
+            "raw": 77958,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-shower-mobile-148b3157fbfcf601d3c1.bin",
+            "wire": 89977,
+            "raw": 89977,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-laundry-stack-mobile-1114fe24c3c7c2b09996.bin",
+            "wire": 77422,
+            "raw": 77422,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-balcony-vanity-mobile-250583498a762efb759b.bin",
+            "wire": 84666,
+            "raw": 84666,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-4425a9d334d42e52f4b8.jpg",
+            "wire": 41968,
+            "raw": 41968,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-9f4ac373fc54e6c6e768.jpg",
+            "wire": 25686,
+            "raw": 25686,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-e8fcb59685e0f0f3af1c.jpg",
+            "wire": 40378,
+            "raw": 40378,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-a43c5c2401f3a9b0c199.jpg",
+            "wire": 65462,
+            "raw": 65462,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-9764bf43979a82a07944.jpg",
+            "wire": 23882,
+            "raw": 23882,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-b8aaa2871fb7a43f5bfc.jpg",
+            "wire": 10851,
+            "raw": 10851,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2222c69ceaf1dfcd1086.jpg",
+            "wire": 55273,
+            "raw": 55273,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-b8c3c753fc7fc0adf86b.jpg",
+            "wire": 108764,
+            "raw": 108764,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-aaf4b4e2c0d19c68a47e.jpg",
+            "wire": 25516,
+            "raw": 25516,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-72a8ed6d1f9bacaf85fa.jpg",
+            "wire": 52936,
+            "raw": 52936,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2713a64244327e2ba67b.jpg",
+            "wire": 17298,
+            "raw": 17298,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-6cd686531890c3977a37.jpg",
+            "wire": 15047,
+            "raw": 15047,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-19362e4321829b5cf186.jpg",
+            "wire": 4463,
+            "raw": 4463,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-80cf7b781ea5073ceec7.png",
+            "wire": 343629,
+            "raw": 343629,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-54617ec83a66fab470bf.png",
+            "wire": 1498596,
+            "raw": 1498596,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-5b018484f24be5d87d6a.png",
+            "wire": 1285289,
+            "raw": 1285289,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-acfe98cc69446c3d24d6.png",
+            "wire": 293354,
+            "raw": 293354,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-3b8185d40bffcd0b05c6.png",
+            "wire": 92829,
+            "raw": 92829,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-34e9eaaec805c558763b.png",
+            "wire": 180431,
+            "raw": 180431,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2cbd25c0426020ca3d10.png",
+            "wire": 12419,
+            "raw": 12419,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-03917b5874e156f07eca.png",
+            "wire": 8724,
+            "raw": 8724,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 47095,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "noon",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 72,
+          "furnitureMeshes": 80,
+          "matchedVertices": 505314,
+          "decodedImages": 8,
+          "decodeCacheBytes": 41779200,
+          "updates": 1,
+          "reflectionBakes": 1,
+          "error": null,
+          "composeMs": 747.2000000029802,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "reflectionTextureSize": [
+            256,
+            128
+          ],
+          "irradianceBits": 16,
+          "qualityProfile": "cycles-v1",
+          "atlasProfile": "desktop",
+          "reflectionBits": 8,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 2048,
+          "bounces": 4,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 33,
+          "bytes": 5143142,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/work/lighting-quality-20261203/baseline/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "c",
+      "mobile": true,
+      "scene": "orbit-night",
+      "cold": {
+        "bodyBytes": 5901823,
+        "sourceBytes": 9375759,
+        "requests": 53,
+        "resources": [
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/apartments/c/?decor=a&side=west&time=night&mode=orbit",
+            "wire": 45111,
+            "raw": 150337,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-environment-8abe1d1023c8b0a5d166.json",
+            "wire": 7300,
+            "raw": 35021,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/common-13f1cb42a998fdc775d8.js",
+            "wire": 98986,
+            "raw": 336558,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/plan-layout-c294bdfc8471855406c5.json",
+            "wire": 1803,
+            "raw": 5847,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/wall-junctions-eee62ea90405e723cb60.json",
+            "wire": 328,
+            "raw": 1545,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/static-lighting-a65fc7d044557717f8ae.json",
+            "wire": 8413,
+            "raw": 54338,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/apartment-db695c0aeac2928a80b5.json",
+            "wire": 779,
+            "raw": 1459,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/east-solar-63b1c49a6efeabcaae00.json",
+            "wire": 1738,
+            "raw": 6293,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/baked-lighting-23b2668298a27fba347f.json",
+            "wire": 5406,
+            "raw": 18910,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-coffee-mobile-8bed06bb3934d98da9bc.bin",
+            "wire": 16565,
+            "raw": 16565,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-console-mobile-5c78facaec6bd295db2f.bin",
+            "wire": 26040,
+            "raw": 26040,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-sofa-mobile-71298d457326d68cb40c.bin",
+            "wire": 226170,
+            "raw": 226170,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-dining-table-mobile-2dde9156d87174393454.bin",
+            "wire": 13084,
+            "raw": 13084,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-chair-mobile-07f845c760a40a7fcb74.bin",
+            "wire": 53804,
+            "raw": 53804,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-bed-mobile-9cc1b1a1c7f35c4a1b79.bin",
+            "wire": 86625,
+            "raw": 86625,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-bed-mobile-3f4345602851c9bca60e.bin",
+            "wire": 86666,
+            "raw": 86666,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-wardrobe-mobile-4c8dfb957cfed98c170d.bin",
+            "wire": 34535,
+            "raw": 34535,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-wardrobe-mobile-8acd7581babd72ba80bd.bin",
+            "wire": 31632,
+            "raw": 31632,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/furniture-c-mobile-b204851e7418fbfafae3.json",
+            "wire": 149916,
+            "raw": 2722101,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-fridge-mobile-ac9c10075853bde48a39.bin",
+            "wire": 33776,
+            "raw": 33776,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-east-mobile-c9b2d321514740936557.bin",
+            "wire": 135087,
+            "raw": 135087,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-north-mobile-8f84d9de51705749a54f.bin",
+            "wire": 184532,
+            "raw": 184532,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-vanity-mobile-57ffe385088b28001b0d.bin",
+            "wire": 72873,
+            "raw": 72873,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-toilet-mobile-e0a1d27cf81ed8162dd9.bin",
+            "wire": 77958,
+            "raw": 77958,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-shower-mobile-148b3157fbfcf601d3c1.bin",
+            "wire": 89977,
+            "raw": 89977,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-laundry-stack-mobile-1114fe24c3c7c2b09996.bin",
+            "wire": 77422,
+            "raw": 77422,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-balcony-vanity-mobile-250583498a762efb759b.bin",
+            "wire": 84666,
+            "raw": 84666,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-4425a9d334d42e52f4b8.jpg",
+            "wire": 41968,
+            "raw": 41968,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-a43c5c2401f3a9b0c199.jpg",
+            "wire": 65462,
+            "raw": 65462,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-9f4ac373fc54e6c6e768.jpg",
+            "wire": 25686,
+            "raw": 25686,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-e8fcb59685e0f0f3af1c.jpg",
+            "wire": 40378,
+            "raw": 40378,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-9764bf43979a82a07944.jpg",
+            "wire": 23882,
+            "raw": 23882,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-b8aaa2871fb7a43f5bfc.jpg",
+            "wire": 10851,
+            "raw": 10851,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2222c69ceaf1dfcd1086.jpg",
+            "wire": 55273,
+            "raw": 55273,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-b8c3c753fc7fc0adf86b.jpg",
+            "wire": 108764,
+            "raw": 108764,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-aaf4b4e2c0d19c68a47e.jpg",
+            "wire": 25516,
+            "raw": 25516,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-72a8ed6d1f9bacaf85fa.jpg",
+            "wire": 52936,
+            "raw": 52936,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2713a64244327e2ba67b.jpg",
+            "wire": 17298,
+            "raw": 17298,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-6cd686531890c3977a37.jpg",
+            "wire": 15047,
+            "raw": 15047,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-19362e4321829b5cf186.jpg",
+            "wire": 4463,
+            "raw": 4463,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-1bdbd8d440e71f93c5ae.png",
+            "wire": 1175485,
+            "raw": 1175485,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-26f766a15c165eac7057.png",
+            "wire": 269363,
+            "raw": 269363,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2d2bd745f6c28446b23b.png",
+            "wire": 1393637,
+            "raw": 1393637,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-86182c56e18b02c728eb.png",
+            "wire": 290156,
+            "raw": 290156,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-dd3c487cd3a611487488.png",
+            "wire": 93507,
+            "raw": 93507,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-9fd4b07e73d7ec7870aa.png",
+            "wire": 385881,
+            "raw": 385881,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 46796,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "night",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 53,
+          "furnitureMeshes": 72,
+          "matchedVertices": 509796,
+          "decodedImages": 6,
+          "decodeCacheBytes": 40992768,
+          "updates": 1,
+          "reflectionBakes": 0,
+          "error": null,
+          "composeMs": 479,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "irradianceBits": 16,
+          "qualityProfile": "cycles-v1",
+          "atlasProfile": "desktop",
+          "reflectionBits": 8,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 2048,
+          "bounces": 4,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 32,
+          "bytes": 5125617,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/work/lighting-quality-20261203/baseline/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    },
+    {
+      "family": "c",
+      "mobile": true,
+      "scene": "walk-noon",
+      "cold": {
+        "bodyBytes": 5085639,
+        "sourceBytes": 8559575,
+        "requests": 55,
+        "resources": [
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/apartments/c/?decor=a&side=west&time=noon&mode=walk&lights=0",
+            "wire": 45111,
+            "raw": 150337,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/resource-sw.js",
+            "wire": 1685,
+            "raw": 4252,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-d84c988540bb2c4ad6ef.json",
+            "wire": 798,
+            "raw": 1606,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/building-profile-891f4d00756fd1e8e216.json",
+            "wire": 1300,
+            "raw": 2091,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/residences-3347e9935de318a1bdae.json",
+            "wire": 1133,
+            "raw": 2073,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/common-13f1cb42a998fdc775d8.js",
+            "wire": 98986,
+            "raw": 336558,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/site-environment-8abe1d1023c8b0a5d166.json",
+            "wire": 7300,
+            "raw": 35021,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/engine-9274bbcec8d96168626c.js",
+            "wire": 149202,
+            "raw": 603445,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/plan-layout-c294bdfc8471855406c5.json",
+            "wire": 1803,
+            "raw": 5847,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/wall-junctions-eee62ea90405e723cb60.json",
+            "wire": 328,
+            "raw": 1545,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/cloud-config-509fb6b87c7e0dd14972.json",
+            "wire": 48,
+            "raw": 30,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/static-lighting-a65fc7d044557717f8ae.json",
+            "wire": 8413,
+            "raw": 54338,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/rebuild-materials-8501ad44e62648e97901.json",
+            "wire": 912,
+            "raw": 2888,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/apartment-db695c0aeac2928a80b5.json",
+            "wire": 779,
+            "raw": 1459,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/east-solar-63b1c49a6efeabcaae00.json",
+            "wire": 1738,
+            "raw": 6293,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/baked-lighting-23b2668298a27fba347f.json",
+            "wire": 5406,
+            "raw": 18910,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-console-mobile-5c78facaec6bd295db2f.bin",
+            "wire": 26040,
+            "raw": 26040,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-coffee-mobile-8bed06bb3934d98da9bc.bin",
+            "wire": 16565,
+            "raw": 16565,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-sofa-mobile-71298d457326d68cb40c.bin",
+            "wire": 226170,
+            "raw": 226170,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-dining-table-mobile-2dde9156d87174393454.bin",
+            "wire": 13084,
+            "raw": 13084,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-chair-mobile-07f845c760a40a7fcb74.bin",
+            "wire": 53804,
+            "raw": 53804,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-bed-mobile-9cc1b1a1c7f35c4a1b79.bin",
+            "wire": 86625,
+            "raw": 86625,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-bed-mobile-3f4345602851c9bca60e.bin",
+            "wire": 86666,
+            "raw": 86666,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-master-wardrobe-mobile-4c8dfb957cfed98c170d.bin",
+            "wire": 34535,
+            "raw": 34535,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-second-wardrobe-mobile-8acd7581babd72ba80bd.bin",
+            "wire": 31632,
+            "raw": 31632,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-fridge-mobile-ac9c10075853bde48a39.bin",
+            "wire": 33776,
+            "raw": 33776,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-east-mobile-c9b2d321514740936557.bin",
+            "wire": 135087,
+            "raw": 135087,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/furniture-c-mobile-b204851e7418fbfafae3.json",
+            "wire": 149916,
+            "raw": 2722101,
+            "gzip": true
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-kitchen-north-mobile-8f84d9de51705749a54f.bin",
+            "wire": 184532,
+            "raw": 184532,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-vanity-mobile-57ffe385088b28001b0d.bin",
+            "wire": 72873,
+            "raw": 72873,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-toilet-mobile-e0a1d27cf81ed8162dd9.bin",
+            "wire": 77958,
+            "raw": 77958,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-shower-mobile-148b3157fbfcf601d3c1.bin",
+            "wire": 89977,
+            "raw": 89977,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-laundry-stack-mobile-1114fe24c3c7c2b09996.bin",
+            "wire": 77422,
+            "raw": 77422,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/model-balcony-vanity-mobile-250583498a762efb759b.bin",
+            "wire": 84666,
+            "raw": 84666,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-4425a9d334d42e52f4b8.jpg",
+            "wire": 41968,
+            "raw": 41968,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-e8fcb59685e0f0f3af1c.jpg",
+            "wire": 40378,
+            "raw": 40378,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-9f4ac373fc54e6c6e768.jpg",
+            "wire": 25686,
+            "raw": 25686,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-a43c5c2401f3a9b0c199.jpg",
+            "wire": 65462,
+            "raw": 65462,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-9764bf43979a82a07944.jpg",
+            "wire": 23882,
+            "raw": 23882,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-b8aaa2871fb7a43f5bfc.jpg",
+            "wire": 10851,
+            "raw": 10851,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2222c69ceaf1dfcd1086.jpg",
+            "wire": 55273,
+            "raw": 55273,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-b8c3c753fc7fc0adf86b.jpg",
+            "wire": 108764,
+            "raw": 108764,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-72a8ed6d1f9bacaf85fa.jpg",
+            "wire": 52936,
+            "raw": 52936,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-aaf4b4e2c0d19c68a47e.jpg",
+            "wire": 25516,
+            "raw": 25516,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-2713a64244327e2ba67b.jpg",
+            "wire": 17298,
+            "raw": 17298,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-6cd686531890c3977a37.jpg",
+            "wire": 15047,
+            "raw": 15047,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-19362e4321829b5cf186.jpg",
+            "wire": 4463,
+            "raw": 4463,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-1bdbd8d440e71f93c5ae.png",
+            "wire": 1175485,
+            "raw": 1175485,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-26f766a15c165eac7057.png",
+            "wire": 269363,
+            "raw": 269363,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-104b5bac01fd97a3a7c9.png",
+            "wire": 822903,
+            "raw": 822903,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-86182c56e18b02c728eb.png",
+            "wire": 290156,
+            "raw": 290156,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-dd3c487cd3a611487488.png",
+            "wire": 93507,
+            "raw": 93507,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-565ecf82e76744d8652d.png",
+            "wire": 128391,
+            "raw": 128391,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-f5aadf2ed5022ed11a50.png",
+            "wire": 9678,
+            "raw": 9678,
+            "gzip": false
+          },
+          {
+            "path": "/work/lighting-quality-20261203/baseline/docs/runtime/image-757d9c091c5d11ec21b3.png",
+            "wire": 2362,
+            "raw": 2362,
+            "gzip": false
+          }
+        ]
+      },
+      "warm": {
+        "bodyBytes": 46796,
+        "requests": 2,
+        "runtimeNetworkRequests": 0
+      },
+      "diagnostics": {
+        "lighting": {
+          "enabled": true,
+          "ready": true,
+          "layout": "a",
+          "time": "noon",
+          "side": "west",
+          "reason": "matched fixed state",
+          "atlasSize": 1024,
+          "states": 16,
+          "architectureMeshes": 53,
+          "furnitureMeshes": 72,
+          "matchedVertices": 509796,
+          "decodedImages": 8,
+          "decodeCacheBytes": 41779200,
+          "updates": 1,
+          "reflectionBakes": 1,
+          "error": null,
+          "composeMs": 769.2999999970198,
+          "compatible": false,
+          "transport": "authored fixed state",
+          "reflectionTextureSize": [
+            256,
+            128
+          ],
+          "irradianceBits": 16,
+          "qualityProfile": "cycles-v1",
+          "atlasProfile": "desktop",
+          "reflectionBits": 8,
+          "atlasTextureSize": [
+            1024,
+            2048
+          ],
+          "engine": "Blender 5.3 / Cycles OptiX offline bake",
+          "samples": 2048,
+          "bounces": 4,
+          "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+          "runtimePathTracing": false
+        },
+        "loader": {
+          "pending": 0,
+          "completed": 32,
+          "bytes": 5125617,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8892/work/lighting-quality-20261203/baseline/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 0
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "result": "passed"
+}

@@ -1,5 +1,7 @@
 # HangZhouPHMT · 项目说明与制作规范
 
+**2026-12-04发布前审核完成：[当前候选审核、388张图册及新展示草稿](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/release-review-20261204/)**。应用候选44158a6，已等待其他相关会话完成并复核；本轮覆盖内未确认新增P0/P1。AUD-12的65C柜前约0.38m限制与真机验收保留，高清数据代价如实列明；新36秒无声短片和六宫格仍为准备草稿，正式release未更新。[审核记录](context/RELEASE_REVIEW_2026-12-04.md) · [下一版本说明草案](context/RELEASE_NOTES_DRAFT_2026-12-04.md)。下方旧日期说明是历史记录，当前灯控、布局和问题状态以上方最新修订及TodoList为准。
+
 2026-12-03：提升离线光照质量：建筑/家具4096采样、AO1024、6次漫反射，采用光照图专用降噪；电脑1536/手机1024图集和两档16位反射按需加载。[固定/自动曝光画面对比及实际下载数据](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/lighting-quality/) · [配方、压缩和验证方法](context/LIGHTING_QUALITY_20261203.md)。
 
 2026-12-03：修复89B卧室门与门框脱开的观感，三类户型平开门补齐可随开合连接的偏心铰链。B/C花洒安装在实墙，补齐带编号的同源部件变换；阳台镜柜增加落地柜背架，电视补柜面支座。[门与安装件复核报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/fixture-door-mounting/) · [范围和检查方法](context/FIXTURE_DOORS_20261203.md)。

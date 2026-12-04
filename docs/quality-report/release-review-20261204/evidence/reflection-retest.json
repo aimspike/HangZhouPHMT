@@ -1,0 +1,44 @@
+{
+  "cases": [
+    {
+      "name": "missing-reflection",
+      "result": {
+        "error": "光照资源下载未完成，请检查网络后重新加载。",
+        "quality": {
+          "quality": "auto",
+          "effective": "balanced",
+          "ao": false,
+          "probeRoom": "master",
+          "captures": 0,
+          "revision": 21,
+          "reflectionError": "The source image cannot be decoded.",
+          "reflectionSource": "awaiting current state",
+          "probeReady": false,
+          "hdrSupported": true,
+          "depthSupported": true,
+          "screenAOAllowed": false,
+          "aoPolicy": "mobile-baked-shadows",
+          "depthTextureAttached": false,
+          "shaderPrecision": "highp",
+          "aoSize": [
+            293,
+            633
+          ],
+          "samples": 12,
+          "probeResolution": 64,
+          "cachedRooms": [],
+          "materials": 310,
+          "mode": "walk",
+          "activeAO": "Cycles baked AO",
+          "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+          "pathTracing": false
+        },
+        "actionable": true
+      }
+    }
+  ],
+  "failures": [],
+  "errors": [],
+  "scope": "Real browser resource cache, network faults and actual WebGL frames. Phone/WeChat is simulation.",
+  "result": "completed"
+}

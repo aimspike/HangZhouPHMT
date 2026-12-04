@@ -1,6 +1,8 @@
 # 项目 TodoList
 
-创建日期：2026-11-24。最近更新：2026-12-03。
+创建日期：2026-11-24。最近更新：2026-12-04。
+
+2026-12-04发布前审核：已等待相关会话完成，固定应用候选44158a6。独立576请求组合、388稳定画布、84布局、6调试组、14缓存/故障场景及公开6页复核完成，本轮覆盖内未确认新增P0/P1。AUD-09/10/11/13保留已修状态，AUD-12柜前约0.38m仍受限；真机、高清数据代价及素材采用见[当前审核与准备](RELEASE_REVIEW_2026-12-04.md)和[在线报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/release-review-20261204/)。已准备36秒无声草稿与新六宫格，不正式发布、不自动豁免。
 
 本文件跟踪用户最初提出的五项后续目标及后续追加事项，作为待办状态的统一入口。需求背景见 [REQUIREMENTS.md](REQUIREMENTS.md)，现有实现与历史验证见 [HANDOFF.md](HANDOFF.md)。本轮交付为跟踪文档，各项功能按后续实施及验收结果更新。
 
@@ -19,7 +21,7 @@ T01 的效果修复与验收继续支撑预设方案；T02、T03保留已有进�
 
 发布准备补充：12月2日候选cab49c0与旧素材差异见[发布前准备](RELEASE_PREPARATION_2026-12-02.md)。AUD-09已关闭；12月3日手机横屏适配AUD-10已修复并通过main公开验证，AUD-11/12继续保留。旧候选记录不代表本轮正式发布授权。
 
-原审计基线为main `05ab15e`，记录以下4项问题。用户随后要求修复P0—P1并实际移动镜头查闪烁；当前队列**没有P0，P1 AUD-09已修复并通过main公开验证**，AUD-10—12继续按P2跟踪。仅main、不发布release。[原审计与388张图册](VISUAL_AUDIT_2026-12-02.md) · [P1修复与移动镜头报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/p1-lighting-motion/)。保留T07优先、T04/T05后续的既定开发顺序。
+原审计基线为main `05ab15e`，最初记录4项问题，后补AUD-13。当前队列没有P0，P1 AUD-09和P2 AUD-10/11/13已修复并通过main公开验证；AUD-12已改善，保留局部限制。最新状态以下表和12月4日审核为准。仅main、不发布release。[原审计与388张历史图册](VISUAL_AUDIT_2026-12-02.md) · [P1修复与移动镜头报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/p1-lighting-motion/)。保留T07优先、T04/T05后续的既定开发顺序。
 
 | 编号 | 优先级 / 状态 | 问题与复现 | 后续验收条件 | 归属 / 证据 |
 | --- | --- | --- | --- | --- |

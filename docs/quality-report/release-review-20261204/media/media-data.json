@@ -1,0 +1,674 @@
+{
+  "commit": "44158a6aebac872b1078add152219e889ff44753",
+  "stage": "release-preparation-draft",
+  "physicalPhone": false,
+  "shots": [
+    {
+      "id": "overview",
+      "family": "a",
+      "mode": "orbit",
+      "time": "noon",
+      "decor": "a",
+      "title": "三维户型 · 全天常亮",
+      "detail": "89A / 默认18层，楼栋位置含示意",
+      "file": "overview.png",
+      "camera": [
+        8.669630012369762,
+        14.511824061060151,
+        14.749288485326463
+      ],
+      "angles": [
+        0,
+        -0.08
+      ],
+      "exposure": {
+        "enabled": true,
+        "mode": "orbit",
+        "status": "settled",
+        "samples": 20,
+        "meter": 0.4630528762909665,
+        "target": 0.46,
+        "exposure": 0.30629146810800467,
+        "targetExposure": 0.3,
+        "settled": true,
+        "error": null,
+        "meterSize": [
+          32,
+          18
+        ],
+        "intervalMs": 250,
+        "maxBrightenEVPerSecond": 0.42,
+        "maxDarkenEVPerSecond": 0.65,
+        "meterRect": [
+          0.16677560557402688,
+          0.1596646585428892,
+          0.6783080048372264,
+          0.8205092294103828
+        ],
+        "filteredMeter": 0.4709280595809217,
+        "limits": [
+          0.3,
+          1.6
+        ],
+        "timeTransition": null,
+        "timeChangePolicy": {
+          "stableDelayMs": 60,
+          "intervalMs": 100,
+          "maxBrightenEVPerSecond": 1.15,
+          "maxDarkenEVPerSecond": 1.35,
+          "maxDurationMs": 4000
+        },
+        "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+      },
+      "lights": true,
+      "locked": true,
+      "quality": {
+        "enabled": true,
+        "ready": true,
+        "layout": "a",
+        "time": "noon",
+        "side": "west",
+        "reason": "matched fixed state",
+        "atlasSize": 1536,
+        "states": 16,
+        "architectureMeshes": 73,
+        "furnitureMeshes": 136,
+        "matchedVertices": 882516,
+        "decodedImages": 8,
+        "decodeCacheBytes": 121257984,
+        "updates": 1,
+        "reflectionBakes": 0,
+        "error": null,
+        "composeMs": 2482.699999988079,
+        "compatible": false,
+        "transport": "authored fixed state",
+        "irradianceBits": 16,
+        "decodeCacheBudget": 167772160,
+        "qualityProfile": "cycles-lightmap-v2",
+        "atlasProfile": "desktop",
+        "reflectionBits": 16,
+        "atlasTextureSize": [
+          1536,
+          3072
+        ],
+        "engine": "Blender 5.3 / Cycles OptiX offline bake",
+        "samples": 4096,
+        "bounces": 6,
+        "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+        "runtimePathTracing": false
+      }
+    },
+    {
+      "id": "plan",
+      "family": "b",
+      "mode": "plan",
+      "time": "noon",
+      "decor": "a",
+      "title": "平面布局 · 来源可查",
+      "detail": "89B / 原图实黑仅标结构待核",
+      "file": "plan.png",
+      "camera": [
+        0,
+        24.999999999987498,
+        2.500111123257938e-05
+      ],
+      "angles": [
+        0,
+        -0.08
+      ],
+      "exposure": {
+        "enabled": false,
+        "mode": "plan",
+        "status": "plan view",
+        "samples": 0,
+        "meter": null,
+        "target": 0.53,
+        "exposure": 0.87,
+        "targetExposure": 0.87,
+        "settled": false,
+        "error": null,
+        "meterSize": [
+          32,
+          18
+        ],
+        "intervalMs": 250,
+        "maxBrightenEVPerSecond": 0.42,
+        "maxDarkenEVPerSecond": 0.65,
+        "limits": [
+          0.3,
+          1.8
+        ],
+        "timeTransition": null,
+        "timeChangePolicy": {
+          "stableDelayMs": 60,
+          "intervalMs": 100,
+          "maxBrightenEVPerSecond": 1.15,
+          "maxDarkenEVPerSecond": 1.35,
+          "maxDurationMs": 4000
+        },
+        "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+      },
+      "lights": false,
+      "locked": false,
+      "quality": {
+        "enabled": false,
+        "ready": false,
+        "layout": null,
+        "time": null,
+        "side": "west",
+        "reason": "plan view",
+        "atlasSize": 1536,
+        "states": 16,
+        "architectureMeshes": 0,
+        "furnitureMeshes": 0,
+        "matchedVertices": 0,
+        "decodedImages": 0,
+        "decodeCacheBytes": 0,
+        "updates": 0,
+        "reflectionBakes": 0,
+        "error": null,
+        "composeMs": 0,
+        "compatible": false,
+        "irradianceBits": 16,
+        "decodeCacheBudget": 167772160,
+        "qualityProfile": "cycles-lightmap-v2",
+        "atlasProfile": "desktop",
+        "reflectionBits": 16,
+        "atlasTextureSize": null,
+        "engine": "Blender 5.3 / Cycles OptiX offline bake",
+        "samples": 4096,
+        "bounces": 6,
+        "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+        "runtimePathTracing": false
+      }
+    },
+    {
+      "id": "c-living",
+      "family": "c",
+      "mode": "walk",
+      "time": "night",
+      "decor": "a",
+      "room": "living",
+      "title": "65C · 客厅重新布置",
+      "detail": "南侧沙发朝北电视，保留紧凑空间说明",
+      "file": "c-living.png",
+      "camera": [
+        1.5500000000000003,
+        1.5,
+        -1.1500000000000004
+      ],
+      "angles": [
+        1.4677147182721964,
+        -0.12
+      ],
+      "exposure": {
+        "enabled": true,
+        "mode": "walk",
+        "status": "settled",
+        "samples": 21,
+        "meter": 0.528545953677674,
+        "target": 0.53,
+        "exposure": 0.5019114902779023,
+        "targetExposure": 0.5019114902779023,
+        "settled": true,
+        "error": null,
+        "meterSize": [
+          32,
+          18
+        ],
+        "intervalMs": 250,
+        "maxBrightenEVPerSecond": 0.42,
+        "maxDarkenEVPerSecond": 0.65,
+        "meterRect": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "filteredMeter": 0.5296195274243019,
+        "limits": [
+          0.3,
+          1.35
+        ],
+        "timeTransition": null,
+        "timeChangePolicy": {
+          "stableDelayMs": 60,
+          "intervalMs": 100,
+          "maxBrightenEVPerSecond": 1.15,
+          "maxDarkenEVPerSecond": 1.35,
+          "maxDurationMs": 4000
+        },
+        "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+      },
+      "lights": true,
+      "locked": true,
+      "quality": {
+        "enabled": true,
+        "ready": true,
+        "layout": "a",
+        "time": "night",
+        "side": "west",
+        "reason": "matched fixed state",
+        "atlasSize": 1536,
+        "states": 16,
+        "architectureMeshes": 53,
+        "furnitureMeshes": 72,
+        "matchedVertices": 652884,
+        "decodedImages": 8,
+        "decodeCacheBytes": 92190720,
+        "updates": 1,
+        "reflectionBakes": 1,
+        "error": null,
+        "composeMs": 6367.5,
+        "compatible": false,
+        "transport": "authored fixed state",
+        "reflectionTextureSize": [
+          512,
+          256
+        ],
+        "irradianceBits": 16,
+        "decodeCacheBudget": 167772160,
+        "qualityProfile": "cycles-lightmap-v2",
+        "atlasProfile": "desktop",
+        "reflectionBits": 16,
+        "atlasTextureSize": [
+          1536,
+          3072
+        ],
+        "engine": "Blender 5.3 / Cycles OptiX offline bake",
+        "samples": 4096,
+        "bounces": 6,
+        "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+        "runtimePathTracing": false
+      }
+    },
+    {
+      "id": "b-master",
+      "family": "b",
+      "mode": "walk",
+      "time": "noon",
+      "decor": "a",
+      "room": "master",
+      "title": "89B · 白天室内漫游",
+      "detail": "默认白天关灯，用户可在室内手动开启",
+      "file": "b-master.png",
+      "camera": [
+        3.1999999999999997,
+        1.5,
+        1.5
+      ],
+      "angles": [
+        -2.677945044588987,
+        -0.12
+      ],
+      "exposure": {
+        "enabled": true,
+        "mode": "walk",
+        "status": "settled",
+        "samples": 23,
+        "meter": 0.5289234141493908,
+        "target": 0.53,
+        "exposure": 1.1231232816832737,
+        "targetExposure": 1.1231232816832737,
+        "settled": true,
+        "error": null,
+        "meterSize": [
+          32,
+          18
+        ],
+        "intervalMs": 250,
+        "maxBrightenEVPerSecond": 0.42,
+        "maxDarkenEVPerSecond": 0.65,
+        "meterRect": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "filteredMeter": 0.5346330733264412,
+        "limits": [
+          0.3,
+          1.8
+        ],
+        "timeTransition": null,
+        "timeChangePolicy": {
+          "stableDelayMs": 60,
+          "intervalMs": 100,
+          "maxBrightenEVPerSecond": 1.15,
+          "maxDarkenEVPerSecond": 1.35,
+          "maxDurationMs": 4000
+        },
+        "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+      },
+      "lights": false,
+      "locked": false,
+      "quality": {
+        "enabled": true,
+        "ready": true,
+        "layout": "a",
+        "time": "noon",
+        "side": "west",
+        "reason": "matched fixed state",
+        "atlasSize": 1536,
+        "states": 16,
+        "architectureMeshes": 72,
+        "furnitureMeshes": 80,
+        "matchedVertices": 642012,
+        "decodedImages": 10,
+        "decodeCacheBytes": 95299584,
+        "updates": 1,
+        "reflectionBakes": 2,
+        "error": null,
+        "composeMs": 1056.4000000059605,
+        "compatible": false,
+        "transport": "authored fixed state",
+        "reflectionTextureSize": [
+          512,
+          256
+        ],
+        "irradianceBits": 16,
+        "decodeCacheBudget": 167772160,
+        "qualityProfile": "cycles-lightmap-v2",
+        "atlasProfile": "desktop",
+        "reflectionBits": 16,
+        "atlasTextureSize": [
+          1536,
+          3072
+        ],
+        "engine": "Blender 5.3 / Cycles OptiX offline bake",
+        "samples": 4096,
+        "bounces": 6,
+        "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+        "runtimePathTracing": false
+      }
+    },
+    {
+      "id": "bare",
+      "family": "a",
+      "mode": "walk",
+      "time": "noon",
+      "decor": "bare",
+      "room": "living",
+      "title": "毛坯与家装 · 按需切换",
+      "detail": "显式毛坯不下载家具，账号保存仍暂停",
+      "file": "bare.png",
+      "camera": [
+        -1.5,
+        1.5,
+        -1.5999999999999996
+      ],
+      "angles": [
+        1.7278759594743864,
+        -0.04
+      ],
+      "exposure": {
+        "enabled": true,
+        "mode": "walk",
+        "status": "settled",
+        "samples": 27,
+        "meter": 0.5261735059551633,
+        "target": 0.53,
+        "exposure": 0.6576570842825864,
+        "targetExposure": 0.6576570842825864,
+        "settled": true,
+        "error": null,
+        "meterSize": [
+          32,
+          18
+        ],
+        "intervalMs": 250,
+        "maxBrightenEVPerSecond": 0.42,
+        "maxDarkenEVPerSecond": 0.65,
+        "meterRect": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "filteredMeter": 0.53198600431144,
+        "limits": [
+          0.3,
+          1.8
+        ],
+        "timeTransition": null,
+        "timeChangePolicy": {
+          "stableDelayMs": 60,
+          "intervalMs": 100,
+          "maxBrightenEVPerSecond": 1.15,
+          "maxDarkenEVPerSecond": 1.35,
+          "maxDurationMs": 4000
+        },
+        "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+      },
+      "lights": false,
+      "locked": false,
+      "quality": {
+        "enabled": true,
+        "ready": true,
+        "layout": "bare",
+        "time": "noon",
+        "side": "west",
+        "reason": "matched fixed state",
+        "atlasSize": 1536,
+        "states": 16,
+        "architectureMeshes": 73,
+        "furnitureMeshes": 0,
+        "matchedVertices": 0,
+        "decodedImages": 7,
+        "decodeCacheBytes": 91226112,
+        "updates": 1,
+        "reflectionBakes": 2,
+        "error": null,
+        "composeMs": 1517.7000000178814,
+        "compatible": false,
+        "transport": "authored fixed state",
+        "reflectionTextureSize": [
+          512,
+          256
+        ],
+        "irradianceBits": 16,
+        "decodeCacheBudget": 167772160,
+        "qualityProfile": "cycles-lightmap-v2",
+        "atlasProfile": "desktop",
+        "reflectionBits": 16,
+        "atlasTextureSize": [
+          1536,
+          3072
+        ],
+        "engine": "Blender 5.3 / Cycles OptiX offline bake",
+        "samples": 4096,
+        "bounces": 6,
+        "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+        "runtimePathTracing": false
+      }
+    },
+    {
+      "id": "community",
+      "family": "a",
+      "mode": "orbit",
+      "time": "night",
+      "decor": "a",
+      "community": true,
+      "title": "小区夜景 · 楼栋总览",
+      "detail": "楼号2/3/4及户号地理配准仍待核",
+      "file": "community.png",
+      "camera": [
+        156.50096449608782,
+        257.2296621656399,
+        296.2702570251372
+      ],
+      "angles": [
+        0,
+        -0.08
+      ],
+      "exposure": {
+        "enabled": true,
+        "mode": "orbit",
+        "status": "settled",
+        "samples": 16,
+        "meter": 0.23360744031966638,
+        "target": 0.46,
+        "exposure": 1.517771003476856,
+        "targetExposure": 1.55,
+        "settled": true,
+        "error": null,
+        "meterSize": [
+          32,
+          18
+        ],
+        "intervalMs": 250,
+        "maxBrightenEVPerSecond": 0.42,
+        "maxDarkenEVPerSecond": 0.65,
+        "meterRect": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "filteredMeter": 0.23044925623668358,
+        "limits": [
+          0.3,
+          1.55
+        ],
+        "timeTransition": null,
+        "timeChangePolicy": {
+          "stableDelayMs": 60,
+          "intervalMs": 100,
+          "maxBrightenEVPerSecond": 1.15,
+          "maxDarkenEVPerSecond": 1.35,
+          "maxDurationMs": 4000
+        },
+        "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+      },
+      "lights": true,
+      "locked": true,
+      "quality": {
+        "enabled": true,
+        "ready": true,
+        "layout": "a",
+        "time": "night",
+        "side": "west",
+        "reason": "matched fixed state",
+        "atlasSize": 1536,
+        "states": 16,
+        "architectureMeshes": 73,
+        "furnitureMeshes": 136,
+        "matchedVertices": 882516,
+        "decodedImages": 6,
+        "decodeCacheBytes": 90943488,
+        "updates": 1,
+        "reflectionBakes": 0,
+        "error": null,
+        "composeMs": 748.9000000059605,
+        "compatible": false,
+        "transport": "authored fixed state",
+        "irradianceBits": 16,
+        "decodeCacheBudget": 167772160,
+        "qualityProfile": "cycles-lightmap-v2",
+        "atlasProfile": "desktop",
+        "reflectionBits": 16,
+        "atlasTextureSize": [
+          1536,
+          3072
+        ],
+        "engine": "Blender 5.3 / Cycles OptiX offline bake",
+        "samples": 4096,
+        "bounces": 6,
+        "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+        "runtimePathTracing": false
+      }
+    }
+  ],
+  "clips": [
+    {
+      "id": "overview",
+      "family": "a",
+      "mode": "orbit",
+      "time": "noon",
+      "decor": "a",
+      "title": "三维户型 · 全天常亮",
+      "detail": "89A / 默认18层，楼栋位置含示意",
+      "offset": 10.62,
+      "duration": 6
+    },
+    {
+      "id": "plan",
+      "family": "b",
+      "mode": "plan",
+      "time": "noon",
+      "decor": "a",
+      "title": "平面布局 · 来源可查",
+      "detail": "89B / 原图实黑仅标结构待核",
+      "offset": 3.981,
+      "duration": 6
+    },
+    {
+      "id": "c-living",
+      "family": "c",
+      "mode": "walk",
+      "time": "night",
+      "decor": "a",
+      "room": "living",
+      "title": "65C · 客厅重新布置",
+      "detail": "南侧沙发朝北电视，保留紧凑空间说明",
+      "offset": 14.727,
+      "duration": 6
+    },
+    {
+      "id": "b-master",
+      "family": "b",
+      "mode": "walk",
+      "time": "noon",
+      "decor": "a",
+      "room": "master",
+      "title": "89B · 白天室内漫游",
+      "detail": "默认白天关灯，用户可在室内手动开启",
+      "offset": 11.707,
+      "duration": 6
+    },
+    {
+      "id": "bare",
+      "family": "a",
+      "mode": "walk",
+      "time": "noon",
+      "decor": "bare",
+      "room": "living",
+      "title": "毛坯与家装 · 按需切换",
+      "detail": "显式毛坯不下载家具，账号保存仍暂停",
+      "offset": 10.118,
+      "duration": 6
+    },
+    {
+      "id": "community",
+      "family": "a",
+      "mode": "orbit",
+      "time": "night",
+      "decor": "a",
+      "community": true,
+      "title": "小区夜景 · 楼栋总览",
+      "detail": "楼号2/3/4及户号地理配准仍待核",
+      "offset": 9.379,
+      "duration": 6
+    }
+  ],
+  "errors": [],
+  "result": "captured",
+  "date": "2026-12-04",
+  "video": {
+    "file": "candidate-tour-36s.mp4",
+    "seconds": 36,
+    "width": 720,
+    "height": 1280,
+    "fps": 24,
+    "frames": 864,
+    "audio": false,
+    "decodedCompletely": true
+  },
+  "poster": {
+    "file": "candidate-six-grid.png",
+    "width": 1800,
+    "height": 2400,
+    "images": 6,
+    "noSceneRetouching": true
+  }
+}

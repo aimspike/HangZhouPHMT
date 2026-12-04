@@ -1,0 +1,6488 @@
+{
+  "date": "2026-12-04",
+  "started": "2026-12-03",
+  "candidate": "44158a6aebac872b1078add152219e889ff44753",
+  "release": "640878b81259a5eceeb9f7caa5a9b27c6b33ae07",
+  "formalPublication": false,
+  "result": "review-complete-no-new-P0-P1-in-tested-scope",
+  "counts": {
+    "requestedCombinations": 576,
+    "stableImages": 388,
+    "layoutCases": 84,
+    "debugFamilyDeviceGroups": 6,
+    "resourceScenarios": 14,
+    "publicSmokePages": 6,
+    "publicSmokeStates": 12,
+    "runtimeFiles": 2063,
+    "instances": 76,
+    "poses": 1900,
+    "pairs": 208,
+    "pairStates": 130000
+  },
+  "status": [
+    {
+      "id": "AUD-09",
+      "state": "已修复，候选回归通过",
+      "issue": "改门/材质/顶面回退大面积发黑",
+      "note": "保留近似间接光边界，不能称任意状态完整重烘焙。",
+      "url": "../p1-lighting-motion/"
+    },
+    {
+      "id": "AUD-10",
+      "state": "已修复，候选未复现",
+      "issue": "横屏小区按钮遮住＋",
+      "note": "本轮84布局无遮挡；公开三户型两设备真实点击＋只缩放。",
+      "url": "evidence/layout.json"
+    },
+    {
+      "id": "AUD-11",
+      "state": "已修复，保留夜景风格",
+      "issue": "小区夜景难辨",
+      "note": "道路/楼体在当前草稿画面可辨，保留夜间氛围；不作真实照度结论。",
+      "url": "../community-night/"
+    },
+    {
+      "id": "AUD-12",
+      "state": "已改善，仍保留局部限制",
+      "issue": "65C次卧通道紧凑",
+      "note": "床南约0.55m、床尾0.79m，柜前约0.38m仍受限；模型值，非现场测量/合规判断。",
+      "url": "../c-redesign-debug/"
+    },
+    {
+      "id": "AUD-13",
+      "state": "已修复，保留设备边界",
+      "issue": "可见建筑共面接缝闪烁",
+      "note": "模型调试及退出恢复通过；不能由有限路径声称所有GPU和任意视角绝无闪烁。",
+      "url": "../c-redesign-debug/"
+    }
+  ],
+  "gates": [
+    {
+      "id": "PREP-01",
+      "state": "待评审",
+      "title": "65C局部使用限制",
+      "detail": "AUD-12柜前0.38m仍窄，继续T01/T07预设方案评审；不自动豁免为无问题。"
+    },
+    {
+      "id": "PREP-02",
+      "state": "待真机验收",
+      "title": "真实手机/微信与持续性能",
+      "detail": "本轮都是浏览器模拟；真机微信、持续帧率、发热、长期内存未验。"
+    },
+    {
+      "id": "PREP-03",
+      "state": "已量测，需保留代价说明",
+      "title": "高清照明下载与纹理成本",
+      "detail": "全库426.17MB不是首开；公开夜间三维电脑11.06–13.47MB，手机6.21–7.11MB；电脑建筑光照纹理18MiB，手机8MiB，非全页显存。"
+    },
+    {
+      "id": "PREP-04",
+      "state": "草稿已准备，待最终采用",
+      "title": "新展示素材与版本说明",
+      "detail": "新增36秒无声手机模拟短片、六宫格和发布说明草案；旧11-26素材仅历史，不冒充新候选。"
+    },
+    {
+      "id": "PREP-05",
+      "state": "未正式发布",
+      "title": "正式发布指令与版本标签",
+      "detail": "本轮只审核和准备，不推进release、不创建tag或GitHub Release，保留此前有问题先不发布的约束。"
+    }
+  ],
+  "views": [
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "pc-a-west-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 135.1455803500005,
+        "black": 0.009875,
+        "clipped": 0
+      },
+      "exposure": 0.8829171261878672
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "dining",
+      "file": "pc-a-west-a-noon-dining.webp",
+      "on": false,
+      "metrics": {
+        "mean": 130.75399284999915,
+        "black": 0.0006875,
+        "clipped": 0
+      },
+      "exposure": 1.7612603540585954
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "hall",
+      "file": "pc-a-west-a-noon-hall.webp",
+      "on": false,
+      "metrics": {
+        "mean": 131.3349678375047,
+        "black": 0.000875,
+        "clipped": 0
+      },
+      "exposure": 1.33622970894238
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "study",
+      "file": "pc-a-west-a-noon-study.webp",
+      "on": false,
+      "metrics": {
+        "mean": 129.65718720000115,
+        "black": 0.0036875,
+        "clipped": 0
+      },
+      "exposure": 0.4263968587960676
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "pc-a-west-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 132.46010791249512,
+        "black": 0.0021875,
+        "clipped": 0
+      },
+      "exposure": 1.4708574020043745
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "pc-a-west-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 124.94875989999888,
+        "black": 0.0280625,
+        "clipped": 0
+      },
+      "exposure": 1.7614263160174863
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "storage",
+      "file": "pc-a-west-a-noon-storage.webp",
+      "on": false,
+      "metrics": {
+        "mean": 64.2944752625052,
+        "black": 0.2566875,
+        "clipped": 0
+      },
+      "exposure": 1.7875428751350664
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "pc-a-west-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 128.36378212500307,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.4770848357451098
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "pc-a-west-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 140.64815280000167,
+        "black": 0.0008125,
+        "clipped": 0
+      },
+      "exposure": 1.2440714570560147
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "balcony",
+      "file": "pc-a-west-a-noon-balcony.webp",
+      "on": false,
+      "metrics": {
+        "mean": 133.1819394750054,
+        "black": 0.002625,
+        "clipped": 0
+      },
+      "exposure": 0.34195807892462143
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "pc-a-west-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 133.56556772500093,
+        "black": 0.0026875,
+        "clipped": 0
+      },
+      "exposure": 0.9238644634142861
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "dining",
+      "file": "pc-a-west-a-night-dining.webp",
+      "on": true,
+      "metrics": {
+        "mean": 125.44017257500242,
+        "black": 0.0005625,
+        "clipped": 0
+      },
+      "exposure": 0.6082528371645293
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "hall",
+      "file": "pc-a-west-a-night-hall.webp",
+      "on": true,
+      "metrics": {
+        "mean": 142.36576787500033,
+        "black": 0.0006875,
+        "clipped": 0
+      },
+      "exposure": 0.6082528371645293
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "study",
+      "file": "pc-a-west-a-night-study.webp",
+      "on": true,
+      "metrics": {
+        "mean": 145.56921113750155,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.6082528371645293
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "pc-a-west-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 136.71751883749866,
+        "black": 6.25e-05,
+        "clipped": 0
+      },
+      "exposure": 0.4633789855631365
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "pc-a-west-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 128.35618264998794,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.6507924408833119
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "storage",
+      "file": "pc-a-west-a-night-storage.webp",
+      "on": true,
+      "metrics": {
+        "mean": 132.0738228874978,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.2916765558720957
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "pc-a-west-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 133.89649584999984,
+        "black": 0.0003125,
+        "clipped": 0
+      },
+      "exposure": 0.7050190058802677
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "pc-a-west-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 121.72929832500212,
+        "black": 0.001875,
+        "clipped": 0
+      },
+      "exposure": 0.473957581517562
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "balcony",
+      "file": "pc-a-west-a-night-balcony.webp",
+      "on": true,
+      "metrics": {
+        "mean": 135.16345943750153,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.1473927932857078
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "morning",
+      "room": "living",
+      "file": "pc-a-west-a-morning-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 135.98385816249464,
+        "black": 0.010375,
+        "clipped": 0
+      },
+      "exposure": 1.455059368028533
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "dusk",
+      "room": "living",
+      "file": "pc-a-west-a-dusk-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 133.68032294999878,
+        "black": 0.0091875,
+        "clipped": 0
+      },
+      "exposure": 2.2159861477249296
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "west",
+      "layout": "bare",
+      "time": "noon",
+      "room": "living",
+      "file": "pc-a-west-bare-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 132.42603378749635,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.6622135300182469
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "pc-a-east-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 135.8080577375032,
+        "black": 0.010125,
+        "clipped": 0
+      },
+      "exposure": 0.86
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "dining",
+      "file": "pc-a-east-a-noon-dining.webp",
+      "on": false,
+      "metrics": {
+        "mean": 130.9855307874988,
+        "black": 0.0006875,
+        "clipped": 0
+      },
+      "exposure": 1.761528270993549
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "hall",
+      "file": "pc-a-east-a-noon-hall.webp",
+      "on": false,
+      "metrics": {
+        "mean": 131.39524173750286,
+        "black": 0.000875,
+        "clipped": 0
+      },
+      "exposure": 1.326983328112369
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "study",
+      "file": "pc-a-east-a-noon-study.webp",
+      "on": false,
+      "metrics": {
+        "mean": 129.17645870000138,
+        "black": 0.0036875,
+        "clipped": 0
+      },
+      "exposure": 0.426034264275924
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "pc-a-east-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 132.36749139999495,
+        "black": 0.002125,
+        "clipped": 0
+      },
+      "exposure": 1.46890970860189
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "pc-a-east-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 125.96377126249833,
+        "black": 0.028,
+        "clipped": 0
+      },
+      "exposure": 1.7612271282074534
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "storage",
+      "file": "pc-a-east-a-noon-storage.webp",
+      "on": false,
+      "metrics": {
+        "mean": 64.48505132500512,
+        "black": 0.2555625,
+        "clipped": 0
+      },
+      "exposure": 1.7876022351585743
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "pc-a-east-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 128.32937886250286,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.4616861481499457
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "pc-a-east-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 140.91517986249985,
+        "black": 0.0008125,
+        "clipped": 0
+      },
+      "exposure": 1.2319118454480968
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "balcony",
+      "file": "pc-a-east-a-noon-balcony.webp",
+      "on": false,
+      "metrics": {
+        "mean": 137.19279816250585,
+        "black": 0.002,
+        "clipped": 0
+      },
+      "exposure": 0.37216130831658273
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "pc-a-east-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 133.8549542749988,
+        "black": 0.0028125,
+        "clipped": 0
+      },
+      "exposure": 0.8994273493889652
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "dining",
+      "file": "pc-a-east-a-night-dining.webp",
+      "on": true,
+      "metrics": {
+        "mean": 125.41822380000241,
+        "black": 0.0005625,
+        "clipped": 0
+      },
+      "exposure": 0.6080908615776625
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "hall",
+      "file": "pc-a-east-a-night-hall.webp",
+      "on": true,
+      "metrics": {
+        "mean": 142.35537543750036,
+        "black": 0.0006875,
+        "clipped": 0
+      },
+      "exposure": 0.6080908615776625
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "study",
+      "file": "pc-a-east-a-night-study.webp",
+      "on": true,
+      "metrics": {
+        "mean": 145.6906175625009,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.6080908615776625
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "pc-a-east-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 137.1076850249995,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.46703029479945507
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "pc-a-east-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 128.56924423748757,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.6492290934341242
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "storage",
+      "file": "pc-a-east-a-night-storage.webp",
+      "on": true,
+      "metrics": {
+        "mean": 132.03219301249663,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.2905768272753269
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "pc-a-east-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 133.69443449999974,
+        "black": 0.000375,
+        "clipped": 0
+      },
+      "exposure": 0.7048608881114203
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "pc-a-east-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 121.72424068750216,
+        "black": 0.001875,
+        "clipped": 0
+      },
+      "exposure": 0.47393347221199456
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "balcony",
+      "file": "pc-a-east-a-night-balcony.webp",
+      "on": true,
+      "metrics": {
+        "mean": 136.2300946999999,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.186848720869489
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "morning",
+      "room": "living",
+      "file": "pc-a-east-a-morning-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 134.10741562499697,
+        "black": 0.00975,
+        "clipped": 0
+      },
+      "exposure": 1.3247264383398263
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "dusk",
+      "room": "living",
+      "file": "pc-a-east-a-dusk-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 133.72388405000422,
+        "black": 0.01,
+        "clipped": 0
+      },
+      "exposure": 2.3167404258221422
+    },
+    {
+      "device": "pc",
+      "family": "a",
+      "side": "east",
+      "layout": "bare",
+      "time": "noon",
+      "room": "living",
+      "file": "pc-a-east-bare-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 132.60762251249903,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.63385637005779
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "hall",
+      "file": "pc-b-west-a-noon-hall.webp",
+      "on": false,
+      "metrics": {
+        "mean": 123.87239063749333,
+        "black": 0.005125,
+        "clipped": 0
+      },
+      "exposure": 1.76372347315034
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "pc-b-west-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 109.84628961250404,
+        "black": 0.04275,
+        "clipped": 0
+      },
+      "exposure": 1.788907776864709
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "pc-b-west-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 113.26292060000004,
+        "black": 0.0176875,
+        "clipped": 0
+      },
+      "exposure": 1.7965100515912928
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "study",
+      "file": "pc-b-west-a-noon-study.webp",
+      "on": false,
+      "metrics": {
+        "mean": 137.16570557499813,
+        "black": 0.00025,
+        "clipped": 0
+      },
+      "exposure": 0.7705352438424595
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "dining",
+      "file": "pc-b-west-a-noon-dining.webp",
+      "on": false,
+      "metrics": {
+        "mean": 113.28444518750027,
+        "black": 0.0024375,
+        "clipped": 0
+      },
+      "exposure": 1.7620170754683275
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "pc-b-west-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 136.2293547750004,
+        "black": 0.0089375,
+        "clipped": 0
+      },
+      "exposure": 1.4617440133732733
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "corridor",
+      "file": "pc-b-west-a-noon-corridor.webp",
+      "on": false,
+      "metrics": {
+        "mean": 110.4743780124814,
+        "black": 0.001125,
+        "clipped": 0
+      },
+      "exposure": 1.7612759760577703
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "storage",
+      "file": "pc-b-west-a-noon-storage.webp",
+      "on": false,
+      "metrics": {
+        "mean": 125.41528001249027,
+        "black": 0.079625,
+        "clipped": 0
+      },
+      "exposure": 1.7646192809012875
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "pc-b-west-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 132.6574356874973,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.734543462679314
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "pc-b-west-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 132.4541421124956,
+        "black": 0.0011875,
+        "clipped": 0
+      },
+      "exposure": 1.1517044816043271
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "balcony",
+      "file": "pc-b-west-a-noon-balcony.webp",
+      "on": false,
+      "metrics": {
+        "mean": 140.44562835000693,
+        "black": 0.0033125,
+        "clipped": 0
+      },
+      "exposure": 0.36509015666933425
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "hall",
+      "file": "pc-b-west-a-night-hall.webp",
+      "on": true,
+      "metrics": {
+        "mean": 150.8482648374984,
+        "black": 0.004875,
+        "clipped": 0
+      },
+      "exposure": 0.3030002039063445
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "pc-b-west-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 124.24480808750268,
+        "black": 0.006625,
+        "clipped": 0
+      },
+      "exposure": 0.33292813394886484
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "pc-b-west-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 132.7407651625088,
+        "black": 0.0140625,
+        "clipped": 0
+      },
+      "exposure": 0.33292813394886484
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "study",
+      "file": "pc-b-west-a-night-study.webp",
+      "on": true,
+      "metrics": {
+        "mean": 146.59345072500747,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.0070328306291334
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "dining",
+      "file": "pc-b-west-a-night-dining.webp",
+      "on": true,
+      "metrics": {
+        "mean": 125.71097683749893,
+        "black": 0.002875,
+        "clipped": 0
+      },
+      "exposure": 0.35973724849991834
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "pc-b-west-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 127.65826217499755,
+        "black": 0.0075625,
+        "clipped": 0
+      },
+      "exposure": 0.40311140363882453
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "corridor",
+      "file": "pc-b-west-a-night-corridor.webp",
+      "on": true,
+      "metrics": {
+        "mean": 138.23377617500816,
+        "black": 0.0019375,
+        "clipped": 0
+      },
+      "exposure": 0.30649851271068873
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "storage",
+      "file": "pc-b-west-a-night-storage.webp",
+      "on": true,
+      "metrics": {
+        "mean": 134.72167891250243,
+        "black": 0.1048125,
+        "clipped": 0
+      },
+      "exposure": 1.0608697353552314
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "pc-b-west-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 119.88263556250178,
+        "black": 0.00125,
+        "clipped": 0
+      },
+      "exposure": 0.42641752266113686
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "pc-b-west-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 137.6379413000026,
+        "black": 0.0006875,
+        "clipped": 0
+      },
+      "exposure": 0.6921445825935474
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "balcony",
+      "file": "pc-b-west-a-night-balcony.webp",
+      "on": true,
+      "metrics": {
+        "mean": 134.81124227500015,
+        "black": 0.0004375,
+        "clipped": 0
+      },
+      "exposure": 1.3140491798506144
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "morning",
+      "room": "living",
+      "file": "pc-b-west-a-morning-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 130.71863477500273,
+        "black": 0.009125,
+        "clipped": 0
+      },
+      "exposure": 2.6430691427983914
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "dusk",
+      "room": "living",
+      "file": "pc-b-west-a-dusk-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 108.50242627500195,
+        "black": 0.0145625,
+        "clipped": 0
+      },
+      "exposure": 2.6946311063765176
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "west",
+      "layout": "bare",
+      "time": "noon",
+      "room": "living",
+      "file": "pc-b-west-bare-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 126.68135208750905,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.8010264944842607
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "hall",
+      "file": "pc-b-east-a-noon-hall.webp",
+      "on": false,
+      "metrics": {
+        "mean": 123.81102503749388,
+        "black": 0.005125,
+        "clipped": 0
+      },
+      "exposure": 1.7633239942517775
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "pc-b-east-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 109.82531620000354,
+        "black": 0.0428125,
+        "clipped": 0
+      },
+      "exposure": 1.7883628284246045
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "pc-b-east-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 113.27360748750019,
+        "black": 0.0174375,
+        "clipped": 0
+      },
+      "exposure": 1.7962795674545136
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "study",
+      "file": "pc-b-east-a-noon-study.webp",
+      "on": false,
+      "metrics": {
+        "mean": 137.1209851124978,
+        "black": 0.00025,
+        "clipped": 0
+      },
+      "exposure": 0.7694445670619651
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "dining",
+      "file": "pc-b-east-a-noon-dining.webp",
+      "on": false,
+      "metrics": {
+        "mean": 113.26725186250017,
+        "black": 0.0024375,
+        "clipped": 0
+      },
+      "exposure": 1.761361461991528
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "pc-b-east-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 136.02895583749938,
+        "black": 0.0086875,
+        "clipped": 0
+      },
+      "exposure": 1.4726971310269854
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "corridor",
+      "file": "pc-b-east-a-noon-corridor.webp",
+      "on": false,
+      "metrics": {
+        "mean": 110.68483444998144,
+        "black": 0.001125,
+        "clipped": 0
+      },
+      "exposure": 1.761781537851023
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "storage",
+      "file": "pc-b-east-a-noon-storage.webp",
+      "on": false,
+      "metrics": {
+        "mean": 125.38034037499027,
+        "black": 0.0796875,
+        "clipped": 0
+      },
+      "exposure": 1.7643462949613904
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "pc-b-east-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 135.75704736249548,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.7566924715912531
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "pc-b-east-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 131.47563657500274,
+        "black": 0.0013125,
+        "clipped": 0
+      },
+      "exposure": 1.1388531520724576
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "balcony",
+      "file": "pc-b-east-a-noon-balcony.webp",
+      "on": false,
+      "metrics": {
+        "mean": 140.44879907500587,
+        "black": 0.003,
+        "clipped": 0
+      },
+      "exposure": 0.3813352082479912
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "hall",
+      "file": "pc-b-east-a-night-hall.webp",
+      "on": true,
+      "metrics": {
+        "mean": 150.94398434999823,
+        "black": 0.004875,
+        "clipped": 0
+      },
+      "exposure": 0.3034627844770441
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "pc-b-east-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 124.22716736250263,
+        "black": 0.006625,
+        "clipped": 0
+      },
+      "exposure": 0.3328893850037777
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "pc-b-east-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 132.73429002500868,
+        "black": 0.0140625,
+        "clipped": 0
+      },
+      "exposure": 0.3328893850037777
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "study",
+      "file": "pc-b-east-a-night-study.webp",
+      "on": true,
+      "metrics": {
+        "mean": 146.63110206250747,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.0079560377154035
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "dining",
+      "file": "pc-b-east-a-night-dining.webp",
+      "on": true,
+      "metrics": {
+        "mean": 125.74730373749856,
+        "black": 0.002875,
+        "clipped": 0
+      },
+      "exposure": 0.35996172485907124
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "pc-b-east-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 127.5039612624974,
+        "black": 0.0075625,
+        "clipped": 0
+      },
+      "exposure": 0.40294889110896115
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "corridor",
+      "file": "pc-b-east-a-night-corridor.webp",
+      "on": true,
+      "metrics": {
+        "mean": 138.25842266250802,
+        "black": 0.0019375,
+        "clipped": 0
+      },
+      "exposure": 0.3064931561214416
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "storage",
+      "file": "pc-b-east-a-night-storage.webp",
+      "on": true,
+      "metrics": {
+        "mean": 134.52407727500363,
+        "black": 0.105125,
+        "clipped": 0
+      },
+      "exposure": 1.0561381370292922
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "pc-b-east-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 120.27344136250146,
+        "black": 0.00125,
+        "clipped": 0
+      },
+      "exposure": 0.42616759435067225
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "pc-b-east-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 137.55814847500258,
+        "black": 0.0006875,
+        "clipped": 0
+      },
+      "exposure": 0.6915545934799027
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "balcony",
+      "file": "pc-b-east-a-night-balcony.webp",
+      "on": true,
+      "metrics": {
+        "mean": 134.73621326250213,
+        "black": 0.0005,
+        "clipped": 0
+      },
+      "exposure": 1.193804637363551
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "morning",
+      "room": "living",
+      "file": "pc-b-east-a-morning-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 130.73419318750302,
+        "black": 0.008875,
+        "clipped": 0
+      },
+      "exposure": 2.6459079041853695
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "dusk",
+      "room": "living",
+      "file": "pc-b-east-a-dusk-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 113.25492758750234,
+        "black": 0.0141875,
+        "clipped": 0
+      },
+      "exposure": 2.695379051031285
+    },
+    {
+      "device": "pc",
+      "family": "b",
+      "side": "east",
+      "layout": "bare",
+      "time": "noon",
+      "room": "living",
+      "file": "pc-b-east-bare-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 125.77638380001032,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.8010258742117256
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "pc-c-west-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 128.35013341249265,
+        "black": 0.023125,
+        "clipped": 0
+      },
+      "exposure": 0.9436891132902562
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "hall",
+      "file": "pc-c-west-a-noon-hall.webp",
+      "on": false,
+      "metrics": {
+        "mean": 96.7101456750026,
+        "black": 0.012375,
+        "clipped": 0
+      },
+      "exposure": 1.7613641527728932
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "pc-c-west-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 132.20034112499135,
+        "black": 0.0016875,
+        "clipped": 0
+      },
+      "exposure": 1.7875970332364168
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "dining",
+      "file": "pc-c-west-a-noon-dining.webp",
+      "on": false,
+      "metrics": {
+        "mean": 129.80466851250375,
+        "black": 0.0204375,
+        "clipped": 0
+      },
+      "exposure": 1.7961103877329114
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "pc-c-west-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 103.06331522500356,
+        "black": 0.1626875,
+        "clipped": 0
+      },
+      "exposure": 1.7987753321480846
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "pc-c-west-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 125.9313822125058,
+        "black": 0.001125,
+        "clipped": 0
+      },
+      "exposure": 1.1205343173345814
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "pc-c-west-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 140.40609605000085,
+        "black": 0.008375,
+        "clipped": 0
+      },
+      "exposure": 1.0192387976695612
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "balcony",
+      "file": "pc-c-west-a-noon-balcony.webp",
+      "on": false,
+      "metrics": {
+        "mean": 136.24650857500473,
+        "black": 0.0058125,
+        "clipped": 0
+      },
+      "exposure": 0.3191920360130207
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "pc-c-west-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 154.86973482500133,
+        "black": 0.0140625,
+        "clipped": 0
+      },
+      "exposure": 0.3016366032203584
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "hall",
+      "file": "pc-c-west-a-night-hall.webp",
+      "on": true,
+      "metrics": {
+        "mean": 124.88769945000193,
+        "black": 0.0053125,
+        "clipped": 0
+      },
+      "exposure": 0.3484544065043226
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "pc-c-west-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 130.04858017500763,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.5141366022686082
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "dining",
+      "file": "pc-c-west-a-night-dining.webp",
+      "on": true,
+      "metrics": {
+        "mean": 130.97676116250136,
+        "black": 0.001375,
+        "clipped": 0
+      },
+      "exposure": 0.39151618741069855
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "pc-c-west-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 126.60284677500265,
+        "black": 0.0083125,
+        "clipped": 0
+      },
+      "exposure": 0.48889978021427727
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "pc-c-west-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 134.02419378749954,
+        "black": 0.0004375,
+        "clipped": 0
+      },
+      "exposure": 0.6242488972474642
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "pc-c-west-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 121.49501523750224,
+        "black": 0.0040625,
+        "clipped": 0
+      },
+      "exposure": 0.38745171839400977
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "balcony",
+      "file": "pc-c-west-a-night-balcony.webp",
+      "on": true,
+      "metrics": {
+        "mean": 131.7370372625029,
+        "black": 0.001625,
+        "clipped": 0
+      },
+      "exposure": 0.9466728125465192
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "morning",
+      "room": "living",
+      "file": "pc-c-west-a-morning-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 93.75773378750183,
+        "black": 0.1711875,
+        "clipped": 0
+      },
+      "exposure": 2.644695546974427
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "dusk",
+      "room": "living",
+      "file": "pc-c-west-a-dusk-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 74.14568765000091,
+        "black": 0.190125,
+        "clipped": 0
+      },
+      "exposure": 2.6949959074222454
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "bare",
+      "time": "noon",
+      "room": "living",
+      "file": "pc-c-west-bare-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 86.46808267501262,
+        "black": 0.0005,
+        "clipped": 0
+      },
+      "exposure": 1.8010188276588401
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "pc-c-east-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 128.90083292499384,
+        "black": 0.02275,
+        "clipped": 0
+      },
+      "exposure": 0.9632278567833367
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "hall",
+      "file": "pc-c-east-a-noon-hall.webp",
+      "on": false,
+      "metrics": {
+        "mean": 97.07606019999983,
+        "black": 0.012375,
+        "clipped": 0
+      },
+      "exposure": 1.762081678584946
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "pc-c-east-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 132.3182938999914,
+        "black": 0.0016875,
+        "clipped": 0
+      },
+      "exposure": 1.7880295534449393
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "dining",
+      "file": "pc-c-east-a-noon-dining.webp",
+      "on": false,
+      "metrics": {
+        "mean": 130.1415331125041,
+        "black": 0.020375,
+        "clipped": 0
+      },
+      "exposure": 1.796211538422326
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "pc-c-east-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 103.30349861250411,
+        "black": 0.1625,
+        "clipped": 0
+      },
+      "exposure": 1.7988025379198982
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "pc-c-east-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 126.88007580000054,
+        "black": 0.0010625,
+        "clipped": 0
+      },
+      "exposure": 1.1303617927976
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "pc-c-east-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 141.64372774999953,
+        "black": 0.00825,
+        "clipped": 0
+      },
+      "exposure": 1.0311013532474513
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "balcony",
+      "file": "pc-c-east-a-noon-balcony.webp",
+      "on": false,
+      "metrics": {
+        "mean": 136.81685240000274,
+        "black": 0.00525,
+        "clipped": 0
+      },
+      "exposure": 0.33616660883517624
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "pc-c-east-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 155.36213596250096,
+        "black": 0.0140625,
+        "clipped": 0
+      },
+      "exposure": 0.30209809148319344
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "hall",
+      "file": "pc-c-east-a-night-hall.webp",
+      "on": true,
+      "metrics": {
+        "mean": 124.90388337500202,
+        "black": 0.0053125,
+        "clipped": 0
+      },
+      "exposure": 0.3485430820229433
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "pc-c-east-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 130.0422229750075,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.5140757413791585
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "dining",
+      "file": "pc-c-east-a-night-dining.webp",
+      "on": true,
+      "metrics": {
+        "mean": 130.90134685000146,
+        "black": 0.001375,
+        "clipped": 0
+      },
+      "exposure": 0.3910656121830373
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "pc-c-east-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 126.41041867500223,
+        "black": 0.008375,
+        "clipped": 0
+      },
+      "exposure": 0.48681519507395393
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "pc-c-east-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 134.0580513124993,
+        "black": 0.0004375,
+        "clipped": 0
+      },
+      "exposure": 0.6250236472353733
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "pc-c-east-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 121.45898075000225,
+        "black": 0.0040625,
+        "clipped": 0
+      },
+      "exposure": 0.38732219287746766
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "balcony",
+      "file": "pc-c-east-a-night-balcony.webp",
+      "on": true,
+      "metrics": {
+        "mean": 132.29846692500223,
+        "black": 0.001375,
+        "clipped": 0
+      },
+      "exposure": 0.9724107652809929
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "morning",
+      "room": "living",
+      "file": "pc-c-east-a-morning-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 95.45157447500463,
+        "black": 0.1694375,
+        "clipped": 0
+      },
+      "exposure": 2.644494974560341
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "dusk",
+      "room": "living",
+      "file": "pc-c-east-a-dusk-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 74.05513975000169,
+        "black": 0.19025,
+        "clipped": 0
+      },
+      "exposure": 2.6950242011399386
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "bare",
+      "time": "noon",
+      "room": "living",
+      "file": "pc-c-east-bare-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 86.53556846251291,
+        "black": 0.0005,
+        "clipped": 0
+      },
+      "exposure": 1.8010282856031608
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "mobile-a-west-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 132.21066691249908,
+        "black": 0.0065,
+        "clipped": 0
+      },
+      "exposure": 0.8771337760552624
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "dining",
+      "file": "mobile-a-west-a-noon-dining.webp",
+      "on": false,
+      "metrics": {
+        "mean": 132.66521452500007,
+        "black": 0.000875,
+        "clipped": 0
+      },
+      "exposure": 1.4467432313436837
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "hall",
+      "file": "mobile-a-west-a-noon-hall.webp",
+      "on": false,
+      "metrics": {
+        "mean": 131.01988801250423,
+        "black": 0.0025,
+        "clipped": 0
+      },
+      "exposure": 1.2380622669798433
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "study",
+      "file": "mobile-a-west-a-noon-study.webp",
+      "on": false,
+      "metrics": {
+        "mean": 129.7462451749988,
+        "black": 0.00125,
+        "clipped": 0
+      },
+      "exposure": 0.5627937383799875
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "mobile-a-west-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 128.14190184999876,
+        "black": 0.0058125,
+        "clipped": 0
+      },
+      "exposure": 1.3120776283484545
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "mobile-a-west-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 87.7026087124951,
+        "black": 0.0045,
+        "clipped": 0
+      },
+      "exposure": 1.7609533377496223
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "storage",
+      "file": "mobile-a-west-a-noon-storage.webp",
+      "on": false,
+      "metrics": {
+        "mean": 16.044404587499482,
+        "black": 0.396625,
+        "clipped": 0
+      },
+      "exposure": 1.7877371705814926
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "mobile-a-west-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 134.48411232499902,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.4893452077607516
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "mobile-a-west-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 136.59721126249963,
+        "black": 0.0018125,
+        "clipped": 0
+      },
+      "exposure": 1.1950107231831277
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "balcony",
+      "file": "mobile-a-west-a-noon-balcony.webp",
+      "on": false,
+      "metrics": {
+        "mean": 131.89253056250482,
+        "black": 0.0079375,
+        "clipped": 0
+      },
+      "exposure": 0.3285228091535569
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "mobile-a-west-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 129.10440278750764,
+        "black": 0.0019375,
+        "clipped": 0
+      },
+      "exposure": 0.7761436010088497
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "dining",
+      "file": "mobile-a-west-a-night-dining.webp",
+      "on": true,
+      "metrics": {
+        "mean": 127.3529044124991,
+        "black": 0.000125,
+        "clipped": 0
+      },
+      "exposure": 0.4868512182456676
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "hall",
+      "file": "mobile-a-west-a-night-hall.webp",
+      "on": true,
+      "metrics": {
+        "mean": 131.61275867500473,
+        "black": 0.0015625,
+        "clipped": 0
+      },
+      "exposure": 0.7036361017551946
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "study",
+      "file": "mobile-a-west-a-night-study.webp",
+      "on": true,
+      "metrics": {
+        "mean": 140.36147240000244,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.0203853811745751
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "mobile-a-west-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 137.47855563750227,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.500359696129169
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "mobile-a-west-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 137.33195446249618,
+        "black": 0.0025,
+        "clipped": 0
+      },
+      "exposure": 0.3067016207742335
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "storage",
+      "file": "mobile-a-west-a-night-storage.webp",
+      "on": true,
+      "metrics": {
+        "mean": 135.97420041250004,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.3208553270657943
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "mobile-a-west-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 139.26723186249973,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.7283064256864216
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "mobile-a-west-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 121.73333503749001,
+        "black": 0.007625,
+        "clipped": 0
+      },
+      "exposure": 0.3166003289085938
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "balcony",
+      "file": "mobile-a-west-a-night-balcony.webp",
+      "on": true,
+      "metrics": {
+        "mean": 135.57603593750045,
+        "black": 0.0011875,
+        "clipped": 0
+      },
+      "exposure": 0.5926695039455578
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "morning",
+      "room": "living",
+      "file": "mobile-a-west-a-morning-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 130.3587173124971,
+        "black": 0.00725,
+        "clipped": 0
+      },
+      "exposure": 1.4805160426363322
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "dusk",
+      "room": "living",
+      "file": "mobile-a-west-a-dusk-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 130.44855367500074,
+        "black": 0.0056875,
+        "clipped": 0
+      },
+      "exposure": 2.073368526867414
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "west",
+      "layout": "bare",
+      "time": "noon",
+      "room": "living",
+      "file": "mobile-a-west-bare-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 130.62625672499743,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.4839846091940489
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "mobile-a-east-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 131.6652261249997,
+        "black": 0.0066875,
+        "clipped": 0
+      },
+      "exposure": 0.8607354576367915
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "dining",
+      "file": "mobile-a-east-a-noon-dining.webp",
+      "on": false,
+      "metrics": {
+        "mean": 132.04166465000145,
+        "black": 0.000875,
+        "clipped": 0
+      },
+      "exposure": 1.4271924035797818
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "hall",
+      "file": "mobile-a-east-a-noon-hall.webp",
+      "on": false,
+      "metrics": {
+        "mean": 131.06677606250403,
+        "black": 0.0025,
+        "clipped": 0
+      },
+      "exposure": 1.232091904609376
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "study",
+      "file": "mobile-a-east-a-noon-study.webp",
+      "on": false,
+      "metrics": {
+        "mean": 130.38604923749978,
+        "black": 0.00125,
+        "clipped": 0
+      },
+      "exposure": 0.5821291411988252
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "mobile-a-east-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 128.02286718749863,
+        "black": 0.005875,
+        "clipped": 0
+      },
+      "exposure": 1.3090915743019018
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "mobile-a-east-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 88.54169216249468,
+        "black": 0.0043125,
+        "clipped": 0
+      },
+      "exposure": 1.76070700578991
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "storage",
+      "file": "mobile-a-east-a-noon-storage.webp",
+      "on": false,
+      "metrics": {
+        "mean": 16.165797224999515,
+        "black": 0.3955,
+        "clipped": 0
+      },
+      "exposure": 1.7875793139977396
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "mobile-a-east-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 134.4724211250019,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.4919817471306405
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "mobile-a-east-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 137.2492873124988,
+        "black": 0.0018125,
+        "clipped": 0
+      },
+      "exposure": 1.1939507007043781
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "balcony",
+      "file": "mobile-a-east-a-noon-balcony.webp",
+      "on": false,
+      "metrics": {
+        "mean": 131.76141067500564,
+        "black": 0.007,
+        "clipped": 0
+      },
+      "exposure": 0.3390980050069166
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "mobile-a-east-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 129.0683177625075,
+        "black": 0.0019375,
+        "clipped": 0
+      },
+      "exposure": 0.7757348400955536
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "dining",
+      "file": "mobile-a-east-a-night-dining.webp",
+      "on": true,
+      "metrics": {
+        "mean": 127.32290018749943,
+        "black": 0.000125,
+        "clipped": 0
+      },
+      "exposure": 0.4866163107552639
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "hall",
+      "file": "mobile-a-east-a-night-hall.webp",
+      "on": true,
+      "metrics": {
+        "mean": 131.62040930000447,
+        "black": 0.0015625,
+        "clipped": 0
+      },
+      "exposure": 0.7036517099138416
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "study",
+      "file": "mobile-a-east-a-night-study.webp",
+      "on": true,
+      "metrics": {
+        "mean": 139.71479428750362,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.9925516899511933
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "mobile-a-east-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 137.48665120000163,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.5011493274794405
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "mobile-a-east-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 137.28530738749592,
+        "black": 0.0025,
+        "clipped": 0
+      },
+      "exposure": 0.3067717826038122
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "storage",
+      "file": "mobile-a-east-a-night-storage.webp",
+      "on": true,
+      "metrics": {
+        "mean": 135.9399048249997,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.3208986409051564
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "mobile-a-east-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 139.07140261250078,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.7286005832419489
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "mobile-a-east-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 121.7357262624901,
+        "black": 0.007625,
+        "clipped": 0
+      },
+      "exposure": 0.31661023445318154
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "balcony",
+      "file": "mobile-a-east-a-night-balcony.webp",
+      "on": true,
+      "metrics": {
+        "mean": 135.84417377499867,
+        "black": 0.001125,
+        "clipped": 0
+      },
+      "exposure": 0.6072254206280675
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "morning",
+      "room": "living",
+      "file": "mobile-a-east-a-morning-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 130.8401727124979,
+        "black": 0.0063125,
+        "clipped": 0
+      },
+      "exposure": 1.2794379279968566
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "dusk",
+      "room": "living",
+      "file": "mobile-a-east-a-dusk-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 130.29311301249726,
+        "black": 0.00725,
+        "clipped": 0
+      },
+      "exposure": 2.3024895023013454
+    },
+    {
+      "device": "mobile",
+      "family": "a",
+      "side": "east",
+      "layout": "bare",
+      "time": "noon",
+      "room": "living",
+      "file": "mobile-a-east-bare-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 123.08557669999693,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.41566903348466305
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "hall",
+      "file": "mobile-b-west-a-noon-hall.webp",
+      "on": false,
+      "metrics": {
+        "mean": 119.89092901249676,
+        "black": 0.011,
+        "clipped": 0
+      },
+      "exposure": 1.7635624715159697
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "mobile-b-west-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 115.1675139249957,
+        "black": 0.0166875,
+        "clipped": 0
+      },
+      "exposure": 1.3806825042870328
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "mobile-b-west-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 123.40180447499544,
+        "black": 0.045125,
+        "clipped": 0
+      },
+      "exposure": 1.7621332719630545
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "study",
+      "file": "mobile-b-west-a-noon-study.webp",
+      "on": false,
+      "metrics": {
+        "mean": 135.3224309749971,
+        "black": 0.0005625,
+        "clipped": 0
+      },
+      "exposure": 0.8676662179414868
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "dining",
+      "file": "mobile-b-west-a-noon-dining.webp",
+      "on": false,
+      "metrics": {
+        "mean": 121.04744800000019,
+        "black": 6.25e-05,
+        "clipped": 0
+      },
+      "exposure": 1.762086980500962
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "mobile-b-west-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 128.6987926249999,
+        "black": 0.0214375,
+        "clipped": 0
+      },
+      "exposure": 1.7884706164276496
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "corridor",
+      "file": "mobile-b-west-a-noon-corridor.webp",
+      "on": false,
+      "metrics": {
+        "mean": 122.61136699999629,
+        "black": 0.0034375,
+        "clipped": 0
+      },
+      "exposure": 1.7964759653197944
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "storage",
+      "file": "mobile-b-west-a-noon-storage.webp",
+      "on": false,
+      "metrics": {
+        "mean": 70.8858922374991,
+        "black": 0.219875,
+        "clipped": 0
+      },
+      "exposure": 1.7988879757158147
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "mobile-b-west-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 132.72056538750013,
+        "black": 0.00025,
+        "clipped": 0
+      },
+      "exposure": 0.5869083838309297
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "mobile-b-west-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 131.15469641250053,
+        "black": 0.0035625,
+        "clipped": 0
+      },
+      "exposure": 1.1792999463192215
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "balcony",
+      "file": "mobile-b-west-a-noon-balcony.webp",
+      "on": false,
+      "metrics": {
+        "mean": 146.69547492500385,
+        "black": 0.018625,
+        "clipped": 0
+      },
+      "exposure": 0.3066709115581459
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "hall",
+      "file": "mobile-b-west-a-night-hall.webp",
+      "on": true,
+      "metrics": {
+        "mean": 141.23532940000354,
+        "black": 0.0071875,
+        "clipped": 0
+      },
+      "exposure": 0.3064791248924638
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "mobile-b-west-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 130.90497994999976,
+        "black": 0.0071875,
+        "clipped": 0
+      },
+      "exposure": 0.3883013250835435
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "mobile-b-west-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 131.59194936250267,
+        "black": 0.0203125,
+        "clipped": 0
+      },
+      "exposure": 0.5712761950440589
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "study",
+      "file": "mobile-b-west-a-night-study.webp",
+      "on": true,
+      "metrics": {
+        "mean": 117.3289212125064,
+        "black": 0.002,
+        "clipped": 0
+      },
+      "exposure": 0.33932667589464693
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "dining",
+      "file": "mobile-b-west-a-night-dining.webp",
+      "on": true,
+      "metrics": {
+        "mean": 127.46099577499741,
+        "black": 0.00025,
+        "clipped": 0
+      },
+      "exposure": 0.31206541515664493
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "mobile-b-west-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 130.84316112500034,
+        "black": 0.0119375,
+        "clipped": 0
+      },
+      "exposure": 0.49536931873144746
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "corridor",
+      "file": "mobile-b-west-a-night-corridor.webp",
+      "on": true,
+      "metrics": {
+        "mean": 129.52170742499592,
+        "black": 0.003375,
+        "clipped": 0
+      },
+      "exposure": 0.37001305240876264
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "storage",
+      "file": "mobile-b-west-a-night-storage.webp",
+      "on": true,
+      "metrics": {
+        "mean": 117.14189087499014,
+        "black": 0.2640625,
+        "clipped": 0
+      },
+      "exposure": 1.0886172562513186
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "mobile-b-west-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 125.18402483750695,
+        "black": 0.002625,
+        "clipped": 0
+      },
+      "exposure": 0.32461918086498354
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "mobile-b-west-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 139.35191681250055,
+        "black": 0.0031875,
+        "clipped": 0
+      },
+      "exposure": 1.0248100489257728
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "balcony",
+      "file": "mobile-b-west-a-night-balcony.webp",
+      "on": true,
+      "metrics": {
+        "mean": 132.52241716250236,
+        "black": 0.0075,
+        "clipped": 0
+      },
+      "exposure": 0.6040153236443461
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "morning",
+      "room": "living",
+      "file": "mobile-b-west-a-morning-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 111.7934983000009,
+        "black": 0.0285,
+        "clipped": 0
+      },
+      "exposure": 2.6466977370302973
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "dusk",
+      "room": "living",
+      "file": "mobile-b-west-a-dusk-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 91.03122976250066,
+        "black": 0.047625,
+        "clipped": 0
+      },
+      "exposure": 2.6957332373863516
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "west",
+      "layout": "bare",
+      "time": "noon",
+      "room": "living",
+      "file": "mobile-b-west-bare-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 126.96243115001182,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.8009797969428993
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "hall",
+      "file": "mobile-b-east-a-noon-hall.webp",
+      "on": false,
+      "metrics": {
+        "mean": 119.99028156249844,
+        "black": 0.011,
+        "clipped": 0
+      },
+      "exposure": 1.7659544792818886
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "mobile-b-east-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 115.19767993749564,
+        "black": 0.016625,
+        "clipped": 0
+      },
+      "exposure": 1.3808980991094608
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "mobile-b-east-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 123.43195393749556,
+        "black": 0.045125,
+        "clipped": 0
+      },
+      "exposure": 1.7610924018654939
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "study",
+      "file": "mobile-b-east-a-noon-study.webp",
+      "on": false,
+      "metrics": {
+        "mean": 135.27751903749555,
+        "black": 0.0005625,
+        "clipped": 0
+      },
+      "exposure": 0.8656976279355846
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "dining",
+      "file": "mobile-b-east-a-noon-dining.webp",
+      "on": false,
+      "metrics": {
+        "mean": 121.1556140750004,
+        "black": 6.25e-05,
+        "clipped": 0
+      },
+      "exposure": 1.761877450365018
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "mobile-b-east-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 127.89398313750038,
+        "black": 0.0214375,
+        "clipped": 0
+      },
+      "exposure": 1.7883634169133171
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "corridor",
+      "file": "mobile-b-east-a-noon-corridor.webp",
+      "on": false,
+      "metrics": {
+        "mean": 122.83259706249726,
+        "black": 0.0034375,
+        "clipped": 0
+      },
+      "exposure": 1.7964925261580693
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "storage",
+      "file": "mobile-b-east-a-noon-storage.webp",
+      "on": false,
+      "metrics": {
+        "mean": 70.86095757499925,
+        "black": 0.2199375,
+        "clipped": 0
+      },
+      "exposure": 1.798912632628703
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "mobile-b-east-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 135.21163142499833,
+        "black": 0.0001875,
+        "clipped": 0
+      },
+      "exposure": 0.6275719606906934
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "mobile-b-east-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 129.7326762750016,
+        "black": 0.003875,
+        "clipped": 0
+      },
+      "exposure": 1.129136632030485
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "balcony",
+      "file": "mobile-b-east-a-noon-balcony.webp",
+      "on": false,
+      "metrics": {
+        "mean": 147.90353415000067,
+        "black": 0.019,
+        "clipped": 0
+      },
+      "exposure": 0.30655854175078184
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "hall",
+      "file": "mobile-b-east-a-night-hall.webp",
+      "on": true,
+      "metrics": {
+        "mean": 141.21697487500353,
+        "black": 0.0071875,
+        "clipped": 0
+      },
+      "exposure": 0.3063596056409454
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "mobile-b-east-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 130.85641577499908,
+        "black": 0.0071875,
+        "clipped": 0
+      },
+      "exposure": 0.388152596601518
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "mobile-b-east-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 131.5774340625028,
+        "black": 0.0203125,
+        "clipped": 0
+      },
+      "exposure": 0.5711931842407387
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "study",
+      "file": "mobile-b-east-a-night-study.webp",
+      "on": true,
+      "metrics": {
+        "mean": 117.32829653750639,
+        "black": 0.002,
+        "clipped": 0
+      },
+      "exposure": 0.33932540415526835
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "dining",
+      "file": "mobile-b-east-a-night-dining.webp",
+      "on": true,
+      "metrics": {
+        "mean": 127.45838114999728,
+        "black": 0.00025,
+        "clipped": 0
+      },
+      "exposure": 0.3120501395028446
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "mobile-b-east-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 130.85359706250028,
+        "black": 0.0119375,
+        "clipped": 0
+      },
+      "exposure": 0.4954707809158981
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "corridor",
+      "file": "mobile-b-east-a-night-corridor.webp",
+      "on": true,
+      "metrics": {
+        "mean": 129.52396991249577,
+        "black": 0.003375,
+        "clipped": 0
+      },
+      "exposure": 0.37003166513563834
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "storage",
+      "file": "mobile-b-east-a-night-storage.webp",
+      "on": true,
+      "metrics": {
+        "mean": 117.14452189999008,
+        "black": 0.2640625,
+        "clipped": 0
+      },
+      "exposure": 1.0886489229884486
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "mobile-b-east-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 125.18637980000692,
+        "black": 0.002625,
+        "clipped": 0
+      },
+      "exposure": 0.3246260263837037
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "mobile-b-east-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 139.37756473750017,
+        "black": 0.0031875,
+        "clipped": 0
+      },
+      "exposure": 1.02418732974548
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "balcony",
+      "file": "mobile-b-east-a-night-balcony.webp",
+      "on": true,
+      "metrics": {
+        "mean": 133.20362768750252,
+        "black": 0.0073125,
+        "clipped": 0
+      },
+      "exposure": 0.5986645280051617
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "morning",
+      "room": "living",
+      "file": "mobile-b-east-a-morning-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 112.6731875875001,
+        "black": 0.028125,
+        "clipped": 0
+      },
+      "exposure": 2.650149259013456
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "dusk",
+      "room": "living",
+      "file": "mobile-b-east-a-dusk-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 99.61217478750028,
+        "black": 0.0445,
+        "clipped": 0
+      },
+      "exposure": 2.695688645385979
+    },
+    {
+      "device": "mobile",
+      "family": "b",
+      "side": "east",
+      "layout": "bare",
+      "time": "noon",
+      "room": "living",
+      "file": "mobile-b-east-bare-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 125.45715436251416,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.8009852522408312
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "mobile-c-west-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 118.59006670000578,
+        "black": 0.00025,
+        "clipped": 0
+      },
+      "exposure": 0.7405457925542092
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "hall",
+      "file": "mobile-c-west-a-noon-hall.webp",
+      "on": false,
+      "metrics": {
+        "mean": 78.71324223749949,
+        "black": 0.03375,
+        "clipped": 0
+      },
+      "exposure": 1.7616985329612183
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "mobile-c-west-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 93.62896862500165,
+        "black": 0.005375,
+        "clipped": 0
+      },
+      "exposure": 1.7878432538939015
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "dining",
+      "file": "mobile-c-west-a-noon-dining.webp",
+      "on": false,
+      "metrics": {
+        "mean": 116.92427326250716,
+        "black": 0.0603125,
+        "clipped": 0
+      },
+      "exposure": 1.7962646138200213
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "mobile-c-west-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 128.03313237499935,
+        "black": 0.0029375,
+        "clipped": 0
+      },
+      "exposure": 1.7965669154939967
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "mobile-c-west-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 128.96869948750216,
+        "black": 0.0015,
+        "clipped": 0
+      },
+      "exposure": 1.0918321258111272
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "mobile-c-west-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 140.10941501249883,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.2262622336100224
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "balcony",
+      "file": "mobile-c-west-a-noon-balcony.webp",
+      "on": false,
+      "metrics": {
+        "mean": 136.65126501249878,
+        "black": 0.02075,
+        "clipped": 0
+      },
+      "exposure": 0.3163463949106561
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "mobile-c-west-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 148.91098578749555,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.8177380390460335
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "hall",
+      "file": "mobile-c-west-a-night-hall.webp",
+      "on": true,
+      "metrics": {
+        "mean": 132.66135167499866,
+        "black": 0.005625,
+        "clipped": 0
+      },
+      "exposure": 0.42691258039742114
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "mobile-c-west-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 141.86969872499975,
+        "black": 0.0004375,
+        "clipped": 0
+      },
+      "exposure": 0.42030084790098016
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "dining",
+      "file": "mobile-c-west-a-night-dining.webp",
+      "on": true,
+      "metrics": {
+        "mean": 119.85317921250382,
+        "black": 0.0035,
+        "clipped": 0
+      },
+      "exposure": 0.42030084790098016
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "mobile-c-west-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 129.38056056249854,
+        "black": 0.0004375,
+        "clipped": 0
+      },
+      "exposure": 0.3633363308262088
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "mobile-c-west-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 136.62635453750045,
+        "black": 0.0005,
+        "clipped": 0
+      },
+      "exposure": 0.7714967718323845
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "mobile-c-west-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 131.4315195874951,
+        "black": 0.002,
+        "clipped": 0
+      },
+      "exposure": 0.3065493876123536
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "balcony",
+      "file": "mobile-c-west-a-night-balcony.webp",
+      "on": true,
+      "metrics": {
+        "mean": 137.76341020000058,
+        "black": 0.0120625,
+        "clipped": 0
+      },
+      "exposure": 0.6268896982587474
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "morning",
+      "room": "living",
+      "file": "mobile-c-west-a-morning-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 116.12767758749779,
+        "black": 0.0043125,
+        "clipped": 0
+      },
+      "exposure": 2.6486841377652683
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "dusk",
+      "room": "living",
+      "file": "mobile-c-west-a-dusk-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 92.75641889999842,
+        "black": 0.0066875,
+        "clipped": 0
+      },
+      "exposure": 2.6957237679139916
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "bare",
+      "time": "noon",
+      "room": "living",
+      "file": "mobile-c-west-bare-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 94.06610466251989,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.800992125480311
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "mobile-c-east-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 119.92759563749753,
+        "black": 0.000125,
+        "clipped": 0
+      },
+      "exposure": 0.7978247831363698
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "hall",
+      "file": "mobile-c-east-a-noon-hall.webp",
+      "on": false,
+      "metrics": {
+        "mean": 79.35624813750074,
+        "black": 0.0336875,
+        "clipped": 0
+      },
+      "exposure": 1.761469566914717
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "mobile-c-east-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 93.73965736250206,
+        "black": 0.0053125,
+        "clipped": 0
+      },
+      "exposure": 1.7880862716945392
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "dining",
+      "file": "mobile-c-east-a-noon-dining.webp",
+      "on": false,
+      "metrics": {
+        "mean": 117.33293625000674,
+        "black": 0.06025,
+        "clipped": 0
+      },
+      "exposure": 1.7963450258752698
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "mobile-c-east-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 128.26805404999996,
+        "black": 0.0029375,
+        "clipped": 0
+      },
+      "exposure": 1.796550786397992
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "mobile-c-east-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 128.8191059500011,
+        "black": 0.0010625,
+        "clipped": 0
+      },
+      "exposure": 1.101075931052712
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "mobile-c-east-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 141.6142970874994,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.2036685623847405
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "balcony",
+      "file": "mobile-c-east-a-noon-balcony.webp",
+      "on": false,
+      "metrics": {
+        "mean": 137.66959349999993,
+        "black": 0.02075,
+        "clipped": 0
+      },
+      "exposure": 0.3179725089604952
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "mobile-c-east-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 148.07095889999735,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.7621719325880845
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "hall",
+      "file": "mobile-c-east-a-night-hall.webp",
+      "on": true,
+      "metrics": {
+        "mean": 133.12267317499948,
+        "black": 0.0054375,
+        "clipped": 0
+      },
+      "exposure": 0.4297979682290144
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "mobile-c-east-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 141.6481680875,
+        "black": 0.0005,
+        "clipped": 0
+      },
+      "exposure": 0.4188950658004027
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "dining",
+      "file": "mobile-c-east-a-night-dining.webp",
+      "on": true,
+      "metrics": {
+        "mean": 119.66254207500349,
+        "black": 0.0035,
+        "clipped": 0
+      },
+      "exposure": 0.4188950658004027
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "mobile-c-east-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 129.46990278749934,
+        "black": 0.0004375,
+        "clipped": 0
+      },
+      "exposure": 0.36330472104156586
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "mobile-c-east-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 136.5069638750014,
+        "black": 0.0005,
+        "clipped": 0
+      },
+      "exposure": 0.7714341346777026
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "mobile-c-east-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 131.48232428749495,
+        "black": 0.002,
+        "clipped": 0
+      },
+      "exposure": 0.30661479674120956
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "balcony",
+      "file": "mobile-c-east-a-night-balcony.webp",
+      "on": true,
+      "metrics": {
+        "mean": 137.7519717750002,
+        "black": 0.0120625,
+        "clipped": 0
+      },
+      "exposure": 0.626764146734038
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "morning",
+      "room": "living",
+      "file": "mobile-c-east-a-morning-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 118.45623875000362,
+        "black": 0.0040625,
+        "clipped": 0
+      },
+      "exposure": 2.6487405113303697
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "dusk",
+      "room": "living",
+      "file": "mobile-c-east-a-dusk-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 92.28772615000028,
+        "black": 0.00675,
+        "clipped": 0
+      },
+      "exposure": 2.6963044928814246
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "bare",
+      "time": "noon",
+      "room": "living",
+      "file": "mobile-c-east-bare-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 94.33348927502031,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.800986228019934
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "webkit-a-west-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 130.45600842499812,
+        "black": 0.00725,
+        "clipped": 0
+      },
+      "exposure": 0.8496035518713808
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "webkit-a-west-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 127.41532794999749,
+        "black": 0.006125,
+        "clipped": 0
+      },
+      "exposure": 1.2941393244250692
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "webkit-a-west-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 87.73439278749531,
+        "black": 0.0044375,
+        "clipped": 0
+      },
+      "exposure": 1.7599597731056806
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "webkit-a-west-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 134.5120565749994,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.4890460387774933
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "webkit-a-west-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 136.63873396249917,
+        "black": 0.0018125,
+        "clipped": 0
+      },
+      "exposure": 1.1952543250322971
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "webkit-a-west-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 128.0794852875082,
+        "black": 0.0021875,
+        "clipped": 0
+      },
+      "exposure": 0.7626433686992342
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "webkit-a-west-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 137.58278218750186,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.5015108953291809
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "webkit-a-west-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 137.29349064999576,
+        "black": 0.0024375,
+        "clipped": 0
+      },
+      "exposure": 0.3067823603294035
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "webkit-a-west-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 141.45607004999889,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.7543713155297113
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "webkit-a-west-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 121.93158323748995,
+        "black": 0.007625,
+        "clipped": 0
+      },
+      "exposure": 0.3174539227286895
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "webkit-a-east-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 130.5637855999996,
+        "black": 0.00725,
+        "clipped": 0
+      },
+      "exposure": 0.843471656990025
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "webkit-a-east-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 127.48345513749777,
+        "black": 0.006,
+        "clipped": 0
+      },
+      "exposure": 1.2951985820760028
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "webkit-a-east-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 88.61634162499462,
+        "black": 0.0041875,
+        "clipped": 0
+      },
+      "exposure": 1.7609614619767342
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "webkit-a-east-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 134.53012671250195,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.492702434609333
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "webkit-a-east-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 137.33148343749878,
+        "black": 0.0018125,
+        "clipped": 0
+      },
+      "exposure": 1.195019223205952
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "webkit-a-east-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 128.4598304875072,
+        "black": 0.002,
+        "clipped": 0
+      },
+      "exposure": 0.7674560976435487
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "webkit-a-east-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 137.6640958875013,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.5028078757062776
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "webkit-a-east-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 137.22311188749532,
+        "black": 0.0024375,
+        "clipped": 0
+      },
+      "exposure": 0.3067179374353901
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "webkit-a-east-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 141.31268867500032,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.7556805215900746
+    },
+    {
+      "device": "webkit",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "webkit-a-east-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 121.92689896249003,
+        "black": 0.007625,
+        "clipped": 0
+      },
+      "exposure": 0.3174373151488884
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "webkit-b-west-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 115.73572767499888,
+        "black": 0.016625,
+        "clipped": 0
+      },
+      "exposure": 1.3946732157862145
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "webkit-b-west-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 123.40466774999537,
+        "black": 0.0450625,
+        "clipped": 0
+      },
+      "exposure": 1.7607492134622698
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "webkit-b-west-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 128.830063,
+        "black": 0.0213125,
+        "clipped": 0
+      },
+      "exposure": 1.7906841722319773
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "webkit-b-west-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 132.31576309999943,
+        "black": 0.00025,
+        "clipped": 0
+      },
+      "exposure": 0.5830189768330972
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "webkit-b-west-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 131.15492571250036,
+        "black": 0.0035625,
+        "clipped": 0
+      },
+      "exposure": 1.1785490743240026
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "webkit-b-west-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 132.4115587499985,
+        "black": 0.007,
+        "clipped": 0
+      },
+      "exposure": 0.40008694670215594
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "webkit-b-west-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 131.46946213750306,
+        "black": 0.0201875,
+        "clipped": 0
+      },
+      "exposure": 0.5699695459575798
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "webkit-b-west-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 130.29233048750066,
+        "black": 0.012125,
+        "clipped": 0
+      },
+      "exposure": 0.49063708844759735
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "webkit-b-west-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 126.55986837500835,
+        "black": 0.0025625,
+        "clipped": 0
+      },
+      "exposure": 0.3312034169697393
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "webkit-b-west-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 139.4179309875004,
+        "black": 0.0031875,
+        "clipped": 0
+      },
+      "exposure": 1.0253568303612177
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "webkit-b-east-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 115.69137451249885,
+        "black": 0.0165625,
+        "clipped": 0
+      },
+      "exposure": 1.3928641784002092
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "webkit-b-east-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 123.42305249999562,
+        "black": 0.0450625,
+        "clipped": 0
+      },
+      "exposure": 1.760365522342058
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "webkit-b-east-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 128.02836947500026,
+        "black": 0.0213125,
+        "clipped": 0
+      },
+      "exposure": 1.7906280035625772
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "webkit-b-east-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 135.35008184999833,
+        "black": 0.0001875,
+        "clipped": 0
+      },
+      "exposure": 0.62861050770751
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "webkit-b-east-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 130.06735843750067,
+        "black": 0.0038125,
+        "clipped": 0
+      },
+      "exposure": 1.1352186968591491
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "webkit-b-east-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 132.59042961249858,
+        "black": 0.007,
+        "clipped": 0
+      },
+      "exposure": 0.40188973264941
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "webkit-b-east-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 131.44257152500313,
+        "black": 0.02025,
+        "clipped": 0
+      },
+      "exposure": 0.5697603725099106
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "webkit-b-east-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 130.28242048750047,
+        "black": 0.012125,
+        "clipped": 0
+      },
+      "exposure": 0.4905672666354301
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "webkit-b-east-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 126.58021315000863,
+        "black": 0.0025625,
+        "clipped": 0
+      },
+      "exposure": 0.3313017955583273
+    },
+    {
+      "device": "webkit",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "webkit-b-east-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 139.34790403750003,
+        "black": 0.0031875,
+        "clipped": 0
+      },
+      "exposure": 1.0231809726174974
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "webkit-c-west-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 120.11953387500328,
+        "black": 0.00025,
+        "clipped": 0
+      },
+      "exposure": 0.7584100802743592
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "webkit-c-west-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 92.64442431250126,
+        "black": 0.0055,
+        "clipped": 0
+      },
+      "exposure": 1.7603329157927887
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "webkit-c-west-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 125.82629163749952,
+        "black": 0.003,
+        "clipped": 0
+      },
+      "exposure": 1.7905396961495925
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "webkit-c-west-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 128.62471821250162,
+        "black": 0.0015,
+        "clipped": 0
+      },
+      "exposure": 1.085055700088669
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "webkit-c-west-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 140.12984343749883,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.2261111355590475
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "webkit-c-west-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 150.5696719124992,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.8504321336830344
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "webkit-c-west-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 138.76738946250055,
+        "black": 0.00075,
+        "clipped": 0
+      },
+      "exposure": 0.4007242877400843
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "webkit-c-west-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 129.6854023124982,
+        "black": 0.0005,
+        "clipped": 0
+      },
+      "exposure": 0.3724845526499141
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "webkit-c-west-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 136.67792321250062,
+        "black": 0.0005,
+        "clipped": 0
+      },
+      "exposure": 0.7718372009413684
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "webkit-c-west-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 131.46641646249503,
+        "black": 0.002,
+        "clipped": 0
+      },
+      "exposure": 0.3067611477831766
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "webkit-c-east-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 119.78099771250227,
+        "black": 0.000125,
+        "clipped": 0
+      },
+      "exposure": 0.7961793260049637
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "webkit-c-east-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 92.70150868750152,
+        "black": 0.0054375,
+        "clipped": 0
+      },
+      "exposure": 1.7597114292795344
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "webkit-c-east-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 126.06749436250068,
+        "black": 0.0029375,
+        "clipped": 0
+      },
+      "exposure": 1.790471987241859
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "webkit-c-east-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 128.90997687500132,
+        "black": 0.0010625,
+        "clipped": 0
+      },
+      "exposure": 1.1025165775496493
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "webkit-c-east-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 141.59334248749894,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.2027966826429002
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "webkit-c-east-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 149.49695990000205,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.7874052617004863
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "webkit-c-east-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 138.68791951250026,
+        "black": 0.000875,
+        "clipped": 0
+      },
+      "exposure": 0.40023832735315823
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "webkit-c-east-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 129.73839448749808,
+        "black": 0.0005,
+        "clipped": 0
+      },
+      "exposure": 0.3722176478349302
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "webkit-c-east-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 136.54842397500138,
+        "black": 0.0005,
+        "clipped": 0
+      },
+      "exposure": 0.7717620656409904
+    },
+    {
+      "device": "webkit",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "webkit-c-east-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 131.46140497499505,
+        "black": 0.002,
+        "clipped": 0
+      },
+      "exposure": 0.3067555888863917
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "fallback-a-west-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 132.8728765999949,
+        "black": 0.007375,
+        "clipped": 0
+      },
+      "exposure": 0.8027325468491168
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "fallback-a-west-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 134.95949226249246,
+        "black": 0.000625,
+        "clipped": 0
+      },
+      "exposure": 1.5201267717071758
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "fallback-a-west-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 135.12578262499596,
+        "black": 0.0193125,
+        "clipped": 0
+      },
+      "exposure": 1.6038460349942882
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "fallback-a-west-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 132.28023021250203,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.7235076461088847
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "fallback-a-west-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 139.95123511249736,
+        "black": 0.0006875,
+        "clipped": 0
+      },
+      "exposure": 1.1599475666786734
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "fallback-a-west-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 137.52128202499875,
+        "black": 0.001625,
+        "clipped": 0
+      },
+      "exposure": 1.0361019153230178
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "fallback-a-west-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 134.25472706250116,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.6079454514681716
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "fallback-a-west-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 136.4471168125155,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.8969364903094758
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "fallback-a-west-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 133.3088922750048,
+        "black": 6.25e-05,
+        "clipped": 0
+      },
+      "exposure": 0.660420197321248
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "fallback-a-west-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 120.83261944999808,
+        "black": 0.0013125,
+        "clipped": 0
+      },
+      "exposure": 0.5588208354999015
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "fallback-a-east-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 132.49282788749815,
+        "black": 0.0078125,
+        "clipped": 0
+      },
+      "exposure": 0.7626499163543186
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "fallback-a-east-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 134.75461828749243,
+        "black": 0.000625,
+        "clipped": 0
+      },
+      "exposure": 1.5142749832291074
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "fallback-a-east-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 135.28289008749775,
+        "black": 0.0193125,
+        "clipped": 0
+      },
+      "exposure": 1.5923118083151326
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "fallback-a-east-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 131.58129198749867,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 1.6838039458462446
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "fallback-a-east-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 139.97150764999762,
+        "black": 0.0006875,
+        "clipped": 0
+      },
+      "exposure": 1.1425007836855525
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "fallback-a-east-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 136.98094214999915,
+        "black": 0.0018125,
+        "clipped": 0
+      },
+      "exposure": 0.9919349651116888
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "fallback-a-east-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 134.55247480000227,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.6114058996200257
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "fallback-a-east-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 136.60000463751607,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.8948313759000368
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "fallback-a-east-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 133.2141591250048,
+        "black": 6.25e-05,
+        "clipped": 0
+      },
+      "exposure": 0.6603855377622996
+    },
+    {
+      "device": "fallback",
+      "family": "a",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "fallback-a-east-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 120.83475974999797,
+        "black": 0.0013125,
+        "clipped": 0
+      },
+      "exposure": 0.5588333476943607
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "fallback-b-west-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 116.81697885000148,
+        "black": 0.037875,
+        "clipped": 0
+      },
+      "exposure": 1.7654951293459693
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "fallback-b-west-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 110.41399147499918,
+        "black": 0.009,
+        "clipped": 0
+      },
+      "exposure": 1.7891525251352338
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "fallback-b-west-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 137.14692012499987,
+        "black": 0.0059375,
+        "clipped": 0
+      },
+      "exposure": 1.4365702789600325
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "fallback-b-west-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 134.53136370000138,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.6822171849701575
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "fallback-b-west-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 135.87962344999673,
+        "black": 0.00125,
+        "clipped": 0
+      },
+      "exposure": 1.0862504235889234
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "fallback-b-west-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 128.87196106250508,
+        "black": 0.00625,
+        "clipped": 0
+      },
+      "exposure": 0.30590168261203043
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "fallback-b-west-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 131.7191767375066,
+        "black": 0.007,
+        "clipped": 0
+      },
+      "exposure": 0.3077549731450355
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "fallback-b-west-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 128.91109632499797,
+        "black": 0.005,
+        "clipped": 0
+      },
+      "exposure": 0.4125150523537451
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "fallback-b-west-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 118.6177473125022,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.601386863613111
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "fallback-b-west-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 135.57419286249998,
+        "black": 0.0011875,
+        "clipped": 0
+      },
+      "exposure": 0.5778455720343624
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "fallback-b-east-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 116.87487766250105,
+        "black": 0.037875,
+        "clipped": 0
+      },
+      "exposure": 1.7663569064258007
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "fallback-b-east-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 110.44982044999948,
+        "black": 0.009,
+        "clipped": 0
+      },
+      "exposure": 1.789347610940253
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "fallback-b-east-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 137.1645282624984,
+        "black": 0.006,
+        "clipped": 0
+      },
+      "exposure": 1.444036208176886
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "fallback-b-east-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 137.41911106249992,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.7108212358408783
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "fallback-b-east-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 134.86372012500192,
+        "black": 0.0013125,
+        "clipped": 0
+      },
+      "exposure": 1.0736319660743145
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "fallback-b-east-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 128.82872982500513,
+        "black": 0.0063125,
+        "clipped": 0
+      },
+      "exposure": 0.3057154968721418
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "fallback-b-east-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 131.68705692500643,
+        "black": 0.007,
+        "clipped": 0
+      },
+      "exposure": 0.3076138393971479
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "fallback-b-east-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 128.80417436249792,
+        "black": 0.005,
+        "clipped": 0
+      },
+      "exposure": 0.4125583907503392
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "fallback-b-east-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 119.3415165125016,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.6002462782188938
+    },
+    {
+      "device": "fallback",
+      "family": "b",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "fallback-b-east-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 135.52815023750006,
+        "black": 0.0011875,
+        "clipped": 0
+      },
+      "exposure": 0.5775135807470807
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "fallback-c-west-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 127.25656029999195,
+        "black": 0.0215,
+        "clipped": 0
+      },
+      "exposure": 1.1599863718104622
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "fallback-c-west-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 138.95772467499455,
+        "black": 0.000875,
+        "clipped": 0
+      },
+      "exposure": 1.6918674442115544
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "fallback-c-west-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 94.28276027500178,
+        "black": 0.2286875,
+        "clipped": 0
+      },
+      "exposure": 1.7633528313786442
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "fallback-c-west-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 131.9077683000069,
+        "black": 0.00025,
+        "clipped": 0
+      },
+      "exposure": 1.1520925228167884
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "fallback-c-west-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 133.34431584999933,
+        "black": 0.0073125,
+        "clipped": 0
+      },
+      "exposure": 0.9783246410029015
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "fallback-c-west-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 155.74311391250092,
+        "black": 0.0083125,
+        "clipped": 0
+      },
+      "exposure": 0.3062850439323789
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "fallback-c-west-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 130.15585040001503,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.574520050146374
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "fallback-c-west-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 129.78740922500367,
+        "black": 0.0139375,
+        "clipped": 0
+      },
+      "exposure": 0.5469214168808639
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "fallback-c-west-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 132.09813187500032,
+        "black": 0.0001875,
+        "clipped": 0
+      },
+      "exposure": 0.5552134518284526
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "fallback-c-west-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 124.7767261375007,
+        "black": 0.0153125,
+        "clipped": 0
+      },
+      "exposure": 0.4904852105071968
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "fallback-c-east-a-noon-kitchen.webp",
+      "on": false,
+      "metrics": {
+        "mean": 127.86646883749383,
+        "black": 0.020125,
+        "clipped": 0
+      },
+      "exposure": 1.1785519650489222
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "fallback-c-east-a-noon-bath.webp",
+      "on": false,
+      "metrics": {
+        "mean": 138.86461673749372,
+        "black": 0.000875,
+        "clipped": 0
+      },
+      "exposure": 1.6868220298934293
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "fallback-c-east-a-noon-living.webp",
+      "on": false,
+      "metrics": {
+        "mean": 94.49483320000293,
+        "black": 0.228375,
+        "clipped": 0
+      },
+      "exposure": 1.7615218618359736
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "fallback-c-east-a-noon-master.webp",
+      "on": false,
+      "metrics": {
+        "mean": 132.00865911249963,
+        "black": 0.000125,
+        "clipped": 0
+      },
+      "exposure": 1.1461540035258568
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "fallback-c-east-a-noon-second.webp",
+      "on": false,
+      "metrics": {
+        "mean": 134.72825932499987,
+        "black": 0.007375,
+        "clipped": 0
+      },
+      "exposure": 0.9534747096306151
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "fallback-c-east-a-night-kitchen.webp",
+      "on": true,
+      "metrics": {
+        "mean": 155.9945867500007,
+        "black": 0.0083125,
+        "clipped": 0
+      },
+      "exposure": 0.3058601698781682
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "fallback-c-east-a-night-bath.webp",
+      "on": true,
+      "metrics": {
+        "mean": 130.1530300250152,
+        "black": 0,
+        "clipped": 0
+      },
+      "exposure": 0.5744779588661918
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "fallback-c-east-a-night-living.webp",
+      "on": true,
+      "metrics": {
+        "mean": 129.71398997500356,
+        "black": 0.0139375,
+        "clipped": 0
+      },
+      "exposure": 0.5458943637540113
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "fallback-c-east-a-night-master.webp",
+      "on": true,
+      "metrics": {
+        "mean": 132.48594060000084,
+        "black": 0.0001875,
+        "clipped": 0
+      },
+      "exposure": 0.558597711566561
+    },
+    {
+      "device": "fallback",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "fallback-c-east-a-night-second.webp",
+      "on": true,
+      "metrics": {
+        "mean": 125.59272690000046,
+        "black": 0.0153125,
+        "clipped": 0
+      },
+      "exposure": 0.49097791148287234
+    }
+  ],
+  "inheritedEvidence": [
+    {
+      "id": "door-connections",
+      "source": "validation/door-connections.json",
+      "sha256": "ff4932fdd6f2cb92fbab7b4e8002681bb86ece7ab856332796ac58fa903ab771",
+      "result": "passed",
+      "groups": 12,
+      "provenance": "related-session-final-candidate-evidence",
+      "textHashNormalization": "LF"
+    },
+    {
+      "id": "fixture-mounting",
+      "source": "validation/fixture-mounting.json",
+      "sha256": "f8ef0653818fb93a3257ba305a45198c0b792e3483266c90d7af3560ff7fc642",
+      "result": "passed",
+      "groups": 12,
+      "provenance": "related-session-final-candidate-evidence",
+      "textHashNormalization": "LF"
+    },
+    {
+      "id": "quality-deployment-assets",
+      "source": "validation/quality-deployment-assets.json",
+      "sha256": "2c77f9b96d90841d5beab4702eeb3a507057b84aaa81d93f807c8a55ad03e23d",
+      "result": "passed",
+      "groups": 0,
+      "provenance": "related-session-final-candidate-evidence",
+      "textHashNormalization": "LF"
+    },
+    {
+      "id": "quality-deployment-shells",
+      "source": "validation/quality-deployment-shells.json",
+      "sha256": "b86bc3fd6903c12c492ce5fd1e34169f5561b04d9b6a91bf94b323a1cf745031",
+      "result": "passed",
+      "groups": 0,
+      "provenance": "related-session-final-candidate-evidence",
+      "textHashNormalization": "LF"
+    },
+    {
+      "id": "lighting-profile-public",
+      "source": "validation/lighting-profile-public.json",
+      "sha256": "aeb6a9d9989e9fe8e5f70bf234b896b67c4f557bcce5c485c4b3e95ac84a0f88",
+      "result": "passed",
+      "groups": 6,
+      "provenance": "related-session-final-candidate-evidence",
+      "textHashNormalization": "LF"
+    },
+    {
+      "id": "quality-public-download-bytes",
+      "source": "validation/quality-public-download-bytes.json",
+      "sha256": "36db15766e1fb7a41be826b3cce23c5e578cc9577cb087b9bc5025d434ba29ad",
+      "result": "passed",
+      "groups": 6,
+      "provenance": "related-session-final-candidate-evidence",
+      "textHashNormalization": "LF"
+    },
+    {
+      "id": "quality-resource-public",
+      "source": "validation/quality-resource-public.json",
+      "sha256": "679f1a835922265448b0b5984104dbf3884fcad219e5d0486bb1a68b16603599",
+      "result": "passed",
+      "groups": 2,
+      "provenance": "related-session-final-candidate-evidence",
+      "textHashNormalization": "LF"
+    },
+    {
+      "id": "quality-camera-motion",
+      "source": "validation/quality-camera-motion.json",
+      "sha256": "ee735d78ba7274e8c77d4a3bc0623f5382f5a2cd29dd95192175ef3daddf2398",
+      "result": "passed",
+      "groups": 20,
+      "provenance": "related-session-final-candidate-evidence",
+      "textHashNormalization": "LF"
+    },
+    {
+      "id": "quality-middle-decor",
+      "source": "validation/quality-middle-decor.json",
+      "sha256": "9b6c35a12ada756119b143f1c396f60e8e02856ecf0fbb4a608a969a77e8341d",
+      "result": "passed",
+      "groups": 8,
+      "provenance": "related-session-final-candidate-evidence",
+      "textHashNormalization": "LF"
+    },
+    {
+      "id": "quality-landscape",
+      "source": "validation/quality-landscape.json",
+      "sha256": "f793e3e5af778fb8238776f1834abf0e353f37800758fd925988465c9dcd1d4b",
+      "result": "passed",
+      "groups": 8,
+      "provenance": "related-session-final-candidate-evidence",
+      "textHashNormalization": "LF"
+    },
+    {
+      "id": "quality-time-transition",
+      "source": "validation/quality-time-transition.json",
+      "sha256": "86ab5c0d435bf4ffc183aec7e2c2e852a5967fcfead278ba97cf60628cd0726c",
+      "result": "passed",
+      "groups": 2,
+      "provenance": "related-session-final-candidate-evidence",
+      "textHashNormalization": "LF"
+    },
+    {
+      "id": "quality-compatible-transitions",
+      "source": "validation/quality-compatible-transitions.json",
+      "sha256": "6fbec733c78bf7b7935591cc0cc6f52cfa5153df3364fcfd3c8730a243b801e3",
+      "result": "passed",
+      "groups": 3,
+      "provenance": "related-session-final-candidate-evidence",
+      "textHashNormalization": "LF"
+    },
+    {
+      "id": "quality-compatible-lighting-ab",
+      "source": "validation/quality-compatible-lighting-ab.json",
+      "sha256": "5ef0f63a2e653f1a50e9abee2027311b1f22d1defe751ad21a573e9d6f46f284",
+      "result": "passed",
+      "groups": 4,
+      "provenance": "related-session-final-candidate-evidence",
+      "textHashNormalization": "LF"
+    },
+    {
+      "id": "quality-compatible-lighting-c",
+      "source": "validation/quality-compatible-lighting-c.json",
+      "sha256": "44376ac172bfaed749736e8953a9bcdcf4dbe4eeff3e8e7ff492df784afb9a5a",
+      "result": "passed",
+      "groups": 2,
+      "provenance": "related-session-final-candidate-evidence",
+      "textHashNormalization": "LF"
+    },
+    {
+      "id": "lighting-quality-data",
+      "source": "validation/lighting-quality-data.json",
+      "sha256": "ac85d3f9b6bec03a3b8a7d3d620e5e74fb6bc0cf986805feea994b2cf276d38b",
+      "result": "passed",
+      "groups": 0,
+      "provenance": "related-session-final-candidate-evidence",
+      "textHashNormalization": "LF"
+    },
+    {
+      "id": "quality-package-format",
+      "source": "validation/quality-package-format.json",
+      "sha256": "d354c88bc747f7b7d71ec5db10671669ceae9d60b8d7e4b9eccb5494ec3773a8",
+      "result": "passed",
+      "groups": 0,
+      "provenance": "related-session-final-candidate-evidence",
+      "textHashNormalization": "LF"
+    },
+    {
+      "id": "lighting-quality-downloads-before",
+      "source": "validation/lighting-quality-downloads-before.json",
+      "sha256": "538fecc0a4661fb38b16ce45c210d4d3dd37372984e98d376be695746bbdad0e",
+      "result": "passed",
+      "groups": 12,
+      "provenance": "related-session-final-candidate-evidence",
+      "textHashNormalization": "LF"
+    },
+    {
+      "id": "lighting-quality-downloads-after",
+      "source": "validation/lighting-quality-downloads-after.json",
+      "sha256": "1fced3e92492b27c9a97f2be0733dcd2f78321764bd274ffe3646cf529b14b76",
+      "result": "passed",
+      "groups": 12,
+      "provenance": "related-session-final-candidate-evidence",
+      "textHashNormalization": "LF"
+    }
+  ],
+  "testCorrections": [
+    {
+      "test": "missing-reflection",
+      "firstAttempt": "evidence/resources.json",
+      "retest": "evidence/reflection-retest.json",
+      "reason": "旧故障脚本阻断电脑反射URL，而手机只请求mobileReflections。改为当前档URL后错误提示/重试路径通过；原超时保留，不计产品缺陷。"
+    },
+    {
+      "test": "door-pair-coverage",
+      "reason": "等待期间静态审阅发现未入数组风险；最终任务已加入allStates.push及应有门对数断言。本轮重审最终结果：76实例/1900位置/208门对130000组合非空且通过，未重复报告为最终缺陷。"
+    },
+    {
+      "test": "public-smoke-selector",
+      "reason": "初次脚本data-time选择器同时命中body与button；限定button后重跑，未涉及产品修改。"
+    }
+  ],
+  "limits": [
+    "576是请求组合数量，orbit尝试关灯仍须强制开；手动白天偏好另存，不能把强制常亮值当用户手动值。",
+    "未穷尽连续相机、任意材料、滑块与门态的无限乘积；基础离散组合、房间与重点专项分别记录。",
+    "模拟手机/微信UA、Windows WebKit和缺扩展不是物理设备验收。",
+    "地理门牌/朝向、公共核心节点仍有待核边界；原实黑标记只作结构待核。",
+    "继承相关会话同字节候选的2063资源公开全量hash证明，本轮重核inventory一致及全部本地hash，没有重复下载426MB。"
+  ]
+}
