@@ -48,9 +48,9 @@
 
 **当前图纸复审：[三户型图纸与建筑交付核对报告](references/phmt/plan-review-20261201/README.md)** · [在线报告](https://aimspike.github.io/HangZhouPHMT/preview/main/library/plan-review-20261201/) · [45页PDF](references/phmt/plan-review-20261201/plan-review.pdf)。含原始资料、审核平面及镜像、实黑结构待核图、四向外立面、改窗前后图和38项门窗/洞口清单。C餐厅北窗及左纵链2600/3100/3500/700以本次复审为准；承重性质与开发商交付规格待正式结构图、门窗表和合同确认。
 
-璞荟铭庭 89-A 户型的平面图复原与单文件 3D 浏览项目。支持西边套与东边套镜像，设置切换或用 `?side=east&decor=a` 打开东边套；世界太阳朝向保持，东侧日光与反射独立烘焙。main 当前版本 V16.2，运行时使用 WebGL1、实时烘焙照明与分房间场景反射。
+璞荟铭庭 89-A / 89-B / 65-C 户型的平面图复原与三维浏览项目。支持西边套与东边套镜像，设置切换或用 `?side=east&decor=a` 打开东边套；世界太阳朝向保持，东侧日光与反射独立烘焙。`main` 当前候选为 `44158a6`，尚未定产品版本号（页面标题中的 V16 只指 2026-11 的资产重建轮次）；运行时使用 WebGL1、实时烘焙照明与分房间场景反射。
 
-V16.1 家装 A 重建及接缝修复已合入 `main`，同时保留阳台顶板、顶灯和配套烘焙，后续在主干开发。[main 家装 A 测试页](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a) · [PC / 手机效果报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/) · [重建与验收状态](context/ASSET_REBUILD.md)。工业级整体效果和真机微信仍待验收；正式版继续使用 release。
+V16.1 家装 A 重建及接缝修复已合入 `main`，同时保留阳台顶板、顶灯和配套烘焙，后续在主干开发。[main 家装 A 测试页](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a) · [PC / 手机效果报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/) · [重建与验收状态](context/ASSET_REBUILD.md)。工业级整体效果和真机微信仍待验收；正式站仍是 `release` 的 `640878b`（V1.1）。
 
 **[仓库展示首页](.github/README.md)** · [正式在线体验](https://aimspike.github.io/HangZhouPHMT/) · [main 开发测试版](https://aimspike.github.io/HangZhouPHMT/preview/main/)
 
@@ -100,7 +100,7 @@ V16.1 家装 A 重建及接缝修复已合入 `main`，同时保留阳台顶板�
 - [65C 中间套](https://aimspike.github.io/HangZhouPHMT/preview/main/apartments/c/?decor=a)
 - [新增户型实际 WebGL 画面与依据](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/apartments/)
 
-B/C 分别按 W01 第9/10页及复审数据校准，独立墙线、门窗、家具、碰撞和烘焙；2025卧室改窗保留900mm内衬墙，不采用未来封窗。每套仍是独立自包含HTML，切换会打开对应文档。图面未标注线位/节点为估算，楼内定位为示意，门牌尚未核实；西A默认1栋1801保持。
+B/C 分别按 W01 第9/10页及复审数据校准，独立墙线、门窗、家具、碰撞和烘焙；2025卧室改窗保留900mm内衬墙，不采用未来封窗。每套入口是轻量 HTML，共用同站按内容 hash 拆分的资源，按当前户型 / 设备 LOD / 装修 / 时段请求；切换会打开对应文档。图面未标注线位/节点为估算，楼内定位为示意，门牌尚未核实；西A默认1栋1801保持。
 
 ## 文档分工与任务入口
 
@@ -115,7 +115,7 @@ B/C 分别按 W01 第9/10页及复审数据校准，独立墙线、门窗、家�
 | [context/DEPLOYMENT.md](context/DEPLOYMENT.md#分支与发布流程) | main / release 发布流程与部署记录 |
 | [context/DEVELOPMENT.md](context/DEVELOPMENT.md#recent-changes) | 开发日志：近期效果提升、功能开发、验证与发布清单，以及历史开发说明 |
 
-GitHub 优先展示所浏览分支的 `.github/README.md`；仓库根首页采用默认分支，当前为 `release`。`main` 中新版看房引导按用户选择保留待发布，本轮用户已要求正式发布，随release同步到根首页。本文件保留在根目录，供项目维护使用。开始任务前先阅读 `AGENTS.md`、`context/HANDOFF.md`、`context/REQUIREMENTS.md` 和本文件。历史记录中的旧目录、默认值及发布规则以当前指引为准。
+GitHub 优先展示所浏览分支的 `.github/README.md`；仓库根首页采用默认分支，当前为 `release`。`main` 中新版看房引导按用户选择保留待发布；`release` 当前仍为 `640878b`（V1.1），候选 `44158a6` 已通过发布前审核，等正式发布指令后再同步到根首页。本文件保留在根目录，供项目维护使用。开始任务前先阅读 `AGENTS.md`、`context/HANDOFF.md`、`context/REQUIREMENTS.md` 和本文件。历史记录中的旧目录、默认值及发布规则以当前指引为准。
 
 ## 工程结构
 
@@ -134,7 +134,7 @@ GitHub 优先展示所浏览分支的 `.github/README.md`；仓库根首页采�
 | [src/building-profile.json](src/building-profile.json) | 四幢地上24层、官方来源与默认 / 历史楼层边界 |
 | [src/wall_junctions.py](src/wall_junctions.py) | 网页与矢量图共用的 11 处直角补片 |
 | [src/roof_geometry.py](src/roof_geometry.py) | 从网页导出的屋顶轮廓生成烘焙遮挡体与贴图范围，含阳台顶板 |
-| [src/bake-source.json](src/bake-source.json) | 建筑烘焙几何快照，当前 134 mesh、屋顶 id 131；219张回退纹理 |
+| [src/bake-source.json](src/bake-source.json) | 建筑烘焙几何快照，当前 134 mesh、屋顶 id 131；89A 入口加载 219 张回退纹理（`assets/static-bake/` 目录现有 236 张，差额为未进入当前入口清单的图） |
 | [src/build_house.py](src/build_house.py) | 校验模型/烘焙，生成轻量入口和按需hash资源；可额外导出单HTML |
 | [docs/index.html](docs/index.html) | Pages轻量入口，资源由同站runtime按需提供 |
 | [plans/](plans/) | 复原 SVG / PDF / PNG 平面图 |
@@ -182,7 +182,7 @@ V16 的重建资产与可编辑 Blender 主文件在 [assets/rebuild/](assets/re
 
 ### 渲染、适配与保存
 
-- 最终应用保持单 HTML、自包含、无 CDN、无外部资源依赖；保留微信与移动布局、默认收起的设置面板、canvas 显式视口尺寸和 WebGL1 兼容。
+- 在线应用是同站自托管的轻量 HTML 加按内容 hash 按需加载的资源，无 CDN 与第三方运行时依赖；`--standalone` 只用于导出离线单文件，不作为站点入口。保留微信与移动布局、默认收起的设置面板、canvas 显式视口尺寸和 WebGL1 兼容。
 - 材质 clone 保留 `onBeforeCompile`、`customProgramCacheKey` 与光照 `uv2`。天光占用灯光贴图 R 通道，G/B 保留夜间灯具；太阳反射和天光采用 sqrt 编码，在 shader 中解码后参与线性照明。
 - 分房间反射相机 far 须覆盖半径 420m 的天空。透明混合不写 RGBE 目标，优先 linear half-float，缺扩展回退 linear RGBA8；环境反射与烘焙漫反射避免重复累加。
 - 当前默认夜晚，已有个人设置优先。画质 auto / high / balanced / light 可切换，既有保存值只读恢复，新修改暂不保存；桌面 auto 精细、触屏与微信 auto 均衡，移动设备使用兼容烘焙阴影。运行时路径追踪已移除。
@@ -219,7 +219,7 @@ python src/build_house.py
 
 | 变更范围 | 对应验证 |
 | --- | --- |
-| 页面与渲染 | 桌面和移动横竖屏启动、219/219 纹理、屋顶覆盖、控制交互，无脚本 / shader 错误或自动外部请求 |
+| 页面与渲染 | 桌面和移动横竖屏启动、各户型回退纹理全部加载（89A 为 219 张）、屋顶覆盖、控制交互，无脚本 / shader 错误或自动外部请求 |
 | 家具与门 | `node validation/verify-decor-preset.cjs`；家具门扫掠、贴墙、床三侧通行与安全观景点；改门位置额外检查 `houseViewer.doorMotion()` 和 `doorClosure()` |
 | 渲染品质 | `node validation/verify-render-quality.cjs`；昼夜、画质保存、HDR / depth 缺失回退；手机阴影检查见 [本机验证说明](context/MOBILE_VERIFICATION.md) |
 | 发布装配 | `python -m unittest discover -s validation -p test_pages_assembly.py -v` |
