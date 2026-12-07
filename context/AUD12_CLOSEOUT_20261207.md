@@ -53,3 +53,5 @@
 最终三档手机模拟均完成连续10分钟：iPhone13/Windows WebKit 606.5秒、588点，Pixel7/Chrome 605.1秒、601点，Pixel7/微信UA 604.0秒、600点；均恢复出图，零页面错误、站外请求和设置写入。观察FPS中位/P10分别18.9/17.4、30.0/29.5、30.0/29.5，属于Windows模拟环境，不能解释为实体手机性能或发热验收。每档均覆盖A/B/C启动与重新加载、横竖屏坐标触控＋与小区切换隔离、房间选择、昼夜与夜锁；镜头运动由房间导航和连续转向驱动，Chrome档额外用CDP触控拖动，Windows WebKit用键盘连续转向。最终三档记录中的家具源码输入hash均与交付版本匹配。
 
 报告四宽32组对比切换、方案示意切换和本地链接检查通过，Pages装配11项通过；公开部署后另记实际hash核验。
+
+公开验收：`0e6a606de63ff6bf3c95cc64f8b0a785f321c9b4`经[Actions 47806713084](https://github.com/aimspike/HangZhouPHMT/actions/runs/47806713084)成功部署。三应用入口按Pages隔离转换逐字节一致，worker/inventory一致，169个变更runtime资源共65,633,184字节实际下载全hash匹配，1,894个未变资源清单逐项继承既有已验基线。报告36文件共68,409,994字节实际下载全hash匹配；公开四宽32组对比切换、方案示意/链接及C桌面/触控两镜像4组使用区/通路/门检查通过。公开A/B/C检测页12种渲染检查、采样/旋转记录/恢复、零设置写入通过，不将这项短程功能复核再计为一次10分钟手机模拟。正式Git和站点release仍640878b。证据`validation/aud12-{deployment,public,report-public}.json`、`c-bedroom-aud12-public.json`与`mobile-release-probe-public.json`。本轮只推main，后续验收记录提交不改已验应用、烘焙或报告字节。
