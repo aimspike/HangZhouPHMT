@@ -1,0 +1,28 @@
+{
+  "originalName": "以后是邻居1.dwg",
+  "renamedLocalPath": ".local/source-cad/璞荟铭庭_原图1-4幢标准层建筑平面_含3-24及10-24层_版次未标.dwg",
+  "bytes": 6556251,
+  "sha256": "df95708bc9464b069ffcbd315cfd76e661de578f27a705707334f2efabda6b0c",
+  "sourceVersion": "AC1027 / AutoCAD 2013",
+  "provided": "2026-12-07",
+  "sourceUnitsFlag": 0,
+  "unitsBasis": "DWG/DXF未声明INSUNITS；图签1:100、尺寸24600/31600与标准户型量级支持毫米解释。",
+  "converter": "ODA File Converter 27.10.0.0 / ACAD2013 DXF / audit=1",
+  "conversionInputSha256": "673312bc579015c50c90beb619c89c3b309a24864a737c3a5016ecba7daa50b1",
+  "publicSourceFile": "files/PHMT_1-4_standard-floors_source-clean.dxf",
+  "publicSourceSha256": "70b1952436e7336a3a9426011c6d1e39e0d2417986331aea5bb03f2bed71b811",
+  "originalPublished": false,
+  "privacy": "原DWG未用图签模板含个人姓名，原件仅本地私有；公开DXF仅保留已放置图纸及尺寸图形的依赖块，清除非尺寸XDATA、扩展字典和非图形代理对象，未用模板及原预览不发布。四张实际图签姓名及签字栏为空；保留设计单位署名。",
+  "privacyRemoved": {
+    "unusedBlocks": 1324,
+    "nonGraphicalProxyObjects": 55,
+    "unusedPersonalTitleTemplates": true
+  },
+  "publicBlocks": 152,
+  "originalBlocks": 1476,
+  "usedModelspaceEntities": 290,
+  "sourceModelspaceEntities": 290,
+  "preparation": "python scripts/prepare_standard_floor_cad.py --original <local user DWG> --converted <local ODA DXF>",
+  "converterDownload": "https://www.opendesign.com/guestfiles/oda_file_converter",
+  "independentDecoder": "LibreDWG 0.15 was also used to inspect the header and root entity inventory; ODA is the adopted geometry conversion. LibreDWG warnings are retained locally, not silently treated as a lossless conversion."
+}
