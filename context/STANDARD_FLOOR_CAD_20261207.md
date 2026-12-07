@@ -48,3 +48,7 @@
 只更新main审核预览，release不推进。公开部署结果完成后另记。
 
 本地最终检查：10张SVG文字互撞/出框/裁切/房名压墙与门均为0，2页×4宽共8状态无横溢出/图片失败/页面错误/站外请求。11页PDF已全部渲染目视，中文与图号提取正确、每页0栅格图像；39文件包与公开副本逐字节相同，ZIP38成员完整，原DWG不在包中。原图册仅刷新资料目录为465项/41来源，107资源哈希与包装完整；原21页PDF、18张图、6CAD保持原字节。旧册4宽、41短来源及分页链接通过，Pages装配11项通过。证据standard-floor-{cad-integrity,atlas-local,package,current-atlas-integrity,current-atlas-local}.json。未将旧册图像或模型/光照目视计作本轮新增验收。
+
+公开验收：功能提交`e40dbd6d6b8184380c2f735adacffc2a383d436f`已由[Actions47802591654](https://github.com/aimspike/HangZhouPHMT/actions/runs/47802591654)成功部署到main预览。新39文件与旧107文件全部实际下载hash一致；新图册10张SVG及2页4宽8状态通过，旧册4宽/465目录/41短来源及页码链接通过，零页面错误、横溢出和自动站外请求。公开3应用shell与之前未改的已验hash相同，worker和inventory与本地相同；未重新下载2063个runtime包，不把历史模型/光照或真机验收当作新增结果。release远程与正式站metadata均仍`640878b81259a5eceeb9f7caa5a9b27c6b33ae07`。
+
+公开入口：[本次审核图册](https://aimspike.github.io/HangZhouPHMT/preview/main/library/standard-floor-cad-20261207/)。证据`validation/standard-floor-{deployment,atlas-public,current-atlas-public}.json`；后续只提交验证记录，不改变上述已验内容。
