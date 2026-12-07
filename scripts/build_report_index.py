@@ -18,6 +18,7 @@ ASSET_ONLY = {
 }
 
 NOTES = {
+    'aud12-closeout': '65C次卧窄柜与开柜/通路取舍 · 手机模拟持续运行、上下文恢复',
     'release-review-20261204': '候选 44158a6 · 576 请求组合、388 稳定画布、14 缓存/故障场景',
     'lighting-quality': '离线光照配方 v2 · 固定与自动曝光同机位对比、实际下载量',
     'fixture-door-mounting': '三户型门铰链与花洒/镜柜/电视支撑复核',
@@ -44,6 +45,8 @@ RENAMED = {'rebuild-20261125.html': 'docs/quality-report/index.html'}
 
 def commit_date(path: Path) -> str:
     rel = path.relative_to(ROOT).as_posix()
+    # New generated reports can declare their publication date before their
+    # first commit; later rebuilds still use the recorded Git addition date.
     for candidate in (rel, RENAMED.get(path.name)):
         if not candidate:
             continue
@@ -53,6 +56,11 @@ def commit_date(path: Path) -> str:
         ).stdout.strip().splitlines()
         if out:
             return out[-1]
+    evidence = path.parent / 'evidence.json'
+    if evidence.exists():
+        declared = json.loads(evidence.read_text(encoding='utf-8')).get('date', '')
+        if isinstance(declared, str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}', declared):
+            return declared
     return ''
 
 

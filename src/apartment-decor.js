@@ -106,6 +106,35 @@ function createApartmentDecor(options){
   box('dining-bench-seat',room,[x,z,w,d],.3915,.07,'linen');
   box('dining-bench-back',room,back==='west'?[x,z,.055,d]:[x,z,w,.055],.4615,.37,'linen');
  }
+ function compactSecondWardrobe(){
+  // The short west-wall cabinet has full hanging depth. Its doors face the
+  // open north aisle instead of opening into the side of the bed.
+  const x=ox+3.285,z=oz+5.785,w=.76,d=.58,h=2.40;
+  const parent=new THREE.Group();parent.name='second-wardrobe';layer('second').add(parent);
+  const put=(name,c,size,finish='cream',node=parent)=>{const m=new THREE.Mesh(new THREE.BoxGeometry(...size),material(finish,'second'));m.name=name;m.position.set(...c);m.castShadow=m.receiveShadow=true;node.add(m);parts++;return m;};
+  put('wardrobe recessed plinth',[x+.265,.065,z+w/2],[.49,.13,w-.04],'black');
+  put('wardrobe wall backing',[x+.006,h/2,z+w/2],[.012,h,w-.036]);
+  for(const a of [z+.009,z+w-.009])put('wardrobe end panel',[x+.274,h/2,a],[.548,h,.018]);
+  // Recessed fixed stiles close the hinge-side reveals. They terminate before
+  // the shelves and stay behind the moving leaf/hardware envelope.
+  for(const a of [z+.0315,z+w-.0315])put('wardrobe recessed face stile',[x+.527,1.265,a],[.018,2.23,.027]);
+  for(const y of [.14,h-.009])put('wardrobe horizontal panel',[x+.280,y,z+w/2],[.536,.018,w-.036]);
+  put('wardrobe upper shelf',[x+.280,1.94,z+w/2],[.536,.018,w-.090],'oak');
+  put('wardrobe hanging rail',[x+.290,1.82,z+w/2],[.018,.018,w-.05],'brass');
+  const leaves=[];
+  for(let i=0;i<2;i++){
+   const a=z+.045+i*(w-.090)/2,b=z+.045+(i+1)*(w-.090)/2-.003;
+   const leaf=new THREE.Group();leaf.name='wardrobe hinged leaf '+i;parent.add(leaf);
+   put('wardrobe panel door',[x+.558,1.265,(a+b)/2],[.018,2.23,b-a],'cream',leaf);
+   const handleZ=i===0?b-.032:a+.032;
+   put('wardrobe brass handle',[x+.574,1.16,handleZ],[.012,.28,.008],'brass',leaf);
+   for(const y of [1.05,1.27])put('wardrobe handle foot',[x+.568,y,handleZ],[.012,.018,.008],'brass',leaf);
+   const hingeZ=i===0?a:b;
+   for(const y of [.42,1.22,2.13]){const pin=new THREE.Mesh(new THREE.CylinderGeometry(.004,.004,.05,12),material('chrome','second'));pin.name='wardrobe hinge pin';pin.position.set(x+.549,y,hingeZ);pin.castShadow=pin.receiveShadow=true;leaf.add(pin);parts++;}
+   const bnd=bounds(leaf);leaves.push({min:bnd.min.toArray(),max:bnd.max.toArray(),pivot:[x+.549,hingeZ],angle:i===0?Math.PI/2:-Math.PI/2});
+  }
+  const b=bounds(parent);items.push({id:'second-wardrobe',room:'second',min:b.min.toArray(),max:b.max.toArray(),blocking:true,frontDirection:[1,0,0],backWall:'c-wall-12',cabinetDoors:leaves,storage:{width:w,depth:d,height:h,clearInternalDepth:.518},useZone:{min:[x+.965,0,z],max:[x+1.615,2.4,z+w]}});
+ }
  function build(){if(built)return;built=true;
   if(apartment.id==='b'){
    add('living-sofa','living','sofa',[.085,4.65,.847,2.10],-Math.PI/2);add('coffee-table','living','coffee',[1.35,5.35,.60,.55]);add('tv-console','living','console',[3.068,5.20,.347,1.40],-Math.PI/2);tv('living',3.24,5.90,1.26,-Math.PI/2);
@@ -137,7 +166,7 @@ function createApartmentDecor(options){
    add('bath-vanity','bath','vanity',[.085,4.50,.44,.65],-Math.PI/2,null,.31,false);
    add('master-bed','master','master-bed',[.085,6.95,2.02,1.50],Math.PI/2);add('master-wardrobe','master','master-wardrobe',[.085,5.785,1.6,.58]);box('master-nightstand','master',[.085,8.54,.40,.35],.0015,.48,'oak','furniture',true);
    add('second-bed','second','second-bed',[3.285,6.565,1.94,1.20],Math.PI/2);
-   add('second-wardrobe','second','second-wardrobe',[3.285,5.785,1.40,.40]);
+   compactSecondWardrobe();
    add('balcony-laundry','balcony','laundry-stack',[5.319,9.10,.696,.68],Math.PI/2);add('balcony-vanity','balcony','balcony-vanity',[5.448,8.59,.567,.5],Math.PI/2);
    box('corner-base','kitchen',[2.685,.085,.665,.665],.0015,.9,'oak');box('corner-top','kitchen',[2.685,.085,.665,.665],.9015,.038,'stone');
    curtains('master',1.6,8.97,1.95);curtains('second',4.65,8.17,1.9);
@@ -151,7 +180,7 @@ function createApartmentDecor(options){
   }
  }
  function presetPalette(value){return Object.fromEntries(rooms.map(r=>[r.id,value==='bare'?{wall:{color:'#b8b6ae',material:'concrete'},ceiling:{color:'#c5c2b9',material:'concrete'},floor:{color:'#a29f96',material:'concrete'}}:{wall:{color:r.id==='bath'?'#c4beb0':'#e7dfd2',material:r.id==='bath'?'tile':'paint'},ceiling:{color:'#f3eee4',material:'paint'},floor:{color:['kitchen','bath','balcony','storage','equipment1','equipment2'].includes(r.id)?'#c8c1b2':'#b08c67',material:['kitchen','bath','balcony','storage','equipment1','equipment2'].includes(r.id)?'tile':'parquet'}}]));}
- function update(next=mode){mode=next;group.visible=preset==='a'&&$('showFurniture').checked;for(const g of Object.values(layers))g.visible=g.userData.layer!=='wall'||mode==='walk';$('showFurniture').disabled=preset==='bare';if(preset==='bare')$('showFurniture').checked=false;$('decorPreset').value=preset;$('decorStatus').textContent=preset==='a'?apartment.label+' · 家装 A：暖木、米白、深蓝，家具按本户型独立布置。':'毛坯 · 无家具，水泥基底。';renderer.shadowMap.needsUpdate=true;}
+ function update(next=mode){mode=next;group.visible=preset==='a'&&$('showFurniture').checked;for(const g of Object.values(layers))g.visible=g.userData.layer!=='wall'||mode==='walk';$('showFurniture').disabled=preset==='bare';if(preset==='bare')$('showFurniture').checked=false;$('decorPreset').value=preset;$('decorStatus').textContent=preset==='a'?apartment.label+' · 家装 A：暖木、米白、深蓝，家具按本户型独立布置。'+(apartment.id==='c'?'次卧采用西北角窄衣柜，柜宽0.76m；床南侧约0.55m，适合单人通行。':''):'毛坯 · 无家具，水泥基底。';renderer.shadowMap.needsUpdate=true;}
  function apply(value,restoring=false){value=value==='a'?'a':'bare';if(value!==preset&&!restoring){if(value==='a'){bareFinishes=finishes.diagnostics.rooms;finishes.restore(aFinishes||presetPalette(value));$('showFurniture').checked=true;}else{aFinishes=finishes.diagnostics.rooms;finishes.restore(bareFinishes||presetPalette(value));}}preset=value;if(value==='a')build();update();}
  finishes.restore(presetPalette('bare'));$('decorPreset').addEventListener('change',e=>apply(e.target.value));
  return {apply,update,read:()=>({preset,bareFinishes,aFinishes}),restore(data){apply(data?.preset||'bare');},clearAt(x,z){if(preset!=='a'||!$('showFurniture').checked)return true;const px=x+3.1,pz=z+6.25,r=.13;return !items.some(b=>b.blocking&&px>b.min[0]-r&&px<b.max[0]+r&&pz>b.min[2]-r&&pz<b.max[2]+r)},itemsForDoor:()=>items,get diagnostics(){return {preset,built,visible:group.visible,parts,items,mounting,furnitureCount:preset==='a'?items.length:0,architectureUnchanged:true,family:apartment.id};}};
