@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-07",
+  "scope": "本轮CAD清理、线位完整性与矢量图数据检查；不沿用旧图册/三维验收",
+  "originalDwgSha256": "df95708bc9464b069ffcbd315cfd76e661de578f27a705707334f2efabda6b0c",
+  "conversionSha256": "673312bc579015c50c90beb619c89c3b309a24864a737c3a5016ecba7daa50b1",
+  "publicDxfSha256": "70b1952436e7336a3a9426011c6d1e39e0d2417986331aea5bb03f2bed71b811",
+  "sourceDecomposedEntities": 31474,
+  "publicDecomposedEntities": 31474,
+  "entityCounts": {
+    "LWPOLYLINE": 2930,
+    "HATCH": 340,
+    "LINE": 22088,
+    "SOLID": 8,
+    "CIRCLE": 916,
+    "TEXT": 260,
+    "ATTRIB": 472,
+    "ARC": 3468,
+    "ELLIPSE": 208,
+    "SPLINE": 16,
+    "MTEXT": 192,
+    "POINT": 576
+  },
+  "normalizedGeometryAndTextSha256": "85cd205c76bfd8bd5b96665b9c71238133ccdec5ae034d241423e1f33ef0abf4",
+  "normalizedTagMethod": "逐顺序比较展开实体DXF标签；归一ezdxf省略的可选默认值（含零线宽/属性锁定）；排除句柄、所有者、102应用数据和1000+XDATA；浮点保留7位。包括MTEXT内容及HATCH/曲线完整几何标签。",
+  "sourceAndPublicMatch": true,
+  "cleanDxfAuditErrors": 0,
+  "cleanDxfAuditFixes": 0,
+  "removedUnusedBlocks": 1324,
+  "publicBlocks": 152,
+  "nonGraphicalProxyObjectsRemaining": 0,
+  "axisDimensionEvidence": {
+    "A": {
+      "totalAxisExtentMm": [
+        6200,
+        12500
+      ],
+      "witnessCoordinatesMm": [
+        477205.0583006759,
+        483405.0583006759,
+        368470.7387440651,
+        380970.7387440651
+      ],
+      "toleranceMm": 0.02,
+      "netDimension": false
+    },
+    "B": {
+      "totalAxisExtentMm": [
+        9600,
+        8600
+      ],
+      "witnessCoordinatesMm": [
+        593755.058406156,
+        603355.058406156,
+        367070.7383385881,
+        375670.7383385881
+      ],
+      "toleranceMm": 0.02,
+      "netDimension": false
+    },
+    "C": {
+      "totalAxisExtentMm": [
+        6100,
+        9900
+      ],
+      "witnessCoordinatesMm": [
+        483405.0579798546,
+        489505.0579798546,
+        365770.7386537657,
+        375670.7386537657
+      ],
+      "toleranceMm": 0.02,
+      "netDimension": false
+    }
+  },
+  "reviewSvgCount": 10,
+  "reviewSvgRasterImageCount": 0,
+  "privateOriginalIgnored": true,
+  "runtimeModelsChanged": false
+}

@@ -62,6 +62,8 @@ def registry():
     # adopted apartment geometry or the 21 drawing/report pages.
     from build_89a_source_review import new_catalogue_sources
     sources.extend(new_catalogue_sources())
+    from build_standard_floor_atlas import new_catalogue_sources as cad_sources
+    sources.extend(cad_sources())
     for s in sources:s['sha256']=sha(ROOT/s['repo']);s['bytes']=(ROOT/s['repo']).stat().st_size
     return sources
 
@@ -194,7 +196,8 @@ def finalize():
 def refresh_inventory():
     """Add a source archive without re-exporting adopted drawings/CAD/PDF."""
     from build_89a_source_review import new_catalogue_sources
-    extra=new_catalogue_sources();assert len(extra)==2
+    from build_standard_floor_atlas import new_catalogue_sources as cad_sources
+    extra=new_catalogue_sources()+cad_sources();assert len(extra)==3
     data=read(LIB/'manifest.json')
     sources=[s for s in data['sources'] if s['id'] not in {e['id'] for e in extra}]+extra
     entries=inventory(sources);source_pages(extra)
@@ -202,9 +205,11 @@ def refresh_inventory():
     jsonwrite(LIB/'manifest.json',data)
     path=LIB/'index.html';html=path.read_text(encoding='utf8')
     if 'data-89a-sources' not in html:html=html.replace('</nav>','<a data-89a-sources href="../89a-source-review-20261207/">89A高清原图与资料补查</a></nav>',1)
+    if 'data-standard-cad' not in html:html=html.replace('</nav>','<a data-standard-cad href="../standard-floor-cad-20261207/">标准层CAD平面审核 · 6户型 / 4整层</a></nav>',1)
     write(path,html)
     path=LIB/'README.md';md=path.read_text(encoding='utf8');md=re.sub(r'资料目录共\d+项','资料目录共'+str(len(entries))+'项',md)
     if '2026-12-07补查' not in md:md+='\n\n2026-12-07补查：[89A高清销售原图与尺寸依据核对](../89a-source-review-20261207/README.md)。新增同图1264×1358版本，并单独提取W01第8页原JPEG；未取得更高等级的正式施工图。本次只补来源目录，不改变本册PDF、SVG、PNG、CAD或三维。\n'
+    if '2026-12-07标准层CAD' not in md:md+='\n\n2026-12-07标准层CAD：[用户提供CAD直接生成的6张户型与4张整层审核图](../standard-floor-cad-20261207/README.md)。CAD-01保留原图号与原线位；原件本地私有，公开清理DXF不含未用个人姓名图签。未替换本册旧版几何或三维，待用户审核新图。\n'
     write(path,md);package_assets()
     print(json.dumps({'inventoryCount':len(entries),'sourceCount':len(sources),'drawingsCadPdfReexported':False}))
 

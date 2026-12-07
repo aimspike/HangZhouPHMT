@@ -1,5 +1,7 @@
 # 杭州 · 璞荟铭庭资料
 
+**[标准层CAD平面审核图册（2026-12-07）](standard-floor-cad-20261207/README.md)** · [本地审核入口](standard-floor-cad-20261207/index.html) · [在线审核](https://aimspike.github.io/HangZhouPHMT/preview/main/library/standard-floor-cad-20261207/)。用户提供CAD原线位生成6张户型及4张原楼号标准层图；原件本地私有保存，公开版已去除未用个人图签，来源通过CAD-01查阅。新版待审核，尚未替换三维与既有图册几何。
+
 **[89A高清原图与资料补查（2026-12-07）](89a-source-review-20261207/README.md)** · [本地图文](89a-source-review-20261207/index.html) · [在线入口](https://aimspike.github.io/HangZhouPHMT/preview/main/library/89a-source-review-20261207/)。新取得销售同图1264×1358版本，并从W01第8页直接提取带尺寸原JPEG；不把清晰度提升表述为施工精度提升。
 
 **当前总图册：[所有户型、小区总平与各栋外立面](current-atlas-20261202/README.md)** · [在线查看](https://aimspike.github.io/HangZhouPHMT/preview/main/library/current-atlas-20261202/)。报告仅保留最终采用结果，原始出处通过简短链接查阅；另附全部资料分类目录。
