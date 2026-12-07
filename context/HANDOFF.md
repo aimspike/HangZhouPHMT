@@ -8,7 +8,9 @@
 
 build_89a_source_review.py重建新档案；build_current_atlas.py --refresh-inventory只更新来源/资料目录与包装，不重导原PDF/SVG/PNG/CAD。当前图册新增A89-HQ/A89-DIM两个来源；后续重建registry自动登记。验证与公开部署结果在本轮完成后记录，不沿用旧轮次数充当新增检查。release保持。
 
-本地验证：新档案9文件与下载/提取原字节一致，两图均无EXIF及目视个人字段；3网页×4宽共12页面检查无文档横溢出/失效本地链接/站外依赖。更新后总目录426项、40来源，原图册106资源完整hash/ZIP和21页/18图/6CAD既有内容复核、Pages装配11项通过；本轮未重绘原图册，因此未将旧图目视/烘焙计为新增验收。旧A/B sourceSha为Windows CRLF，当前Git为LF但逐字段JSON完全相同；验证允许仅LF/CRLF两种精确编码并仍要求JSON逐值相等，没有改源文件。证据validation/89a-source-{integrity,local}.json及89a-current-atlas-{archive,local}.json；公开验收待推送后完成。
+本地验证：新档案9文件与下载/提取原字节一致，两图均无EXIF及目视个人字段；3网页×4宽共12页面检查无文档横溢出/失效本地链接/站外依赖。更新后总目录426项、40来源，原图册106资源完整hash/ZIP和21页/18图/6CAD既有内容复核、Pages装配11项通过；本轮未重绘原图册，因此未将旧图目视/烘焙计为新增验收。旧A/B sourceSha为Windows CRLF，当前Git为LF但逐字段JSON完全相同；验证允许仅LF/CRLF两种精确编码并仍要求JSON逐值相等，没有改源文件。证据validation/89a-source-{integrity,local}.json及89a-current-atlas-{archive,local}.json。
+
+公开验收：功能d9355a2d25000c72dac6a43f49a484c7cf9f75f3已由Actions47748395322成功部署。新来源包9文件与当前图册106文件实际下载hash全部匹配；新3页×4宽12状态和总目录4宽/40来源/426项/页码链接通过，零页面错误、文档横溢出或自动站外依赖。公开三应用入口、worker/inventory与未改的本地应用一致；release仍640878b。证据89a-source-{deployment,public}.json及89a-current-atlas-public.json；后续证据提交不改图像、图册或应用字节。
 
 本文件记录 **2026-12-01 及之后**的实现、决策与验证结果。更早的记录已移入 [archive/HANDOFF_2026-11.md](archive/HANDOFF_2026-11.md)，其中的版本号、纹理数量和资源形态只反映当时。
 
