@@ -58,6 +58,10 @@ def registry():
         sources.append({'id':id,'title':title,'publisher':'本项目派生数据','date':'2026-12-03','url':link,'repo':file,'archive':link,'status':'当前项目表达','privacy':'不含私人合同原照'})
         if id=='M-S':
             sources[-1].update(url=URL+'s/NUM-01.html',archive='../../building-number-20261202/site-environment.json')
+    # Supplemental source search is an archive entry, not a change to the
+    # adopted apartment geometry or the 21 drawing/report pages.
+    from build_89a_source_review import new_catalogue_sources
+    sources.extend(new_catalogue_sources())
     for s in sources:s['sha256']=sha(ROOT/s['repo']);s['bytes']=(ROOT/s['repo']).stat().st_size
     return sources
 
@@ -170,7 +174,7 @@ def build():
     total=len(pages)
     pages=[p.replace('</section>',f'<footer>璞荟铭庭 · 当前图册 · 2026-12-03　{n+1} / {total}</footer></section>') for n,p in enumerate(pages)]
     header='<header><small>PHMT / CURRENT DRAWING ATLAS</small><h1>现在的户型、小区与楼栋立面</h1><p>只保留当前采用结果；原始出处以简短链接呈现。</p></header>'
-    nav='<nav><a href="current-atlas.pdf" target="_blank" rel="noopener">完整图册 PDF ↗</a><a href="current-atlas.zip" download>全部重绘图 ZIP</a><a href="inventory.html">资料总目录</a><a href="manifest.json">图纸数据目录</a><a href="drawing-provenance.json">制图与原图核对</a><a href="cad-provenance.json">CAD文件目录</a><a href="README.md">文字说明</a><a href="s/NUM-01.html">楼号与原总平问题记录</a></nav>'
+    nav='<nav><a href="current-atlas.pdf" target="_blank" rel="noopener">完整图册 PDF ↗</a><a href="current-atlas.zip" download>全部重绘图 ZIP</a><a href="inventory.html">资料总目录</a><a href="manifest.json">图纸数据目录</a><a href="drawing-provenance.json">制图与原图核对</a><a href="cad-provenance.json">CAD文件目录</a><a href="README.md">文字说明</a><a href="s/NUM-01.html">楼号与原总平问题记录</a><a data-89a-sources href="../89a-source-review-20261207/">89A高清原图与资料补查</a></nav>'
     write(LIB/'index.html',html_shell('璞荟铭庭当前图册',header+nav+'<main class="report">'+''.join(pages)+'</main><script>addEventListener("beforeprint",()=>document.querySelectorAll(".sheet img").forEach(i=>i.loading="eager"))</script><footer>原始整页与历史方案保留在来源链接；本册仅提取提升方案及调整后图像，说明文字移到图外。所有来源链接均可追溯到发布方及已归档公开副本。</footer>'))
     manifest={'date':'2026-12-03','title':'璞荟铭庭当前平面与外立面图册','baselineCommit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),'reportPages':total,'drawings':specs,'sources':sources,'plans':plans,'site':SITE,'inventoryCount':len(entries),'originalDataInReport':False,'sourceDerivedFinalImages':True,'drawingRevision':5,'drawingMethod':'source image extraction + editable SVG/CAD linework; protected illustration and separate annotation zones','sourceLinkStyle':'short identifiers with separate source landing pages','bearingConfirmed':False,'buildingFloorCount':24,'furnitureIncluded':False,'runtimeChanged':True,'runtimeChangeScope':'B master/platform wall retained; C kitchen two-panel sliding fit-out follows unchanged opening; current 3D and C bakes updated; original sources unchanged'}
     jsonwrite(LIB/'manifest.json',manifest)
@@ -184,6 +188,28 @@ def finalize():
     for i,d in enumerate(data['drawings']):out.add_outline_item(d['id']+' '+d['title'],i+2)
     out.add_outline_item('交付核对',data['reportPages']-1);out.add_metadata({'/Title':data['title'],'/Author':'PHMT Library','/Subject':'Final adopted data only; short source links'})
     with (LIB/'current-atlas.pdf').open('wb') as f:out.write(f)
+    package_assets()
+
+
+def refresh_inventory():
+    """Add a source archive without re-exporting adopted drawings/CAD/PDF."""
+    from build_89a_source_review import new_catalogue_sources
+    extra=new_catalogue_sources();assert len(extra)==2
+    data=read(LIB/'manifest.json')
+    sources=[s for s in data['sources'] if s['id'] not in {e['id'] for e in extra}]+extra
+    entries=inventory(sources);source_pages(extra)
+    data.update(sources=sources,inventoryCount=len(entries),inventoryUpdated='2026-12-07',supplementalSourceSearch='89a-source-review-20261207')
+    jsonwrite(LIB/'manifest.json',data)
+    path=LIB/'index.html';html=path.read_text(encoding='utf8')
+    if 'data-89a-sources' not in html:html=html.replace('</nav>','<a data-89a-sources href="../89a-source-review-20261207/">89A高清原图与资料补查</a></nav>',1)
+    write(path,html)
+    path=LIB/'README.md';md=path.read_text(encoding='utf8');md=re.sub(r'资料目录共\d+项','资料目录共'+str(len(entries))+'项',md)
+    if '2026-12-07补查' not in md:md+='\n\n2026-12-07补查：[89A高清销售原图与尺寸依据核对](../89a-source-review-20261207/README.md)。新增同图1264×1358版本，并单独提取W01第8页原JPEG；未取得更高等级的正式施工图。本次只补来源目录，不改变本册PDF、SVG、PNG、CAD或三维。\n'
+    write(path,md);package_assets()
+    print(json.dumps({'inventoryCount':len(entries),'sourceCount':len(sources),'drawingsCadPdfReexported':False}))
+
+
+def package_assets():
     # Hash/ZIP must describe the same bytes that GitHub serves after checkout.
     # Several independent exporters use Windows text defaults; normalize before
     # packaging, not just when comparing a download in validation.
@@ -196,10 +222,12 @@ def finalize():
     with zipfile.ZipFile(LIB/'current-atlas.zip','w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
         for p in files+[LIB/'assets.sha256.json']:
             info=zipfile.ZipInfo(NAME+'/'+p.relative_to(LIB).as_posix(),(2026,12,3,0,0,0));z.writestr(info,p.read_bytes(),compress_type=zipfile.ZIP_DEFLATED)
-    shutil.copytree(LIB,PUBLIC,dirs_exist_ok=True);print(json.dumps({'resources':len(files)+2,'pdfPages':len(pdf.pages),'zipBytes':(LIB/'current-atlas.zip').stat().st_size}))
+    shutil.copytree(LIB,PUBLIC,dirs_exist_ok=True);print(json.dumps({'resources':len(files)+2,'zipBytes':(LIB/'current-atlas.zip').stat().st_size}))
 
 
 if __name__=='__main__':
-    args=argparse.ArgumentParser();args.add_argument('--finalize',action='store_true')
-    if args.parse_args().finalize:finalize()
+    args=argparse.ArgumentParser();mode=args.add_mutually_exclusive_group();mode.add_argument('--finalize',action='store_true');mode.add_argument('--refresh-inventory',action='store_true')
+    options=args.parse_args()
+    if options.finalize:finalize()
+    elif options.refresh_inventory:refresh_inventory()
     else:build()

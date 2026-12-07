@@ -1,12 +1,21 @@
 """Verify final-only report, complete material register and source/geometry parity."""
 from pathlib import Path
-import base64,csv,hashlib,json,subprocess,xml.etree.ElementTree as ET,zipfile
+import base64,csv,hashlib,json,os,subprocess,xml.etree.ElementTree as ET,zipfile
 from pypdf import PdfReader
 from PIL import Image
 ROOT=Path(__file__).resolve().parents[1]
 LIB=ROOT/'references/phmt/current-atlas-20261202';PUBLIC=ROOT/'docs/library/current-atlas-20261202'
 NS={'s':'http://www.w3.org/2000/svg'}
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+
+def source_hash_matches(p,expected):
+    # Prior Windows source records can hash CRLF while Git checks out LF.
+    # Accept only those two exact encodings; the full parsed plan equality
+    # below still requires every source value to match the adopted drawing.
+    raw=p.read_bytes();variants=[raw]
+    if p.suffix in ['.json','.md','.html','.svg','.txt','.csv']:
+        lf=raw.replace(b'\r\n',b'\n');variants.extend([lf,lf.replace(b'\n',b'\r\n')])
+    return expected in {hashlib.sha256(b).hexdigest() for b in variants}
 def archive_bytes(p):
     raw=p.read_bytes()
     return raw.replace(b'\r\n',b'\n') if p.suffix in ['.csv','.svg','.html','.md','.json','.txt'] else raw
@@ -27,7 +36,7 @@ def run():
     assert provenance['siteTrace']['sourceSha256']==sha(ROOT/provenance['siteTrace']['source'])
     assert [p['id'] for p in data['plans']]==['A','B','C']
     for plan in data['plans']:
-        source=ROOT/plan['modelSource'];assert sha(source)==plan['modelSha256'];assert json.loads(source.read_text(encoding='utf-8'))==plan['layout']
+        source=ROOT/plan['modelSource'];assert source_hash_matches(source,plan['modelSha256']);assert json.loads(source.read_text(encoding='utf-8'))==plan['layout']
         for wall in plan['layout']['walls']:assert wall['a'][0]==wall['b'][0] or wall['a'][1]==wall['b'][1]
         for side,chain in plan['dims'].items():assert sum(chain)==round(plan['config']['width' if side in ['north','south'] else 'depth']*1000)
         for orientation in ['W','E']:
@@ -57,7 +66,7 @@ def run():
         assert not svg.findall('.//*[@data-storey]') and '未取得完整北立面' in ''.join(svg.itertext())
     cad=json.loads((LIB/'cad-provenance.json').read_text(encoding='utf8'))
     assert len(cad['files'])==6 and all(c['units']=='mm' and sha(LIB/c['path'])==c['sha256'] for c in cad['files'])
-    for s in data['sources']:assert sha(ROOT/s['repo'])==s['sha256'] and (LIB/'s'/f'{s["id"]}.html').exists()
+    for s in data['sources']:assert source_hash_matches(ROOT/s['repo'],s['sha256']) and (LIB/'s'/f'{s["id"]}.html').exists()
     inv=json.loads((LIB/'material-inventory.json').read_text(encoding='utf-8'));entries=inv['entries'];assert len(entries)==data['inventoryCount']
     actual={p.relative_to(ROOT).as_posix() for p in (ROOT/'references').rglob('*') if p.is_file() and 'current-atlas-20261202' not in p.parts}
     assert actual=={e['path'] for e in entries}
@@ -114,5 +123,7 @@ def run():
     assert not subprocess.check_output(['git','diff',baseline,'--name-only','--','references/phmt/drawings/files','references/phmt/window-change-2025/files'],cwd=ROOT).strip()
     policy=json.loads((ROOT/'scripts/privacy-blocked-paths.json').read_text(encoding='utf-8'));assert all(not (ROOT/p).exists() for p in policy['paths']);assert sha(ROOT/policy['allowedAccountImage'])==policy['allowedAccountImageSha256']
     report={'date':'2026-12-03','result':'passed','drawingRevision':5,'reportPages':21,'drawings':18,'inventoryEntries':len(entries),'sourceShortLinks':len(data['sources']),'pdfSourceAnnotations':len(links),'originalPagesOrHistoricAppendixInReport':False,'sourceDerivedFinalImages':13,'editableMillimetreCADFiles':6,'planGeometryMatchesCurrentSources':True,'threeIndependentFamiliesAndMirrors':True,'openPlatformsPreserved':True,'structuralBlackIsUnconfirmed':True,'fourBuildingsEach24Floors':True,'northFacadeMissingMarked':True,'hashedResources':len(hashes),'zipMembers':len(hashes)+1,'historicCatalogsAndArchivesLinked':5,'runtimeWallCorrection':'B master/platform full wall retained; C kitchen sliding fit-out inside unchanged opening','officialDoorplateMappingConfirmed':False,'appreciationQrPreserved':True}
-    (ROOT/'validation/current-atlas-archive.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8');print(json.dumps(report))
+    report['date']=os.environ.get('VALIDATION_DATE',report['date'])
+    report['textSourceHashMode']='Exact LF or CRLF encoding only; full JSON plan equality required'
+    (ROOT/os.environ.get('ATLAS_ARCHIVE_REPORT','validation/current-atlas-archive.json')).write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8');print(json.dumps(report))
 if __name__=='__main__':run()

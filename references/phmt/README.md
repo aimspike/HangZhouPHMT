@@ -1,5 +1,7 @@
 # 杭州 · 璞荟铭庭资料
 
+**[89A高清原图与资料补查（2026-12-07）](89a-source-review-20261207/README.md)** · [本地图文](89a-source-review-20261207/index.html) · [在线入口](https://aimspike.github.io/HangZhouPHMT/preview/main/library/89a-source-review-20261207/)。新取得销售同图1264×1358版本，并从W01第8页直接提取带尺寸原JPEG；不把清晰度提升表述为施工精度提升。
+
 **当前总图册：[所有户型、小区总平与各栋外立面](current-atlas-20261202/README.md)** · [在线查看](https://aimspike.github.io/HangZhouPHMT/preview/main/library/current-atlas-20261202/)。报告仅保留最终采用结果，原始出处通过简短链接查阅；另附全部资料分类目录。
 
 **当前图纸复审：[三户型图纸与建筑交付核对报告](plan-review-20261201/README.md)** · [在线报告](https://aimspike.github.io/HangZhouPHMT/preview/main/library/plan-review-20261201/) · [45页PDF](plan-review-20261201/plan-review.pdf)。含原始资料、审核平面及镜像、实黑结构待核图、四向外立面、改窗前后图和38项门窗/洞口清单。C餐厅北窗及左纵链2600/3100/3500/700以本次复审为准；承重性质与开发商交付规格待正式结构图、门窗表和合同确认。

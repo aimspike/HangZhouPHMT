@@ -2,7 +2,7 @@ const fs=require('fs'),path=require('path'),assert=require('assert/strict'),cryp
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE),root=path.resolve(__dirname,'..'),lib=path.join(root,'docs/library/current-atlas-20261202');
 const base=new URL(process.env.CURRENT_ATLAS_URL||'http://127.0.0.1:8882/docs/library/current-atlas-20261202/'),output=process.env.CURRENT_ATLAS_EVIDENCE||'validation/current-atlas-local.json';
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
-const report={date:'2026-12-03',url:base.href,resources:[],cases:[],errors:[],result:'running'};
+const report={date:process.env.VALIDATION_DATE||'2026-12-03',url:base.href,resources:[],cases:[],errors:[],result:'running'};
 (async()=>{try{
  const data=JSON.parse(fs.readFileSync(path.join(lib,'manifest.json'))),hashes=JSON.parse(fs.readFileSync(path.join(lib,'assets.sha256.json')));
  const files=[...Object.entries(hashes),...['assets.sha256.json','current-atlas.zip'].map(n=>[n,hash(fs.readFileSync(path.join(lib,n)))])];
