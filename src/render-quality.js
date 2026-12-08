@@ -54,10 +54,10 @@ function createHouseRenderQuality(options){
  });
  // body[data-time] labels the scene; only time buttons change its lighting.
  document.addEventListener('click',e=>{if(e.target.closest('button[data-time],[data-door],#openAllDoors,#closeAllDoors,#decorShortcut,#resetFinishes'))invalidate();});
- function register(){scene.traverse(object=>{for(const m of Array.isArray(object.material)?object.material:[object.material]){if(!m?.isMeshStandardMaterial||!m.userData.houseRoom||registered.has(m))continue;registered.add(m);const base=m.onBeforeCompile,key=m.customProgramCacheKey;
+ function register(){scene.traverse(object=>{for(const m of Array.isArray(object.material)?object.material:[object.material]){if(!m?.isMeshStandardMaterial||registered.has(m))continue;if(!m.userData.houseRoom&&m.metalness>.1){let indoors=false;for(let parent=object;parent;parent=parent.parent)if(parent===options.root)indoors=true;if(indoors){const p=new THREE.Vector3();object.getWorldPosition(p);const x=side()*p.x+3.1,z=p.z+6.25;m.userData.houseRoom=rooms.filter(r=>!r.id.startsWith('equipment')).reduce((best,r)=>{const d=Math.hypot(x-THREE.MathUtils.clamp(x,r.x,r.x+r.w),z-THREE.MathUtils.clamp(z,r.z,r.z+r.d));return !best||d<best.d?{r,d}:best;},null)?.r.id;}}if(!m.userData.houseRoom)continue;registered.add(m);const base=m.onBeforeCompile,key=m.customProgramCacheKey;
    const room=rooms.find(r=>r.id===m.userData.houseRoom);if(!room)continue;m.envMapIntensity=0;
    const bounds={min:new THREE.Vector3(room.x-3.1,.02,room.z-6.25),max:new THREE.Vector3(room.x+room.w-3.1,2.8,room.z+room.d-6.25)},origin=new THREE.Vector3(room.x+room.w/2-3.1,1.45,room.z+room.d/2-6.25);
-   m.userData.houseProbe={bounds,origin,mirror:{value:1}};m.onBeforeCompile=shader=>{base.call(m,shader);shader.uniforms.houseProbeMirror=m.userData.houseProbe.mirror;shader.uniforms.houseProbeMin={value:bounds.min};shader.uniforms.houseProbeMax={value:bounds.max};shader.uniforms.houseProbeOrigin={value:origin};shader.vertexShader='varying vec3 houseReflectionPosition;\n'+shader.vertexShader;shader.vertexShader=shader.vertexShader.replace('#include <project_vertex>','#include <project_vertex>\nhouseReflectionPosition=(modelMatrix*vec4(transformed,1.0)).xyz;');shader.fragmentShader='varying vec3 houseReflectionPosition;uniform vec3 houseProbeMin,houseProbeMax,houseProbeOrigin;uniform float houseProbeMirror;\n'+shader.fragmentShader;
+   m.userData.houseProbe={bounds,origin,mirror:{value:1}};m.onBeforeCompile=shader=>{base.call(m,shader);if(!shader.fragmentShader.includes('houseBakedEnabled')){shader.uniforms.houseBakedEnabled={value:0};shader.fragmentShader='uniform float houseBakedEnabled;\n'+shader.fragmentShader;}shader.uniforms.houseProbeMirror=m.userData.houseProbe.mirror;shader.uniforms.houseProbeMin={value:bounds.min};shader.uniforms.houseProbeMax={value:bounds.max};shader.uniforms.houseProbeOrigin={value:origin};shader.vertexShader='varying vec3 houseReflectionPosition;\n'+shader.vertexShader;shader.vertexShader=shader.vertexShader.replace('#include <project_vertex>','#include <project_vertex>\nhouseReflectionPosition=(modelMatrix*vec4(transformed,1.0)).xyz;');shader.fragmentShader='varying vec3 houseReflectionPosition;uniform vec3 houseProbeMin,houseProbeMax,houseProbeOrigin;uniform float houseProbeMirror;\n'+shader.fragmentShader;
     let chunk=THREE.ShaderChunk.envmap_physical_pars_fragment;chunk=chunk.replace('reflectVec = inverseTransformDirection( reflectVec, viewMatrix );',`reflectVec = inverseTransformDirection( reflectVec, viewMatrix );
      vec3 invRay=sign(reflectVec)/max(abs(reflectVec),vec3(.00001));vec3 farPlane=max((houseProbeMax-houseReflectionPosition)*invRay,(houseProbeMin-houseReflectionPosition)*invRay);float distanceToWall=min(min(farPlane.x,farPlane.y),farPlane.z);if(distanceToWall>0.0)reflectVec=houseReflectionPosition+reflectVec*distanceToWall-houseProbeOrigin;reflectVec.x*=houseProbeMirror;`);
     shader.fragmentShader=shader.fragmentShader.replace('#include <envmap_physical_pars_fragment>',chunk);
@@ -83,11 +83,20 @@ function createHouseRenderQuality(options){
   for(const m of registered)if(m.userData.houseRoom===room.id){m.envMap=filtered.texture;m.userData.houseProbe.mirror.value=side();m.envMapIntensity=m.userData.houseReflectionStrength??1;m.needsUpdate=true;}state.captures++;state.reflectionSource='Blender Cycles static bases + PMREM';
  }
  function prepare(camera,mode,ready){
-  const enabled=state.effective!=='light'&&mode==='walk';composite.houseAOEnabled.value=enabled&&state.ao&&!options.staticLighting?.active?1:0;
-  projection.copy(camera.projectionMatrix);matrixInverse.copy(camera.projectionMatrixInverse);lastMode=mode;
+  const orbit=mode==='orbit'&&!options.isOverview?.(),enabled=state.effective!=='light'&&(mode==='walk'||orbit);composite.houseAOEnabled.value=enabled&&mode==='walk'&&state.ao&&!options.staticLighting?.active?1:0;
+  if(lastMode!==mode){invalidate();lastMode=mode;}projection.copy(camera.projectionMatrix);matrixInverse.copy(camera.projectionMatrixInverse);
   if(!enabled){for(const m of registered)m.envMapIntensity=0;state.probeRoom=null;return;}
   if(!ready||capturing||performance.now()-dirtyAt<180)return;
   register();for(const m of registered){const r=rooms.find(r=>r.id===m.userData.houseRoom),p=m.userData.houseProbe;if(!r||!p)continue;const a=side()*(r.x-3.1),b=side()*(r.x+r.w-3.1);p.bounds.min.x=Math.min(a,b);p.bounds.max.x=Math.max(a,b);p.origin.x=side()*(r.x+r.w/2-3.1);}
+  if(orbit){
+   // A dollhouse reveals several rooms at once. Capture one local linear cube
+   // per frame from the current displayed scene; no panorama downloads and no
+   // reuse of cutaway captures as the authored interior reflection.
+   const targets=rooms.filter(r=>!r.id.startsWith('equipment')&&[...registered].some(m=>m.userData.houseRoom===r.id)),missing=targets.find(r=>cache.get(r.id)?.revision!==state.revision||cache.get(r.id)?.source!=='cutaway scene capture');
+   for(const m of registered){const stored=cache.get(m.userData.houseRoom);m.envMapIntensity=stored?.revision===state.revision?(m.userData.houseReflectionStrength??1):0;}
+   if(missing&&options.staticLighting?.diagnostics.ready&&!/decoding|loading/.test(options.staticLighting.diagnostics.reason)){capture(missing);cache.get(missing.id).source='cutaway scene capture';state.reflectionSource='cutaway scene capture + PMREM';}
+   state.probeRoom=null;state.orbitProbeCount=targets.filter(r=>cache.get(r.id)?.revision===state.revision&&cache.get(r.id)?.source==='cutaway scene capture').length;state.orbitProbeExpected=targets.length;state.probeReady=state.orbitProbeCount===targets.length;return;
+  }
   const x=side()*camera.position.x+3.1,z=camera.position.z+6.25,room=rooms.find(r=>x>r.x&&x<r.x+r.w&&z>r.z&&z<r.z+r.d);if(!room)return;state.probeRoom=room.id;
   for(const m of registered){const current=cache.get(m.userData.houseRoom);m.envMapIntensity=m.envMap&&current?.revision===state.revision?(m.userData.houseReflectionStrength??1):0;}
   const stored=cache.get(room.id);state.probeReady=!!stored&&stored.revision===state.revision;if((!stored||stored.revision!==state.revision)&&!state.reflectionError){try{

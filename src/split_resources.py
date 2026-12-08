@@ -3,11 +3,13 @@ from pathlib import Path
 import base64,hashlib,json,re,io,struct,zlib
 from PIL import Image
 from lighting_package import png_bytes
+from initial_lighting import night_packet
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'docs/runtime'
 ASSETS={}
 PNG_CACHE=ROOT/'work/resource-build/png-cache'
 PNG_RESULTS={}
+PLANES_RESULTS={}
 MAGIC=b'PHMTPK1\0'
 def emit(content,kind,extension):
     if isinstance(content,str):content=content.encode('utf-8')
@@ -108,7 +110,38 @@ def external(value,kind):
         blob=base64.b64decode(encoded)
         return '$asset:'+emit(png_transport(blob) if extension=='png' else blob,'image',extension)
     if isinstance(value,list):return [external(v,kind) for v in value]
-    if isinstance(value,dict):return {k:external(v,kind) for k,v in value.items()}
+    if isinstance(value,dict):
+        # Versioned, reversible byte-plane layout for authored RGB16 PNG data.
+        # Keep canonical files, dimensions and every numeric sample unchanged.
+        if value.get('precision')==16 and isinstance(value.get('image'),str) and value['image'].startswith('$png:'):
+            blob=png_bytes(value['image']);key=hashlib.sha256(blob).hexdigest()
+            if key not in PLANES_RESULTS:
+                source=Image.open(io.BytesIO(blob));source.load();w,h=source.size
+                assert source.mode=='RGB' and w==value['width'] and h==value['height'] and w%2==0
+                pixels=source.tobytes();stride=w*3;half=w//2
+                planes=bytearray(len(pixels))
+                for y in range(h):
+                    row=pixels[y*stride:(y+1)*stride]
+                    for channel in range(3):
+                        planes[y*half*3+channel:(y+1)*half*3:3]=row[channel::6]
+                        planes[(y+h)*half*3+channel:(y+h+1)*half*3:3]=row[channel+3::6]
+                packed=Image.frombytes('RGB',(half,h*2),bytes(planes));plane_cache=ROOT/'work/resource-build/rgb16-planes';plane_cache.mkdir(exist_ok=True,parents=True);cached=plane_cache/(key+'.png')
+                if cached.exists():candidate=cached.read_bytes()
+                else:stream=io.BytesIO();packed.save(stream,format='PNG',optimize=True,compress_level=9);candidate=stream.getvalue();cached.write_bytes(candidate)
+                # Verify the inverse permutation against all source channels.
+                checked=Image.open(io.BytesIO(candidate)).tobytes();restored=bytearray(len(pixels))
+                for y in range(h):
+                    for channel in range(3):
+                        restored[y*stride+channel:(y+1)*stride:6]=checked[y*half*3+channel:(y+1)*half*3:3]
+                        restored[y*stride+channel+3:(y+1)*stride:6]=checked[(y+h)*half*3+channel:(y+h+1)*half*3:3]
+                assert restored==pixels
+                original=png_transport(blob)
+                PLANES_RESULTS[key]=(candidate,'rgb16-planes-v1') if len(candidate)<len(original) else (original,None)
+            payload,encoding=PLANES_RESULTS[key]
+            result={k:external(v,kind) for k,v in value.items() if k!='image'};result['image']='$asset:'+emit(payload,'image','png')
+            if encoding:result['imageEncoding']=encoding
+            return result
+        return {k:external(v,kind) for k,v in value.items()}
     return value
 def package(value,kind):return emit(json.dumps(external(value,kind),ensure_ascii=False,separators=(',',':')),kind,'json')
 def publish(html,family='a'):
@@ -128,6 +161,7 @@ def publish(html,family='a'):
     unused={'sideboard','pendant'}|({'study-desk'} if family=='c' else set()) if family!='a' else set()
     model_sets={lod:{name:model_package(entries[lod],'model-'+name+'-'+lod) for name,entries in models['models'].items() if name not in unused} for lod in ['high','mobile']}
     lighting=data['HOUSE_STATIC_LIGHTING'];furniture={}
+    lighting['initialNight']={'version':1,'layouts':{layout:{lod:'$asset:'+emit(night_packet(lighting,layout,lod),'initial-night-'+family+'-'+layout+'-'+lod,'bin') for lod in ['high','mobile']} for layout in ['a','bare']}}
     for lod,key in [('high','meshes'),('mobile','mobileMeshes')]:
         furniture[lod]=furniture_package(lighting['layouts']['a'].pop(key),'furniture-'+family+'-'+lod)
     # No dormant alternate LOD tables in the initial metadata.

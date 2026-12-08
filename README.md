@@ -20,9 +20,9 @@
 
 最近三轮改动（完整记录见 [CHANGELOG.md](CHANGELOG.md)）：
 
+- **2026-12-08**：清缓存首开下载与弱网超时优化，三维剖切黑面及房间反射修正，默认家装A三维。[测量与效果范围](context/COLD_START_CUTAWAY_20261208.md)
 - **2026-12-07**：65C次卧采用西北角窄柜改善柜前通行，保留0.55m床侧及储物取舍；新增持续采样入口与手机模拟验收。[方案与边界](context/AUD12_CLOSEOUT_20261207.md)
 - **2026-12-04**：发布前审核完成，固定候选 `44158a6`；576 请求组合、388 稳定画布复核，无新增 P0/P1。[审核报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/release-review-20261204/)
-- **2026-12-03**：离线光照配方 v2（4096 采样、AO 1024、6 次漫反射）；三户型门铰链与花洒/镜柜支撑修复；三维全天常亮。[光照对比](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/lighting-quality/)
 
 
 现已接入三类户型及东西镜像：**89A 边套、89B 中间套、65C 中间套**，通过设置中的“户型”和朝向切换。

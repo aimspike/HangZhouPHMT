@@ -10,8 +10,9 @@ function readHouseSettingsCache(){
 }
 function readHouseInitialDecor(family='a'){
  const explicit=new URLSearchParams(location.search).get('decor');if(['a','bare'].includes(explicit))return explicit;
- const saved=family==='a'?readHouseSettingsCache().record?.payload.decor?.preset:null;
- return ['a','bare'].includes(saved)?saved:'a';
+ // The entry always presents furnished A unless its link explicitly selects
+ // bare. Suspended historical records remain intact and otherwise read-only.
+ return 'a';
 }
 function validateHouseCloudConfig(candidate){
  if(!candidate?.url||!candidate?.publishableKey)return null;
