@@ -1,0 +1,1636 @@
+{
+  "baseline": "3bac83fbe0ce1b802545955b63aead7a8f9ace06",
+  "scope": "Release smoke only; desktop and touch viewport simulations, not physical devices",
+  "base": "https://aimspike.github.io/HangZhouPHMT/",
+  "cases": [
+    {
+      "family": "a",
+      "mobile": false,
+      "actualZoomClick": true,
+      "states": [
+        {
+          "mode": "walk",
+          "file": "pc-a-walk.png",
+          "time": "noon",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1536,
+            "states": 16,
+            "architectureMeshes": 73,
+            "furnitureMeshes": 136,
+            "matchedVertices": 882516,
+            "decodedImages": 13,
+            "decodeCacheBytes": 129122304,
+            "updates": 5,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 83.20000000298023,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              512,
+              256
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 167772160,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "desktop",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1536,
+              3072
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "settled",
+            "samples": 65,
+            "meter": 0.5345023287874259,
+            "target": 0.53,
+            "exposure": 0.9684499383171593,
+            "targetExposure": 0.9370357959191787,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.5431799687959055,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "second",
+            "captures": 5,
+            "revision": 27,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "second"
+            ],
+            "materials": 310,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "resources": {
+            "pending": 0,
+            "completed": 44,
+            "bytes": 9159364,
+            "errors": [],
+            "decorReady": true,
+            "cache": "browser",
+            "phase": "ready",
+            "root": "https://aimspike.github.io/HangZhouPHMT/runtime/",
+            "queued": 0,
+            "inflight": 0,
+            "packedImages": 218
+          },
+          "writes": 0,
+          "roofGaps": 0
+        },
+        {
+          "mode": "orbit",
+          "file": "pc-a-orbit.png",
+          "time": "night",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "night",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1536,
+            "states": 16,
+            "architectureMeshes": 73,
+            "furnitureMeshes": 136,
+            "matchedVertices": 882516,
+            "decodedImages": 13,
+            "decodeCacheBytes": 129122304,
+            "updates": 7,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 74.70000000298023,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              512,
+              256
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 167772160,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "desktop",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1536,
+              3072
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "orbit",
+            "status": "settled",
+            "samples": 73,
+            "meter": 0.4584720326188425,
+            "target": 0.46,
+            "exposure": 1.0950171276986032,
+            "targetExposure": 1.0950171276986032,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0.16677560557402688,
+              0.1596646585428892,
+              0.6783080048372264,
+              0.8205092294103828
+            ],
+            "filteredMeter": 0.45332083614455504,
+            "limits": [
+              0.3,
+              1.55
+            ],
+            "timeTransition": {
+              "from": "noon",
+              "to": "night",
+              "readyAt": 71770.20000000298
+            },
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": null,
+            "captures": 5,
+            "revision": 30,
+            "reflectionError": null,
+            "reflectionSource": "awaiting current state",
+            "probeReady": false,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "second"
+            ],
+            "materials": 310,
+            "mode": "orbit",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "resources": {
+            "pending": 0,
+            "completed": 44,
+            "bytes": 9159364,
+            "errors": [],
+            "decorReady": true,
+            "cache": "browser",
+            "phase": "ready",
+            "root": "https://aimspike.github.io/HangZhouPHMT/runtime/",
+            "queued": 0,
+            "inflight": 0,
+            "packedImages": 218
+          },
+          "writes": 0,
+          "roofGaps": 0
+        }
+      ]
+    },
+    {
+      "family": "b",
+      "mobile": false,
+      "actualZoomClick": true,
+      "states": [
+        {
+          "mode": "walk",
+          "file": "pc-b-walk.png",
+          "time": "noon",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1536,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 642012,
+            "decodedImages": 13,
+            "decodeCacheBytes": 126541824,
+            "updates": 5,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 63.3999999910593,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              512,
+              256
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 167772160,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "desktop",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1536,
+              3072
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "settled",
+            "samples": 67,
+            "meter": 0.5210378209970452,
+            "target": 0.53,
+            "exposure": 0.7423234135409943,
+            "targetExposure": 0.7423234135409943,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.5252970802444239,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "second",
+            "captures": 5,
+            "revision": 10,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "second"
+            ],
+            "materials": 283,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "resources": {
+            "pending": 0,
+            "completed": 42,
+            "bytes": 7785425,
+            "errors": [],
+            "decorReady": true,
+            "cache": "browser",
+            "phase": "ready",
+            "root": "https://aimspike.github.io/HangZhouPHMT/runtime/",
+            "queued": 0,
+            "inflight": 0,
+            "packedImages": 209
+          },
+          "writes": 0,
+          "roofGaps": 0
+        },
+        {
+          "mode": "orbit",
+          "file": "pc-b-orbit.png",
+          "time": "night",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "night",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1536,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 642012,
+            "decodedImages": 13,
+            "decodeCacheBytes": 126541824,
+            "updates": 7,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 72.5,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              512,
+              256
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 167772160,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "desktop",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1536,
+              3072
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "orbit",
+            "status": "settled",
+            "samples": 76,
+            "meter": 0.4604392281830499,
+            "target": 0.46,
+            "exposure": 0.9616474164860512,
+            "targetExposure": 0.9616474164860512,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0.1375505898073554,
+              0.18447061276706683,
+              0.7389315839515617,
+              0.8224469214869059
+            ],
+            "filteredMeter": 0.45312052568067107,
+            "limits": [
+              0.3,
+              1.55
+            ],
+            "timeTransition": {
+              "from": "noon",
+              "to": "night",
+              "readyAt": 35797.79999999702
+            },
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": null,
+            "captures": 5,
+            "revision": 13,
+            "reflectionError": null,
+            "reflectionSource": "awaiting current state",
+            "probeReady": false,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "second"
+            ],
+            "materials": 283,
+            "mode": "orbit",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "resources": {
+            "pending": 0,
+            "completed": 42,
+            "bytes": 7785425,
+            "errors": [],
+            "decorReady": true,
+            "cache": "browser",
+            "phase": "ready",
+            "root": "https://aimspike.github.io/HangZhouPHMT/runtime/",
+            "queued": 0,
+            "inflight": 0,
+            "packedImages": 209
+          },
+          "writes": 0,
+          "roofGaps": 0
+        }
+      ]
+    },
+    {
+      "family": "c",
+      "mobile": false,
+      "actualZoomClick": true,
+      "states": [
+        {
+          "mode": "walk",
+          "file": "pc-c-walk.png",
+          "time": "noon",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1536,
+            "states": 16,
+            "architectureMeshes": 53,
+            "furnitureMeshes": 71,
+            "matchedVertices": 640788,
+            "decodedImages": 13,
+            "decodeCacheBytes": 126517248,
+            "updates": 5,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 61.3999999910593,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              512,
+              256
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 167772160,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "desktop",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1536,
+              3072
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "settled",
+            "samples": 78,
+            "meter": 0.5312970890642768,
+            "target": 0.53,
+            "exposure": 1.3277146810329028,
+            "targetExposure": 1.3277146810329028,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.5208408910321302,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": "second",
+            "captures": 5,
+            "revision": 10,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "second"
+            ],
+            "materials": 213,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "resources": {
+            "pending": 0,
+            "completed": 39,
+            "bytes": 7356142,
+            "errors": [],
+            "decorReady": true,
+            "cache": "browser",
+            "phase": "ready",
+            "root": "https://aimspike.github.io/HangZhouPHMT/runtime/",
+            "queued": 0,
+            "inflight": 0,
+            "packedImages": 158
+          },
+          "writes": 0,
+          "roofGaps": 0
+        },
+        {
+          "mode": "orbit",
+          "file": "pc-c-orbit.png",
+          "time": "night",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "night",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1536,
+            "states": 16,
+            "architectureMeshes": 53,
+            "furnitureMeshes": 71,
+            "matchedVertices": 640788,
+            "decodedImages": 13,
+            "decodeCacheBytes": 126517248,
+            "updates": 7,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 69.40000000596046,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              512,
+              256
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 167772160,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "desktop",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1536,
+              3072
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "orbit",
+            "status": "settled",
+            "samples": 88,
+            "meter": 0.4582927138487015,
+            "target": 0.46,
+            "exposure": 0.8180154658867523,
+            "targetExposure": 0.8180154658867523,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0.1460788550148827,
+              0.1647764041794586,
+              0.6888878758166775,
+              0.8414457907815356
+            ],
+            "filteredMeter": 0.4661309218343608,
+            "limits": [
+              0.3,
+              1.55
+            ],
+            "timeTransition": {
+              "from": "noon",
+              "to": "night",
+              "readyAt": 33332.20000000298
+            },
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "high",
+            "ao": true,
+            "probeRoom": null,
+            "captures": 5,
+            "revision": 13,
+            "reflectionError": null,
+            "reflectionSource": "awaiting current state",
+            "probeReady": false,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": true,
+            "aoPolicy": "highp-screen-depth",
+            "depthTextureAttached": true,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              1344,
+              945
+            ],
+            "samples": 20,
+            "probeResolution": 128,
+            "cachedRooms": [
+              "living",
+              "second"
+            ],
+            "materials": 213,
+            "mode": "orbit",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "resources": {
+            "pending": 0,
+            "completed": 39,
+            "bytes": 7356142,
+            "errors": [],
+            "decorReady": true,
+            "cache": "browser",
+            "phase": "ready",
+            "root": "https://aimspike.github.io/HangZhouPHMT/runtime/",
+            "queued": 0,
+            "inflight": 0,
+            "packedImages": 158
+          },
+          "writes": 0,
+          "roofGaps": 0
+        }
+      ]
+    },
+    {
+      "family": "a",
+      "mobile": true,
+      "actualZoomClick": true,
+      "states": [
+        {
+          "mode": "walk",
+          "file": "mobile-a-walk.png",
+          "time": "noon",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 73,
+            "furnitureMeshes": 136,
+            "matchedVertices": 660546,
+            "decodedImages": 15,
+            "decodeCacheBytes": 45957120,
+            "updates": 5,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 36.30000001192093,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "settled",
+            "samples": 52,
+            "meter": 0.5457343682623276,
+            "target": 0.53,
+            "exposure": 1.184460738977368,
+            "targetExposure": 1.184460738977368,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.5345629647718549,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "balanced",
+            "ao": false,
+            "probeRoom": "second",
+            "captures": 5,
+            "revision": 27,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": false,
+            "aoPolicy": "mobile-baked-shadows",
+            "depthTextureAttached": false,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              555,
+              270
+            ],
+            "samples": 12,
+            "probeResolution": 64,
+            "cachedRooms": [
+              "living",
+              "second"
+            ],
+            "materials": 310,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "resources": {
+            "pending": 0,
+            "completed": 44,
+            "bytes": 7611752,
+            "errors": [],
+            "decorReady": true,
+            "cache": "browser",
+            "phase": "ready",
+            "root": "https://aimspike.github.io/HangZhouPHMT/runtime/",
+            "queued": 0,
+            "inflight": 0,
+            "packedImages": 218
+          },
+          "writes": 0,
+          "roofGaps": 0
+        },
+        {
+          "mode": "orbit",
+          "file": "mobile-a-orbit.png",
+          "time": "night",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "night",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 73,
+            "furnitureMeshes": 136,
+            "matchedVertices": 660546,
+            "decodedImages": 20,
+            "decodeCacheBytes": 44396544,
+            "updates": 7,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 105.70000000298023,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "orbit",
+            "status": "settled",
+            "samples": 59,
+            "meter": 0.4629817062298969,
+            "target": 0.46,
+            "exposure": 0.9930758349902977,
+            "targetExposure": 0.9658897527337394,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0.33665856664218435,
+              0.20398789247427745,
+              0.6260881359864957,
+              0.7665815080176794
+            ],
+            "filteredMeter": 0.4694534949854933,
+            "limits": [
+              0.3,
+              1.55
+            ],
+            "timeTransition": {
+              "from": "noon",
+              "to": "night",
+              "readyAt": 28784
+            },
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "balanced",
+            "ao": false,
+            "probeRoom": null,
+            "captures": 5,
+            "revision": 30,
+            "reflectionError": null,
+            "reflectionSource": "awaiting current state",
+            "probeReady": false,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": false,
+            "aoPolicy": "mobile-baked-shadows",
+            "depthTextureAttached": false,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              555,
+              270
+            ],
+            "samples": 12,
+            "probeResolution": 64,
+            "cachedRooms": [
+              "living",
+              "second"
+            ],
+            "materials": 310,
+            "mode": "orbit",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "resources": {
+            "pending": 0,
+            "completed": 44,
+            "bytes": 7611752,
+            "errors": [],
+            "decorReady": true,
+            "cache": "browser",
+            "phase": "ready",
+            "root": "https://aimspike.github.io/HangZhouPHMT/runtime/",
+            "queued": 0,
+            "inflight": 0,
+            "packedImages": 218
+          },
+          "writes": 0,
+          "roofGaps": 0
+        }
+      ]
+    },
+    {
+      "family": "b",
+      "mobile": true,
+      "actualZoomClick": true,
+      "states": [
+        {
+          "mode": "walk",
+          "file": "mobile-b-walk.png",
+          "time": "noon",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 505314,
+            "decodedImages": 15,
+            "decodeCacheBytes": 44040192,
+            "updates": 5,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 37.5,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "settled",
+            "samples": 71,
+            "meter": 0.5236521404967013,
+            "target": 0.53,
+            "exposure": 0.7702041459078076,
+            "targetExposure": 0.7970481976680769,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.5172600570852923,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "balanced",
+            "ao": false,
+            "probeRoom": "second",
+            "captures": 5,
+            "revision": 10,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": false,
+            "aoPolicy": "mobile-baked-shadows",
+            "depthTextureAttached": false,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              555,
+              270
+            ],
+            "samples": 12,
+            "probeResolution": 64,
+            "cachedRooms": [
+              "living",
+              "second"
+            ],
+            "materials": 283,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "resources": {
+            "pending": 0,
+            "completed": 42,
+            "bytes": 6706105,
+            "errors": [],
+            "decorReady": true,
+            "cache": "browser",
+            "phase": "ready",
+            "root": "https://aimspike.github.io/HangZhouPHMT/runtime/",
+            "queued": 0,
+            "inflight": 0,
+            "packedImages": 209
+          },
+          "writes": 0,
+          "roofGaps": 0
+        },
+        {
+          "mode": "orbit",
+          "file": "mobile-b-orbit.png",
+          "time": "night",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "night",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 505314,
+            "decodedImages": 20,
+            "decodeCacheBytes": 42958848,
+            "updates": 7,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 96.40000000596046,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "orbit",
+            "status": "settled",
+            "samples": 77,
+            "meter": 0.45673716931724073,
+            "target": 0.46,
+            "exposure": 0.9015809016989224,
+            "targetExposure": 0.9270720222124423,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0.3073946234476539,
+              0.20606870599332705,
+              0.6716170998721608,
+              0.7771859008679778
+            ],
+            "filteredMeter": 0.45069060032714575,
+            "limits": [
+              0.3,
+              1.55
+            ],
+            "timeTransition": {
+              "from": "noon",
+              "to": "night",
+              "readyAt": 35266.29999999702
+            },
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "balanced",
+            "ao": false,
+            "probeRoom": null,
+            "captures": 5,
+            "revision": 13,
+            "reflectionError": null,
+            "reflectionSource": "awaiting current state",
+            "probeReady": false,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": false,
+            "aoPolicy": "mobile-baked-shadows",
+            "depthTextureAttached": false,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              555,
+              270
+            ],
+            "samples": 12,
+            "probeResolution": 64,
+            "cachedRooms": [
+              "living",
+              "second"
+            ],
+            "materials": 283,
+            "mode": "orbit",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "resources": {
+            "pending": 0,
+            "completed": 42,
+            "bytes": 6706105,
+            "errors": [],
+            "decorReady": true,
+            "cache": "browser",
+            "phase": "ready",
+            "root": "https://aimspike.github.io/HangZhouPHMT/runtime/",
+            "queued": 0,
+            "inflight": 0,
+            "packedImages": 209
+          },
+          "writes": 0,
+          "roofGaps": 0
+        }
+      ]
+    },
+    {
+      "family": "c",
+      "mobile": true,
+      "actualZoomClick": true,
+      "states": [
+        {
+          "mode": "walk",
+          "file": "mobile-c-walk.png",
+          "time": "noon",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 53,
+            "furnitureMeshes": 71,
+            "matchedVertices": 497700,
+            "decodedImages": 15,
+            "decodeCacheBytes": 43966464,
+            "updates": 5,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 40.70000000298023,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "settled",
+            "samples": 75,
+            "meter": 0.5236273456840085,
+            "target": 0.53,
+            "exposure": 1.0167249061323058,
+            "targetExposure": 1.0522556852374458,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.5172245921349625,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "balanced",
+            "ao": false,
+            "probeRoom": "second",
+            "captures": 5,
+            "revision": 10,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": false,
+            "aoPolicy": "mobile-baked-shadows",
+            "depthTextureAttached": false,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              555,
+              270
+            ],
+            "samples": 12,
+            "probeResolution": 64,
+            "cachedRooms": [
+              "living",
+              "second"
+            ],
+            "materials": 213,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "resources": {
+            "pending": 0,
+            "completed": 39,
+            "bytes": 6242791,
+            "errors": [],
+            "decorReady": true,
+            "cache": "browser",
+            "phase": "ready",
+            "root": "https://aimspike.github.io/HangZhouPHMT/runtime/",
+            "queued": 0,
+            "inflight": 0,
+            "packedImages": 158
+          },
+          "writes": 0,
+          "roofGaps": 0
+        },
+        {
+          "mode": "orbit",
+          "file": "mobile-c-orbit.png",
+          "time": "night",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "night",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 53,
+            "furnitureMeshes": 71,
+            "matchedVertices": 497700,
+            "decodedImages": 20,
+            "decodeCacheBytes": 42903552,
+            "updates": 7,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 87.29999999701977,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "orbit",
+            "status": "settled",
+            "samples": 83,
+            "meter": 0.4615332450946353,
+            "target": 0.46,
+            "exposure": 0.8219715380264594,
+            "targetExposure": 0.8219715380264594,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0.33745189076988735,
+              0.2189956485571607,
+              0.6310042342047479,
+              0.7717397040890304
+            ],
+            "filteredMeter": 0.4682774719847384,
+            "limits": [
+              0.3,
+              1.55
+            ],
+            "timeTransition": {
+              "from": "noon",
+              "to": "night",
+              "readyAt": 35863
+            },
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "balanced",
+            "ao": false,
+            "probeRoom": null,
+            "captures": 5,
+            "revision": 13,
+            "reflectionError": null,
+            "reflectionSource": "awaiting current state",
+            "probeReady": false,
+            "hdrSupported": true,
+            "depthSupported": true,
+            "screenAOAllowed": false,
+            "aoPolicy": "mobile-baked-shadows",
+            "depthTextureAttached": false,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              555,
+              270
+            ],
+            "samples": 12,
+            "probeResolution": 64,
+            "cachedRooms": [
+              "living",
+              "second"
+            ],
+            "materials": 213,
+            "mode": "orbit",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "resources": {
+            "pending": 0,
+            "completed": 39,
+            "bytes": 6242791,
+            "errors": [],
+            "decorReady": true,
+            "cache": "browser",
+            "phase": "ready",
+            "root": "https://aimspike.github.io/HangZhouPHMT/runtime/",
+            "queued": 0,
+            "inflight": 0,
+            "packedImages": 158
+          },
+          "writes": 0,
+          "roofGaps": 0
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "result": "passed"
+}

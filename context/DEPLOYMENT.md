@@ -289,3 +289,7 @@ GitHub 仓库首页取默认分支 `release` 的 `.github/README.md`，本轮新
 ---
 
 2026-11-26 及更早的部署记录见 [archive/DEPLOYMENT_2026-11.md](archive/DEPLOYMENT_2026-11.md)。
+
+### v1.2正式站验收结果
+
+首发2230622流程成功但公网仍旧版，独立54593b4同步main/release重部署后根站与main元数据一致，Actions47991221041通过。三入口/worker/inventory及媒体/页面字节、74运行资源样本、旧资源3项404通过；三户型电脑/手机6页12画面、正式媒体四宽108跳转、报告24文件四宽、root/main scope与设置隔离均通过。源应用、现用2063资源与最新第三版媒体保持；本轮仅清除1954旧副本。最终记录提交不改已验应用/媒体，标签与Release随后创建。详RELEASE_V1_2.md。
