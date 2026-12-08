@@ -33,6 +33,12 @@ git switch main
 
 ## 部署与公开验收记录
 
+## 主干宣传素材更新（2026-12-08，正式版保持）
+
+素材提交1acd352经[Actions47973179371](https://github.com/aimspike/HangZhouPHMT/actions/runs/47973179371)部署成功，90c58de字幕清单换行修正后公开元数据/manifest一致。主干[promo预览](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/)采用60秒中文配音视频、六宫格和封面，覆盖当前三户型与最新65C。公开四宽有声播放、各21次跳转及6文件全SHA256通过；三应用入口按Pages隔离转换、worker/inventory与本地一致，未重复下载全部运行资源。
+
+release仍640878b，正式首页42107618字节/SHA256 `3e0c591f57b606c3a6b1fdf3f1a02bcc51bc4ca4181fe16c9b6c67a3ac114421`保持。未正式发布、建tag或GitHub Release。素材来源、分镜和独立验证见[交付说明](../assets/promo/main-20261208/README.md)，后续证据提交不改已验媒体/应用。
+
 ## 发布前校验（2026-12-08，正式版保持）
 
 当前应用候选52ba4a7，干净main pull --ff-only后重建零产物差异；Pages11项、2063本地资源及当前公开全量运行资源hash通过，共426050882解码字节。三入口按Pages转换、worker/inventory一致，新/旧图册146项实际全hash；正式首页与release字节一致，release仍640878b且为候选祖先。65C168请求组合/76画布、15profile、柜门/通路、手机检测、30尺寸组、冷热/离线/故障和图册四宽复核见[校验记录](RELEASE_CHECK_2026-12-08.md)。本轮仅修验证工具和报告，不改应用，不执行正式发布。REL-01素材版本与AUD-12/真机/资料边界继续保留。
