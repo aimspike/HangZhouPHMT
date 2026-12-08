@@ -4,9 +4,9 @@
 
 从客厅到卧室怎么走，站在阳台能看到什么，毛坯装上家具是什么样子——转一转、走一走，再慢慢试出自己喜欢的搭配。
 
-**[打开 89-A，开始看房 →](https://aimspike.github.io/HangZhouPHMT/)**
+**[打开新版，挑你家那一套 →](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)**
 
-不用安装，手机、电脑都能打开。想直接看摆好家具的样子，可以[从家装 A 开始逛](https://aimspike.github.io/HangZhouPHMT/?decor=a)。
+不用安装，手机、电脑都能打开。新版可以逛 89-A、89-B 和 65-C，打开就是摆好家具的家装 A；也可以[进入正式版 89-A](https://aimspike.github.io/HangZhouPHMT/)。
 
 ## 三个户型，挑你家那一套
 
@@ -25,7 +25,7 @@
 - **直接进房间**：设置最上面是房间列表，点一下就站到那个房间里，不用自己走过去。
 - **白天看得清**：三维俯瞰白天室内常亮，不会黑成一片；走进室内后白天可以自己开关灯，夜晚保持常亮。
 - **比装修**：毛坯和家装 A 随时切换，墙面、地面、天花板还能按房间单独换颜色和材质。
-- **看采光**：清晨、正午、黄昏、夜晚四个时段，光线和阴影都是离线算好的，不是简单调亮度。
+- **看一天的光**：在同一个阳台，看看白天的天空和楼景，再切到夜晚，感受屋里亮起灯的样子。
 
 ## 看得顺手，欢迎一起支持
 
@@ -38,23 +38,23 @@
 
 ## 先看一遍，再跟着试
 
-点下面的封面，用一分钟跟着转户型、走进房间、切换昼夜和装修。看完后[打开看房页面](https://aimspike.github.io/HangZhouPHMT/)，按自己的节奏试一遍。
+边套、中间套，还是六十五方？用一分钟找到你家那一套，再跟着走进房间、比较毛坯和家装、看看昼夜。视频与六宫格已按 **2026-12-08 主干新版**重新录制、拍摄。
 
 <p align="center">
-  <a href="https://aimspike.github.io/HangZhouPHMT/promo/mobile-feature-tour-60s-v6.mp4"><img src="../assets/promo/mobile-v16.2-20261126/mobile-video-cover-60s-v6.jpg" alt="点开一分钟看房演示，跟着转户型、逛房间" width="300"></a>
+  <a href="https://aimspike.github.io/HangZhouPHMT/preview/main/promo/"><img src="../assets/promo/main-20261208/home-tour-cover-20261208.jpg" alt="先在手机里逛一遍自己的家：89-A、89-B、65-C 主干新版一分钟实录" width="300"></a>
 </p>
 
-**[播放或下载一分钟演示 →](https://aimspike.github.io/HangZhouPHMT/promo/mobile-feature-tour-60s-v6.mp4)** · [下载字幕](https://aimspike.github.io/HangZhouPHMT/promo/mobile-feature-tour-60s-v6.srt)
+**[播放新版一分钟演示 →](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/)** · [下载视频](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/home-tour-60s-20261208.mp4) · [下载字幕](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/home-tour-60s-20261208.srt)
 
-这段演示录于 2026-11-26，画面是当时的 89-A。按新版重拍的 36 秒短片和六宫格还在校对，可以[先看草稿](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/release-review-20261204/#media)。
+这次保留柔和中文配音、字幕和轻音乐，也留出完整 10 秒慢慢逛毛坯。看完后[打开新版看房页面](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)，按自己的节奏试一遍。
 
 ## 这张图，留着边看边试
 
 <p align="center">
-  <a href="../assets/promo/mobile-v16.2-20261126/app-features-six-grid-v4.png"><img src="../assets/promo/mobile-v16.2-20261126/app-features-six-grid-v4.png" alt="看房操作速览：转户型、看平面、逛房间、看昼夜、比装修、调搭配" width="800"></a>
+  <a href="../assets/promo/main-20261208/home-six-grid-20261208.png"><img src="../assets/promo/main-20261208/home-six-grid-20261208.png" alt="新版看房六宫格：找到户型、看懂布局、走进房间、看一天的光、比较装修、对照图册分享" width="800"></a>
 </p>
 
-[打开或保存这张操作图](https://aimspike.github.io/HangZhouPHMT/promo/app-features-six-grid-v4.png)
+[打开或保存新版六宫格](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/home-six-grid-20261208.png)
 
 ## 找到喜欢的样子，存下来一起聊
 
@@ -72,6 +72,6 @@
 
 看房画面和家具用于帮助理解空间与讨论搭配，尺寸、承重墙与实际景观请以正式图纸和现场为准。楼内位置与门牌对应尚未取得正式资料，页面中的楼号为示意。
 
-**[现在打开，按自己的想法逛一逛 →](https://aimspike.github.io/HangZhouPHMT/)**
+**[现在打开新版，按自己的想法逛一逛 →](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)**
 
 [后续计划与进展](../context/TODO.md) · [验证与效果报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/) · [项目维护说明](../README.md)

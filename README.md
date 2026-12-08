@@ -126,7 +126,7 @@ V16 的重建资产与可编辑 Blender 主文件在 [assets/rebuild/](assets/re
 ### 图文与视频素材
 
 - 用户原图保留原始内容、分类与来源；装修参考在 [references/interior/preset-a/](references/interior/preset-a/README.md)，实际网页场景图在 [assets/interior/preset-a/](assets/interior/preset-a/README.md)。
-- 宣传成品、规格和验证放在 [assets/promo/mobile-v16.2-20261126/](assets/promo/mobile-v16.2-20261126/README.md)，网页下载副本在 [docs/promo/](docs/promo/)。最新成品为 60 秒中文配音视频与近景六宫格，旧版保留。
+- 最新主干宣传成品、分镜、规格和验证放在 [assets/promo/main-20261208/](assets/promo/main-20261208/README.md)，网页下载副本在 [docs/promo/](docs/promo/)，[主干素材预览](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/)。60 秒柔和中文配音视频、六宫格与封面重新设计，覆盖 89A/B/C、房屋选择、室内/10秒毛坯漫游、昼夜、装修比较和图册分享。11-26旧素材保留为历史版，正式入口随release保持。
 - 截图和视频须来自实际页面；说明采集视口、浏览器与后期排版范围。手机视口录制或微信 UA 模拟不能称为物理手机录屏、真机微信验证或照片级效果。
 - 原始录屏、排版与音频中间文件写入 `work/`；`.local/` 不提交、不发布。首页链接须适配 `.github/README.md` 所在目录，新素材尚在 main 时使用明确的预览链接。
 

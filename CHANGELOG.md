@@ -2,6 +2,8 @@
 
 本文件按时间倒序保存各轮修改的摘要，原先堆叠在 `README.md` 顶部。每条记录的版本号、资源形态和问题状态**只反映当时**，当前状态以 [README](README.md)、[AGENTS](AGENTS.md) 和 [TodoList](context/TODO.md) 为准。
 
+2026-12-08：主干宣传素材按“找到你家那一套，走进去，再和家人一起看”重新设计。更新60秒柔和中文配音/字幕/轻音乐视频、1800×2400六宫格与封面，实际拍摄89A/B/C及最新65C衣柜，保留10秒毛坯漫游；阳台同机位白天关灯/夜晚常亮。main宣传页及仓库main首页采用预览链接，正式release不变。[查看新版素材](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/) · [分镜与验证](assets/promo/main-20261208/README.md)。
+
 2026-12-07：65C次卧衣柜由北墙1.40×0.40m改为西北角0.76×0.58m、柜门朝东，保留1.20m床与原墙/门。床北通道约0.78m，开柜后独立操作区约0.65×0.76m；床南约0.55m、床尾含停靠门硬件约0.60m及储物容量减少继续明确，AUD-12不标完全解决。两朝向v2照明/AO/反射更新；新增`?verify=mobile`持续采样、横竖屏/控件/恢复记录。按用户要求采用手机模拟检查，实体温度、系统内存及真实微信内核仍待验；正式release保持。[方案与验证](context/AUD12_CLOSEOUT_20261207.md) · [手机验收指南](context/MOBILE_RELEASE_ACCEPTANCE.md)。
 
 **2026-12-04发布前审核完成：[当前候选审核、388张图册及新展示草稿](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/release-review-20261204/)**。应用候选44158a6，已等待其他相关会话完成并复核；本轮覆盖内未确认新增P0/P1。AUD-12的65C柜前约0.38m限制与真机验收保留，高清数据代价如实列明；新36秒无声短片和六宫格仍为准备草稿，正式release未更新。[审核记录](context/RELEASE_REVIEW_2026-12-04.md) · [下一版本说明草案](context/RELEASE_NOTES_DRAFT_2026-12-04.md)。下方旧日期说明是历史记录，当前灯控、布局和问题状态以上方最新修订及TodoList为准。
