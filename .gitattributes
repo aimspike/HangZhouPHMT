@@ -8,6 +8,8 @@
 *.vtt text eol=lf
 docs/quality-report/**/*.log text eol=lf
 *.dxf text eol=lf
+# Preserve literal source-CAD text and linetype descriptions ending in spaces.
+**/current-atlas-20261202/cad/*.dxf whitespace=-blank-at-eol
 **/current-atlas-20261202/*.csv text eol=lf
 **/current-atlas-20261202/drawings/*.svg text eol=lf
 *.png binary
