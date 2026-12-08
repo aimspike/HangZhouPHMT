@@ -1,0 +1,35 @@
+{
+  "result": "passed",
+  "frames": 1800,
+  "duration": 60,
+  "instantaneousFlickerHeuristic": [
+    {
+      "scope": "scene",
+      "thresholds": {
+        "middleFrameDeviationAbove": 7,
+        "neighborDifferenceBelow": 4.3
+      },
+      "maximumMiddleDeviation": 57.873191833496094,
+      "candidates": []
+    },
+    {
+      "scope": "top-right UI",
+      "thresholds": {
+        "middleFrameDeviationAbove": 7,
+        "neighborDifferenceBelow": 4.3
+      },
+      "maximumMiddleDeviation": 13.725906372070312,
+      "candidates": []
+    }
+  ],
+  "scope": "All 1800 frames decoded and scanned for isolated one-frame outliers. Heuristic flags candidates; contact sheets and source-state checks provide separate visual review. Not a guarantee against every possible artifact.",
+  "manualReviewSheets": [
+    "audit-overview.jpg",
+    "audit-boundaries.jpg"
+  ],
+  "sourceAppHashesUnchanged": true,
+  "cameraAndLightsVerified": "passed",
+  "recordingScreenshots": 0,
+  "prerollMarkerFrames": [],
+  "revision": 4
+}
