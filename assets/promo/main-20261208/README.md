@@ -37,6 +37,6 @@
 - [分镜与旁白](storyboard.json)、[采集机位与状态](capture.json)、[媒体/配音/字幕规格](media-info.json)、[真实截图](captures/)。
 - [1800帧解码与瞬时异常候选扫描](frame-audit.json)、[关键帧](audit-overview.jpg)、[切点](audit-boundaries.jpg)：检查取景、房间标注、字幕、黑帧/加载画面及预录标记未进入成品；启发式检查不等于任意视觉瑕疵均不存在。
 - [六宫格排版](poster-layout.json)、[文字与二维码](branding-validation.json)、[本地播放/跳转与文件hash](presentation-validation.json)。
-- [文件清单](published-files.json)、[公开播放与下载](public-validation.json)、[公开文案与二维码](branding-public-validation.json)、[部署与正式应用保持](deployment-validation.json)。不同版本验证不混算；第三版公开部署后更新这些记录。
+- [文件清单](published-files.json)、[公开播放与下载](public-validation.json)、[公开文案与二维码](branding-public-validation.json)、[部署与正式应用保持](deployment-validation.json)。第三版素材8862cdb、整合提交8fc710e与字幕缓存修订126033f已部署；公开1280/390/320/740四宽有声播放，各27处跳转共108次，视频/字幕/图片/入口6文件全SHA256通过。公开文字无天光宣传项/分支词，二维码对应的公网图片与实际解码的成品一致。三应用入口按Pages转换、worker/inventory保持，release仍640878b。不同版本验证不混算，本轮未重新下载全部运行资源或进行实体手机验收。
 
 第一、二版成品和公开证据可在Git `dd0fe70`、`39bff86`追溯。原录屏、音频、制作脚本和截图探索保留在忽略的 `work/promo-main-20261208-r3/`；沿用原录制在 `work/promo-main-20261208/`，原创音乐源在 `work/mobile-promo-r3/audio/music-original.wav`。这些中间文件不提交、不发布。

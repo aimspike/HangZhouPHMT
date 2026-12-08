@@ -33,6 +33,12 @@ git switch main
 
 ## 部署与公开验收记录
 
+## 多机位室内宣传（2026-12-08，第三版）
+
+素材8862cdb、整合远端隐私记录的8fc710e及字幕缓存修订126033f已部署。60秒13镜头，9个新拍室内机位/1.35倍画面节奏，六类家装房间和10秒毛坯三机位；独立天光宣传项删除，配音/字幕/六宫格同步，正式网址二维码保持。公开1280/390/320/740四宽有声播放、各27处跳转共108及视频/SRT/VTT/封面/海报/入口6文件全SHA256通过，无天光宣传/分支字样，图片与已解码正式网址二维码成品一致。
+
+三应用入口按Pages转换、worker/inventory与原应用保持；未重复验收全部runtime。release远程/公开元数据仍640878b，正式首页42107618字节及SHA256 `3e0c591f57b606c3a6b1fdf3f1a02bcc51bc4ca4181fe16c9b6c67a3ac114421`保持。见[素材与独立证据](../assets/promo/main-20261208/README.md)。后续记录不改已验视频、图片、字幕或应用。
+
 ## 各分支隐私复审报告（2026-12-08）
 
 最终报告317e653由[Actions47985934660](https://github.com/aimspike/HangZhouPHMT/actions/runs/47985934660)成功部署。报告/索引4文件全SHA256、1440/390/320/740四宽8状态、证据JSON和链接通过，零页面错误、横溢出与自动站外请求。三应用shell按Pages转换、inventory/worker与当前Git一致；正式release引用和公开元数据仍640878b，正式首页继承本轮9de14c6已实际下载的42107618B及hash证据，未重复验收全部runtime。证据[privacy-review-20261208-public.json](../validation/privacy-review-20261208-public.json)。
