@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-08",
+  "reportCommit": "6e34ed5302ce619879ca7bd89789a99f146e81f4",
+  "actions": [
+    {
+      "id": 48013105078,
+      "name": "Publish release and isolated previews",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "6e34ed5302ce619879ca7bd89789a99f146e81f4",
+      "html_url": "https://github.com/aimspike/HangZhouPHMT/actions/runs/48013105078",
+      "created_at": "2026-12-08T07:43:33Z",
+      "updated_at": "2026-12-08T07:52:38Z"
+    }
+  ],
+  "deployment": {
+    "release": {
+      "status": 200,
+      "data": {
+        "branch": "release",
+        "commit": "6577d208097488471f7cd6757caae089d1525704"
+      }
+    },
+    "main": {
+      "status": 200,
+      "data": {
+        "branch": "main",
+        "commit": "6e34ed5302ce619879ca7bd89789a99f146e81f4"
+      }
+    },
+    "feature/render-quality": {
+      "status": 200,
+      "data": {
+        "branch": "feature/render-quality",
+        "commit": "2bbbfe1c13700cc27f86f6b1c363ddb5d8dd25e4"
+      }
+    }
+  },
+  "shells": [
+    {
+      "path": "docs/index.html",
+      "status": 200,
+      "bytes": 186866,
+      "sha256": "8f275446ec984d8b5713134b838f013f0e63915d0adf67c71842c72d948eb8cb",
+      "matches": true
+    },
+    {
+      "path": "docs/apartments/b/index.html",
+      "status": 200,
+      "bytes": 152717,
+      "sha256": "9c1fb66be5ba9549b2a80e5d93eb531e0f876f11d822c5838b09eeb02177526a",
+      "matches": true
+    },
+    {
+      "path": "docs/apartments/c/index.html",
+      "status": 200,
+      "bytes": 150396,
+      "sha256": "950e1112b02c78e496e54b299ab9050b1d53c9aa8b4d8e0d25cdeb15c5f4310d",
+      "matches": true
+    }
+  ],
+  "runtimeContracts": [
+    {
+      "path": "docs/resource-sw.js",
+      "status": 200,
+      "sha256": "df1d2828814e4274827e2fd4396444f36288ebdea9ba51e756fb70dd421f9dd5",
+      "matches": true
+    },
+    {
+      "path": "docs/resource-inventory.json",
+      "status": 200,
+      "sha256": "fe30b22bc81f6cad0823bb199c03293e7565656db32fbfd2874440efd2719a58",
+      "matches": true
+    }
+  ],
+  "formalAtlasUnchanged": [
+    {
+      "path": "docs/library/current-atlas-20261202/index.html",
+      "status": 200,
+      "sha256": "130e5c3036e8e184a745181a96e57e965649481c5c4cca04c8f93bcae9552107",
+      "matches": true
+    },
+    {
+      "path": "docs/library/current-atlas-20261202/manifest.json",
+      "status": 200,
+      "sha256": "19b7da679457d263e2b30d60463fe1ec34cc95a03de7d6253209201d11ee42b3",
+      "matches": true
+    }
+  ],
+  "formalAtlasRevision": 5,
+  "mainAtlasRevision": 6,
+  "sourcePublicHashes": {
+    "date": "2026-12-08",
+    "sourceFormalUrl": "https://aimspike.github.io/HangZhouPHMT/library/standard-floor-cad-20261207/",
+    "checked": [
+      {
+        "path": "drawings/B-1.svg",
+        "status": 200,
+        "bytes": 365578,
+        "sha256": "50066d1d8e407e095deea724b79373a771f52d31f9a0832f74535d3a9c7f2e5e",
+        "matches": true
+      },
+      {
+        "path": "drawings/B-2.svg",
+        "status": 200,
+        "bytes": 403839,
+        "sha256": "00b14c2be3cf02474dac89db40bc0b7475f9df50187cc8a014bb593f9bcd5ea6",
+        "matches": true
+      },
+      {
+        "path": "drawings/B-3.svg",
+        "status": 200,
+        "bytes": 403587,
+        "sha256": "a50543d950b51d23ce66ea0b11a704db413aa1d4b90cc6f613019fb44e787169",
+        "matches": true
+      },
+      {
+        "path": "drawings/B-4.svg",
+        "status": 200,
+        "bytes": 365828,
+        "sha256": "476b8e87b6913160675846ff40dcba40efa642bacc8baab9494805db1f7377c7",
+        "matches": true
+      },
+      {
+        "path": "drawings/U-A-E.svg",
+        "status": 200,
+        "bytes": 223638,
+        "sha256": "d1c7a2f22489bc6e77f7c2ef407299721ab628dfa63ee2231415dbd1b9d5d40b",
+        "matches": true
+      },
+      {
+        "path": "drawings/U-A-W.svg",
+        "status": 200,
+        "bytes": 223404,
+        "sha256": "2ac7a19da54d972f0b668fca73567a2c2ab755754944bfe68e659b8e61d12ac7",
+        "matches": true
+      },
+      {
+        "path": "drawings/U-B-E.svg",
+        "status": 200,
+        "bytes": 230496,
+        "sha256": "46519773e5b7932313598049da6b1b77dde4b3c78990327712bd6fb675661de1",
+        "matches": true
+      },
+      {
+        "path": "drawings/U-B-W.svg",
+        "status": 200,
+        "bytes": 230317,
+        "sha256": "e1cfe4e0a2c301ccc7b001084fa6af590f72a5d96d92d710f9cf638462184b62",
+        "matches": true
+      },
+      {
+        "path": "drawings/U-C-E.svg",
+        "status": 200,
+        "bytes": 222216,
+        "sha256": "4a855db7524a043b14357cccb77810f2d4d41e5f1cd55438872feb5b3b205c00",
+        "matches": true
+      },
+      {
+        "path": "drawings/U-C-W.svg",
+        "status": 200,
+        "bytes": 222155,
+        "sha256": "c0c32ab58642116ee025309ba12a614ac98f9a2eb35fe2a326ca3dca7c7e7aaa",
+        "matches": true
+      },
+      {
+        "path": "files/PHMT_1-4_standard-floors_source-clean.dxf",
+        "status": 200,
+        "bytes": 1245360,
+        "sha256": "70b1952436e7336a3a9426011c6d1e39e0d2417986331aea5bb03f2bed71b811",
+        "matches": true
+      }
+    ],
+    "allMatchLocalReviewedSource": true
+  },
+  "fullRuntimePayloadRecheckPerformed": false,
+  "allPassed": true
+}

@@ -29,4 +29,12 @@ DXF户型的底层保留整层上下文和源块依赖；不支持XCLIP的查看
 - 118份hash资源、119个ZIP成员、公开副本和下载包逐字节一致；5个历史图册入口及包保持。PDF63个来源链接、465项资料目录和41短来源可访问。
 - Pages装配11项通过。三维源文件/入口/资源/烘焙、原CAD源档案和公示原件相对6577d20无差异；新DXF未带回私有图签姓名或个人邮箱，赞赏码保持。
 
-证据：[完整性](../validation/atlas-cad-20261208-integrity.json)、[排版](../validation/atlas-cad-20261208-drafting-local.json)、[浏览与包](../validation/atlas-cad-20261208-browser-local.json)、[范围及隐私](../validation/atlas-cad-20261208-scope.json)。中间渲染与工具只在work。公开部署验收完成后另记，不沿用旧三维、烘焙或真机证据作为本轮检查。
+证据：[完整性](../validation/atlas-cad-20261208-integrity.json)、[排版](../validation/atlas-cad-20261208-drafting-local.json)、[浏览与包](../validation/atlas-cad-20261208-browser-local.json)、[范围及隐私](../validation/atlas-cad-20261208-scope.json)。中间渲染与工具只在work。不沿用旧三维、烘焙或真机证据作为本轮检查。
+
+## 公开部署验收
+
+实现提交6e34ed5302ce619879ca7bd89789a99f146e81f4经[Actions48013105078](https://github.com/aimspike/HangZhouPHMT/actions/runs/48013105078)成功部署，main预览图册为REV.06。公开120项资源（118项hash内容、hash清单及ZIP）下载与校验通过；1280/390/320/740四宽、25打印页、22张图及41个短来源入口通过，无页面错误、横向溢出或自动站外请求。22图实字体排版复核为0文字互撞、0图像覆盖、0墙门压字与0越框。
+
+用户指定的正式标准层源入口中，10张SVG及清理源DXF共11项实际下载后与采用源逐字节一致。三应用shell按Pages预览转换、worker及inventory与固定实现一致，未重复下载或验收全量三维runtime。远程及公开release仍6577d208097488471f7cd6757caae089d1525704，正式根站图册仍REV.05且index/manifest与release一致。后续仅补验收文档及证据，不改变已验图册、原件、应用或release。
+
+公开证据：[部署与源件比对](../validation/atlas-cad-20261208-deployment.json)、[线上浏览及资源](../validation/atlas-cad-20261208-browser-public.json)、[线上排版](../validation/atlas-cad-20261208-drafting-public.json)。
