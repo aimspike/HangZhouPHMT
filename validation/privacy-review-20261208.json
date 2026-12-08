@@ -220,11 +220,19 @@
     "oldCommitMetadata": {
       "checked": 6,
       "statusCounts": {
+        "200": 6
+      },
+      "oldPersonalMailboxStillReturned": 6,
+      "originalCommitLinksPublished": false,
+      "initialStatusCounts": {
         "200": 5,
         "403": 1
       },
-      "oldPersonalMailboxStillReturned": 5,
-      "originalCommitLinksPublished": false
+      "authenticatedRecheckOfInitial403": {
+        "checked": 1,
+        "status": 200,
+        "personalMailboxStillReturned": true
+      }
     },
     "supportRequestPreparedPrivately": true,
     "supportRequestSent": false,
@@ -245,7 +253,7 @@
   "limitations": [
     "Pattern scanning/OCR cannot prove absence of arbitrary transformed pixels or third-party copies.",
     "Videos sampled every 0.5 seconds; not manual review of every frame.",
-    "Old GitHub SHA/API/cache objects require backend cleanup. One old-commit API returned 403; removal is unverified.",
+    "Old GitHub SHA/API/cache objects require backend cleanup. All six old-commit APIs still return the old mailbox; one initial 403 was rechecked with the existing repository authentication and returned 200.",
     "This run does not repeat application/bake/physical-device visual acceptance."
   ],
   "references": {
