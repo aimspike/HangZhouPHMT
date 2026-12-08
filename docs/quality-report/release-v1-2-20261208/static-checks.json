@@ -1,0 +1,39 @@
+[
+  {
+    "name": "build",
+    "exitCode": 0,
+    "command": [
+      "src/build_house.py"
+    ]
+  },
+  {
+    "name": "packages",
+    "exitCode": 0,
+    "command": [
+      "validation/verify_resource_packages.py"
+    ]
+  },
+  {
+    "name": "pages",
+    "exitCode": 0,
+    "command": [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "validation",
+      "-p",
+      "test_pages_assembly.py",
+      "-v"
+    ]
+  },
+  {
+    "name": "prune-idempotence",
+    "exitCode": 0,
+    "command": [
+      "scripts/prune_runtime.py",
+      "--report",
+      "work/release-v1.2-20261208/after-rebuild-plan.json"
+    ]
+  }
+]

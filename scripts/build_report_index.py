@@ -18,6 +18,7 @@ ASSET_ONLY = {
 }
 
 NOTES = {
+    'release-v1-2-20261208': 'v1.2发布 · 旧资源清理、简单功能/效果跑测与正式站验收',
     'privacy-review-20261208': '全部分支/标签与可达历史复审 · 6 次提交个人邮箱已清理，GitHub 旧缓存仍待处理',
     'release-review-20261208': '候选 52ba4a7 · 当前资源全量公开核对、65C与手机流程复核；正式版未发布',
     'aud12-closeout': '65C次卧窄柜与开柜/通路取舍 · 手机模拟持续运行、上下文恢复',
@@ -115,7 +116,7 @@ footer{border-top:1px solid #d7ddce;margin-top:34px;padding-top:18px;font-size:1
 
 
 def render(reports: list[dict]) -> str:
-    latest_review = next((r['href'] for r in reports if r['href'].startswith('release-review-')), 'release-review-20261204/')
+    latest_review = next((r['href'] for r in reports if r['href'].startswith('release-v1-2-')), None) or next((r['href'] for r in reports if r['href'].startswith('release-review-')), 'release-review-20261204/')
     groups: dict[str, list[dict]] = {}
     for report in reports:
         groups.setdefault(report['date'][:7] or '未记录', []).append(report)

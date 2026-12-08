@@ -10,8 +10,8 @@
 
 | 项 | 当前值 |
 | --- | --- |
-| 正式站 (`release`) | `640878b`（V1.1，2026-11-26），内容仅 89-A |
-| 开发分支 (`main`) | 12-04审核候选之后继续改善65C次卧与手机模拟检测，等正式发布指令 |
+| 正式站 (`release`) | 本次发布包 v1.2（2026-12-08），三户型及最新看房素材；[发布记录](context/RELEASE_V1_2.md) |
+| 开发分支 (`main`) | 保留独立测试链接，当前发布包包含已验证的65C与手机检测修订 |
 | 最新发布前校验 | [2026-12-08当前候选52ba4a7校验](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/release-review-20261208/)；未确认新增P0/P1，保留素材、空间/容量及真机条件 |
 | 户型 | 89-A 边套、89-B 中间套、65-C 中间套，各含东西镜像 |
 | 资源形态 | 轻量 HTML + 同站内容 hash 资源按需加载，无 CDN 与第三方运行依赖 |
@@ -50,7 +50,7 @@ B/C 分别按 W01 第9/10页及复审数据校准，独立墙线、门窗、家�
 | [context/DEPLOYMENT.md](context/DEPLOYMENT.md#分支与发布流程) | main / release 发布流程与部署记录 |
 | [context/DEVELOPMENT.md](context/DEVELOPMENT.md#recent-changes) | 开发日志：近期效果提升、功能开发、验证与发布清单，以及历史开发说明 |
 
-GitHub 优先展示所浏览分支的 `.github/README.md`；仓库根首页采用默认分支，当前为 `release`。`main` 中新版看房引导按用户选择保留待发布；`release` 当前仍为 `640878b`（V1.1），候选 `44158a6` 已通过发布前审核，等正式发布指令后再同步到根首页。本文件保留在根目录，供项目维护使用。开始任务前先阅读 `AGENTS.md`、`context/HANDOFF.md`、`context/REQUIREMENTS.md` 和本文件。历史记录中的旧目录、默认值及发布规则以当前指引为准。
+GitHub 优先展示所浏览分支的 `.github/README.md`；仓库根首页采用默认分支 `release`。v1.2发布包采用最新三户型引导和12-08第三版看房素材，展示链接指向正式根站；main测试链接独立保留。实际发布结果以[发布记录](context/RELEASE_V1_2.md)及各入口deployment.json为准。本文件供项目维护使用。开始任务前先阅读 `AGENTS.md`、`context/HANDOFF.md`、`context/REQUIREMENTS.md` 和本文件；历史说明以当前指引为准。
 
 ## 工程结构
 
