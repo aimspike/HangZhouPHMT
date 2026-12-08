@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "revision": 2,
+  "revision": 3,
   "qrTarget": "https://aimspike.github.io/HangZhouPHMT/",
   "images": [
     {
@@ -10,7 +10,7 @@
         2400
       ],
       "decodedQRCode": "https://aimspike.github.io/HangZhouPHMT/",
-      "sha256": "b0c78abc967ea8a609952863324963ad65793666681917181dcccfad3598962c"
+      "sha256": "77a7a848d946766689c98e22451336118646e70106660280f4775dc6e2a96c23"
     },
     {
       "file": "home-tour-cover-20261208.jpg",
@@ -22,10 +22,15 @@
       "sha256": "0a3b93e42fd3b8105af2024e270c81e8474dbcac67e6e5f79986e7c6448f6432"
     }
   ],
-  "audio": {
-    "aacElementaryStreamSHA256": "4d274af563023c456621b88931e1e393aa4c4f0b6417576652b1e7340b9575c9",
-    "identicalToPrevious": true,
-    "method": "Original AAC stream copied without synthesis or re-encoding."
+  "content": {
+    "roomShots": 9,
+    "furnishedRoomTypes": 6,
+    "bareSeconds": 10,
+    "interiorPanSpeed": 1.35,
+    "narrationSpeed": 1,
+    "skyFeatureRemoved": true,
+    "narrationPassages": 11,
+    "subtitles": 16
   },
   "result": "passed",
   "visibleCopy": {
@@ -41,15 +46,39 @@
         "noBranchLanguage": true
       },
       {
-        "file": "03-room.html",
+        "file": "03-living.html",
         "noBranchLanguage": true
       },
       {
-        "file": "04-bare.html",
+        "file": "03-kitchen.html",
         "noBranchLanguage": true
       },
       {
-        "file": "05-light.html",
+        "file": "03-master.html",
+        "noBranchLanguage": true
+      },
+      {
+        "file": "03-bath.html",
+        "noBranchLanguage": true
+      },
+      {
+        "file": "04-bare-living.html",
+        "noBranchLanguage": true
+      },
+      {
+        "file": "04-bare-study.html",
+        "noBranchLanguage": true
+      },
+      {
+        "file": "04-bare-master.html",
+        "noBranchLanguage": true
+      },
+      {
+        "file": "05-study.html",
+        "noBranchLanguage": true
+      },
+      {
+        "file": "05-second.html",
         "noBranchLanguage": true
       },
       {
@@ -75,9 +104,5 @@
       "https://aimspike.github.io/HangZhouPHMT/"
     ],
     "repositoryReadmeNoBranchLanguage": true
-  },
-  "officialDestination": {
-    "status": 200,
-    "finalURL": "https://aimspike.github.io/HangZhouPHMT/"
   }
 }

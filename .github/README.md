@@ -2,7 +2,7 @@
 
 **先在手机里，逛一遍自己的家。**
 
-从客厅到卧室怎么走，站在阳台能看到什么，毛坯装上家具是什么样子——转一转、走一走，再慢慢试出自己喜欢的搭配。
+从客厅到卧室怎么走，厨房和卫浴怎么布置，毛坯装上家具是什么样子——转一转、走一走，再慢慢试出自己喜欢的搭配。
 
 **[打开网页，开始看房 →](https://aimspike.github.io/HangZhouPHMT/)**
 
@@ -23,9 +23,9 @@
 ## 几个好用的地方
 
 - **直接进房间**：设置最上面是房间列表，点一下就站到那个房间里，不用自己走过去。
-- **白天看得清**：三维俯瞰白天室内常亮，不会黑成一片；走进室内后白天可以自己开关灯，夜晚保持常亮。
+- **多看几个房间**：视频从多个机位走进客厅、厨房、卧室、卫浴和书房，先看清各个房间的大概，再自己进去细逛。
 - **比装修**：毛坯和家装 A 随时切换，墙面、地面、天花板还能按房间单独换颜色和材质。
-- **看一天的光**：在同一个阳台，看看白天的天空和楼景，再切到夜晚，感受屋里亮起灯的样子。
+- **对照图册聊一聊**：打开户型图，再把喜欢的网页画面存下来，和家人一起讨论布局与搭配。
 
 ## 看得顺手，欢迎一起支持
 
@@ -38,23 +38,23 @@
 
 ## 先看一遍，再跟着试
 
-边套、中间套，还是六十五方？用一分钟找到你家那一套，再跟着走进房间、比较毛坯和家装、看看昼夜。视频与六宫格于 **2026-12-08** 重新录制、拍摄。
+边套、中间套，还是六十五方？用一分钟找到你家那一套，再从多个机位逛客厅、厨房、卧室、卫浴和书房，比较毛坯与家装。视频与六宫格于 **2026-12-08** 重新录制、拍摄。
 
 <p align="center">
-  <a href="https://aimspike.github.io/HangZhouPHMT/preview/main/promo/?v=2"><img src="../assets/promo/main-20261208/home-tour-cover-20261208.jpg" alt="先在手机里逛一遍自己的家：89-A、89-B、65-C 一分钟看房实录" width="300"></a>
+  <a href="https://aimspike.github.io/HangZhouPHMT/preview/main/promo/?v=3"><img src="../assets/promo/main-20261208/home-tour-cover-20261208.jpg" alt="先在手机里逛一遍自己的家：89-A、89-B、65-C 一分钟看房实录" width="300"></a>
 </p>
 
-**[播放一分钟演示 →](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/?v=2)** · [下载视频](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/home-tour-60s-20261208.mp4?v=2) · [下载字幕](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/home-tour-60s-20261208.srt)
+**[播放一分钟演示 →](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/?v=3)** · [下载视频](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/home-tour-60s-20261208.mp4?v=3) · [下载字幕](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/home-tour-60s-20261208.srt?v=3)
 
-这次保留柔和中文配音、字幕和轻音乐，也留出完整 10 秒慢慢逛毛坯。看完后[打开看房页面](https://aimspike.github.io/HangZhouPHMT/)，按自己的节奏试一遍。
+这次保留柔和中文配音、字幕和轻音乐；室内镜头更利落，多个房间依次看清，10 秒毛坯也换了几个机位。看完后[打开看房页面](https://aimspike.github.io/HangZhouPHMT/)，按自己的节奏试一遍。
 
 ## 这张图，留着边看边试
 
 <p align="center">
-  <a href="../assets/promo/main-20261208/home-six-grid-20261208.png"><img src="../assets/promo/main-20261208/home-six-grid-20261208.png" alt="新版看房六宫格：找到户型、看懂布局、走进房间、看一天的光、比较装修、对照图册分享" width="800"></a>
+  <a href="../assets/promo/main-20261208/home-six-grid-20261208.png"><img src="../assets/promo/main-20261208/home-six-grid-20261208.png" alt="看房六宫格：找到户型、看懂布局、多房间漫游、卧室书房、比较装修、图册分享" width="800"></a>
 </p>
 
-[打开或保存六宫格](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/home-six-grid-20261208.png?v=2)
+[打开或保存六宫格](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/home-six-grid-20261208.png?v=3)
 
 ## 找到喜欢的样子，存下来一起聊
 
