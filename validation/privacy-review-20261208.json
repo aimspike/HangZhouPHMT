@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "date": "2026-12-08",
   "status": "reachable-history-remediated-backend-cache-outstanding",
-  "contentSnapshot": "6a6622646d40f84a158ee86170be6698ff4d6fce",
+  "contentSnapshot": "126033fe0ea96fc2c6f6933cb822101f86b7c4aa",
   "scope": {
     "remoteBranches": 3,
     "tags": 2,
@@ -20,13 +20,14 @@
       "candidateKinds": {},
       "errors": []
     },
-    "finalReachableCommits": 207,
-    "finalUniqueGitBlobs": 14712,
-    "finalUncompressedGitBlobBytes": 7244906246,
-    "reportCommitsExcluded": true,
+    "finalReachableCommits": 212,
+    "finalUniqueGitBlobs": 14758,
+    "finalUncompressedGitBlobBytes": 7280373571,
+    "laterReportCommitsExcluded": true,
+    "priorAuditCommitsIncluded": 2,
     "remoteRefs": {
       "refs/heads/feature/render-quality": "2bbbfe1c13700cc27f86f6b1c363ddb5d8dd25e4",
-      "refs/heads/main": "6a6622646d40f84a158ee86170be6698ff4d6fce",
+      "refs/heads/main": "126033fe0ea96fc2c6f6933cb822101f86b7c4aa",
       "refs/heads/release": "640878b81259a5eceeb9f7caa5a9b27c6b33ae07",
       "refs/tags/v1.0": "48b20dc61444331d5afe8c968bb3f4a1a00dc48f",
       "refs/tags/v1.0^{}": "eebc3a9faafd97277b06c3838cc52e653210cb7f",
@@ -41,7 +42,7 @@
         "appreciationQrMatches": true
       },
       "refs/heads/main": {
-        "files": 11006,
+        "files": 11017,
         "prohibitedPaths": [],
         "appreciationQrSha256": "1271bbf866e46a29a325c559afa86367be92000802ac82d55ee448b9e8942867",
         "appreciationQrMatches": true
@@ -65,7 +66,7 @@
         "appreciationQrMatches": true
       },
       "refs/heads/codex/current-drawing-atlas": {
-        "files": 11006,
+        "files": 11017,
         "prohibitedPaths": [],
         "appreciationQrSha256": "1271bbf866e46a29a325c559afa86367be92000802ac82d55ee448b9e8942867",
         "appreciationQrMatches": true
@@ -110,6 +111,37 @@
     "pdfPages": 465,
     "pdfs": 36
   },
+  "lateSupplement": {
+    "snapshot": "126033fe0ea96fc2c6f6933cb822101f86b7c4aa",
+    "newCommitsSinceFirstContentSnapshot": 5,
+    "concurrentPromoCommits": 3,
+    "priorAuditReportCommits": 2,
+    "newBlobs": 46,
+    "stats": {
+      "uniquePayloads": 46,
+      "textPayloads": 36,
+      "images": 9
+    },
+    "candidateKinds": {},
+    "errors": [],
+    "newOcrImages": 9,
+    "newVideos": [
+      {
+        "oid": "cde555a05bf626cc8c7163649afa0629e331c709",
+        "path": "assets/promo/main-20261208/home-tour-60s-20261208.mp4",
+        "bytes": 14722324
+      }
+    ],
+    "personalMailboxInCurrentHistory": false
+  },
+  "lateOcr": {
+    "ocrPages": 129,
+    "expectedInputs": 129,
+    "missingInputs": [],
+    "failures": [],
+    "candidateKinds": {},
+    "candidates": []
+  },
   "scanErrors": [],
   "textCandidateReview": {
     "phone": {
@@ -133,7 +165,7 @@
       "classification": "fixture-only test values"
     },
     "supplemental": {
-      "commitMessages": 207,
+      "commitMessages": 212,
       "annotatedTags": 2,
       "imageComments": 14,
       "emailCandidates": 9,
@@ -141,13 +173,13 @@
     }
   },
   "ocr": {
-    "expected": 6044,
-    "completed": 6044,
+    "expected": 6173,
+    "completed": 6173,
     "missing": 0,
     "failures": 0,
-    "sourceImageAndPdfInputs": 5152,
-    "videoInputs": 892,
-    "videoVersions": 9,
+    "sourceImageAndPdfInputs": 5161,
+    "videoInputs": 1012,
+    "videoVersions": 10,
     "videoSamplingSeconds": 0.5,
     "visuallyReviewedCandidateImagesOrPages": 20,
     "confirmedPersonalFields": 0,
