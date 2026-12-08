@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "status": "reachable-history-remediated-backend-cache-outstanding",
+  "contentSnapshot": "6a6622646d40f84a158ee86170be6698ff4d6fce",
+  "scope": {
+    "remoteBranches": 3,
+    "tags": 2,
+    "localBranchCount": 5,
+    "pullRequestRefsFound": 0,
+    "initialReachableCommits": 206,
+    "initialUniqueGitBlobs": 14705,
+    "delta": {
+      "commitCount": 1,
+      "files": 7,
+      "stats": {
+        "uniquePayloads": 7,
+        "textPayloads": 7
+      },
+      "candidateKinds": {},
+      "errors": []
+    },
+    "finalReachableCommits": 207,
+    "finalUniqueGitBlobs": 14712,
+    "finalUncompressedGitBlobBytes": 7244906246,
+    "reportCommitsExcluded": true,
+    "remoteRefs": {
+      "refs/heads/feature/render-quality": "2bbbfe1c13700cc27f86f6b1c363ddb5d8dd25e4",
+      "refs/heads/main": "6a6622646d40f84a158ee86170be6698ff4d6fce",
+      "refs/heads/release": "640878b81259a5eceeb9f7caa5a9b27c6b33ae07",
+      "refs/tags/v1.0": "48b20dc61444331d5afe8c968bb3f4a1a00dc48f",
+      "refs/tags/v1.0^{}": "eebc3a9faafd97277b06c3838cc52e653210cb7f",
+      "refs/tags/v1.1": "35ff45675e82de07642dba399fa1a7b5d77f9816",
+      "refs/tags/v1.1^{}": "640878b81259a5eceeb9f7caa5a9b27c6b33ae07"
+    },
+    "tips": {
+      "refs/heads/feature/render-quality": {
+        "files": 426,
+        "prohibitedPaths": [],
+        "appreciationQrSha256": "1271bbf866e46a29a325c559afa86367be92000802ac82d55ee448b9e8942867",
+        "appreciationQrMatches": true
+      },
+      "refs/heads/main": {
+        "files": 11006,
+        "prohibitedPaths": [],
+        "appreciationQrSha256": "1271bbf866e46a29a325c559afa86367be92000802ac82d55ee448b9e8942867",
+        "appreciationQrMatches": true
+      },
+      "refs/heads/release": {
+        "files": 1767,
+        "prohibitedPaths": [],
+        "appreciationQrSha256": "1271bbf866e46a29a325c559afa86367be92000802ac82d55ee448b9e8942867",
+        "appreciationQrMatches": true
+      },
+      "refs/tags/v1.0": {
+        "files": 295,
+        "prohibitedPaths": [],
+        "appreciationQrSha256": "1271bbf866e46a29a325c559afa86367be92000802ac82d55ee448b9e8942867",
+        "appreciationQrMatches": true
+      },
+      "refs/tags/v1.1": {
+        "files": 1767,
+        "prohibitedPaths": [],
+        "appreciationQrSha256": "1271bbf866e46a29a325c559afa86367be92000802ac82d55ee448b9e8942867",
+        "appreciationQrMatches": true
+      },
+      "refs/heads/codex/current-drawing-atlas": {
+        "files": 11006,
+        "prohibitedPaths": [],
+        "appreciationQrSha256": "1271bbf866e46a29a325c559afa86367be92000802ac82d55ee448b9e8942867",
+        "appreciationQrMatches": true
+      },
+      "refs/heads/codex/residence-selector": {
+        "files": 5811,
+        "prohibitedPaths": [],
+        "appreciationQrSha256": "1271bbf866e46a29a325c559afa86367be92000802ac82d55ee448b9e8942867",
+        "appreciationQrMatches": true
+      }
+    },
+    "localBranches": [
+      {
+        "branch": "refs/heads/codex/current-drawing-atlas",
+        "containedInAuditedMainHistory": true
+      },
+      {
+        "branch": "refs/heads/codex/residence-selector",
+        "containedInAuditedMainHistory": true
+      },
+      {
+        "branch": "refs/heads/feature/render-quality",
+        "containedInAuditedMainHistory": true
+      },
+      {
+        "branch": "refs/heads/main",
+        "containedInAuditedMainHistory": true
+      },
+      {
+        "branch": "refs/heads/release",
+        "containedInAuditedMainHistory": true
+      }
+    ]
+  },
+  "payloadScan": {
+    "uniquePayloads": 15826,
+    "textPayloads": 3596,
+    "images": 11991,
+    "dataUris": 30915,
+    "gzipPayloads": 42,
+    "zipArchives": 42,
+    "pdfPages": 465,
+    "pdfs": 36
+  },
+  "scanErrors": [],
+  "textCandidateReview": {
+    "phone": {
+      "candidates": 1524,
+      "confirmed": 0,
+      "classification": "fractional geometry/performance numbers"
+    },
+    "keyShape": {
+      "candidates": 350,
+      "confirmed": 0,
+      "classification": "encoded image bytes"
+    },
+    "emailShape": {
+      "candidates": 185,
+      "confirmedPersonal": 0,
+      "classification": "open-source/vendor attribution or Python matrix operations"
+    },
+    "secretAssignment": {
+      "candidates": 2,
+      "confirmed": 0,
+      "classification": "fixture-only test values"
+    },
+    "supplemental": {
+      "commitMessages": 207,
+      "annotatedTags": 2,
+      "imageComments": 14,
+      "emailCandidates": 9,
+      "classification": "tool/automation attribution; no personal mailbox"
+    }
+  },
+  "ocr": {
+    "expected": 6044,
+    "completed": 6044,
+    "missing": 0,
+    "failures": 0,
+    "sourceImageAndPdfInputs": 5152,
+    "videoInputs": 892,
+    "videoVersions": 9,
+    "videoSamplingSeconds": 0.5,
+    "visuallyReviewedCandidateImagesOrPages": 20,
+    "confirmedPersonalFields": 0,
+    "videoCandidateCount": 0,
+    "excludesTextureOcr": true,
+    "notFrameByFrameManualReview": true
+  },
+  "documents": {
+    "pdfs": 36,
+    "pdfPages": 465,
+    "pdfAttachments": 0,
+    "pdfAnnotations": 0,
+    "pdfSignatureWidgets": 2,
+    "pdfSignatureValuesAndLabelsEmpty": true,
+    "dxfVersions": 25,
+    "dxfTitleFieldsEmpty": true,
+    "dxfAuthorFields": "tool or blank",
+    "unfilledDxfTemplateLabels": 2,
+    "rawDwgPublic": false,
+    "blend": {
+      "versions": 32,
+      "errors": [],
+      "textBlocks": 0,
+      "packedImageOccurrences": 120,
+      "uniquePackedImages": 10,
+      "packedImagesNotAlreadyScanned": 0,
+      "candidateKinds": {},
+      "externalPaths": 12,
+      "genericWindowsUserPaths": 0
+    }
+  },
+  "withdrawal": {
+    "knownFingerprints": 35,
+    "reachableKnownFingerprints": 0,
+    "prohibitedHistoryPaths": [],
+    "withdrawnEndpoints": 29,
+    "withdrawnEndpoints404": 29,
+    "allWithdrawnBranchTagAndSitePaths404": true,
+    "oldPhotoCommitHeadStatus": 200,
+    "sensitivePhotoBodyDownloadedOrLogged": false
+  },
+  "metadataRemediation": {
+    "date": "2026-12-08",
+    "status": "pushed-and-remote-verified",
+    "personalMailboxCommits": 6,
+    "rewrittenCommits": 21,
+    "allCommitTreesIdentical": true,
+    "commitMessagesDatesNamesAndParentTopologyPreserved": true,
+    "onlyMailboxReplaced": true,
+    "signaturesRemoved": 0,
+    "independentPrivateBackup": true,
+    "changedRemoteRefs": [
+      "refs/heads/main"
+    ],
+    "unmodifiedRemoteRefs": [
+      "refs/heads/feature/render-quality",
+      "refs/heads/release",
+      "refs/tags/v1.0",
+      "refs/tags/v1.1"
+    ],
+    "beforeMain": "39bff8604ba789e36ce0fdc96f3020660f95540f",
+    "afterMain": "6a6622646d40f84a158ee86170be6698ff4d6fce",
+    "mailboxValuesPublished": false,
+    "localMainAndTaskBranchSynced": true,
+    "localWorkingTreesPreserved": true,
+    "importedCommitObjects": 21
+  },
+  "backendCache": {
+    "oldPhotoStillAccessible": true,
+    "oldCommitMetadata": {
+      "checked": 6,
+      "statusCounts": {
+        "200": 5,
+        "403": 1
+      },
+      "oldPersonalMailboxStillReturned": 5,
+      "originalCommitLinksPublished": false
+    },
+    "supportRequestPreparedPrivately": true,
+    "supportRequestSent": false,
+    "personalValuesAndOldSensitiveLinksPublished": false,
+    "completeDeletionClaimed": false
+  },
+  "appreciationQr": {
+    "preserved": true,
+    "sha256": "1271bbf866e46a29a325c559afa86367be92000802ac82d55ee448b9e8942867",
+    "allReviewedTipsMatch": true
+  },
+  "privacy": {
+    "ocrRawTextAndCandidatesPrivate": true,
+    "privateHistoryBackup": true,
+    "noExternalOcr": true,
+    "sourceValuesNotCopiedToReport": true
+  },
+  "limitations": [
+    "Pattern scanning/OCR cannot prove absence of arbitrary transformed pixels or third-party copies.",
+    "Videos sampled every 0.5 seconds; not manual review of every frame.",
+    "Old GitHub SHA/API/cache objects require backend cleanup. One old-commit API returned 403; removal is unverified.",
+    "This run does not repeat application/bake/physical-device visual acceptance."
+  ],
+  "references": {
+    "previousReview": "context/PRIVACY_REVIEW.md",
+    "currentReview": "context/PRIVACY_REVIEW_20261208.md",
+    "githubRemovalGuidance": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository"
+  }
+}
