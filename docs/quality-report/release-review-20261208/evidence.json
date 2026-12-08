@@ -1,0 +1,1518 @@
+{
+  "date": "2026-12-08",
+  "candidate": "52ba4a7016748bf104970c64e1c117868d806862",
+  "formalPublication": false,
+  "release": "640878b81259a5eceeb9f7caa5a9b27c6b33ae07",
+  "result": "technical-checks-passed-with-retained-conditions",
+  "newConfirmedP0P1": 0,
+  "coverage": [
+    [
+      "候选与构建",
+      "52ba4a7；干净main pull --ff-only；重新构建零产物差异；Pages 11项",
+      "通过"
+    ],
+    [
+      "线上当前资源",
+      "2063项，426,050,882解码字节，全量实际下载SHA256；三入口/worker/inventory",
+      "通过"
+    ],
+    [
+      "图册与来源",
+      "146项公开文件全hash；当前21页/18图、CAD新10图与四宽/来源链接",
+      "通过"
+    ],
+    [
+      "65C状态与效果",
+      "桌面84＋手机84请求组合，76张稳定画布；双镜像、四时段、装修/模式",
+      "通过"
+    ],
+    [
+      "贴图与回退",
+      "15个户型/设备profile，共60个双镜像昼夜状态，兼容往返/家具显隐",
+      "通过，初次WebKit超时另列"
+    ],
+    [
+      "衣柜/门/通路",
+      "4组柜门逐部件25步/双门625态、房门硬件、操作区和25mm连续路线",
+      "通过"
+    ],
+    [
+      "手机检测入口",
+      "A/B/C四项渲染检查、短程采样、旋屏记录、上下文恢复、零设置写入",
+      "通过，未重跑10分钟"
+    ],
+    [
+      "界面",
+      "30环境/尺寸组；实际坐标点击、多点命中、安全区与面板；公开6页/12状态",
+      "通过"
+    ],
+    [
+      "缓存与故障",
+      "三户型双设备6冷热/已访问离线＋8类注入故障；另C四环境资源选择",
+      "通过"
+    ],
+    [
+      "光照数据",
+      "六包v2当前数值、两档格式/能量、4px gutter与无重叠排图；40模型LOD原字节",
+      "通过"
+    ],
+    [
+      "隔离与卫生",
+      "main缓存scope隔离/公共engine复用；122当前文档链接、无冲突标记/.local跟踪",
+      "通过"
+    ]
+  ],
+  "findings": [
+    {
+      "id": "REL-01",
+      "priority": "P2 / 发布素材待更新",
+      "text": "正式宣传入口仍使用2026-11-26的89A视频与六宫格；12-04草稿也早于12-07衣柜变更。正式发布前采用与最终候选一致的媒体，保留旧素材日期说明。本轮仅校验，没有替换宣传入口。"
+    },
+    {
+      "id": "AUD-12",
+      "priority": "已改善，空间/容量限制保留",
+      "text": "旧柜前0.38m已通过西北角窄柜错开使用区改善；当前床北约0.78m、开柜独立站立区0.65×0.76m。床南仍约0.55m、床尾含停靠门/硬件约0.60m，柜外包体积代理约减少21%。不称完全消除紧凑限制。"
+    },
+    {
+      "id": "DEVICE",
+      "priority": "真机待验，按既定范围保留",
+      "text": "本轮具名设备/触屏、Windows WebKit、缺扩展均为软件模拟。12-07三档10分钟记录沿用为历史证据；本轮只重新核对检测功能，不把短程采样算成新10分钟验收。实体发热、进程/GPU内存、真实微信内核未验。"
+    },
+    {
+      "id": "DATA",
+      "priority": "资料与发布采用待确认",
+      "text": "新标准层CAD图册明确待用户审核，没有自动替换当前三维；2/3/4楼及门牌地理配准、结构性质保持待核。任意改门/材质的间接照明是近似传输。"
+    },
+    {
+      "id": "CLEANUP",
+      "priority": "后续体积整理，不是冷开传输",
+      "text": "runtime中除2063个当前寻址资源，还保留1954个未被当前清单引用的文件，共357,275,980字节。本轮保留现场，不删除。此数影响仓库/部署体积，不表示首开下载或运行时预取。"
+    }
+  ],
+  "testCorrections": [
+    "光照旧脚本强制与12-03本地历史C网格相等，因12-07正常改柜而失败。验证器改为默认检查当前包，显式--baseline-root才比较同几何；当前六包及历史未变A/B对照通过，旧C对照仍按预期拒绝。原日志保留。",
+    "首次Windows WebKit C模式往返180秒等待超时；未经源码修改单独重测通过。验证器按既有orbit不等待室内probe规则修正条件，最终独立重测通过。未捕获首次完整状态，不能把不合理等待条件断言为唯一根因；保留该次超时。",
+    "当前图册首次移动宽度图片等待30秒超时；独立390宽诊断18图全部ready、0失败请求，完整四宽以90秒等待重测通过。图册文件与页面未修改，原失败日志保留。"
+  ],
+  "views": [
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "pc-c-west-a-noon-kitchen.webp",
+      "metrics": {
+        "mean": 129.20399598749324,
+        "black": 0.0230625,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "hall",
+      "file": "pc-c-west-a-noon-hall.webp",
+      "metrics": {
+        "mean": 96.71190811250236,
+        "black": 0.0125,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "pc-c-west-a-noon-bath.webp",
+      "metrics": {
+        "mean": 132.21725573749137,
+        "black": 0.0016875,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "dining",
+      "file": "pc-c-west-a-noon-dining.webp",
+      "metrics": {
+        "mean": 129.80912015000382,
+        "black": 0.0204375,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "pc-c-west-a-noon-living.webp",
+      "metrics": {
+        "mean": 103.0683149875033,
+        "black": 0.162625,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "pc-c-west-a-noon-master.webp",
+      "metrics": {
+        "mean": 125.94367026250552,
+        "black": 0.001125,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "pc-c-west-a-noon-second.webp",
+      "metrics": {
+        "mean": 138.97838467499943,
+        "black": 0.009125,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "balcony",
+      "file": "pc-c-west-a-noon-balcony.webp",
+      "metrics": {
+        "mean": 136.35367456250412,
+        "black": 0.006,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "pc-c-west-a-night-kitchen.webp",
+      "metrics": {
+        "mean": 154.73661740000222,
+        "black": 0.0140625,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "hall",
+      "file": "pc-c-west-a-night-hall.webp",
+      "metrics": {
+        "mean": 124.97865882500174,
+        "black": 0.00525,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "pc-c-west-a-night-bath.webp",
+      "metrics": {
+        "mean": 129.99524902500676,
+        "black": 0,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "dining",
+      "file": "pc-c-west-a-night-dining.webp",
+      "metrics": {
+        "mean": 130.86239428750142,
+        "black": 0.001375,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "pc-c-west-a-night-living.webp",
+      "metrics": {
+        "mean": 126.59339612500253,
+        "black": 0.0083125,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "pc-c-west-a-night-master.webp",
+      "metrics": {
+        "mean": 134.11363813749944,
+        "black": 0.0004375,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "pc-c-west-a-night-second.webp",
+      "metrics": {
+        "mean": 120.77177063750136,
+        "black": 0.0044375,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "balcony",
+      "file": "pc-c-west-a-night-balcony.webp",
+      "metrics": {
+        "mean": 131.64896490000268,
+        "black": 0.00125,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "morning",
+      "room": "living",
+      "file": "pc-c-west-a-morning-living.webp",
+      "metrics": {
+        "mean": 93.73709923750152,
+        "black": 0.1711875,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "dusk",
+      "room": "living",
+      "file": "pc-c-west-a-dusk-living.webp",
+      "metrics": {
+        "mean": 74.14050098750087,
+        "black": 0.1899375,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "west",
+      "layout": "bare",
+      "time": "noon",
+      "room": "living",
+      "file": "pc-c-west-bare-noon-living.webp",
+      "metrics": {
+        "mean": 86.46808267501262,
+        "black": 0.0005,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "pc-c-east-a-noon-kitchen.webp",
+      "metrics": {
+        "mean": 128.9709683749936,
+        "black": 0.0226875,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "hall",
+      "file": "pc-c-east-a-noon-hall.webp",
+      "metrics": {
+        "mean": 97.06383763750001,
+        "black": 0.0125625,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "pc-c-east-a-noon-bath.webp",
+      "metrics": {
+        "mean": 132.3144788624916,
+        "black": 0.0016875,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "dining",
+      "file": "pc-c-east-a-noon-dining.webp",
+      "metrics": {
+        "mean": 130.1428509875041,
+        "black": 0.020375,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "pc-c-east-a-noon-living.webp",
+      "metrics": {
+        "mean": 103.305455625004,
+        "black": 0.1624375,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "pc-c-east-a-noon-master.webp",
+      "metrics": {
+        "mean": 126.91229937500043,
+        "black": 0.0010625,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "pc-c-east-a-noon-second.webp",
+      "metrics": {
+        "mean": 140.14319198750118,
+        "black": 0.009,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "balcony",
+      "file": "pc-c-east-a-noon-balcony.webp",
+      "metrics": {
+        "mean": 136.95194605000262,
+        "black": 0.0050625,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "pc-c-east-a-night-kitchen.webp",
+      "metrics": {
+        "mean": 155.34514161250092,
+        "black": 0.0140625,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "hall",
+      "file": "pc-c-east-a-night-hall.webp",
+      "metrics": {
+        "mean": 124.93477475000171,
+        "black": 0.00525,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "pc-c-east-a-night-bath.webp",
+      "metrics": {
+        "mean": 130.06630671250778,
+        "black": 0,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "dining",
+      "file": "pc-c-east-a-night-dining.webp",
+      "metrics": {
+        "mean": 130.9110992250012,
+        "black": 0.001375,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "pc-c-east-a-night-living.webp",
+      "metrics": {
+        "mean": 126.43969315000219,
+        "black": 0.008375,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "pc-c-east-a-night-master.webp",
+      "metrics": {
+        "mean": 134.1206214874994,
+        "black": 0.0004375,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "pc-c-east-a-night-second.webp",
+      "metrics": {
+        "mean": 120.79542275000128,
+        "black": 0.0044375,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "balcony",
+      "file": "pc-c-east-a-night-balcony.webp",
+      "metrics": {
+        "mean": 132.30580385000218,
+        "black": 0.00125,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "morning",
+      "room": "living",
+      "file": "pc-c-east-a-morning-living.webp",
+      "metrics": {
+        "mean": 95.47129725000471,
+        "black": 0.1695,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "dusk",
+      "room": "living",
+      "file": "pc-c-east-a-dusk-living.webp",
+      "metrics": {
+        "mean": 74.05361952500196,
+        "black": 0.1901875,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "pc",
+      "family": "c",
+      "side": "east",
+      "layout": "bare",
+      "time": "noon",
+      "room": "living",
+      "file": "pc-c-east-bare-noon-living.webp",
+      "metrics": {
+        "mean": 86.53558626251291,
+        "black": 0.0005,
+        "clipped": 0
+      },
+      "dimensions": [
+        1920,
+        1350
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "mobile-c-west-a-noon-kitchen.webp",
+      "metrics": {
+        "mean": 118.43197421250495,
+        "black": 0.00025,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "hall",
+      "file": "mobile-c-west-a-noon-hall.webp",
+      "metrics": {
+        "mean": 78.71872942499972,
+        "black": 0.03375,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "mobile-c-west-a-noon-bath.webp",
+      "metrics": {
+        "mean": 93.60459320000164,
+        "black": 0.005375,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "dining",
+      "file": "mobile-c-west-a-noon-dining.webp",
+      "metrics": {
+        "mean": 116.93107973750718,
+        "black": 0.0603125,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "mobile-c-west-a-noon-living.webp",
+      "metrics": {
+        "mean": 128.03093137499906,
+        "black": 0.0029375,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "mobile-c-west-a-noon-master.webp",
+      "metrics": {
+        "mean": 129.0003414125021,
+        "black": 0.0015,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "mobile-c-west-a-noon-second.webp",
+      "metrics": {
+        "mean": 140.61499036249933,
+        "black": 0.0009375,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "noon",
+      "room": "balcony",
+      "file": "mobile-c-west-a-noon-balcony.webp",
+      "metrics": {
+        "mean": 136.78086797499896,
+        "black": 0.0205625,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "mobile-c-west-a-night-kitchen.webp",
+      "metrics": {
+        "mean": 148.9309232124957,
+        "black": 0,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "hall",
+      "file": "mobile-c-west-a-night-hall.webp",
+      "metrics": {
+        "mean": 132.6997009999989,
+        "black": 0.005625,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "mobile-c-west-a-night-bath.webp",
+      "metrics": {
+        "mean": 141.91776421249952,
+        "black": 0.0004375,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "dining",
+      "file": "mobile-c-west-a-night-dining.webp",
+      "metrics": {
+        "mean": 119.8936732250038,
+        "black": 0.0035,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "mobile-c-west-a-night-living.webp",
+      "metrics": {
+        "mean": 129.38798992499858,
+        "black": 0.0004375,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "mobile-c-west-a-night-master.webp",
+      "metrics": {
+        "mean": 136.62160090000046,
+        "black": 0.0005,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "mobile-c-west-a-night-second.webp",
+      "metrics": {
+        "mean": 129.27793502499614,
+        "black": 0.003,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "night",
+      "room": "balcony",
+      "file": "mobile-c-west-a-night-balcony.webp",
+      "metrics": {
+        "mean": 137.78963432500046,
+        "black": 0.01175,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "morning",
+      "room": "living",
+      "file": "mobile-c-west-a-morning-living.webp",
+      "metrics": {
+        "mean": 116.20809933749972,
+        "black": 0.0043125,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "a",
+      "time": "dusk",
+      "room": "living",
+      "file": "mobile-c-west-a-dusk-living.webp",
+      "metrics": {
+        "mean": 92.74864529999837,
+        "black": 0.006625,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "west",
+      "layout": "bare",
+      "time": "noon",
+      "room": "living",
+      "file": "mobile-c-west-bare-noon-living.webp",
+      "metrics": {
+        "mean": 94.0661583875199,
+        "black": 0,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "kitchen",
+      "file": "mobile-c-east-a-noon-kitchen.webp",
+      "metrics": {
+        "mean": 120.09671928749717,
+        "black": 0.000125,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "hall",
+      "file": "mobile-c-east-a-noon-hall.webp",
+      "metrics": {
+        "mean": 79.35293000000074,
+        "black": 0.03375,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "bath",
+      "file": "mobile-c-east-a-noon-bath.webp",
+      "metrics": {
+        "mean": 93.69629075000176,
+        "black": 0.0053125,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "dining",
+      "file": "mobile-c-east-a-noon-dining.webp",
+      "metrics": {
+        "mean": 117.33906705000676,
+        "black": 0.06025,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "living",
+      "file": "mobile-c-east-a-noon-living.webp",
+      "metrics": {
+        "mean": 128.27010194999954,
+        "black": 0.0029375,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "master",
+      "file": "mobile-c-east-a-noon-master.webp",
+      "metrics": {
+        "mean": 128.84491656250086,
+        "black": 0.0010625,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "second",
+      "file": "mobile-c-east-a-noon-second.webp",
+      "metrics": {
+        "mean": 142.55353355000045,
+        "black": 0.0009375,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "noon",
+      "room": "balcony",
+      "file": "mobile-c-east-a-noon-balcony.webp",
+      "metrics": {
+        "mean": 137.76204794999816,
+        "black": 0.02075,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "kitchen",
+      "file": "mobile-c-east-a-night-kitchen.webp",
+      "metrics": {
+        "mean": 148.06334218749728,
+        "black": 0,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "hall",
+      "file": "mobile-c-east-a-night-hall.webp",
+      "metrics": {
+        "mean": 133.1613800875,
+        "black": 0.0055,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "bath",
+      "file": "mobile-c-east-a-night-bath.webp",
+      "metrics": {
+        "mean": 141.67603991249985,
+        "black": 0.0005,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "dining",
+      "file": "mobile-c-east-a-night-dining.webp",
+      "metrics": {
+        "mean": 119.68543776250331,
+        "black": 0.0035,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "living",
+      "file": "mobile-c-east-a-night-living.webp",
+      "metrics": {
+        "mean": 129.4702467624989,
+        "black": 0.0004375,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "master",
+      "file": "mobile-c-east-a-night-master.webp",
+      "metrics": {
+        "mean": 136.50673015000154,
+        "black": 0.0005,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "second",
+      "file": "mobile-c-east-a-night-second.webp",
+      "metrics": {
+        "mean": 129.32897324999644,
+        "black": 0.003,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "night",
+      "room": "balcony",
+      "file": "mobile-c-east-a-night-balcony.webp",
+      "metrics": {
+        "mean": 137.7688976500006,
+        "black": 0.01175,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "morning",
+      "room": "living",
+      "file": "mobile-c-east-a-morning-living.webp",
+      "metrics": {
+        "mean": 118.44605727500135,
+        "black": 0.004125,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "a",
+      "time": "dusk",
+      "room": "living",
+      "file": "mobile-c-east-a-dusk-living.webp",
+      "metrics": {
+        "mean": 92.27002337500024,
+        "black": 0.0066875,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    },
+    {
+      "device": "mobile",
+      "family": "c",
+      "side": "east",
+      "layout": "bare",
+      "time": "noon",
+      "room": "living",
+      "file": "mobile-c-east-bare-noon-living.webp",
+      "metrics": {
+        "mean": 94.33343128752031,
+        "black": 0,
+        "clipped": 0
+      },
+      "dimensions": [
+        585,
+        1266
+      ]
+    }
+  ],
+  "evidence": [
+    "static-results.json",
+    "packages.json",
+    "quality-final.json",
+    "quality-matching-baseline.json",
+    "public-integrity.json",
+    "bedroom.json",
+    "probe.json",
+    "resources.json",
+    "landscape.json",
+    "public-smoke.json",
+    "scope.json",
+    "current-atlas-retest.json",
+    "hygiene.json",
+    "profile.json",
+    "profile-webkit-c-retest.json",
+    "profile-webkit-c-final.json",
+    "profile-fallback.json",
+    "faults.json",
+    "pc.json",
+    "mobile.json",
+    "standard-floor-atlas-public.json",
+    "current-atlas-browser.json",
+    "atlas-diagnose.json",
+    "quality-data.log",
+    "quality-mismatch-expected.log",
+    "profile.log",
+    "current-atlas-browser.log",
+    "build.log",
+    "queue.json",
+    "charts-static-bake-b-east.json",
+    "charts-static-bake-b.json",
+    "charts-static-bake-c-east.json",
+    "charts-static-bake-c.json",
+    "charts-static-bake-east.json",
+    "charts-static-bake.json"
+  ],
+  "scriptHashes": {
+    "validation/verify-lighting-quality-data.py": "a94019fd7fbf62af0d096cce28a93117850d3c94d3ac5c66f7e4ad983ddf9f38",
+    "validation/verify-lighting-profile-selection.cjs": "dc9190a7aae5f39d7ccd70655aeb8d3ef274e22e8f5f2c10cde21572dec56228",
+    "validation/verify-c-bedroom.cjs": "df2868045f783ca905ad82d827ddd7a0ca51b85338ff410eb42ba6cc550d747b",
+    "validation/verify-mobile-release-probe.cjs": "23fa593463db771d79423ad99aa620b2a275762eb263ec74b0757eb6e6656eda",
+    "validation/verify-mobile-landscape.cjs": "c0c88d0c3d9f50316ab620b25165ee092058d3ac945a5242558b4bfbef121be7",
+    "validation/verify-resource-loading.cjs": "49c782d816dec5ac44b5f5809b0c9d5b501234fecd140f379918ae024041b594",
+    "scripts/build_report_index.py": "eeedaf28f0dfa7406b3c092c78bd28c17952ae75d90a032d68b943b2401a465d"
+  },
+  "appUnchangedDuringReview": true,
+  "inheritedEvidence": [
+    "12-07 phone simulation 3x10 minute runs",
+    "Previous A/B geometry and full door/support specializations; not counted as newly rerun"
+  ]
+}

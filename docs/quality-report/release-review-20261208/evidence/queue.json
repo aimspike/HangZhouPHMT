@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-08",
+  "candidate": "52ba4a7016748bf104970c64e1c117868d806862",
+  "runs": [
+    {
+      "id": "profile",
+      "script": "validation/verify-lighting-profile-selection.cjs",
+      "started": "2026-12-08T01:10:09.386Z",
+      "ended": "2026-12-08T01:17:29.217Z",
+      "exitCode": 1
+    },
+    {
+      "id": "bedroom",
+      "script": "validation/verify-c-bedroom.cjs",
+      "started": "2026-12-08T01:17:29.218Z",
+      "ended": "2026-12-08T01:17:44.312Z",
+      "exitCode": 0
+    },
+    {
+      "id": "probe",
+      "script": "validation/verify-mobile-release-probe.cjs",
+      "started": "2026-12-08T01:17:44.313Z",
+      "ended": "2026-12-08T01:18:25.526Z",
+      "exitCode": 0
+    },
+    {
+      "id": "resources",
+      "script": "validation/verify-resource-loading.cjs",
+      "started": "2026-12-08T01:18:25.527Z",
+      "ended": "2026-12-08T01:20:07.439Z",
+      "exitCode": 0
+    },
+    {
+      "id": "landscape",
+      "script": "validation/verify-mobile-landscape.cjs",
+      "started": "2026-12-08T01:20:07.439Z",
+      "ended": "2026-12-08T01:22:02.424Z",
+      "exitCode": 0
+    },
+    {
+      "id": "public-smoke",
+      "script": "work/release-check-20261208/public-smoke.cjs",
+      "started": "2026-12-08T01:22:02.424Z",
+      "ended": "2026-12-08T01:25:07.912Z",
+      "exitCode": 0
+    }
+  ]
+}

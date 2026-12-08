@@ -18,6 +18,7 @@ ASSET_ONLY = {
 }
 
 NOTES = {
+    'release-review-20261208': '候选 52ba4a7 · 当前资源全量公开核对、65C与手机流程复核；正式版未发布',
     'aud12-closeout': '65C次卧窄柜与开柜/通路取舍 · 手机模拟持续运行、上下文恢复',
     'release-review-20261204': '候选 44158a6 · 576 请求组合、388 稳定画布、14 缓存/故障场景',
     'lighting-quality': '离线光照配方 v2 · 固定与自动曝光同机位对比、实际下载量',
@@ -113,6 +114,7 @@ footer{border-top:1px solid #d7ddce;margin-top:34px;padding-top:18px;font-size:1
 
 
 def render(reports: list[dict]) -> str:
+    latest_review = next((r['href'] for r in reports if r['href'].startswith('release-review-')), 'release-review-20261204/')
     groups: dict[str, list[dict]] = {}
     for report in reports:
         groups.setdefault(report['date'][:7] or '未记录', []).append(report)
@@ -136,8 +138,8 @@ def render(reports: list[dict]) -> str:
         '<h1>验证与效果报告索引</h1>'
         '<p>本页按日期列出 <code>docs/quality-report/</code> 下的全部报告。日期是该报告首次进入仓库的提交日期，'
         '不是其中结论的复核日期；较早的报告保留为历史记录，其版本号、资源形态和问题状态可能已被后续报告取代。</p>'
-        '<div class="notice">当前状态以最新一份<a href="release-review-20261204/">发布前审核</a>为准：'
-        '应用候选 <code>44158a6</code>，正式站仍是 <code>release</code> 的 <code>640878b</code>（V1.1）。'
+        f'<div class="notice">候选版本、检查范围与剩余条件以最新一份<a href="{html.escape(latest_review)}">发布前审核</a>为准。'
+        '正式站始终使用 <code>release</code>，开发与审核内容在 <code>main</code> 测试站。'
         '报告中的实际画面均来自真实 WebGL 画布，手机结果为视口与 UA 模拟，不代表真机验收。</div>'
         + ''.join(body) +
         '<footer>由 <code>scripts/build_report_index.py</code> 扫描目录生成，新增报告后重新运行即可更新。</footer>'

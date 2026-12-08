@@ -1,0 +1,51 @@
+[
+  {
+    "name": "pages",
+    "command": [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "validation",
+      "-p",
+      "test_pages_assembly.py",
+      "-v"
+    ],
+    "exitCode": 0,
+    "seconds": 0.25
+  },
+  {
+    "name": "packages",
+    "command": [
+      "validation/verify_resource_packages.py"
+    ],
+    "exitCode": 0,
+    "seconds": 1.94
+  },
+  {
+    "name": "quality-data",
+    "command": [
+      "validation/verify-lighting-quality-data.py",
+      "--report",
+      "../work/release-check-20261208/quality-data.json"
+    ],
+    "exitCode": 1,
+    "seconds": 6.47
+  },
+  {
+    "name": "current-atlas",
+    "command": [
+      "validation/verify_current_atlas.py"
+    ],
+    "exitCode": 0,
+    "seconds": 8.7
+  },
+  {
+    "name": "cad-package",
+    "command": [
+      "validation/verify_standard_floor_package.py"
+    ],
+    "exitCode": 0,
+    "seconds": 1.12
+  }
+]

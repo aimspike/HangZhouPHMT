@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\PHMT\validation\verify-lighting-quality-data.py", line 34, in <module>
+    if not east:assert d['layouts']['a'][key]==baseline['layouts']['a'][key],(name,key,'baseline geometry differs; use a matching baseline or omit --baseline-root for current validity')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('static-bake-c', 'meshes', 'baseline geometry differs; use a matching baseline or omit --baseline-root for current validity')

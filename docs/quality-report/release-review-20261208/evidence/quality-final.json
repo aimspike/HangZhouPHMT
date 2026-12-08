@@ -1,0 +1,94 @@
+{
+  "profile": {
+    "version": 2,
+    "id": "cycles-lightmap-v2",
+    "atlasSize": 1536,
+    "mobileAtlasSize": 1024,
+    "atlasSamples": 4096,
+    "furnitureSamples": 4096,
+    "aoSamples": 1024,
+    "maxBounces": 8,
+    "diffuseBounces": 6,
+    "glossyBounces": 4,
+    "transmissionBounces": 6,
+    "reflectionWidth": 512,
+    "reflectionHeight": 256,
+    "mobileReflectionWidth": 256,
+    "mobileReflectionHeight": 128,
+    "reflectionSamples": 128,
+    "reflectionPrecision": 16,
+    "denoiser": "OIDN RTLightmap HDR per independent UV chart; no Gaussian post blur",
+    "gutter": 4
+  },
+  "packages": [
+    {
+      "name": "static-bake",
+      "seconds": 1943.8,
+      "images": 236,
+      "pngBytes": 106716017,
+      "metadataBytes": 8345635,
+      "receiverTexels": 1231242,
+      "mobileEnergyCharts": 5187,
+      "clippedChartsExcludedFromEnergyMetric": 9,
+      "maximumChartMeanLinearDifference": 0.0017818568740040064
+    },
+    {
+      "name": "static-bake-east",
+      "seconds": 1381.7,
+      "images": 138,
+      "pngBytes": 54139719,
+      "metadataBytes": 8327464,
+      "receiverTexels": 1231242,
+      "mobileEnergyCharts": 2598,
+      "clippedChartsExcludedFromEnergyMetric": 0,
+      "maximumChartMeanLinearDifference": 1.2502074241638184e-05
+    },
+    {
+      "name": "static-bake-b",
+      "seconds": 1938.3,
+      "images": 256,
+      "pngBytes": 119765777,
+      "metadataBytes": 6236040,
+      "receiverTexels": 1212878,
+      "mobileEnergyCharts": 5096,
+      "clippedChartsExcludedFromEnergyMetric": 28,
+      "maximumChartMeanLinearDifference": 0.001685057650320232
+    },
+    {
+      "name": "static-bake-b-east",
+      "seconds": 1306.7,
+      "images": 150,
+      "pngBytes": 57315715,
+      "metadataBytes": 6215580,
+      "receiverTexels": 1212878,
+      "mobileEnergyCharts": 2562,
+      "clippedChartsExcludedFromEnergyMetric": 0,
+      "maximumChartMeanLinearDifference": 2.428889274597168e-05
+    },
+    {
+      "name": "static-bake-c",
+      "seconds": 731.8,
+      "images": 196,
+      "pngBytes": 87613118,
+      "metadataBytes": 6161401,
+      "receiverTexels": 970649,
+      "mobileEnergyCharts": 3744,
+      "clippedChartsExcludedFromEnergyMetric": 12,
+      "maximumChartMeanLinearDifference": 0.0013055471936240792
+    },
+    {
+      "name": "static-bake-c-east",
+      "seconds": 438.2,
+      "images": 114,
+      "pngBytes": 44602745,
+      "metadataBytes": 6145701,
+      "receiverTexels": 970649,
+      "mobileEnergyCharts": 1878,
+      "clippedChartsExcludedFromEnergyMetric": 0,
+      "maximumChartMeanLinearDifference": 2.7805566787719727e-05
+    }
+  ],
+  "result": "passed",
+  "baselineRoot": null,
+  "scope": "Current package validity; same-geometry comparisons run only with --baseline-root"
+}

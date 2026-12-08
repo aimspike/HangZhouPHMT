@@ -1,0 +1,1673 @@
+{
+  "url": "http://127.0.0.1:8896/docs/",
+  "cases": [
+    {
+      "spec": "fallback",
+      "family": "a",
+      "states": [
+        {
+          "side": "west",
+          "time": "noon",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 73,
+            "furnitureMeshes": 136,
+            "matchedVertices": 660546,
+            "decodedImages": 8,
+            "decodeCacheBytes": 43216896,
+            "updates": 3,
+            "reflectionBakes": 2,
+            "error": null,
+            "composeMs": 38.30000000447035,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "balanced",
+            "ao": false,
+            "probeRoom": "living",
+            "captures": 3,
+            "revision": 24,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": false,
+            "depthSupported": false,
+            "screenAOAllowed": false,
+            "aoPolicy": "mobile-baked-shadows",
+            "depthTextureAttached": false,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              293,
+              633
+            ],
+            "samples": 12,
+            "probeResolution": 64,
+            "cachedRooms": [
+              "living"
+            ],
+            "materials": 310,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              585,
+              1266
+            ],
+            "viewport": [
+              390,
+              844
+            ],
+            "shaderCount": 134,
+            "drawCalls": 389
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "waiting for stable lighting",
+            "samples": 1,
+            "meter": 0.5952485685778718,
+            "target": 0.53,
+            "exposure": 1.0861968594087257,
+            "targetExposure": 0.9082294424102274,
+            "settled": false,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.5952485685778718,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "lights": false,
+          "locked": false
+        },
+        {
+          "side": "west",
+          "time": "night",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "night",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 73,
+            "furnitureMeshes": 136,
+            "matchedVertices": 660546,
+            "decodedImages": 11,
+            "decodeCacheBytes": 45170688,
+            "updates": 4,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 100.90000000596046,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "balanced",
+            "ao": false,
+            "probeRoom": "living",
+            "captures": 4,
+            "revision": 26,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": false,
+            "depthSupported": false,
+            "screenAOAllowed": false,
+            "aoPolicy": "mobile-baked-shadows",
+            "depthTextureAttached": false,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              293,
+              633
+            ],
+            "samples": 12,
+            "probeResolution": 64,
+            "cachedRooms": [
+              "living"
+            ],
+            "materials": 310,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              585,
+              1266
+            ],
+            "viewport": [
+              390,
+              844
+            ],
+            "shaderCount": 134,
+            "drawCalls": 389
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "adapting",
+            "samples": 3,
+            "meter": 0.5917528391317577,
+            "target": 0.53,
+            "exposure": 0.9724010725405617,
+            "targetExposure": 0.8185124918278074,
+            "settled": false,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.601477943445779,
+            "limits": [
+              0.3,
+              1.35
+            ],
+            "timeTransition": {
+              "from": "noon",
+              "to": "night",
+              "readyAt": 12053.20000000298
+            },
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "lights": true,
+          "locked": true
+        },
+        {
+          "side": "east",
+          "time": "noon",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "east",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 73,
+            "furnitureMeshes": 136,
+            "matchedVertices": 660546,
+            "decodedImages": 15,
+            "decodeCacheBytes": 47124480,
+            "updates": 6,
+            "reflectionBakes": 4,
+            "error": null,
+            "composeMs": 92.79999999701977,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "balanced",
+            "ao": false,
+            "probeRoom": "living",
+            "captures": 5,
+            "revision": 31,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": false,
+            "depthSupported": false,
+            "screenAOAllowed": false,
+            "aoPolicy": "mobile-baked-shadows",
+            "depthTextureAttached": false,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              293,
+              633
+            ],
+            "samples": 12,
+            "probeResolution": 64,
+            "cachedRooms": [
+              "living"
+            ],
+            "materials": 310,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              585,
+              1266
+            ],
+            "viewport": [
+              390,
+              844
+            ],
+            "shaderCount": 134,
+            "drawCalls": 354
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "settled",
+            "samples": 5,
+            "meter": 0.5404555664489926,
+            "target": 0.53,
+            "exposure": 0.9533186082657571,
+            "targetExposure": 0.924420134480064,
+            "settled": true,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.5421100900165439,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "timeTransition": {
+              "from": "night",
+              "to": "noon",
+              "readyAt": 12578.5
+            },
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "lights": false,
+          "locked": false
+        },
+        {
+          "side": "east",
+          "time": "night",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "night",
+            "side": "east",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 73,
+            "furnitureMeshes": 136,
+            "matchedVertices": 660546,
+            "decodedImages": 19,
+            "decodeCacheBytes": 45170688,
+            "updates": 7,
+            "reflectionBakes": 5,
+            "error": null,
+            "composeMs": 85.29999999701977,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "balanced",
+            "ao": false,
+            "probeRoom": "living",
+            "captures": 6,
+            "revision": 33,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": false,
+            "depthSupported": false,
+            "screenAOAllowed": false,
+            "aoPolicy": "mobile-baked-shadows",
+            "depthTextureAttached": false,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              293,
+              633
+            ],
+            "samples": 12,
+            "probeResolution": 64,
+            "cachedRooms": [
+              "living"
+            ],
+            "materials": 310,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              585,
+              1266
+            ],
+            "viewport": [
+              390,
+              844
+            ],
+            "shaderCount": 134,
+            "drawCalls": 354
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "adapting",
+            "samples": 7,
+            "meter": 0.5676059781633429,
+            "target": 0.53,
+            "exposure": 0.889430039185097,
+            "targetExposure": 0.8075314456342818,
+            "settled": false,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.5729795574206,
+            "limits": [
+              0.3,
+              1.35
+            ],
+            "timeTransition": {
+              "from": "noon",
+              "to": "night",
+              "readyAt": 12971
+            },
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "lights": true,
+          "locked": true
+        }
+      ],
+      "onlyCurrentTextureProfile": true,
+      "compatibleRoundTrip": true,
+      "furnitureDoesNotRecompose": true,
+      "noWrites": true,
+      "requestCount": 152
+    },
+    {
+      "spec": "fallback",
+      "family": "b",
+      "states": [
+        {
+          "side": "west",
+          "time": "noon",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 505314,
+            "decodedImages": 8,
+            "decodeCacheBytes": 41779200,
+            "updates": 3,
+            "reflectionBakes": 2,
+            "error": null,
+            "composeMs": 38.79999999701977,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "balanced",
+            "ao": false,
+            "probeRoom": "living",
+            "captures": 3,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": false,
+            "depthSupported": false,
+            "screenAOAllowed": false,
+            "aoPolicy": "mobile-baked-shadows",
+            "depthTextureAttached": false,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              293,
+              633
+            ],
+            "samples": 12,
+            "probeResolution": 64,
+            "cachedRooms": [
+              "living"
+            ],
+            "materials": 283,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              585,
+              1266
+            ],
+            "viewport": [
+              390,
+              844
+            ],
+            "shaderCount": 93,
+            "drawCalls": 158
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "waiting for stable lighting",
+            "samples": 1,
+            "meter": 0.3853878777780808,
+            "target": 0.53,
+            "exposure": 1.1161288012389685,
+            "targetExposure": 1.8,
+            "settled": false,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.3853878777780808,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "lights": false,
+          "locked": false
+        },
+        {
+          "side": "west",
+          "time": "night",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "night",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 505314,
+            "decodedImages": 11,
+            "decodeCacheBytes": 43253760,
+            "updates": 4,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 98.10000000149012,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "balanced",
+            "ao": false,
+            "probeRoom": "living",
+            "captures": 4,
+            "revision": 9,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": false,
+            "depthSupported": false,
+            "screenAOAllowed": false,
+            "aoPolicy": "mobile-baked-shadows",
+            "depthTextureAttached": false,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              293,
+              633
+            ],
+            "samples": 12,
+            "probeResolution": 64,
+            "cachedRooms": [
+              "living"
+            ],
+            "materials": 283,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              585,
+              1266
+            ],
+            "viewport": [
+              390,
+              844
+            ],
+            "shaderCount": 93,
+            "drawCalls": 158
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "adapting",
+            "samples": 3,
+            "meter": 0.694719260446878,
+            "target": 0.53,
+            "exposure": 0.9251078835804807,
+            "targetExposure": 0.6101734992314255,
+            "settled": false,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.708542423404141,
+            "limits": [
+              0.3,
+              1.35
+            ],
+            "timeTransition": {
+              "from": "noon",
+              "to": "night",
+              "readyAt": 10112.10000000149
+            },
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "lights": true,
+          "locked": true
+        },
+        {
+          "side": "east",
+          "time": "noon",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "east",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 505314,
+            "decodedImages": 15,
+            "decodeCacheBytes": 44728320,
+            "updates": 6,
+            "reflectionBakes": 4,
+            "error": null,
+            "composeMs": 97.80000000447035,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "balanced",
+            "ao": false,
+            "probeRoom": "living",
+            "captures": 5,
+            "revision": 14,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": false,
+            "depthSupported": false,
+            "screenAOAllowed": false,
+            "aoPolicy": "mobile-baked-shadows",
+            "depthTextureAttached": false,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              293,
+              633
+            ],
+            "samples": 12,
+            "probeResolution": 64,
+            "cachedRooms": [
+              "living"
+            ],
+            "materials": 283,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              585,
+              1266
+            ],
+            "viewport": [
+              390,
+              844
+            ],
+            "shaderCount": 93,
+            "drawCalls": 146
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "adapting",
+            "samples": 5,
+            "meter": 0.3448817219031259,
+            "target": 0.53,
+            "exposure": 1.056914390370199,
+            "targetExposure": 1.8,
+            "settled": false,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.3337997558780119,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "timeTransition": {
+              "from": "night",
+              "to": "noon",
+              "readyAt": 10622.5
+            },
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "lights": false,
+          "locked": false
+        },
+        {
+          "side": "east",
+          "time": "night",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "night",
+            "side": "east",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 72,
+            "furnitureMeshes": 80,
+            "matchedVertices": 505314,
+            "decodedImages": 19,
+            "decodeCacheBytes": 43253760,
+            "updates": 7,
+            "reflectionBakes": 5,
+            "error": null,
+            "composeMs": 83.89999999850988,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "balanced",
+            "ao": false,
+            "probeRoom": "living",
+            "captures": 6,
+            "revision": 16,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": false,
+            "depthSupported": false,
+            "screenAOAllowed": false,
+            "aoPolicy": "mobile-baked-shadows",
+            "depthTextureAttached": false,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              293,
+              633
+            ],
+            "samples": 12,
+            "probeResolution": 64,
+            "cachedRooms": [
+              "living"
+            ],
+            "materials": 283,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              585,
+              1266
+            ],
+            "viewport": [
+              390,
+              844
+            ],
+            "shaderCount": 93,
+            "drawCalls": 146
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "adapting",
+            "samples": 7,
+            "meter": 0.6954262426431643,
+            "target": 0.53,
+            "exposure": 0.899904319914404,
+            "targetExposure": 0.6132959029635044,
+            "settled": false,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.7078302673633952,
+            "limits": [
+              0.3,
+              1.35
+            ],
+            "timeTransition": {
+              "from": "noon",
+              "to": "night",
+              "readyAt": 10998
+            },
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "lights": true,
+          "locked": true
+        }
+      ],
+      "onlyCurrentTextureProfile": true,
+      "compatibleRoundTrip": true,
+      "furnitureDoesNotRecompose": true,
+      "noWrites": true,
+      "requestCount": 149
+    },
+    {
+      "spec": "fallback",
+      "family": "c",
+      "states": [
+        {
+          "side": "west",
+          "time": "noon",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 53,
+            "furnitureMeshes": 71,
+            "matchedVertices": 497700,
+            "decodedImages": 8,
+            "decodeCacheBytes": 41723904,
+            "updates": 3,
+            "reflectionBakes": 2,
+            "error": null,
+            "composeMs": 35.600000001490116,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "balanced",
+            "ao": false,
+            "probeRoom": "living",
+            "captures": 3,
+            "revision": 7,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": false,
+            "depthSupported": false,
+            "screenAOAllowed": false,
+            "aoPolicy": "mobile-baked-shadows",
+            "depthTextureAttached": false,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              293,
+              633
+            ],
+            "samples": 12,
+            "probeResolution": 64,
+            "cachedRooms": [
+              "living"
+            ],
+            "materials": 213,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              585,
+              1266
+            ],
+            "viewport": [
+              390,
+              844
+            ],
+            "shaderCount": 100,
+            "drawCalls": 259
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "waiting for stable lighting",
+            "samples": 1,
+            "meter": 0.38999866300521663,
+            "target": 0.53,
+            "exposure": 1.122188881338237,
+            "targetExposure": 1.8,
+            "settled": false,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.38999866300521663,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "timeTransition": null,
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "lights": false,
+          "locked": false
+        },
+        {
+          "side": "west",
+          "time": "night",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "night",
+            "side": "west",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 53,
+            "furnitureMeshes": 71,
+            "matchedVertices": 497700,
+            "decodedImages": 11,
+            "decodeCacheBytes": 43180032,
+            "updates": 4,
+            "reflectionBakes": 3,
+            "error": null,
+            "composeMs": 92.5,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "balanced",
+            "ao": false,
+            "probeRoom": "living",
+            "captures": 4,
+            "revision": 9,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": false,
+            "depthSupported": false,
+            "screenAOAllowed": false,
+            "aoPolicy": "mobile-baked-shadows",
+            "depthTextureAttached": false,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              293,
+              633
+            ],
+            "samples": 12,
+            "probeResolution": 64,
+            "cachedRooms": [
+              "living"
+            ],
+            "materials": 213,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              585,
+              1266
+            ],
+            "viewport": [
+              390,
+              844
+            ],
+            "shaderCount": 100,
+            "drawCalls": 259
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "adapting",
+            "samples": 3,
+            "meter": 0.7756606853188347,
+            "target": 0.53,
+            "exposure": 0.9304790181921261,
+            "targetExposure": 0.5146537910591142,
+            "settled": false,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.7882271093217517,
+            "limits": [
+              0.3,
+              1.35
+            ],
+            "timeTransition": {
+              "from": "noon",
+              "to": "night",
+              "readyAt": 10152.19999999553
+            },
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "lights": true,
+          "locked": true
+        },
+        {
+          "side": "east",
+          "time": "noon",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "noon",
+            "side": "east",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 53,
+            "furnitureMeshes": 71,
+            "matchedVertices": 497700,
+            "decodedImages": 15,
+            "decodeCacheBytes": 44636160,
+            "updates": 6,
+            "reflectionBakes": 4,
+            "error": null,
+            "composeMs": 95.40000000596046,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "balanced",
+            "ao": false,
+            "probeRoom": "living",
+            "captures": 5,
+            "revision": 14,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": false,
+            "depthSupported": false,
+            "screenAOAllowed": false,
+            "aoPolicy": "mobile-baked-shadows",
+            "depthTextureAttached": false,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              293,
+              633
+            ],
+            "samples": 12,
+            "probeResolution": 64,
+            "cachedRooms": [
+              "living"
+            ],
+            "materials": 213,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              585,
+              1266
+            ],
+            "viewport": [
+              390,
+              844
+            ],
+            "shaderCount": 100,
+            "drawCalls": 197
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "adapting",
+            "samples": 5,
+            "meter": 0.3591061081281718,
+            "target": 0.53,
+            "exposure": 1.091472304914296,
+            "targetExposure": 1.8,
+            "settled": false,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.3476735935834125,
+            "limits": [
+              0.3,
+              1.8
+            ],
+            "timeTransition": {
+              "from": "night",
+              "to": "noon",
+              "readyAt": 10671.89999999851
+            },
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "lights": false,
+          "locked": false
+        },
+        {
+          "side": "east",
+          "time": "night",
+          "static": {
+            "enabled": true,
+            "ready": true,
+            "layout": "a",
+            "time": "night",
+            "side": "east",
+            "reason": "matched fixed state",
+            "atlasSize": 1024,
+            "states": 16,
+            "architectureMeshes": 53,
+            "furnitureMeshes": 71,
+            "matchedVertices": 497700,
+            "decodedImages": 19,
+            "decodeCacheBytes": 43180032,
+            "updates": 7,
+            "reflectionBakes": 5,
+            "error": null,
+            "composeMs": 81.79999999701977,
+            "compatible": false,
+            "transport": "authored fixed state",
+            "reflectionTextureSize": [
+              256,
+              128
+            ],
+            "irradianceBits": 16,
+            "decodeCacheBudget": 50331648,
+            "qualityProfile": "cycles-lightmap-v2",
+            "atlasProfile": "mobile",
+            "reflectionBits": 16,
+            "atlasTextureSize": [
+              1024,
+              2048
+            ],
+            "engine": "Blender 5.3 / Cycles OptiX offline bake",
+            "samples": 4096,
+            "bounces": 6,
+            "scope": "Fixed default doors and authored material palettes; diffuse transport + full-scene AO + room reflection bases",
+            "runtimePathTracing": false
+          },
+          "quality": {
+            "quality": "auto",
+            "effective": "balanced",
+            "ao": false,
+            "probeRoom": "living",
+            "captures": 6,
+            "revision": 16,
+            "reflectionError": null,
+            "reflectionSource": "Blender Cycles static bases + PMREM",
+            "probeReady": true,
+            "hdrSupported": false,
+            "depthSupported": false,
+            "screenAOAllowed": false,
+            "aoPolicy": "mobile-baked-shadows",
+            "depthTextureAttached": false,
+            "shaderPrecision": "highp",
+            "aoSize": [
+              293,
+              633
+            ],
+            "samples": 12,
+            "probeResolution": 64,
+            "cachedRooms": [
+              "living"
+            ],
+            "materials": 213,
+            "mode": "walk",
+            "activeAO": "Cycles baked AO",
+            "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+            "pathTracing": false
+          },
+          "diagnostics": {
+            "version": "16.2",
+            "antialias": true,
+            "fxaa": true,
+            "context": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "maxTextureUnits": 16,
+            "contextLost": false,
+            "canvas": [
+              585,
+              1266
+            ],
+            "viewport": [
+              390,
+              844
+            ],
+            "shaderCount": 100,
+            "drawCalls": 197
+          },
+          "exposure": {
+            "enabled": true,
+            "mode": "walk",
+            "status": "adapting",
+            "samples": 8,
+            "meter": 0.7818887501071206,
+            "target": 0.53,
+            "exposure": 0.9588589573165951,
+            "targetExposure": 0.525194600201866,
+            "settled": false,
+            "error": null,
+            "meterSize": [
+              32,
+              18
+            ],
+            "intervalMs": 250,
+            "maxBrightenEVPerSecond": 0.42,
+            "maxDarkenEVPerSecond": 0.65,
+            "meterRect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "filteredMeter": 0.7928182980419374,
+            "limits": [
+              0.3,
+              1.35
+            ],
+            "timeTransition": {
+              "from": "noon",
+              "to": "night",
+              "readyAt": 11058.5
+            },
+            "timeChangePolicy": {
+              "stableDelayMs": 60,
+              "intervalMs": 100,
+              "maxBrightenEVPerSecond": 1.15,
+              "maxDarkenEVPerSecond": 1.35,
+              "maxDurationMs": 4000
+            },
+            "policy": "center-weighted trimmed scene luminance; bounded smooth EV adaptation"
+          },
+          "lights": true,
+          "locked": true
+        }
+      ],
+      "onlyCurrentTextureProfile": true,
+      "compatibleRoundTrip": true,
+      "furnitureDoesNotRecompose": true,
+      "noWrites": true,
+      "requestCount": 127
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "result": "passed"
+}

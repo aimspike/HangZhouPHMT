@@ -1,0 +1,284 @@
+{
+  "commit": "52ba4a7016748bf104970c64e1c117868d806862",
+  "cases": [
+    {
+      "name": "a pc cold/warm/offline/cache",
+      "result": {
+        "coldRequests": 18,
+        "warmRuntimeRequests": 11,
+        "allWarmFromWorker": true,
+        "cache": {
+          "keys": [
+            "phmt-assets-v1-%2Fdocs%2F",
+            "phmt-pages-v1-%2Fdocs%2F"
+          ],
+          "controller": "http://127.0.0.1:8896/docs/resource-sw.js"
+        },
+        "visitedOffline": true,
+        "loader": {
+          "pending": 0,
+          "completed": 44,
+          "bytes": 9159364,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8896/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 218
+        }
+      }
+    },
+    {
+      "name": "a mobile cold/warm/offline/cache",
+      "result": {
+        "coldRequests": 18,
+        "warmRuntimeRequests": 11,
+        "allWarmFromWorker": true,
+        "cache": {
+          "keys": [
+            "phmt-assets-v1-%2Fdocs%2F",
+            "phmt-pages-v1-%2Fdocs%2F"
+          ],
+          "controller": "http://127.0.0.1:8896/docs/resource-sw.js"
+        },
+        "visitedOffline": true,
+        "loader": {
+          "pending": 0,
+          "completed": 44,
+          "bytes": 7611752,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8896/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 218
+        }
+      }
+    },
+    {
+      "name": "b pc cold/warm/offline/cache",
+      "result": {
+        "coldRequests": 18,
+        "warmRuntimeRequests": 11,
+        "allWarmFromWorker": true,
+        "cache": {
+          "keys": [
+            "phmt-assets-v1-%2Fdocs%2F",
+            "phmt-pages-v1-%2Fdocs%2F"
+          ],
+          "controller": "http://127.0.0.1:8896/docs/resource-sw.js"
+        },
+        "visitedOffline": true,
+        "loader": {
+          "pending": 0,
+          "completed": 42,
+          "bytes": 7785425,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8896/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 209
+        }
+      }
+    },
+    {
+      "name": "b mobile cold/warm/offline/cache",
+      "result": {
+        "coldRequests": 18,
+        "warmRuntimeRequests": 11,
+        "allWarmFromWorker": true,
+        "cache": {
+          "keys": [
+            "phmt-assets-v1-%2Fdocs%2F",
+            "phmt-pages-v1-%2Fdocs%2F"
+          ],
+          "controller": "http://127.0.0.1:8896/docs/resource-sw.js"
+        },
+        "visitedOffline": true,
+        "loader": {
+          "pending": 0,
+          "completed": 42,
+          "bytes": 6706105,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8896/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 209
+        }
+      }
+    },
+    {
+      "name": "c pc cold/warm/offline/cache",
+      "result": {
+        "coldRequests": 18,
+        "warmRuntimeRequests": 11,
+        "allWarmFromWorker": true,
+        "cache": {
+          "keys": [
+            "phmt-assets-v1-%2Fdocs%2F",
+            "phmt-pages-v1-%2Fdocs%2F"
+          ],
+          "controller": "http://127.0.0.1:8896/docs/resource-sw.js"
+        },
+        "visitedOffline": true,
+        "loader": {
+          "pending": 0,
+          "completed": 39,
+          "bytes": 7356142,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8896/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 158
+        }
+      }
+    },
+    {
+      "name": "c mobile cold/warm/offline/cache",
+      "result": {
+        "coldRequests": 18,
+        "warmRuntimeRequests": 11,
+        "allWarmFromWorker": true,
+        "cache": {
+          "keys": [
+            "phmt-assets-v1-%2Fdocs%2F",
+            "phmt-pages-v1-%2Fdocs%2F"
+          ],
+          "controller": "http://127.0.0.1:8896/docs/resource-sw.js"
+        },
+        "visitedOffline": true,
+        "loader": {
+          "pending": 0,
+          "completed": 39,
+          "bytes": 6242791,
+          "errors": [],
+          "decorReady": true,
+          "cache": "independent resource cache",
+          "phase": "ready",
+          "root": "http://127.0.0.1:8896/docs/runtime/",
+          "queued": 0,
+          "inflight": 0,
+          "packedImages": 158
+        }
+      }
+    },
+    {
+      "name": "engine503",
+      "result": {
+        "expectedFailure": true,
+        "retry": true,
+        "safePlan": true,
+        "error": "资源加载未完成，请检查网络后重试。(engine-9274bbcec8d96168626c.js)",
+        "pageErrors": []
+      }
+    },
+    {
+      "name": "corrupt-model",
+      "result": {
+        "expectedFailure": true,
+        "retry": true,
+        "safePlan": true,
+        "error": "资源包格式无效",
+        "pageErrors": []
+      }
+    },
+    {
+      "name": "missing-fallback",
+      "result": {
+        "expectedFailure": true,
+        "error": "资源加载未完成，请检查网络后重试。(fallback-base-9e7134ed4b2e7e9218e7.bin)"
+      }
+    },
+    {
+      "name": "missing-reflection",
+      "result": {
+        "error": "光照资源下载未完成，请检查网络后重新加载。",
+        "quality": {
+          "quality": "auto",
+          "effective": "balanced",
+          "ao": false,
+          "probeRoom": "master",
+          "captures": 0,
+          "revision": 21,
+          "reflectionError": "The source image cannot be decoded.",
+          "reflectionSource": "awaiting current state",
+          "probeReady": false,
+          "hdrSupported": true,
+          "depthSupported": true,
+          "screenAOAllowed": false,
+          "aoPolicy": "mobile-baked-shadows",
+          "depthTextureAttached": false,
+          "shaderPrecision": "highp",
+          "aoSize": [
+            293,
+            633
+          ],
+          "samples": 12,
+          "probeResolution": 64,
+          "cachedRooms": [],
+          "materials": 310,
+          "mode": "walk",
+          "activeAO": "Cycles baked AO",
+          "reflection": "Scene-captured linear cubemap + PMREM, room bounds projection; cached on scene changes",
+          "pathTracing": false
+        },
+        "actionable": true
+      }
+    },
+    {
+      "name": "slow-engine",
+      "result": {
+        "ready": true,
+        "cache": "browser",
+        "pageErrors": []
+      }
+    },
+    {
+      "name": "cache-denied",
+      "result": {
+        "ready": true,
+        "cache": "browser",
+        "pageErrors": []
+      }
+    },
+    {
+      "name": "missing-webgl",
+      "result": {
+        "expectedFailure": true,
+        "retry": true,
+        "safePlan": true,
+        "error": "三维视图启动失败：当前网页环境未提供 WebGL，请通过网页链接或系统浏览器打开。",
+        "pageErrors": []
+      }
+    },
+    {
+      "name": "context-restoration",
+      "result": {
+        "lost": {
+          "failed": true,
+          "error": "图形上下文暂时不可用，可重新加载恢复。",
+          "context": true
+        },
+        "restored": true,
+        "pageErrors": []
+      }
+    }
+  ],
+  "failures": [],
+  "errors": [],
+  "scope": "Real browser resource cache, network faults and actual WebGL frames. Phone/WeChat is simulation.",
+  "result": "completed"
+}
