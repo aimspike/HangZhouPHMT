@@ -33,6 +33,12 @@ git switch main
 
 ## 部署与公开验收记录
 
+## 宣传文案与二维码修订（2026-12-08，第二版）
+
+第二版素材提交3b599ab已公开部署，视频/海报/封面和宣传页去掉分支字眼；两张二维码实际编码为正式根网址，主要开始看房入口同步。公开元数据/manifest一致，四宽有声播放、每宽21次跳转及6文件全SHA256通过，线上图片字节与已实际解码的成品一致。原AAC音轨与第一版逐字节相同。见[第二版文案与二维码验证](../assets/promo/main-20261208/branding-public-validation.json)。
+
+三应用入口按Pages转换、worker/inventory与本地保持，未重验全部runtime；release远程/公开元数据仍640878b，正式首页42107618字节和SHA256 `3e0c591f57b606c3a6b1fdf3f1a02bcc51bc4ca4181fe16c9b6c67a3ac114421`保持。本轮仅修订宣传，不自动发布应用。后续记录提交不改变已验媒体与应用。
+
 ## 主干宣传素材更新（2026-12-08，正式版保持）
 
 素材提交1acd352经[Actions47973179371](https://github.com/aimspike/HangZhouPHMT/actions/runs/47973179371)部署成功，90c58de字幕清单换行修正后公开元数据/manifest一致。主干[promo预览](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/)采用60秒中文配音视频、六宫格和封面，覆盖当前三户型与最新65C。公开四宽有声播放、各21次跳转及6文件全SHA256通过；三应用入口按Pages隔离转换、worker/inventory与本地一致，未重复下载全部运行资源。

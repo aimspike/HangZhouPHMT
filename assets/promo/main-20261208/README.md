@@ -41,8 +41,10 @@
 - [全片解码和逐帧候选检查](frame-audit.json)：解码1800帧，针对场景及固定UI扫描孤立单帧异常；该启发式只能发现候选，不能代称任意瑕疵均不存在。另目视检查[全片关键帧](audit-overview.jpg)和[全部章间切点](audit-boundaries.jpg)，包含19–20秒。
 - [排版检查](poster-layout.json)：6卡、图片解码、文字无横向溢出与页面边界。
 - [本地播放/链接验证](presentation-validation.json)：桌面1280与手机390/320、740横屏，共四宽；有声播放、每宽21处跳转、媒体尺寸及全部新成品SHA256。
-- [发布文件清单](published-files.json)、[公开播放/链接/下载验证](public-validation.json)、[部署与正式版保持](deployment-validation.json)。第一版已完成公开四宽有声播放、各21处跳转和6个发布文件全SHA256；第二版重新部署后更新上述记录，不沿用旧素材hash。第一版的三入口/worker/inventory保持证据可在dd0fe70追溯。既有三户型/真机检查范围不合并计数，本轮只新增媒体与展示验证，未重新下载2063项运行资源。
+- [发布文件清单](published-files.json)、[公开播放/链接/下载验证](public-validation.json)、[部署与正式版保持](deployment-validation.json)、[第二版公开文案和二维码核对](branding-public-validation.json)。第二版3b599ab已完成公开四宽有声播放、各21处跳转和6个发布文件全SHA256，线上两张图片与已解码二维码的成品逐字节一致，主要看房入口为正式网址。三应用入口/worker/inventory与未改的本地内容一致，正式根首页保持。既有三户型/真机检查范围不合并计数，本轮只新增媒体与展示验证，未重新下载2063项运行资源。
 
 素材提交 `1acd352` 经 [Actions 47973179371](https://github.com/aimspike/HangZhouPHMT/actions/runs/47973179371) 部署成功；`90c58de` 修正字幕清单以LF字节核对，公开元数据和新清单已一致。后续证据与SRT/VTT换行属性提交不改变已验证的视频、封面、海报、字幕内容或应用。
+
+上段为第一版历史。第二版素材提交`3b599ab`已通过公开元数据、manifest及文件核对，原AAC音轨仍与第一版相同；后续仅补充验收证据，不改变第二版媒体或正式应用。
 
 原始录屏、配音、原创音乐和合成脚本位于忽略的 `work/promo-main-20261208/`，沿用配乐源在 `work/mobile-promo-r3/audio/music-original.wav`，不提交或发布这些中间文件。旧素材不覆盖，便于追溯。

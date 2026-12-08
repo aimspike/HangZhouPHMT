@@ -6,6 +6,8 @@
 
 使用相同原始录屏和场景，只重排标题/二维码，不改应用、模型、曝光或烘焙。AAC原音轨直接复制，配音、音乐和字幕保持；二维码从成品PNG/JPEG实际解码，七章/海报/封面HTML与宣传页可见文字检查无分支词。新下载引用加v=2以刷新旧缓存。素材路径保持assets/promo/main-20261208与docs/promo，旧第一版字节和证据可在dd0fe70追溯。公开验证完成后补记；不推进release。
 
+第二版3b599ab已公开部署，元数据与新manifest一致；1280/390/320/740四宽有声播放、每宽21处跳转及6文件全hash通过。公开页面无分支词，三处主要看房入口均为正式网址；海报/封面公网SHA与实际解码为正式根网址的成品一致。三应用shell按Pages转换、worker/inventory保持，release远程/公开元数据仍640878b，正式首页42107618字节保持。证据branding-public-validation.json、public-validation.json和deployment-validation.json。后续证据提交不改第二版媒体、应用或正式分支。
+
 ## 主干宣传素材重新设计（2026-12-08）
 
 用户要求按更新后的主干重新设计宣传素材。干净main同步到79fab56，以当前三入口/资源清单原字节hash固定来源；应用与12-08审核候选一致。本轮仅更新媒体/展示和文档，不改源码、模型、烘焙、曝光或正式release。新素材assets/promo/main-20261208，成品副本docs/promo；main仓库首页指向/preview/main/promo/，旧素材保留。
