@@ -43,6 +43,8 @@
 
 ## 正式站验收通过
 
+最终证据补记时发现报告中的local-media.log受Windows checkout换行转换影响，manifest重算用了CRLF而Git/Pages实际为LF；应用和媒体始终未变。已将报告日志显式固定LF、规范化并重新核验Git对象哈希，公开报告完整检查通过后再创建正式标签。此项是证据文件字节修正，不将失败算成已通过。
+
 独立提交54593b4同步两分支后，Actions47991221041部署成功，公网根站与main均返回54593b4。三套入口、worker/inventory、release.json及23个页面/媒体文件一致；74个运行资源抽样全hash通过，2063现用清单与同日完整公开证明逐项一致，未再次下载全库；旧资源3项抽样404。正式站桌面/手机三户型6页/12稳定画面功能跑测、媒体四宽有声播放与108跳转/6文件全hash、两站scope/设置前缀隔离与跨户型engine复用通过。报告24文件/四宽通过，零页面错误/站外运行请求/设置写入。
 
 证据validation/release-v1.2-formal-{deployment,smoke,media,scopes,report}.json及报告published-acceptance.json。早期2230622显示成功但根站旧版的原因尚未证明；独立提交重部署解决，原观察保留，不武断归因于浏览器缓存或应用。最终记录提交不改变已验应用/媒体，部署验证后创建v1.2标签和GitHub Release。
