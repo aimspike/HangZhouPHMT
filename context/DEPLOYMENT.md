@@ -37,6 +37,8 @@ git switch main
 
 当前应用候选52ba4a7，干净main pull --ff-only后重建零产物差异；Pages11项、2063本地资源及当前公开全量运行资源hash通过，共426050882解码字节。三入口按Pages转换、worker/inventory一致，新/旧图册146项实际全hash；正式首页与release字节一致，release仍640878b且为候选祖先。65C168请求组合/76画布、15profile、柜门/通路、手机检测、30尺寸组、冷热/离线/故障和图册四宽复核见[校验记录](RELEASE_CHECK_2026-12-08.md)。本轮仅修验证工具和报告，不改应用，不执行正式发布。REL-01素材版本与AUD-12/真机/资料边界继续保留。
 
+报告b5fe761经Actions47962923520成功部署main；127内容文件全SHA256、1440/390/320/740四宽筛选/翻页/图片及报告索引通过，零页面错误。部署后三应用入口、worker/inventory再次与固定候选52ba4a7一致，Git远程和正式根站release仍640878b。证据validation/release-check-20261208-{public,deployment}.json。后续证据提交不改已验应用/报告/图册/媒体。
+
 ## AUD-12 次卧与手机模拟验收（2026-12-07，仅main）
 
 功能4f64afe，合并远端CAD资料后最终0e6a606由[Actions47806713084](https://github.com/aimspike/HangZhouPHMT/actions/runs/47806713084)成功部署。公开三应用入口按Pages隔离转换、worker/inventory一致；169变更runtime资源65,633,184字节与报告36文件68,409,994字节实际全hash匹配，1894未变资源清单继承已验基线。公开C桌面/触控两镜像4布局、报告四宽32对比/示意切换和A/B/C检测页采样/旋转/恢复通过。三档Windows手机模拟连续10分钟结果单列，不代称实体发热或真实微信验收。详[AUD-12收尾](AUD12_CLOSEOUT_20261207.md)与[公开报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/aud12-closeout/)。release Git与公开元数据仍640878b，后续记录提交不改已验应用、烘焙和报告。

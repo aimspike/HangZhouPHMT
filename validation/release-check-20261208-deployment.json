@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-08",
+  "result": "passed",
+  "formalPublication": false,
+  "applicationCandidate": "52ba4a7016748bf104970c64e1c117868d806862",
+  "metadata": {
+    "release": {
+      "branch": "release",
+      "commit": "640878b81259a5eceeb9f7caa5a9b27c6b33ae07"
+    },
+    "main": {
+      "branch": "main",
+      "commit": "b5fe761ef68487cfc48da63bfa4e9f9131987670"
+    }
+  },
+  "remoteRefs": {
+    "refs/heads/main": "b5fe761ef68487cfc48da63bfa4e9f9131987670",
+    "refs/heads/release": "640878b81259a5eceeb9f7caa5a9b27c6b33ae07"
+  },
+  "checks": [
+    {
+      "path": "index.html",
+      "sha256": "8f275446ec984d8b5713134b838f013f0e63915d0adf67c71842c72d948eb8cb",
+      "matchesFrozenApplication": true
+    },
+    {
+      "path": "apartments/b/index.html",
+      "sha256": "9c1fb66be5ba9549b2a80e5d93eb531e0f876f11d822c5838b09eeb02177526a",
+      "matchesFrozenApplication": true
+    },
+    {
+      "path": "apartments/c/index.html",
+      "sha256": "950e1112b02c78e496e54b299ab9050b1d53c9aa8b4d8e0d25cdeb15c5f4310d",
+      "matchesFrozenApplication": true
+    },
+    {
+      "path": "resource-sw.js",
+      "sha256": "df1d2828814e4274827e2fd4396444f36288ebdea9ba51e756fb70dd421f9dd5",
+      "matchesFrozenApplication": true
+    },
+    {
+      "path": "resource-inventory.json",
+      "sha256": "fe30b22bc81f6cad0823bb199c03293e7565656db32fbfd2874440efd2719a58",
+      "matchesFrozenApplication": true
+    }
+  ]
+}
