@@ -39,3 +39,11 @@
 自动检查见`validation/lightmap-transport-lossless.json`、`initial-lighting-exact.json`、`cold-start-defaults.json`、`cutaway-lighting.json`、`cold-start-resource-loading.json`、`cold-start-failures.json`及`cold-start-resource-packages.json`。桌面/触控/Windows WebKit/缺扩展属于模拟；真实手机温度、进程/GPU内存、微信内核仍待实体设备验收。报告区分本轮检查与既有几何/烘焙，不叠加历史计数。
 
 最终本地回归：三户型×桌面/触控/Windows WebKit/缺扩展12组，覆盖两镜像/正午夜晚共48个三维状态，镜头旋转与松手、室内UV恢复、装修/家具显隐、兼容门态、小区往返及零设置写入通过。报告1280/390/320/740四宽共32次比较切换、图片解码、同站链接和文档无横向溢出通过，并目视复核桌面与手机排版。Pages装配11项通过。
+
+## main公开验收
+
+功能1f900bf合入同期CAD图册及其验收记录后，以868212c经[Actions48015903158](https://github.com/aimspike/HangZhouPHMT/actions/runs/48015903158)成功部署。公开三入口按Pages隔离转换一致，worker/inventory匹配；1,091个变更运行资源346,917,472解码字节全部实际下载核对SHA256，984未变记录逐项匹配既有全量公开证据，未重复下载。报告18文件加索引2文件全hash；四宽32次比较切换/链接/图片通过。首次索引校验用了工作树CRLF，已改为Git提交LF字节；保留同次部署已验运行资源结果，重新检查报告通过，应用无改动。
+
+公开A/C触控2组、两镜像/昼夜8状态及旋转/松手、室内恢复、家具显隐、兼容门态、小区往返通过，无页面错误/站外请求/设置写入。独立公开冷开关闭HTTP缓存并阻止SW，当前release对main：89A正文7,104,460→5,070,267B（减28.63%），65C 6,196,171→4,468,116B（减27.89%）；这是该次公网压缩正文，独立于上面的本地固定限速。未限速公网单次等待受连接与本机渲染影响，不用于宣称真机提速。实际设备仍待验。
+
+证据`validation/cold-start-public-assets.json`、`cold-start-public-wire.json`、`cutaway-lighting-public.json`、`cold-start-report-public.json`和`cold-start-deployment.json`。release远程与公开元数据保持6577d20，正式首页按Git原字节匹配。本轮只更新[main预览](https://aimspike.github.io/HangZhouPHMT/preview/main/)，[对比报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/cold-start-cutaway/)已公开；后续验收记录不改已验应用、运行资源、报告或CAD图册。

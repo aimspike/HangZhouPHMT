@@ -1,0 +1,19 @@
+// Independent cold public navigations. Browser timing is not physical phone speed.
+const fs=require('fs'),assert=require('assert/strict'),{chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+const site='https://aimspike.github.io/HangZhouPHMT/',report={scope:'Public GitHub Pages; independent Chromium touch viewport cold navigations with HTTP cache disabled and Service Worker blocked. No network throttle and no physical-device timing claim.',cases:[],errors:[]};
+(async()=>{const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',args:['--enable-unsafe-swiftshader']});try{
+ for(const family of ['a','c'])for(const stage of ['release','main']){
+  const ctx=await browser.newContext({serviceWorkers:'block',viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+  const p=await ctx.newPage();p.setDefaultTimeout(180000);p.on('pageerror',e=>report.errors.push({family,stage,error:e.message}));
+  const cdp=await ctx.newCDPSession(p);await cdp.send('Network.enable');await cdp.send('Network.setCacheDisabled',{cacheDisabled:true});
+  const responses=new Map();cdp.on('Network.responseReceived',e=>{if(e.response.url.startsWith(site))responses.set(e.requestId,{url:e.response.url,mime:e.response.mimeType,status:e.response.status,encoding:Object.entries(e.response.headers).find(([k])=>k.toLowerCase()==='content-encoding')?.[1]||'identity',fromDiskCache:!!e.response.fromDiskCache,fromServiceWorker:!!e.response.fromServiceWorker})});
+  cdp.on('Network.loadingFinished',e=>{const r=responses.get(e.requestId);if(r)r.encodedDataLength=e.encodedDataLength});
+  const url=site+(stage==='main'?'preview/main/':'')+(family==='a'?'':'apartments/'+family+'/');await p.goto(url);
+  await p.waitForFunction(main=>window.houseBoot?.ready&&houseViewer.staticLighting.ready&&houseViewer.staticLighting.time===houseViewer.daylight&&houseViewer.bakedMaps[0]===houseViewer.bakedMaps[1]&&houseViewer.rebuiltAssets.texturesReady===houseViewer.rebuiltAssets.texturesExpected&&houseViewer.autoExposure.settled&&houseResources.diagnostics.pending===0&&(!main||houseViewer.renderQuality.probeReady),stage==='main');
+  const state=await p.evaluate(()=>({mode:houseViewer.mode,decor:houseViewer.decor.preset,static:houseViewer.staticLighting,quality:houseViewer.renderQuality,resource:houseResources.diagnostics,exposure:houseViewer.autoExposure,viewport:{width:innerWidth,height:innerHeight},stableMs:performance.now(),requests:[...performance.getEntriesByType('navigation'),...performance.getEntriesByType('resource')].filter(r=>r.name.startsWith(location.origin)).map(r=>({url:r.name,encodedBodySize:r.encodedBodySize,decodedBodySize:r.decodedBodySize,transferSize:r.transferSize}))}));
+  assert.equal(state.mode,'orbit');assert.equal(state.decor,'a');assert(state.requests.every(r=>r.encodedBodySize>0));assert([...responses.values()].every(r=>r.status===200&&!r.fromDiskCache&&!r.fromServiceWorker));
+  const image=await p.evaluate(()=>houseViewer.captureImage());fs.writeFileSync(`work/cold-start-20261208/public-${family}-${stage}.png`,Buffer.from(image.split(',')[1],'base64'));
+  report.cases.push({family,stage,url,wireBodyBytes:state.requests.reduce((n,r)=>n+r.encodedBodySize,0),...state,cdpResponses:[...responses.values()]});console.log(family,stage,report.cases.at(-1).wireBodyBytes,Math.round(state.stableMs));await ctx.close();
+ }
+ report.comparisons=['a','c'].map(family=>{const before=report.cases.find(x=>x.family===family&&x.stage==='release'),after=report.cases.find(x=>x.family===family&&x.stage==='main');return {family,before:before.wireBodyBytes,after:after.wireBodyBytes,reduction:1-after.wireBodyBytes/before.wireBodyBytes}});assert.deepEqual(report.errors,[]);report.result='passed';
+}finally{await browser.close();fs.writeFileSync('validation/cold-start-public-wire.json',JSON.stringify(report,null,2)+'\n')}})().catch(e=>{console.error(e);process.exit(1)});

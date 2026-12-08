@@ -33,6 +33,12 @@ git switch main
 
 ## 部署与公开验收记录
 
+## 清缓存首开与三维黑面（2026-12-08，仅main）
+
+功能1f900bf，合入同期CAD图册和公开记录后868212c经[Actions48015903158](https://github.com/aimspike/HangZhouPHMT/actions/runs/48015903158)成功部署。默认家装A三维、当前状态照明就绪后出图、逐块进度与无数据超时、16位无损分平面及默认夜晚原值合成；三维剖切重映射/低照度补光/房间反射，室内恢复原采样。原模型及烘焙不改，本轮不称拆墙完整重烘焙。
+
+公开三入口按Pages隔离、worker/inventory一致；1091变更runtime346917472解码字节实际全hash，984未变记录继承既有全量公开证明；报告18文件+2索引全hash。A/C触控两镜像昼夜8状态/旋转松手/室内恢复/装修兼容/小区往返及报告四宽32比较切换通过。公网冷开独立记录A正文7104460→5070267B（-28.63%）、C6196171→4468116B（-27.89%）；本地固定限速与公网数据分列，均不代称实体手机流量速度。见[对比报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/cold-start-cutaway/)、[详细记录](COLD_START_CUTAWAY_20261208.md)及validation/cold-start-deployment.json。release远程/公开元数据6577d20及正式首页原字节保持；后续证据提交不改已验应用、资源、报告或图册。
+
 ## 综合图册CAD修正（2026-12-08，仅main）
 
 实现6e34ed5302ce619879ca7bd89789a99f146e81f4经[Actions48013105078](https://github.com/aimspike/HangZhouPHMT/actions/runs/48013105078)成功部署。[main综合图册](https://aimspike.github.io/HangZhouPHMT/preview/main/library/current-atlas-20261202/)更新为REV.06：25页PDF、22张SVG/PNG、10份DXF，六户型及四标准层复用标准CAD原线位，门窗定位按22个源块符号核对。W01窗改与未标版次CAD分列。
