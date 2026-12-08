@@ -1,14 +1,16 @@
-# 主干新版宣传素材 · 2026-12-08
+# 看房宣传素材 · 2026-12-08
 
 主题：**先逛一遍，再想怎么住。** 面向准备看房和讨论装修的用户，从选房、理解布局到走进空间、比较采光和装修，最后引导对照图册、分享画面。
 
-[在线预览与下载](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/) · [60秒视频](home-tour-60s-20261208.mp4) · [六宫格原图](home-six-grid-20261208.png) · [封面](home-tour-cover-20261208.jpg) · [字幕](home-tour-60s-20261208.srt)
+[在线观看与下载](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/?v=2) · [60秒视频](home-tour-60s-20261208.mp4) · [六宫格原图](home-six-grid-20261208.png) · [封面](home-tour-cover-20261208.jpg) · [字幕](home-tour-60s-20261208.srt)
+
+第二版修订：宣传画面、标题和看房文案去掉“主干”等分支用语，统一使用“看房实录”“扫码开始看房”。海报与封面二维码均指向正式看房网址 **https://aimspike.github.io/HangZhouPHMT/**；宣传页主要看房入口及仓库介绍的开始看房入口同样使用该网址。素材托管位置与制作来源继续在下方记录，二维码不指向素材托管路径。
 
 ## 本轮交付
 
 - 视频：60秒，1080×1920、30fps、1800帧，H.264/yuv420p、AAC 48kHz双声道、MP4 fast start。柔和普通话神经女声 `zh-CN-XiaoxiaoNeural`，语速 -6%、音高 -1Hz，整句合成，原速使用。保留原创96BPM器乐，配音时音乐压低；字幕按词边界对齐。
 - 六宫格：1800×2400，三类户型与近景场景重新拍摄，模型直接占据卡片图片区，不再放入小手机外框。昼夜、毛坯/家装使用相同机位的成对画面。
-- 封面：1080×1920，主标题、真实三维总览、三户型说明及主干预览二维码；二维码始终指向 `/preview/main/`。
+- 封面：1080×1920，主标题、真实三维总览、三户型说明及正式看房网址二维码；与六宫格均显示“扫码开始看房”。
 - `docs/promo/` 提供同字节下载副本及新版响应式观看页，main 的仓库展示文案已采用新版入口。11-26历史成品和12-04审核草稿保留，release不变。
 
 ## 分镜与介绍节奏
@@ -35,11 +37,11 @@
 
 ## 验证与复核
 
-- [媒体规格与配音/字幕时间](media-info.json)、[分镜脚本](storyboard.json)、[采集状态及相机](capture.json)、[原始网页截图](captures/)。
+- [媒体规格与配音/字幕时间](media-info.json)、[分镜脚本](storyboard.json)、[采集状态及相机](capture.json)、[原始网页截图](captures/)、[第二版宣传文案/二维码/原音轨验证](branding-validation.json)。二维码从最终PNG/JPEG实际解码验证，AAC原音轨逐字节保持。
 - [全片解码和逐帧候选检查](frame-audit.json)：解码1800帧，针对场景及固定UI扫描孤立单帧异常；该启发式只能发现候选，不能代称任意瑕疵均不存在。另目视检查[全片关键帧](audit-overview.jpg)和[全部章间切点](audit-boundaries.jpg)，包含19–20秒。
 - [排版检查](poster-layout.json)：6卡、图片解码、文字无横向溢出与页面边界。
 - [本地播放/链接验证](presentation-validation.json)：桌面1280与手机390/320、740横屏，共四宽；有声播放、每宽21处跳转、媒体尺寸及全部新成品SHA256。
-- [发布文件清单](published-files.json)、[公开播放/链接/下载验证](public-validation.json)、[部署与正式版保持](deployment-validation.json)。公开四宽有声播放、各21处跳转和6个发布文件全SHA256通过；当前三入口按Pages隔离转换、worker/inventory一致，正式根首页逐字节仍取release。既有三户型/真机检查范围不合并计数，本轮只新增媒体与展示验证，未重新下载2063项运行资源。
+- [发布文件清单](published-files.json)、[公开播放/链接/下载验证](public-validation.json)、[部署与正式版保持](deployment-validation.json)。第一版已完成公开四宽有声播放、各21处跳转和6个发布文件全SHA256；第二版重新部署后更新上述记录，不沿用旧素材hash。第一版的三入口/worker/inventory保持证据可在dd0fe70追溯。既有三户型/真机检查范围不合并计数，本轮只新增媒体与展示验证，未重新下载2063项运行资源。
 
 素材提交 `1acd352` 经 [Actions 47973179371](https://github.com/aimspike/HangZhouPHMT/actions/runs/47973179371) 部署成功；`90c58de` 修正字幕清单以LF字节核对，公开元数据和新清单已一致。后续证据与SRT/VTT换行属性提交不改变已验证的视频、封面、海报、字幕内容或应用。
 

@@ -4,21 +4,21 @@
 
 从客厅到卧室怎么走，站在阳台能看到什么，毛坯装上家具是什么样子——转一转、走一走，再慢慢试出自己喜欢的搭配。
 
-**[打开新版，挑你家那一套 →](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)**
+**[打开网页，开始看房 →](https://aimspike.github.io/HangZhouPHMT/)**
 
-不用安装，手机、电脑都能打开。新版可以逛 89-A、89-B 和 65-C，打开就是摆好家具的家装 A；也可以[进入正式版 89-A](https://aimspike.github.io/HangZhouPHMT/)。
+不用安装，手机、电脑都能打开。视频里可以看到 89-A、89-B 和 65-C，先看一遍，再[打开网页亲自逛逛](https://aimspike.github.io/HangZhouPHMT/)。在线体验以当前已上线内容为准。
 
 ## 三个户型，挑你家那一套
 
-正式版目前是 **89-A 边套**。**89-B 中间套**和 **65-C 中间套**已经做好，先放在新版预览里，每套都有东、西两个朝向：
+从边套到中间套，先看看哪一套更像你家，再打开画面比较：
 
 | 户型 | 打开看房 |
 | --- | --- |
-| 89-A 边套（正式版） | [西边套](https://aimspike.github.io/HangZhouPHMT/) · [东边套](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a&side=east) |
-| 89-B 中间套（预览） | [打开 89-B](https://aimspike.github.io/HangZhouPHMT/preview/main/apartments/b/?decor=a) |
-| 65-C 中间套（预览） | [打开 65-C](https://aimspike.github.io/HangZhouPHMT/preview/main/apartments/c/?decor=a) |
+| 89-A 边套 | [西边套](https://aimspike.github.io/HangZhouPHMT/) · [东边套](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a&side=east) |
+| 89-B 中间套 | [打开 89-B](https://aimspike.github.io/HangZhouPHMT/preview/main/apartments/b/?decor=a) |
+| 65-C 中间套 | [打开 65-C](https://aimspike.github.io/HangZhouPHMT/preview/main/apartments/c/?decor=a) |
 
-打开后在设置里先选房间——玄关、客厅、厨房、卧室、阳台都能一步走进去。楼号、楼层和户号也可以挑，默认是 1 栋 1801。预览和正式版的设置相互独立，互不影响。
+打开后在设置里先选房间——玄关、客厅、厨房、卧室、阳台都能一步走进去。视频里的房屋选择还可以按楼号、楼层和户号挑选，默认是 1 栋 1801。
 
 ## 几个好用的地方
 
@@ -38,15 +38,15 @@
 
 ## 先看一遍，再跟着试
 
-边套、中间套，还是六十五方？用一分钟找到你家那一套，再跟着走进房间、比较毛坯和家装、看看昼夜。视频与六宫格已按 **2026-12-08 主干新版**重新录制、拍摄。
+边套、中间套，还是六十五方？用一分钟找到你家那一套，再跟着走进房间、比较毛坯和家装、看看昼夜。视频与六宫格于 **2026-12-08** 重新录制、拍摄。
 
 <p align="center">
-  <a href="https://aimspike.github.io/HangZhouPHMT/preview/main/promo/"><img src="../assets/promo/main-20261208/home-tour-cover-20261208.jpg" alt="先在手机里逛一遍自己的家：89-A、89-B、65-C 主干新版一分钟实录" width="300"></a>
+  <a href="https://aimspike.github.io/HangZhouPHMT/preview/main/promo/?v=2"><img src="../assets/promo/main-20261208/home-tour-cover-20261208.jpg" alt="先在手机里逛一遍自己的家：89-A、89-B、65-C 一分钟看房实录" width="300"></a>
 </p>
 
-**[播放新版一分钟演示 →](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/)** · [下载视频](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/home-tour-60s-20261208.mp4) · [下载字幕](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/home-tour-60s-20261208.srt)
+**[播放一分钟演示 →](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/?v=2)** · [下载视频](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/home-tour-60s-20261208.mp4?v=2) · [下载字幕](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/home-tour-60s-20261208.srt)
 
-这次保留柔和中文配音、字幕和轻音乐，也留出完整 10 秒慢慢逛毛坯。看完后[打开新版看房页面](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)，按自己的节奏试一遍。
+这次保留柔和中文配音、字幕和轻音乐，也留出完整 10 秒慢慢逛毛坯。看完后[打开看房页面](https://aimspike.github.io/HangZhouPHMT/)，按自己的节奏试一遍。
 
 ## 这张图，留着边看边试
 
@@ -54,7 +54,7 @@
   <a href="../assets/promo/main-20261208/home-six-grid-20261208.png"><img src="../assets/promo/main-20261208/home-six-grid-20261208.png" alt="新版看房六宫格：找到户型、看懂布局、走进房间、看一天的光、比较装修、对照图册分享" width="800"></a>
 </p>
 
-[打开或保存新版六宫格](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/home-six-grid-20261208.png)
+[打开或保存六宫格](https://aimspike.github.io/HangZhouPHMT/preview/main/promo/home-six-grid-20261208.png?v=2)
 
 ## 找到喜欢的样子，存下来一起聊
 
@@ -62,9 +62,9 @@
 
 [先翻翻房间截图](../assets/interior/preset-a/README.md) · [看看装修灵感](../references/interior/preset-a/README.md) · [了解小区与资料来源](../references/phmt/README.md)
 
-想对照原图看户型或小区布局，可以[打开当前图册（main）](https://aimspike.github.io/HangZhouPHMT/preview/main/library/current-atlas-20261202/)：21 页、18 张重绘图，含 A/B/C 三套户型、小区总平和各栋立面。也可以看[三户型图纸与交付核对报告](https://aimspike.github.io/HangZhouPHMT/preview/main/library/plan-review-20261201/)，或从[仓库资料目录](../references/README.md)下载合订册。
+想对照原图看户型或小区布局，可以[打开当前图册](https://aimspike.github.io/HangZhouPHMT/preview/main/library/current-atlas-20261202/)：21 页、18 张重绘图，含 A/B/C 三套户型、小区总平和各栋立面。也可以看[三户型图纸与交付核对报告](https://aimspike.github.io/HangZhouPHMT/preview/main/library/plan-review-20261201/)，或从[仓库资料目录](../references/README.md)下载合订册。
 
-正式版与预览目前均暂停保存与账号同步，新调整仅本次浏览生效。
+保存与账号同步目前暂停，新调整仅本次浏览生效。
 
 ## 遇到显示问题，再来这里
 
@@ -72,6 +72,6 @@
 
 看房画面和家具用于帮助理解空间与讨论搭配，尺寸、承重墙与实际景观请以正式图纸和现场为准。楼内位置与门牌对应尚未取得正式资料，页面中的楼号为示意。
 
-**[现在打开新版，按自己的想法逛一逛 →](https://aimspike.github.io/HangZhouPHMT/preview/main/?decor=a)**
+**[现在打开，按自己的想法逛一逛 →](https://aimspike.github.io/HangZhouPHMT/)**
 
 [后续计划与进展](../context/TODO.md) · [验证与效果报告](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/) · [项目维护说明](../README.md)
