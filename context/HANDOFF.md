@@ -2,6 +2,8 @@
 
 ## v1.2清理与正式发布（2026-12-08，本轮）
 
+2230622已通过main线上文件/报告/资源74样本、旧资源404和C手机复核，release已快进到该SHA。Actions47990174384/Pages API成功、release检出正确，但根站仍旧640878b且release.json/新视频404，因此暂未建tag/Release，不称完成。保留证据后以新独立提交同步main/release重部署，再验实际根站。组合artifact2435990832B触发1GB告警，docs约1.28GB，不等于首开。本轮本地功能/效果全部通过，应用/媒体均未改。
+
 用户明确授权：发布前数据清理，简单功能/效果跑测无异常后正式发布。干净main经git-sync-before-feature同步到3bac83f；后续在本任务连续编辑无需再拉取。scripts/prune_runtime.py以inventory全hash和发布HTML/JS/CSS/SVG实际引用为界，先独立ZIP备份并逐文件校验后移除1954旧runtime文件357275980B。剩2063项426050882B；重建/资源契约/40模型/Pages11项/零候选dry-run通过，当前三shell/worker/inventory、src/assets全保持。原资料、历史报告、媒体旧链接、Git历史均未清理；别从旧私有历史备份推回已撤回内容。
 
 版本沿用v1.0/v1.1为v1.2。最新第三版媒体已具备，宣传链接改用正式根站；main测试入口独立保持。发布前先main部署与简单跑测，之后快进release及正式根站验收，最终记录另补。无新增真机声称；AUD-12/近似间接光/资料配准边界及隐私后台旧对象待处理保持。工作证据与本地恢复ZIP在work/release-v1.2-20261208，公开报告quality-report/release-v1-2-20261208，详context/RELEASE_V1_2.md。

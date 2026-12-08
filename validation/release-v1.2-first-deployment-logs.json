@@ -1,0 +1,38 @@
+[
+  {
+    "log": "deploy/2_Configure Pages.txt",
+    "lines": []
+  },
+  {
+    "log": "deploy/3_Deploy Pages.txt",
+    "lines": [
+      "\ufeff2026-12-08T04:58:17.1745738Z ##[group]Run actions/deploy-pages@v4",
+      "2026-12-08T04:58:17.1761775Z   artifact_name: github-pages",
+      "2026-12-08T04:58:17.6601137Z Fetching artifact metadata for \"github-pages\" in this workflow run",
+      "2026-12-08T04:58:17.9505626Z Found 1 artifact(s)",
+      "2026-12-08T04:58:17.9586999Z ##[warning]Uploaded artifact size of 2435990832 bytes exceeds the allowed size of 1 GB. Deployment might fail.",
+      "2026-12-08T04:58:17.9603184Z Creating Pages deployment with payload:",
+      "2026-12-08T04:58:17.9607138Z \t\"artifact_id\": 16135644480,",
+      "2026-12-08T04:58:17.9609688Z \t\"pages_build_version\": \"223062208b8d2ccffc9b44b71a2d65f4931f703e\",",
+      "2026-12-08T04:58:18.4801226Z Created deployment for 223062208b8d2ccffc9b44b71a2d65f4931f703e, ID: 223062208b8d2ccffc9b44b71a2d65f4931f703e",
+      "2026-12-08T04:58:23.4820947Z Getting Pages deployment status..."
+    ]
+  },
+  {
+    "log": "build/2_Check out latest release.txt",
+    "lines": [
+      "2026-12-08T04:55:55.6469608Z 223062208b8d2ccffc9b44b71a2d65f4931f703e"
+    ]
+  },
+  {
+    "log": "build/8_Assemble release and previews.txt",
+    "lines": [
+      "2026-12-08T04:56:51.0003151Z \u001b[36;1m  --release-sha \"$(git -C release rev-parse HEAD)\" \\\u001b[0m",
+      "2026-12-08T04:56:51.0003385Z \u001b[36;1m  --main-sha \"$(git -C main rev-parse HEAD)\" \"${extra[@]}\"\u001b[0m"
+    ]
+  },
+  {
+    "log": "build/18_Post Check out latest release.txt",
+    "lines": []
+  }
+]
