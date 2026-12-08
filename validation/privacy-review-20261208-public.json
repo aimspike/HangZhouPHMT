@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-08",
+  "reportCommit": "317e653f64a158277e6fb04b24c36a47e6abda7e",
+  "actions": [
+    {
+      "id": 47985934660,
+      "name": "Publish release and isolated previews",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "317e653f64a158277e6fb04b24c36a47e6abda7e",
+      "html_url": "https://github.com/aimspike/HangZhouPHMT/actions/runs/47985934660",
+      "created_at": "2026-12-08T04:21:35Z",
+      "updated_at": "2026-12-08T04:25:00Z"
+    }
+  ],
+  "deployment": {
+    "release": {
+      "status": 200,
+      "data": {
+        "branch": "release",
+        "commit": "640878b81259a5eceeb9f7caa5a9b27c6b33ae07"
+      }
+    },
+    "main": {
+      "status": 200,
+      "data": {
+        "branch": "main",
+        "commit": "317e653f64a158277e6fb04b24c36a47e6abda7e"
+      }
+    },
+    "feature/render-quality": {
+      "status": 200,
+      "data": {
+        "branch": "feature/render-quality",
+        "commit": "2bbbfe1c13700cc27f86f6b1c363ddb5d8dd25e4"
+      }
+    }
+  },
+  "reportFiles": [
+    {
+      "path": "docs/quality-report/privacy-review-20261208/index.html",
+      "status": 200,
+      "bytes": 9189,
+      "sha256": "cbbca1ae79b5fd813b627461dbf0d95a2ee2903f4e0dfca8bab6a8c8c9ceb876",
+      "matches": true
+    },
+    {
+      "path": "docs/quality-report/privacy-review-20261208/evidence.json",
+      "status": 200,
+      "bytes": 9333,
+      "sha256": "98e9f5582c81b5640bb109d791b0eb271e83574da8ecb1428e23e182d53d0769",
+      "matches": true
+    },
+    {
+      "path": "docs/quality-report/index.html",
+      "status": 200,
+      "bytes": 8067,
+      "sha256": "77c958de42f0f408f90a87d1e5d9b5e737020b11fab9aa2e033042ff3240e8a4",
+      "matches": true
+    },
+    {
+      "path": "docs/quality-report/report-index.json",
+      "status": 200,
+      "bytes": 7308,
+      "sha256": "e3503d6338dabbca3d119f4ee1a5b2b1b85696701f93a894d770699ec78883ce",
+      "matches": true
+    }
+  ],
+  "applicationShells": [
+    {
+      "path": "docs/index.html",
+      "status": 200,
+      "bytes": 186866,
+      "sha256": "8f275446ec984d8b5713134b838f013f0e63915d0adf67c71842c72d948eb8cb",
+      "matches": true
+    },
+    {
+      "path": "docs/apartments/b/index.html",
+      "status": 200,
+      "bytes": 152717,
+      "sha256": "9c1fb66be5ba9549b2a80e5d93eb531e0f876f11d822c5838b09eeb02177526a",
+      "matches": true
+    },
+    {
+      "path": "docs/apartments/c/index.html",
+      "status": 200,
+      "bytes": 150396,
+      "sha256": "950e1112b02c78e496e54b299ab9050b1d53c9aa8b4d8e0d25cdeb15c5f4310d",
+      "matches": true
+    }
+  ],
+  "staticRuntimeContracts": [
+    {
+      "path": "docs/resource-inventory.json",
+      "status": 200,
+      "sha256": "fe30b22bc81f6cad0823bb199c03293e7565656db32fbfd2874440efd2719a58",
+      "matches": true
+    },
+    {
+      "path": "docs/resource-sw.js",
+      "status": 200,
+      "sha256": "df1d2828814e4274827e2fd4396444f36288ebdea9ba51e756fb70dd421f9dd5",
+      "matches": true
+    }
+  ],
+  "releaseHomepage": {
+    "status": 200,
+    "bytes": 42107618,
+    "sha256": "3e0c591f57b606c3a6b1fdf3f1a02bcc51bc4ca4181fe16c9b6c67a3ac114421",
+    "matches": true,
+    "inheritedFromReportCommit": "9de14c69f67419e8682d4a67ba79d93a5a788896",
+    "currentReleaseCommitUnchanged": true,
+    "downloadedAgain": false
+  },
+  "remoteRefs": {
+    "refs/heads/feature/render-quality": "2bbbfe1c13700cc27f86f6b1c363ddb5d8dd25e4",
+    "refs/heads/main": "317e653f64a158277e6fb04b24c36a47e6abda7e",
+    "refs/heads/release": "640878b81259a5eceeb9f7caa5a9b27c6b33ae07",
+    "refs/tags/v1.0": "48b20dc61444331d5afe8c968bb3f4a1a00dc48f",
+    "refs/tags/v1.1": "35ff45675e82de07642dba399fa1a7b5d77f9816"
+  },
+  "personalMailboxInReachableIdentities": false,
+  "allFivePublicRefsAppreciationQrMatch": true,
+  "historicalPathCheck": {
+    "allHistoricalChangedPaths": 11777,
+    "prohibitedPaths": 0,
+    "archiveMemberNameSets": 42,
+    "archiveNameCandidates": 0
+  },
+  "fullRuntimePayloadRecheckPerformed": false,
+  "allPassed": true,
+  "reportSourceSnapshot": "126033fe0ea96fc2c6f6933cb822101f86b7c4aa",
+  "publicLayout": {
+    "date": "2026-12-08",
+    "base": "https://aimspike.github.io/HangZhouPHMT/preview/main/",
+    "states": 8,
+    "allPassed": true,
+    "results": [
+      {
+        "route": "quality-report/privacy-review-20261208/",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "status": 200,
+        "horizontalOverflow": false,
+        "brokenImages": 0,
+        "localLinks": 3,
+        "badLocalLinks": [],
+        "pageErrors": [],
+        "externalRequests": [],
+        "evidenceOK": true
+      },
+      {
+        "route": "quality-report/",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "status": 200,
+        "horizontalOverflow": false,
+        "brokenImages": 0,
+        "localLinks": 41,
+        "badLocalLinks": [],
+        "pageErrors": [],
+        "externalRequests": [],
+        "evidenceOK": null
+      },
+      {
+        "route": "quality-report/privacy-review-20261208/",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "horizontalOverflow": false,
+        "brokenImages": 0,
+        "localLinks": 3,
+        "badLocalLinks": [],
+        "pageErrors": [],
+        "externalRequests": [],
+        "evidenceOK": true
+      },
+      {
+        "route": "quality-report/",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "horizontalOverflow": false,
+        "brokenImages": 0,
+        "localLinks": 41,
+        "badLocalLinks": [],
+        "pageErrors": [],
+        "externalRequests": [],
+        "evidenceOK": null
+      },
+      {
+        "route": "quality-report/privacy-review-20261208/",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "status": 200,
+        "horizontalOverflow": false,
+        "brokenImages": 0,
+        "localLinks": 3,
+        "badLocalLinks": [],
+        "pageErrors": [],
+        "externalRequests": [],
+        "evidenceOK": true
+      },
+      {
+        "route": "quality-report/",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "status": 200,
+        "horizontalOverflow": false,
+        "brokenImages": 0,
+        "localLinks": 41,
+        "badLocalLinks": [],
+        "pageErrors": [],
+        "externalRequests": [],
+        "evidenceOK": null
+      },
+      {
+        "route": "quality-report/privacy-review-20261208/",
+        "viewport": {
+          "width": 740,
+          "height": 390
+        },
+        "status": 200,
+        "horizontalOverflow": false,
+        "brokenImages": 0,
+        "localLinks": 3,
+        "badLocalLinks": [],
+        "pageErrors": [],
+        "externalRequests": [],
+        "evidenceOK": true
+      },
+      {
+        "route": "quality-report/",
+        "viewport": {
+          "width": 740,
+          "height": 390
+        },
+        "status": 200,
+        "horizontalOverflow": false,
+        "brokenImages": 0,
+        "localLinks": 41,
+        "badLocalLinks": [],
+        "pageErrors": [],
+        "externalRequests": [],
+        "evidenceOK": null
+      }
+    ]
+  },
+  "additionalMetadataChecks": {
+    "date": "2026-12-08",
+    "videoMetadataVersions": 10,
+    "videoMetadataCandidates": 0,
+    "allHistoricalChangedPaths": 11783,
+    "prohibitedHistoricalPaths": 0,
+    "archiveNameSets": 42,
+    "archiveNameCandidates": 0
+  },
+  "newConfirmedFilePrivacyIssues": 0,
+  "appreciationPaymentQrPreserved": true,
+  "sensitiveOriginalValuesPublished": false,
+  "backendSupportRequestSent": false,
+  "scopeNote": "Content snapshot 126033f includes concurrent promo update and two prior report commits. This public verification record and later documentation commits are outside the content-count snapshot."
+}
