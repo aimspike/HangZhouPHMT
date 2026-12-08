@@ -20,9 +20,9 @@ def archive_bytes(p):
     raw=p.read_bytes()
     return raw.replace(b'\r\n',b'\n') if p.suffix in ['.csv','.svg','.html','.md','.json','.txt'] else raw
 def run():
-    data=json.loads((LIB/'manifest.json').read_text(encoding='utf-8'));assert len(data['drawings'])==18 and data['reportPages']==21
-    assert data['originalDataInReport'] is False and data['bearingConfirmed'] is False and data['runtimeChanged'] is True
-    assert data['drawingRevision']==5 and data['sourceDerivedFinalImages'] is True
+    data=json.loads((LIB/'manifest.json').read_text(encoding='utf-8'));assert len(data['drawings'])==22 and data['reportPages']==25
+    assert data['originalDataInReport'] is False and data['bearingConfirmed'] is False and data['runtimeChanged'] is False
+    assert data['drawingRevision']==6 and data['sourceDerivedFinalImages'] is True
     provenance=json.loads((LIB/'drawing-provenance.json').read_text(encoding='utf8'))
     art={a['name']:a for a in provenance['assets']};assert len(art)==13
     import sys
@@ -35,18 +35,33 @@ def run():
         with fitz.open(ROOT/a['source']) as original:assert original.extract_image(a['xref'])['image']==(LIB/a['path']).read_bytes()
     assert provenance['siteTrace']['sourceSha256']==sha(ROOT/provenance['siteTrace']['source'])
     assert [p['id'] for p in data['plans']]==['A','B','C']
-    for plan in data['plans']:
-        source=ROOT/plan['modelSource'];assert source_hash_matches(source,plan['modelSha256']);assert json.loads(source.read_text(encoding='utf-8'))==plan['layout']
-        for wall in plan['layout']['walls']:assert wall['a'][0]==wall['b'][0] or wall['a'][1]==wall['b'][1]
-        for side,chain in plan['dims'].items():assert sum(chain)==round(plan['config']['width' if side in ['north','south'] else 'depth']*1000)
-        for orientation in ['W','E']:
-            svg=ET.parse(LIB/f'drawings/{plan["id"]}-{orientation}.svg').getroot()
-            assert {e.attrib['data-current-door'] for e in svg.findall('.//*[@data-current-door]')}=={d['id'] for d in plan['layout']['doors']}
-            blacks=svg.findall('.//*[@data-source-black]');assert len(blacks)==len(plan['layout']['bearing']) and all(e.attrib['data-confirmed-bearing']=='false' for e in blacks)
-            assert bool(svg.findall('.//*[@data-lining-mm]'))==(plan['id']!='A')
-        svg=ET.parse(LIB/f'drawings/{plan["id"]}-ELEV.svg').getroot();assert len(svg.findall('.//*[@data-entry-elevation]'))==1
-        assert len(svg.findall('.//*[@data-window-elevation]'))==[7,6,4]['ABC'.index(plan['id'])]
-    assert data['plans'][2]['dims']['west']==[2600,3100,3500,700]
+    # Adopt the verified CAD subtree, rather than asserting equality to the
+    # unrelated viewer/model JSON. Every path/transform/colour/label is checked.
+    import ezdxf
+    from ezdxf import disassemble, bbox, xclip
+    from verify_standard_floor_cad import fingerprint
+    basis=json.loads((LIB/'cad-basis.json').read_text(encoding='utf8'))
+    source_lib=ROOT/'references/phmt/standard-floor-cad-20261207'
+    source_doc=ezdxf.readfile(source_lib/'files/PHMT_1-4_standard-floors_source-clean.dxf')
+    assert len(basis['adoptedPlates'])==10 and basis['verticalDimensionsInferred'] is False
+    assert basis['sourceDxfSha256']==sha(source_lib/'files/PHMT_1-4_standard-floors_source-clean.dxf')
+    assert data['windowRevisionMergedIntoCad'] is False and data['sourceNumberingIsFinalDoorplate'] is False
+    for plate in basis['adoptedPlates']:
+        adopted=ET.parse(LIB/f'drawings/{plate["id"]}.svg').getroot()
+        original=ET.parse(ROOT/plate['sourceSvg']).getroot()
+        plot=lambda r:next(e for e in r.iter() if e.attrib.get('data-role')=='plan')
+        assert ET.tostring(plot(adopted))==ET.tostring(plot(original)),plate['id']
+        assert sha(ROOT/plate['sourceSvg'])==plate['sourceSvgSha256']
+    for family, openings in basis['openings'].items():
+        svg=ET.parse(LIB/f'drawings/{family}-ELEV.svg').getroot()
+        keys={e.attrib['data-cad-opening']:float(e.attrib['data-width-mm']) for e in svg.findall('.//*[@data-cad-opening]')}
+        assert len(openings)==({'A':8,'B':8,'C':6}[family]) and len(keys)==len(openings)
+        for opening in openings:
+            e=source_doc.entitydb[opening['sourceHandle']];box=bbox.extents([e],fast=True)
+            axis=0 if opening['face'] in ['up','down'] else 1
+            assert abs((box.extmax[axis]-box.extmin[axis])-opening['widthMm'])<.001
+            assert keys[opening['id']]==opening['widthMm'] and opening['verticalDimensionsKnown'] is False
+    assert sum(len(v) for v in basis['openings'].values())==22
     site=data['site'];assert {b['id'] for b in site['buildings']}==set('1234');assert all(b['floors']==24 for b in site['buildings'])
     for b in site['buildings']:
         for a,c in zip(b['poly'],b['poly'][1:]+b['poly'][:1]):assert a[0]==c[0] or a[1]==c[1],(b['id'],a,c)
@@ -65,7 +80,23 @@ def run():
         assert {e.attrib['data-source-image'] for e in svg.findall('.//s:image',NS)}=={'tower-'+number,'entry-'+number}
         assert not svg.findall('.//*[@data-storey]') and '未取得完整北立面' in ''.join(svg.itertext())
     cad=json.loads((LIB/'cad-provenance.json').read_text(encoding='utf8'))
-    assert len(cad['files'])==6 and all(c['units']=='mm' and sha(LIB/c['path'])==c['sha256'] for c in cad['files'])
+    assert len(cad['files'])==10 and all(c['units']=='mm' and sha(LIB/c['path'])==c['sha256'] for c in cad['files'])
+    # Check complete normalized source geometry/text including arcs, hatches,
+    # dimensions and anonymous dependencies, not just entity counts.
+    context_checks=[]
+    for record in cad['files']:
+        d=ezdxf.readfile(LIB/record['path']);audit=d.audit();assert not audit.errors and not audit.fixes
+        context=d.blocks['CAD-01-FLOOR-CONTEXT']
+        original_roots=[source_doc.entitydb[e.dxf.handle] for e in context]
+        left=list(disassemble.recursive_decompose(original_roots));right=list(disassemble.recursive_decompose(context))
+        assert fingerprint(left)[0]==fingerprint(right)[0],record['id']
+        insert=next(iter(d.modelspace().query('INSERT')))
+        assert xclip.XClip(insert).has_clipping_path==record['clipped']
+        if record['clipped']:
+            actual=xclip.XClip(insert).get_block_clipping_path().vertices
+            assert len(actual)==len(record['clippingVerticesInSourceCoordinates'])
+            assert all(abs(a[0]-b[0])<1e-7 and abs(a[1]-b[1])<1e-7 for a,b in zip(actual,record['clippingVerticesInSourceCoordinates']))
+        context_checks.append(dict(id=record['id'],expandedEntities=len(right),normalizedGeometryAndTextMatch=True,clipped=record['clipped']))
     for s in data['sources']:assert source_hash_matches(ROOT/s['repo'],s['sha256']) and (LIB/'s'/f'{s["id"]}.html').exists()
     inv=json.loads((LIB/'material-inventory.json').read_text(encoding='utf-8'));entries=inv['entries'];assert len(entries)==data['inventoryCount']
     actual={p.relative_to(ROOT).as_posix() for p in (ROOT/'references').rglob('*') if p.is_file() and 'current-atlas-20261202' not in p.parts}
@@ -75,11 +106,13 @@ def run():
         if p.suffix.lower() in ['.md','.json','.csv','.svg','.html','.txt']:raw=raw.replace(b'\r\n',b'\n')
         assert hashlib.sha256(raw).hexdigest()==e['sha256']
     with (LIB/'material-inventory.csv').open(encoding='utf-8-sig',newline='') as f:assert len(list(csv.reader(f)))==len(entries)+1
-    pdf=PdfReader(LIB/'current-atlas.pdf');assert len(pdf.pages)==21 and len(pdf.outline)==21
+    pdf=PdfReader(LIB/'current-atlas.pdf');assert len(pdf.pages)==25 and len(pdf.outline)==25
     assert not pdf.attachments and not pdf.get_fields()
     links=[]
     for i,p in enumerate(pdf.pages,1):
-        assert bool(p.images)==(i in [15,16,17,18,19,20]),('Unexpected raster page',i)
+        raster_ids={'W-CURRENT','T1-E','T2-E','T3-E','T4-E','E-COMMON'}
+        expected_raster=i>=3 and i<=24 and data['drawings'][i-3]['id'] in raster_ids
+        assert bool(p.images)==expected_raster,('Unexpected raster page',i)
         for a in p.get('/Annots',[]):
             act=a.get_object().get('/A',{});uri=str(act.get('/URI',''))
             if uri:assert uri.startswith('https://aimspike.github.io/HangZhouPHMT/preview/main/library/current-atlas-20261202/'),uri
@@ -107,23 +140,12 @@ def run():
                 path=lib/n.split('/',1)[1];a=z.read(n);b=path.read_bytes()
                 if path.suffix in ['.csv','.svg','.html','.md','.json']:a=a.replace(b'\r\n',b'\n');b=b.replace(b'\r\n',b'\n')
                 assert a==b,(name,n)
-    # The new atlas follows the authorized 3D wall repair. Source originals
-    # stay byte-identical; A/C wall data and all B doors/openings stay intact.
     baseline=data['baselineCommit']
-    for family in ['a','b','c']:
-        path='src/plan-layout.json' if family=='a' else f'src/apartments/{family}/plan-layout.json'
-        old=json.loads(subprocess.check_output(['git','show',baseline+':'+path],cwd=ROOT))
-        current=json.loads((ROOT/path).read_text(encoding='utf-8'))
-        if family=='b':
-            wall=next(w for w in old['walls'] if w['id']=='b-wall-09')
-            wall.update(t=.17,height=2.96);wall.pop('guard',None)
-        if family=='c':
-            next(d for d in old['doors'] if d['id']=='kitchen').update(allowSliding=True,defaultType='sliding',outside=-1,stack='right')
-        assert old==current,path
-    assert not subprocess.check_output(['git','diff',baseline,'--name-only','--','references/phmt/drawings/files','references/phmt/window-change-2025/files'],cwd=ROOT).strip()
+    unchanged=['src','assets','plans','docs/index.html','docs/apartments','docs/resource-inventory.json','docs/resource-sw.js','docs/runtime','references/phmt/standard-floor-cad-20261207','references/phmt/drawings/files','references/phmt/window-change-2025/files']
+    assert not subprocess.check_output(['git','diff',baseline,'--name-only','--',*unchanged],cwd=ROOT).strip()
     policy=json.loads((ROOT/'scripts/privacy-blocked-paths.json').read_text(encoding='utf-8'));assert all(not (ROOT/p).exists() for p in policy['paths']);assert sha(ROOT/policy['allowedAccountImage'])==policy['allowedAccountImageSha256']
-    report={'date':'2026-12-03','result':'passed','drawingRevision':5,'reportPages':21,'drawings':18,'inventoryEntries':len(entries),'sourceShortLinks':len(data['sources']),'pdfSourceAnnotations':len(links),'originalPagesOrHistoricAppendixInReport':False,'sourceDerivedFinalImages':13,'editableMillimetreCADFiles':6,'planGeometryMatchesCurrentSources':True,'threeIndependentFamiliesAndMirrors':True,'openPlatformsPreserved':True,'structuralBlackIsUnconfirmed':True,'fourBuildingsEach24Floors':True,'northFacadeMissingMarked':True,'hashedResources':len(hashes),'zipMembers':len(hashes)+1,'historicCatalogsAndArchivesLinked':5,'runtimeWallCorrection':'B master/platform full wall retained; C kitchen sliding fit-out inside unchanged opening','officialDoorplateMappingConfirmed':False,'appreciationQrPreserved':True}
+    report=dict(date='2026-12-08',result='passed',drawingRevision=6,reportPages=25,drawings=22,inventoryEntries=len(entries),sourceShortLinks=len(data['sources']),pdfSourceAnnotations=len(links),originalPagesOrHistoricAppendixInReport=False,sourceDerivedFinalImages=13,editableMillimetreCADFiles=10,tenCadPlotSubtreesUnchanged=True,cadContextChecks=context_checks,cadOpeningSymbols=22,verticalOpeningDimensionsInferred=False,threeIndependentFamiliesAndMirrors=True,openPlatformsPreserved=True,structuralPropertiesUnconfirmed=True,fourBuildingsEach24Floors=True,hashedResources=len(hashes),zipMembers=len(hashes)+1,historicCatalogsAndArchivesLinked=5,runtimeGeometryChanged=False,officialDoorplateMappingConfirmed=False,appreciationQrPreserved=True)
     report['date']=os.environ.get('VALIDATION_DATE',report['date'])
-    report['textSourceHashMode']='Exact LF or CRLF encoding only; full JSON plan equality required'
+    report['textSourceHashMode']='Exact LF or CRLF source hashes; full CAD plot subtree and normalized DXF geometry/text equality'
     (ROOT/os.environ.get('ATLAS_ARCHIVE_REPORT','validation/current-atlas-archive.json')).write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8');print(json.dumps(report))
 if __name__=='__main__':run()

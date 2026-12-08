@@ -8,6 +8,7 @@ from html import escape as esc
 import argparse,csv,hashlib,json,math,re,shutil,subprocess,zipfile
 from pypdf import PdfReader,PdfWriter
 from atlas_drafting import Drafting
+from atlas_cad_basis import CadBasis
 
 ROOT=Path(__file__).resolve().parents[1]
 NAME='current-atlas-20261202'
@@ -64,7 +65,10 @@ def registry():
     sources.extend(new_catalogue_sources())
     from build_standard_floor_atlas import new_catalogue_sources as cad_sources
     sources.extend(cad_sources())
-    for s in sources:s['sha256']=sha(ROOT/s['repo']);s['bytes']=(ROOT/s['repo']).stat().st_size
+    for s in sources:
+        if s['id']=='CAD-01':s['status']='采用六张户型及四张标准层原线位；门牌/竖向/窗改版本另核'
+        if s['id'] in ['M-A','M-B','M-C']:s['status']='三维模型参考；本轮二维平面已改采CAD-01，不作为其几何来源'
+        s['sha256']=sha(ROOT/s['repo']);s['bytes']=(ROOT/s['repo']).stat().st_size
     return sources
 
 
@@ -134,7 +138,7 @@ def inventory(sources):
         entries.append({'path':rel,'category':cls,'sourceId':s['id'] if s else '', 'title':s['title'] if s else p.name,'status':s['status'] if s else '归档保留','bytes':len(payload),'sha256':hashlib.sha256(payload).hexdigest(),'href':'s/'+s['id']+'.html' if s else 'https://github.com/aimspike/HangZhouPHMT/blob/main/'+rel})
     groups={}
     for e in entries:groups.setdefault(e['sha256'],[]).append(e['path'])
-    jsonwrite(LIB/'material-inventory.json',{'date':'2026-12-03','scope':'全部已公开references文件；不含.local/work和被撤下私人原照','hashMode':'UTF-8 text uses LF line endings; binary uses exact bytes','entries':entries,'duplicateGroups':[v for v in groups.values() if len(v)>1]})
+    jsonwrite(LIB/'material-inventory.json',{'date':'2026-12-08','scope':'全部已公开references文件；不含.local/work和被撤下私人原照','hashMode':'UTF-8 text uses LF line endings; binary uses exact bytes','entries':entries,'duplicateGroups':[v for v in groups.values() if len(v)>1]})
     with (LIB/'material-inventory.csv').open('w',encoding='utf-8-sig',newline='') as f:
         writer=csv.writer(f,lineterminator='\n');writer.writerow(['分类','来源编号','名称','采用状态','仓库路径','字节数','SHA256','短来源入口']);writer.writerows([[e[k] for k in ['category','sourceId','title','status','path','bytes','sha256','href']] for e in entries])
     rows=''.join('<tr data-category="'+esc(e['category'])+'"><td>'+esc(e['category'])+'</td><td>'+esc(e['sourceId'])+'</td><td><a href="'+e['href']+'">'+esc(e['title'])+'</a><br><span class="muted">'+esc(e['path'])+'</span></td><td>'+esc(e['status'])+'</td><td>'+str(e['bytes'])+'</td></tr>' for e in entries)
@@ -149,38 +153,70 @@ def source_pages(sources):
 
 
 def build():
-    LIB.mkdir(parents=True,exist_ok=True);sources=registry();plans=layouts();entries=inventory(sources);source_pages(sources)
+    LIB.mkdir(parents=True,exist_ok=True);sources=registry();legacy_plans=layouts();cad=CadBasis(ROOT,LIB,URL);plans=cad.plans();entries=inventory(sources);source_pages(sources)
     drafting=Drafting(ROOT,LIB,SITE,URL);drafting.prepare()
-    from export_atlas_cad import export_cad
-    export_cad(ROOT,LIB,plans,SITE)
+    cad.export_cad()
     specs=[]
     def add(code,title,content,src,note):
+        if code=='W-CURRENT' or code.startswith('T'):
+            content=content.replace('REV.05  ·  2026.12.03','REV.06  ·  2026.12.08').replace(code+' / 05',code+' / 06').replace('2026-12-03','2026-12-08')
+        if code=='W-CURRENT':
+            content=content.replace('公示调整后立面按原附件图像提取  /  A当前去墙修订另列  /  所有文字置于图外','W01独立版次 / CAD日期未标 / 窗改与项目修订未写回本轮CAD平面')
         write(LIB/'drawings'/f'{code}.svg',content);specs.append({'id':code,'title':title,'svg':f'drawings/{code}.svg','png':f'drawings/{code}.png','sources':[{'id':id,'page':page} for id,page in src],'note':note})
     for id,title in [('S01','小区当前总平'),('S02','小区交通消防配套'),('S03','四栋首层及低层配套')]:add(id,title,drafting.site_drawing(id),[('G01',1),('BN01',None),('NUM-01',None)],'G01仅用于几何/24层；1号东北由用户确认，2/3/4为销售图配准暂定；非实测坐标。')
     for p in plans:
-        for mirror in [False,True]:
-            code=p['id']+('-E' if mirror else '-W');add(code,p['title']+('镜像平面' if mirror else '当前平面'),drafting.draw_plan(p,mirror),[('W01',p['page']),('M-'+p['id'],None)],'建筑墙线采用当前项目共同数据；门洞、窗宽、墙厚为近似。承重待正式结构图确认。')
-    for p in plans:add(p['id']+'-ELEV',p['title']+'四向门窗立面',drafting.unit_elevations(p),[('W01',p['page']),('M-'+p['id'],None)],'四向外侧投影、同源平面索引及开口编号；宽度为当前平面约值，普通窗高度待核，非施工立面。')
-    add('W-CURRENT','三户型当前变更窗',drafting.window_details(plans),[('W01',8),('W01',9),('W01',10),('M-A',None),('M-B',None),('M-C',None)],'A含用户去墙修订；B/C保留900mm内衬墙；窗顶约2.20m仅模型比例值。')
-    for n in '1234':add('T'+n+'-E',n+'号楼提升外观与入口',drafting.tower_elevations(n),[('G01',1),('W01',int(n)+1),('W01',11+int(n))],'主楼与入口提取W01提升方案的实际图像；未取得四向施工立面，不另造窗格。')
+        for side in ['W','E']:
+            code=p['id']+'-'+side
+            add(code,p['title']+' · CAD图'+('左' if side=='W' else '右')+'侧',cad.adopted_plate('U-'+code,code),[('CAD-01',None)],'墙柱、门窗与功能分区直接沿CAD图册；W/E仅指图左右，不证明地理朝向或门牌。未合并窗改/装修版次。')
+    for n in '1234':
+        code='ST-'+n
+        add(code,'CAD原图'+n+'#标准层',cad.adopted_plate('B-'+n,code),[('CAD-01',None)],'原1/2/4#为3～24层，原3#为10～24层；原图楼号不自动映射最终门牌，未提供楼层不推绘。')
+    for p in plans:add(p['id']+'-ELEV',p['title']+'CAD门窗定位与四向核对',cad.elevations(p['id']),[('CAD-01',None),('W01',8+'ABC'.index(p['id']))],'开口跨度直接读CAD符号，不是采购洞口；竖向断开表示窗台/窗顶/门高未知。按图向核对，不虚定地理朝向。')
+    window=drafting.window_details(legacy_plans).replace('三类户型 · 调整后窗立面与当前内侧','三类户型 · 2025窗改与项目修订').replace('公示调整后立面按原附件图像提取 / A当前去墙修订单列 / 所有文字置于图外','W01独立版次 / CAD未标修订日期 / 本页不将窗改反写CAD平面').replace('当前项目采用','项目修订另列').replace('W01调整后图 / 当前西边套镜像','W01调整后图 / 按既有A西图向镜像').replace('W01调整后图 / 原公示图向','W01调整后图 / 未与CAD图向合并')
+    add('W-CURRENT','2025窗改与项目修订（独立版次）',window,[('W01',8),('W01',9),('W01',10),('M-A',None),('M-B',None),('M-C',None)],'此页为W01窗改及已有项目修订，CAD版次未标，未将竖向分格/内衬墙修订合入本轮CAD平面；平台与阳台不新增封窗。')
+    for n in '1234':add('T'+n+'-E','W01原标'+n+'号提升外观与入口',drafting.tower_elevations(n).replace(n+'号楼 · 提升方案外观与入口','W01原标'+n+'号 · 提升方案外观与入口').replace('地理位置与工程编号对应见NUM-01；2/3/4仍配准暂定。','CAD原图号与最终门牌对应待核；地理锚点见NUM-01。'),[('G01',1),('W01',int(n)+1),('W01',11+int(n))],'沿用W01原标楼号的提升图像；与CAD原楼号/最终门牌的对应待核。未取得四向施工立面，不另造窗格。')
     add('E-COMMON','四栋合并外墙做法',drafting.shared_facade(),[('W01',6),('W01',7),('W01',12),('W01',13),('W01',14),('W01',15)],'提取W01标准层与屋顶细部，材料名称置图外；各栋入口另列。')
+    cad.finalize()
+    provenance=read(LIB/'drawing-provenance.json')
+    provenance.update(revision=6,date='2026-12-08',planBasis='cad-basis.json',runtimeGeometryChanged=False)
+    jsonwrite(LIB/'drawing-provenance.json',provenance)
     pages=[]
     def page(title,body,cls=''):pages.append(f'<section class="sheet {cls}" data-title="{esc(title)}"><h2>{esc(title)}</h2>{body}</section>')
-    page('璞荟铭庭 · 当前平面与外立面图册','<p style="font-size:24px;color:#527a6b;margin:30px 0">三类户型及镜像 / 小区总平 / 四栋外立面 / 2026.12.03</p>'+table(['对象','当前采用结果','来源'],[['住宅楼','1—4号楼，均地上24层',source_link('G01',1)],['楼号位置','北排西2东1；南排西3东4。1号东北用户确认，其余配准暂定。',source_link('BN01')+' · '+source_link('NUM-01')],['户型','89A边套、89B中间套、65C中间套及左右镜像',source_link('W01',8)+' · '+source_link('W01',9)+' · '+source_link('W01',10)],['外窗','A当前去墙落地窗；B/C保留900mm内衬墙',source_link('M-A')+' · '+source_link('M-B')+' · '+source_link('M-C')],['阳台 / 设备平台','保持开放围护，不纳入拟新增封窗',source_link('W01')]])+'<div class="callout">本册只展示最终采用结果及重绘图。原始材料通过简短来源链接查阅，不在正文重复铺图。资料总目录独立提供。</div>')
-    page('图纸目录与采用口径','<div class="two"><div><h3>平面图</h3><p>S01 小区总平；S02 交通、消防与配套；S03 四栋首层及低层配套。</p><p>A-W/A-E、B-W/B-E、C-W/C-E：三类户型与左右镜像。A-W对应当前项目西边套；B/C-W为W01原图方向。</p><h3>立面图</h3><p>A/B/C-ELEV：单户门窗四向展开；W-CURRENT：当前变更窗；T1—T4-E：各栋提升外观与入口；E-COMMON：共用外墙细部。</p></div><div><h3>精度与适用范围</h3><p>小区和楼栋轮廓按G01逐项转绘，主楼、低层配套、楼外梯、道路边线分层。户型墙线直接使用当前项目共同数据；外侧尺寸链来自图纸，净尺寸和墙厚未实测。</p><p>红斜线仅转录原图实黑区域，并非已确认承重墙；结构属性待正式结构图。图册不形成可拆改墙清单。</p><p>24层有官方依据；3.00m层高、2.80m净高及约2.20m窗顶是模型值，未认定开发商标注尺寸。</p><p>各栋四向施工立面缺件；本册采用公示提升图像，不补造窗格。</p></div></div><div class="callout">相同外墙材料和主楼构件合并到E-COMMON；四栋首层、裙房及雨棚保留各自对应。整栋不以“看起来相同”认定为相同施工图。</div><p>来源：'+source_link('G01',1)+' · '+source_link('W01')+' · '+source_link('M-R')+'</p>')
+    page('璞荟铭庭 · 当前平面与外立面图册','<p style="font-size:24px;color:#527a6b;margin:30px 0">CAD六户型 / 四张标准层 / 小区总平 / 公示立面 / 2026.12.08</p>'+table(['对象','当前采用结果','来源'],[['住宅楼','1—4号楼，均地上24层',source_link('G01',1)],['楼号位置','北排西2东1；南排西3东4。1号东北用户确认，其余配准暂定。',source_link('BN01')+' · '+source_link('NUM-01')],['户型及标准层','89A/89B/65C及镜像采用CAD原线位；另列原图1#～4#标准层。',source_link('CAD-01')],['外窗版次','平面沿CAD；2025窗改及A去墙/B-C内衬项目修订单列W-CURRENT，不混入CAD基准',source_link('M-A')+' · '+source_link('M-B')+' · '+source_link('M-C')],['阳台 / 设备平台','保持开放围护，不纳入拟新增封窗',source_link('W01')]])+'<div class="callout">本册只展示最终采用结果及重绘图。原始材料通过简短来源链接查阅，不在正文重复铺图。资料总目录独立提供。</div>')
+    page('图纸目录与采用口径','<div class="two"><div><h3>平面图</h3><p>S01 小区总平；S02 交通、消防与配套；S03 四栋首层及低层配套。</p><p>A-W/A-E、B-W/B-E、C-W/C-E：六张CAD图左/右侧户型。ST-1～ST-4：原图四栋标准层，保留楼层范围。W/E不作为最终地理朝向和门牌。</p><h3>立面图</h3><p>A/B/C-ELEV：CAD门窗四向定位，竖向缺件以断开带表示；W-CURRENT：独立窗改版次；T1～T4-E：W01原标楼栋提升图像；E-COMMON：共用外墙细部。</p></div><div><h3>精度与适用范围</h3><p>小区和楼栋轮廓按G01逐项转绘，主楼、低层配套、楼外梯、道路边线分层。户型与标准层沿CAD原线位；轴距、窗符号跨度可追溯，净尺寸未实测。CAD无总平与指北针，不据此修改地理配准。</p><p>CAD墙柱与填充按原图保留，厚墙和填充均不能直接认定承重。旧近似墙线与红斜线图已被CAD基准平面替换；结构性质仍待正式结构图。</p><p>24层有官方依据；3.00m层高、2.80m净高及约2.20m窗顶是模型值，未认定开发商标注尺寸。</p><p>各栋四向施工立面缺件；本册采用公示提升图像，不补造窗格。</p></div></div><div class="callout">相同外墙材料和主楼构件合并到E-COMMON；四栋首层、裙房及雨棚保留各自对应。整栋不以“看起来相同”认定为相同施工图。</div><p>来源：'+source_link('G01',1)+' · '+source_link('W01')+' · '+source_link('M-R')+'</p>')
     for s in specs:
         cad=f' · <a href="cad/{s["id"]}.dxf" download>CAD DXF</a>' if (LIB/'cad'/f'{s["id"]}.dxf').exists() else ''
         links=' · '.join(source_link(v['id'],v['page']) for v in s['sources'])
         page(s['id']+' · '+s['title'],f'<a class="drawing-zoom" href="{s["svg"]}" target="_blank" title="打开全幅矢量图"><img loading="lazy" decoding="async" src="{s["svg"]}" alt="{esc(s["title"])}"></a><p class="source-line">出处：{links}　　<a href="{s["svg"]}" download>SVG</a> · <a href="{s["png"]}" download>PNG</a>{cad}</p><p class="source-line">{esc(s["note"])}</p>','drawing-sheet')
-    page('采用结论与交付核对项目',table(['项目','当前结论','还需对应的正式资料'],[['小区与楼层','四栋24层及几何采用G01；1号东北用户确认，2/3/4配准暂定。','完整测量坐标、各栋最终门牌对应'],['户型建筑','采用三类独立墙线及镜像；A去内衬墙，B/C保留。','门窗表、实测净尺寸、批准变更及竣工节点'],['承重 / 结构','保留原图实黑待核标记。','结构平面、墙柱表和结构变更'],['开发商门窗','建筑外窗与入户门作为交付核对项，套内门洞单列。','门框门扇、玻璃五金、性能、安装责任和合同交付标准'],['外立面','外墙和入口按公示提升图像复核；完整四向施工图缺件。','四向施工立面，尤其北立面与机房、首层细部']])+'<p class="source-line">出处：'+source_link('G01',1)+' · '+source_link('W01')+' · '+source_link('M-R')+'</p><div class="callout">本册“当前”指项目当前采用表达，不是对未取得资料的竣工验收认定。所有原始数据只从来源短链接进入。</div>')
+    page('采用结论与交付核对项目',table(['项目','当前结论','还需对应的正式资料'],[['小区与楼层','四栋24层及几何采用G01；1号东北用户确认，2/3/4配准暂定。','完整测量坐标、各栋最终门牌对应'],['户型建筑','采用CAD六户型及四标准层；窗改/装修独立，不推绘缺失楼层。','门窗表、实测净尺寸、批准变更及竣工节点'],['承重 / 结构','保留CAD墙柱线与填充，不能按颜色和厚度认定承重。','结构平面、墙柱表和结构变更'],['开发商门窗','建筑外窗与入户门作为交付核对项，套内门洞单列。','门框门扇、玻璃五金、性能、安装责任和合同交付标准'],['外立面','外墙和入口按公示提升图像复核；完整四向施工图缺件。','四向施工立面，尤其北立面与机房、首层细部']])+'<p class="source-line">出处：'+source_link('G01',1)+' · '+source_link('W01')+' · '+source_link('M-R')+'</p><div class="callout">本册“当前”指项目当前采用表达，不是对未取得资料的竣工验收认定。所有原始数据只从来源短链接进入。</div>')
     total=len(pages)
-    pages=[p.replace('</section>',f'<footer>璞荟铭庭 · 当前图册 · 2026-12-03　{n+1} / {total}</footer></section>') for n,p in enumerate(pages)]
+    pages=[p.replace('</section>',f'<footer>璞荟铭庭 · 当前图册 · 2026-12-08　{n+1} / {total}</footer></section>') for n,p in enumerate(pages)]
     header='<header><small>PHMT / CURRENT DRAWING ATLAS</small><h1>现在的户型、小区与楼栋立面</h1><p>只保留当前采用结果；原始出处以简短链接呈现。</p></header>'
-    nav='<nav><a href="current-atlas.pdf" target="_blank" rel="noopener">完整图册 PDF ↗</a><a href="current-atlas.zip" download>全部重绘图 ZIP</a><a href="inventory.html">资料总目录</a><a href="manifest.json">图纸数据目录</a><a href="drawing-provenance.json">制图与原图核对</a><a href="cad-provenance.json">CAD文件目录</a><a href="README.md">文字说明</a><a href="s/NUM-01.html">楼号与原总平问题记录</a><a data-89a-sources href="../89a-source-review-20261207/">89A高清原图与资料补查</a></nav>'
+    nav='<nav><a href="current-atlas.pdf" target="_blank" rel="noopener">完整图册 PDF ↗</a><a href="current-atlas.zip" download>全部重绘图 ZIP</a><a href="inventory.html">资料总目录</a><a href="manifest.json">图纸数据目录</a><a href="drawing-provenance.json">制图与原图核对</a><a href="cad-provenance.json">CAD文件目录</a><a href="README.md">文字说明</a><a href="s/NUM-01.html">楼号与原总平问题记录</a><a data-standard-cad href="../standard-floor-cad-20261207/">CAD基准图册及原件出处</a><a data-89a-sources href="../89a-source-review-20261207/">89A高清原图与资料补查</a></nav>'
     write(LIB/'index.html',html_shell('璞荟铭庭当前图册',header+nav+'<main class="report">'+''.join(pages)+'</main><script>addEventListener("beforeprint",()=>document.querySelectorAll(".sheet img").forEach(i=>i.loading="eager"))</script><footer>原始整页与历史方案保留在来源链接；本册仅提取提升方案及调整后图像，说明文字移到图外。所有来源链接均可追溯到发布方及已归档公开副本。</footer>'))
-    manifest={'date':'2026-12-03','title':'璞荟铭庭当前平面与外立面图册','baselineCommit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),'reportPages':total,'drawings':specs,'sources':sources,'plans':plans,'site':SITE,'inventoryCount':len(entries),'originalDataInReport':False,'sourceDerivedFinalImages':True,'drawingRevision':5,'drawingMethod':'source image extraction + editable SVG/CAD linework; protected illustration and separate annotation zones','sourceLinkStyle':'short identifiers with separate source landing pages','bearingConfirmed':False,'buildingFloorCount':24,'furnitureIncluded':False,'runtimeChanged':True,'runtimeChangeScope':'B master/platform wall retained; C kitchen two-panel sliding fit-out follows unchanged opening; current 3D and C bakes updated; original sources unchanged'}
+    manifest={'date':'2026-12-08','title':'璞荟铭庭当前平面与外立面图册','baselineCommit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),'reportPages':total,'drawings':specs,'sources':sources,'plans':plans,'site':SITE,'inventoryCount':len(entries),'originalDataInReport':False,'sourceDerivedFinalImages':True,'drawingRevision':6,'drawingMethod':'source image extraction + editable SVG/CAD linework; protected illustration and separate annotation zones','sourceLinkStyle':'short identifiers with separate source landing pages','bearingConfirmed':False,'buildingFloorCount':24,'furnitureIncluded':False,'runtimeChanged':False,'runtimeChangeScope':'2D atlas only; CAD-01 replaces model-derived apartment plans. Viewer geometry and bakes unchanged.', 'cadBasis':'cad-basis.json', 'planBasis':'CAD-01 original coordinates', 'windowRevisionMergedIntoCad':False, 'sourceNumberingIsFinalDoorplate':False}
     jsonwrite(LIB/'manifest.json',manifest)
-    write(LIB/'README.md',f'# 璞荟铭庭当前平面与外立面图册\n\n[在线图文](index.html) · [{total}页PDF](current-atlas.pdf) · [重绘SVG/PNG包](current-atlas.zip) · [全部资料目录](inventory.html)\n\n2026-12-03。{len(specs)}张SVG及PNG，含三类户型和镜像、小区总平与消防配套、四栋首层及低层配套、各栋提升外观与入口及合并外墙细部。\n\n报告只保留最终采用结果；原件整页、原始数据和长网址通过图下简短来源编号查阅；正文的立面图提取自公示提升方案及调整后图像。\n\n- G01：仅采用几何、24层、小区轮廓和配套；工程编号不得直接作为最终楼号。\n- BN01 / NUM-01：当前采用北排西2东1、南排西3东4；1号东北用户确认，其余图面配准暂定。原图编号用途问题单独记录，尚缺正式门牌对照。\n- W01：三类原始户型、外窗方案、各栋外立面和共用外墙做法。\n- M-A/B/C：当前项目的独立米制建筑墙线；A去内衬墙，B/C保留900mm内衬墙；平台均不封窗。\n- 整栋主楼与入口使用W01提升图像，保持实际可见形态；完整四向施工立面缺件，不编造窗格。\n- 结构标记仅转录实黑，承重性质待结构图；外窗、入户门与套内洞口交付分别核对。\n\n资料目录共{len(entries)}项，登记路径、SHA256、类别与采用状态，重复字节只标记、不删除原件。新增SVG分层与6张户型DXF（含镜像），DXF单位mm，图层可编辑，墙体在原有转角补片基础上做正交合并，不用圆端或扩大墙宽遮缝；长说明放建筑范围外。S01—S03重核主楼、12块低层配套、5组楼外梯、两处地下室坡道及道路边线；F06纠正为室外文化活动100㎡，补F08社区文化活动300㎡，不再推定独立南人行口。四向门窗图新增23个开口的平面索引、编号与宽度约值；普通窗竖向待核。新包不复制私人合同或已撤下原件，本轮按W01第9页将89B主卧与南设备平台分界的低栏杆纠正为实墙，B-W/B-E及三维与相关烘焙同步更新；平台外沿仍开放；65C厨房按原门洞改两片收叠吊轨，C-W/C-E与CAD同步门型，门型为当前家装示意；原件不变，赞赏码保留。\n\n重建：`python scripts/build_current_atlas.py` → `node scripts/export-current-atlas.cjs` → `python scripts/build_current_atlas.py --finalize`。\n')
+    write(LIB/'README.md',f"""# 璞荟铭庭当前平面与外立面图册 · REV.06
+
+[在线图册](index.html) · [{total}页PDF](current-atlas.pdf) · [完整图纸包](current-atlas.zip) · [全部资料目录](inventory.html)
+
+2026-12-08。{len(specs)}张SVG/PNG：六张CAD户型、四张CAD标准层、小区三图、三张CAD门窗四向定位、独立窗改页、四栋公示提升图与合并外墙做法。
+
+本轮按用户要求，以[标准层CAD图册](../standard-floor-cad-20261207/)修正六张原模型近似平面。墙柱/门窗/填充及分区保留CAD图册原线位，W/E仅指CAD左右，不证明最终门牌或地理朝向。ST-1/2/4为原图3～24层，ST-3为10～24层；首层/缺失楼层不推绘。
+
+- CAD-01是二维平面几何依据；总轴距A6200×12500、B9600×8600、C6100×9900mm，不是净尺寸或面积。
+- A/B/C-ELEV按CAD门窗块定位；宽度是符号平面跨度，竖向尺寸未知用断开定位带表示，不冒充窗高/窗台/下单尺寸。
+- W-CURRENT保留W01公示窗改与既有项目修订，作为独立版本。未标版次的CAD没有自动合并2025窗改、A去墙或B/C内衬方案。
+- 小区三图仍用G01/BN01/NUM-01；1号东北用户确认，2/3/4配准暂定。CAD没有总平/指北针，不据其图签替换最终楼号。
+- 提升外观仍用W01真实可见图像；原标楼号与CAD原楼号/最终门牌的对应待核。完整四向施工立面缺件，不编造窗格。
+- 原墙柱和填充不证明承重或可拆。阳台和设备平台不新增封窗。三维模型、家具、光照与正式release本轮不改。
+
+10个DXF直接保留清理源CAD的楼层依赖。六个户型文件用XCLIP裁剪，底层保留整层上下文；不支持XCLIP的查看器应使用同名SVG阅图。原私有DWG不入包。出处通过CAD-01等短链接查阅，正文不放原始整页。
+
+图纸逐项对应见[cad-basis.json](cad-basis.json)，开口符号与CAD块句柄可追溯；[CAD目录](cad-provenance.json)。资料目录共{len(entries)}项，原公开资料原位保留。
+
+重建：`python scripts/build_current_atlas.py` → `node scripts/export-current-atlas.cjs` → `python scripts/build_current_atlas.py --finalize`。
+""")
     print(json.dumps({'pages':total,'drawings':len(specs),'inventory':len(entries),'sources':len(sources)}))
 
 
@@ -200,16 +236,18 @@ def refresh_inventory():
     extra=new_catalogue_sources()+cad_sources();assert len(extra)==3
     data=read(LIB/'manifest.json')
     sources=[s for s in data['sources'] if s['id'] not in {e['id'] for e in extra}]+extra
+    if data.get('drawingRevision',0)>=6:
+        next(s for s in sources if s['id']=='CAD-01')['status']='采用六张户型及四张标准层原线位；门牌/竖向/窗改版本另核'
     entries=inventory(sources);source_pages(extra)
     data.update(sources=sources,inventoryCount=len(entries),inventoryUpdated='2026-12-07',supplementalSourceSearch='89a-source-review-20261207')
     jsonwrite(LIB/'manifest.json',data)
     path=LIB/'index.html';html=path.read_text(encoding='utf8')
-    if 'data-89a-sources' not in html:html=html.replace('</nav>','<a data-89a-sources href="../89a-source-review-20261207/">89A高清原图与资料补查</a></nav>',1)
+    if 'data-89a-sources' not in html:html=html.replace('</nav>','<a data-standard-cad href="../standard-floor-cad-20261207/">CAD基准图册及原件出处</a><a data-89a-sources href="../89a-source-review-20261207/">89A高清原图与资料补查</a></nav>',1)
     if 'data-standard-cad' not in html:html=html.replace('</nav>','<a data-standard-cad href="../standard-floor-cad-20261207/">标准层CAD平面审核 · 6户型 / 4整层</a></nav>',1)
     write(path,html)
     path=LIB/'README.md';md=path.read_text(encoding='utf8');md=re.sub(r'资料目录共\d+项','资料目录共'+str(len(entries))+'项',md)
     if '2026-12-07补查' not in md:md+='\n\n2026-12-07补查：[89A高清销售原图与尺寸依据核对](../89a-source-review-20261207/README.md)。新增同图1264×1358版本，并单独提取W01第8页原JPEG；未取得更高等级的正式施工图。本次只补来源目录，不改变本册PDF、SVG、PNG、CAD或三维。\n'
-    if '2026-12-07标准层CAD' not in md:md+='\n\n2026-12-07标准层CAD：[用户提供CAD直接生成的6张户型与4张整层审核图](../standard-floor-cad-20261207/README.md)。CAD-01保留原图号与原线位；原件本地私有，公开清理DXF不含未用个人姓名图签。未替换本册旧版几何或三维，待用户审核新图。\n'
+    if data.get('drawingRevision',0)<6 and '2026-12-07标准层CAD' not in md:md+='\n\n2026-12-07标准层CAD：[用户提供CAD直接生成的6张户型与4张整层审核图](../standard-floor-cad-20261207/README.md)。CAD-01保留原图号与原线位；原件本地私有，公开清理DXF不含未用个人姓名图签。未替换本册旧版几何或三维，待用户审核新图。\n'
     write(path,md);package_assets()
     print(json.dumps({'inventoryCount':len(entries),'sourceCount':len(sources),'drawingsCadPdfReexported':False}))
 
@@ -226,7 +264,7 @@ def package_assets():
     hashes={p.relative_to(LIB).as_posix():sha(p) for p in files};jsonwrite(LIB/'assets.sha256.json',hashes)
     with zipfile.ZipFile(LIB/'current-atlas.zip','w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
         for p in files+[LIB/'assets.sha256.json']:
-            info=zipfile.ZipInfo(NAME+'/'+p.relative_to(LIB).as_posix(),(2026,12,3,0,0,0));z.writestr(info,p.read_bytes(),compress_type=zipfile.ZIP_DEFLATED)
+            info=zipfile.ZipInfo(NAME+'/'+p.relative_to(LIB).as_posix(),(2026,12,8,0,0,0));z.writestr(info,p.read_bytes(),compress_type=zipfile.ZIP_DEFLATED)
     shutil.copytree(LIB,PUBLIC,dirs_exist_ok=True);print(json.dumps({'resources':len(files)+2,'zipBytes':(LIB/'current-atlas.zip').stat().st_size}))
 
 

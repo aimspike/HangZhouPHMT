@@ -1,181 +1,389 @@
 {
-  "format": "AutoCAD DXF R2010 / millimetres",
+  "format": "DXF R2013 / source floor dependencies / mm",
   "files": [
     {
       "id": "A-W",
       "path": "cad/A-W.dxf",
       "units": "mm",
-      "family": "A",
-      "mirror": false,
-      "source": "src/plan-layout.json",
-      "sourceSha256": "5995d31fb9d89892b6adbb9e680217bd1e74fec5527f18a349c18f2381361347",
-      "walls": 11,
-      "wallMethod": "orthogonal boolean union with existing shared junction infills; no opening buffer",
-      "junctionFills": 10,
-      "windows": 8,
-      "doors": 7,
-      "blackMarks": 23,
-      "entities": 188,
-      "layers": [
-        "WALL",
-        "WINDOW",
-        "CHANGE_WINDOW",
-        "SOURCE_BLACK_UNCONFIRMED",
-        "DOOR_OPENING",
-        "DOOR_LEAF_MODEL",
-        "OPEN_PLATFORM",
-        "DIMENSION_SOURCE",
-        "ROOM",
-        "NOTES"
+      "sha256": "2414d48c5b66b291a56a41f5758ab16a6318402c7d22d2a89f34439c2683822b",
+      "source": "references/phmt/standard-floor-cad-20261207/files/PHMT_1-4_standard-floors_source-clean.dxf",
+      "sourceSha256": "70b1952436e7336a3a9426011c6d1e39e0d2417986331aea5bb03f2bed71b811",
+      "sourceFloor": 1,
+      "sourceRootCount": 66,
+      "sourceInsert": [
+        477105.0583006759,
+        368370.7387440651,
+        0.0
       ],
-      "sha256": "750a7813d603e7f0f777414618dbba8a049a853d46d6175aaab59799a877cf3c"
+      "clipped": true,
+      "clippingVerticesInSourceCoordinates": [
+        [
+          476925.0583006759,
+          368270.7387440651
+        ],
+        [
+          483605.0583006759,
+          368270.7387440651
+        ],
+        [
+          483605.0583006759,
+          376870.7387440651
+        ],
+        [
+          484455.0583006759,
+          376870.7387440651
+        ],
+        [
+          484455.0583006759,
+          378070.7387440651
+        ],
+        [
+          483605.0583006759,
+          378070.7387440651
+        ],
+        [
+          483605.0583006759,
+          381320.7387440651
+        ],
+        [
+          478705.0583006759,
+          381320.7387440651
+        ],
+        [
+          478705.0583006759,
+          378270.7387440651
+        ],
+        [
+          476925.0583006759,
+          378270.7387440651
+        ]
+      ],
+      "underlyingFloorContextIncluded": true,
+      "auditErrors": 0,
+      "auditFixes": 0
     },
     {
       "id": "A-E",
       "path": "cad/A-E.dxf",
       "units": "mm",
-      "family": "A",
-      "mirror": true,
-      "source": "src/plan-layout.json",
-      "sourceSha256": "5995d31fb9d89892b6adbb9e680217bd1e74fec5527f18a349c18f2381361347",
-      "walls": 11,
-      "wallMethod": "orthogonal boolean union with existing shared junction infills; no opening buffer",
-      "junctionFills": 10,
-      "windows": 8,
-      "doors": 7,
-      "blackMarks": 23,
-      "entities": 188,
-      "layers": [
-        "WALL",
-        "WINDOW",
-        "CHANGE_WINDOW",
-        "SOURCE_BLACK_UNCONFIRMED",
-        "DOOR_OPENING",
-        "DOOR_LEAF_MODEL",
-        "OPEN_PLATFORM",
-        "DIMENSION_SOURCE",
-        "ROOM",
-        "NOTES"
+      "sha256": "750466a83468cb07ad243436e92d083b8d24dfd90b7d76c7cd74845b7b5cadf5",
+      "source": "references/phmt/standard-floor-cad-20261207/files/PHMT_1-4_standard-floors_source-clean.dxf",
+      "sourceSha256": "70b1952436e7336a3a9426011c6d1e39e0d2417986331aea5bb03f2bed71b811",
+      "sourceFloor": 1,
+      "sourceRootCount": 66,
+      "sourceInsert": [
+        501905.0578007916,
+        368370.7387440651,
+        0.0
       ],
-      "sha256": "6db9b4209f7b053d2cbc0675ca64d1cb327b9d086f517cba83c601c4113b86f4"
+      "clipped": true,
+      "clippingVerticesInSourceCoordinates": [
+        [
+          502085.0578007916,
+          368270.7387440651
+        ],
+        [
+          495405.0578007916,
+          368270.7387440651
+        ],
+        [
+          495405.0578007916,
+          376870.7387440651
+        ],
+        [
+          494555.0578007916,
+          376870.7387440651
+        ],
+        [
+          494555.0578007916,
+          378070.7387440651
+        ],
+        [
+          495405.0578007916,
+          378070.7387440651
+        ],
+        [
+          495405.0578007916,
+          381320.7387440651
+        ],
+        [
+          500305.0578007916,
+          381320.7387440651
+        ],
+        [
+          500305.0578007916,
+          378270.7387440651
+        ],
+        [
+          502085.0578007916,
+          378270.7387440651
+        ]
+      ],
+      "underlyingFloorContextIncluded": true,
+      "auditErrors": 0,
+      "auditFixes": 0
     },
     {
       "id": "B-W",
       "path": "cad/B-W.dxf",
       "units": "mm",
-      "family": "B",
-      "mirror": false,
-      "source": "src/apartments/b/plan-layout.json",
-      "sourceSha256": "6bd7663766fac825f539919b0410cdd658d9acde7880adc91b54caf2492b371a",
-      "walls": 10,
-      "wallMethod": "orthogonal boolean union with existing shared junction infills; no opening buffer",
-      "junctionFills": 13,
-      "windows": 7,
-      "doors": 7,
-      "blackMarks": 22,
-      "entities": 179,
-      "layers": [
-        "WALL",
-        "WINDOW",
-        "CHANGE_WINDOW",
-        "SOURCE_BLACK_UNCONFIRMED",
-        "DOOR_OPENING",
-        "DOOR_LEAF_MODEL",
-        "OPEN_PLATFORM",
-        "DIMENSION_SOURCE",
-        "ROOM",
-        "NOTES"
+      "sha256": "ae99d8cf953283f114ecb399c2fc9ed538829dc3ffa921e50c3bfda0e93bc10a",
+      "source": "references/phmt/standard-floor-cad-20261207/files/PHMT_1-4_standard-floors_source-clean.dxf",
+      "sourceSha256": "70b1952436e7336a3a9426011c6d1e39e0d2417986331aea5bb03f2bed71b811",
+      "sourceFloor": 2,
+      "sourceRootCount": 65,
+      "sourceInsert": [
+        593655.058406156,
+        366970.7383385881,
+        0.0
       ],
-      "sha256": "7fa764f501424237fdf33c225dbe2ce7d541e6c9bc0aadaf1d15a17d11341241"
+      "clipped": true,
+      "clippingVerticesInSourceCoordinates": [
+        [
+          593555.058406156,
+          366820.7383385881
+        ],
+        [
+          603555.058406156,
+          366820.7383385881
+        ],
+        [
+          603555.058406156,
+          375870.7383385881
+        ],
+        [
+          598655.058406156,
+          375870.7383385881
+        ],
+        [
+          598655.058406156,
+          374370.7383385881
+        ],
+        [
+          595055.058406156,
+          374370.7383385881
+        ],
+        [
+          595055.058406156,
+          372370.7383385881
+        ],
+        [
+          593555.058406156,
+          372370.7383385881
+        ]
+      ],
+      "underlyingFloorContextIncluded": true,
+      "auditErrors": 0,
+      "auditFixes": 0
     },
     {
       "id": "B-E",
       "path": "cad/B-E.dxf",
       "units": "mm",
-      "family": "B",
-      "mirror": true,
-      "source": "src/apartments/b/plan-layout.json",
-      "sourceSha256": "6bd7663766fac825f539919b0410cdd658d9acde7880adc91b54caf2492b371a",
-      "walls": 10,
-      "wallMethod": "orthogonal boolean union with existing shared junction infills; no opening buffer",
-      "junctionFills": 13,
-      "windows": 7,
-      "doors": 7,
-      "blackMarks": 22,
-      "entities": 179,
-      "layers": [
-        "WALL",
-        "WINDOW",
-        "CHANGE_WINDOW",
-        "SOURCE_BLACK_UNCONFIRMED",
-        "DOOR_OPENING",
-        "DOOR_LEAF_MODEL",
-        "OPEN_PLATFORM",
-        "DIMENSION_SOURCE",
-        "ROOM",
-        "NOTES"
+      "sha256": "e3026196c321c0e4e3b263289639e01b121baef48310c28a19fe603854c6c2e5",
+      "source": "references/phmt/standard-floor-cad-20261207/files/PHMT_1-4_standard-floors_source-clean.dxf",
+      "sourceSha256": "70b1952436e7336a3a9426011c6d1e39e0d2417986331aea5bb03f2bed71b811",
+      "sourceFloor": 2,
+      "sourceRootCount": 65,
+      "sourceInsert": [
+        613055.0576953117,
+        366970.7383385881,
+        0.0
       ],
-      "sha256": "01f0b9141b9f0fb527330867c303898a31121ddbc0433981af94ce1f961781cb"
+      "clipped": true,
+      "clippingVerticesInSourceCoordinates": [
+        [
+          613155.0576953117,
+          366820.7383385881
+        ],
+        [
+          603155.0576953117,
+          366820.7383385881
+        ],
+        [
+          603155.0576953117,
+          375870.7383385881
+        ],
+        [
+          608055.0576953117,
+          375870.7383385881
+        ],
+        [
+          608055.0576953117,
+          374370.7383385881
+        ],
+        [
+          611655.0576953117,
+          374370.7383385881
+        ],
+        [
+          611655.0576953117,
+          372370.7383385881
+        ],
+        [
+          613155.0576953117,
+          372370.7383385881
+        ]
+      ],
+      "underlyingFloorContextIncluded": true,
+      "auditErrors": 0,
+      "auditFixes": 0
     },
     {
       "id": "C-W",
       "path": "cad/C-W.dxf",
       "units": "mm",
-      "family": "C",
-      "mirror": false,
-      "source": "src/apartments/c/plan-layout.json",
-      "sourceSha256": "2fb45ddac7472463df2e67c2e9d84c2df0d01bb0ead570993d978c20187745a2",
-      "walls": 8,
-      "wallMethod": "orthogonal boolean union with existing shared junction infills; no opening buffer",
-      "junctionFills": 11,
-      "windows": 5,
-      "doors": 5,
-      "blackMarks": 17,
-      "entities": 154,
-      "layers": [
-        "WALL",
-        "WINDOW",
-        "CHANGE_WINDOW",
-        "SOURCE_BLACK_UNCONFIRMED",
-        "DOOR_OPENING",
-        "DOOR_LEAF_MODEL",
-        "OPEN_PLATFORM",
-        "DIMENSION_SOURCE",
-        "ROOM",
-        "NOTES"
+      "sha256": "95ad64909ab5f8b9049dfb98789ad159f97bd4a0e1819617cbb69cc05e9e2c3f",
+      "source": "references/phmt/standard-floor-cad-20261207/files/PHMT_1-4_standard-floors_source-clean.dxf",
+      "sourceSha256": "70b1952436e7336a3a9426011c6d1e39e0d2417986331aea5bb03f2bed71b811",
+      "sourceFloor": 1,
+      "sourceRootCount": 66,
+      "sourceInsert": [
+        483205.0579798546,
+        366170.7386537657,
+        0.0
       ],
-      "sha256": "cc28beff4243f18517cab7c1db4463d3e646fd1f8768535991bec6c709295d3f"
+      "clipped": true,
+      "clippingVerticesInSourceCoordinates": [
+        [
+          483205.0579798546,
+          365470.7386537657
+        ],
+        [
+          489705.0579798546,
+          365470.7386537657
+        ],
+        [
+          489705.0579798546,
+          375870.7386537657
+        ],
+        [
+          485105.0579798546,
+          375870.7386537657
+        ],
+        [
+          485105.0579798546,
+          373270.7386537657
+        ],
+        [
+          483205.0579798546,
+          373270.7386537657
+        ]
+      ],
+      "underlyingFloorContextIncluded": true,
+      "auditErrors": 0,
+      "auditFixes": 0
     },
     {
       "id": "C-E",
       "path": "cad/C-E.dxf",
       "units": "mm",
-      "family": "C",
-      "mirror": true,
-      "source": "src/apartments/c/plan-layout.json",
-      "sourceSha256": "2fb45ddac7472463df2e67c2e9d84c2df0d01bb0ead570993d978c20187745a2",
-      "walls": 8,
-      "wallMethod": "orthogonal boolean union with existing shared junction infills; no opening buffer",
-      "junctionFills": 11,
-      "windows": 5,
-      "doors": 5,
-      "blackMarks": 17,
-      "entities": 154,
-      "layers": [
-        "WALL",
-        "WINDOW",
-        "CHANGE_WINDOW",
-        "SOURCE_BLACK_UNCONFIRMED",
-        "DOOR_OPENING",
-        "DOOR_LEAF_MODEL",
-        "OPEN_PLATFORM",
-        "DIMENSION_SOURCE",
-        "ROOM",
-        "NOTES"
+      "sha256": "239160565215ab6c49b8c5fc6a53fa692d8c5889b2d6b2ca26bcf8e71ea19a9d",
+      "source": "references/phmt/standard-floor-cad-20261207/files/PHMT_1-4_standard-floors_source-clean.dxf",
+      "sourceSha256": "70b1952436e7336a3a9426011c6d1e39e0d2417986331aea5bb03f2bed71b811",
+      "sourceFloor": 1,
+      "sourceRootCount": 66,
+      "sourceInsert": [
+        495805.0581216131,
+        366170.7386537657,
+        0.0
       ],
-      "sha256": "5c4d2d291cc2c0256baf8557144401c49c502850277fc13f15997d8e0f00b32e"
+      "clipped": true,
+      "clippingVerticesInSourceCoordinates": [
+        [
+          495805.0581216131,
+          365470.7386537657
+        ],
+        [
+          489305.0581216131,
+          365470.7386537657
+        ],
+        [
+          489305.0581216131,
+          375870.7386537657
+        ],
+        [
+          493905.0581216131,
+          375870.7386537657
+        ],
+        [
+          493905.0581216131,
+          373270.7386537657
+        ],
+        [
+          495805.0581216131,
+          373270.7386537657
+        ]
+      ],
+      "underlyingFloorContextIncluded": true,
+      "auditErrors": 0,
+      "auditFixes": 0
+    },
+    {
+      "id": "ST-1",
+      "path": "cad/ST-1.dxf",
+      "units": "mm",
+      "sha256": "4ccc7567452953d0556737ab44f26608b1553b9716ba8885f832bfea47d9caac",
+      "source": "references/phmt/standard-floor-cad-20261207/files/PHMT_1-4_standard-floors_source-clean.dxf",
+      "sourceSha256": "70b1952436e7336a3a9426011c6d1e39e0d2417986331aea5bb03f2bed71b811",
+      "sourceFloor": 1,
+      "sourceRootCount": 66,
+      "sourceInsert": null,
+      "clipped": false,
+      "clippingVerticesInSourceCoordinates": [],
+      "underlyingFloorContextIncluded": true,
+      "auditErrors": 0,
+      "auditFixes": 0
+    },
+    {
+      "id": "ST-2",
+      "path": "cad/ST-2.dxf",
+      "units": "mm",
+      "sha256": "98518d423139ffca4d7014147cb666c1dd962558ed76e33d6c9eae1407dfed80",
+      "source": "references/phmt/standard-floor-cad-20261207/files/PHMT_1-4_standard-floors_source-clean.dxf",
+      "sourceSha256": "70b1952436e7336a3a9426011c6d1e39e0d2417986331aea5bb03f2bed71b811",
+      "sourceFloor": 2,
+      "sourceRootCount": 65,
+      "sourceInsert": null,
+      "clipped": false,
+      "clippingVerticesInSourceCoordinates": [],
+      "underlyingFloorContextIncluded": true,
+      "auditErrors": 0,
+      "auditFixes": 0
+    },
+    {
+      "id": "ST-3",
+      "path": "cad/ST-3.dxf",
+      "units": "mm",
+      "sha256": "b5a7caacd3932d7687824c01f863776da566adf8d2866fdf4ea532b4969cdb60",
+      "source": "references/phmt/standard-floor-cad-20261207/files/PHMT_1-4_standard-floors_source-clean.dxf",
+      "sourceSha256": "70b1952436e7336a3a9426011c6d1e39e0d2417986331aea5bb03f2bed71b811",
+      "sourceFloor": 3,
+      "sourceRootCount": 63,
+      "sourceInsert": null,
+      "clipped": false,
+      "clippingVerticesInSourceCoordinates": [],
+      "underlyingFloorContextIncluded": true,
+      "auditErrors": 0,
+      "auditFixes": 0
+    },
+    {
+      "id": "ST-4",
+      "path": "cad/ST-4.dxf",
+      "units": "mm",
+      "sha256": "a066f3d45a0abd821ffe6302ebdc77eeb6c2fa447fdab1f0ec6b3eb1beb2fdbd",
+      "source": "references/phmt/standard-floor-cad-20261207/files/PHMT_1-4_standard-floors_source-clean.dxf",
+      "sourceSha256": "70b1952436e7336a3a9426011c6d1e39e0d2417986331aea5bb03f2bed71b811",
+      "sourceFloor": 4,
+      "sourceRootCount": 68,
+      "sourceInsert": null,
+      "clipped": false,
+      "clippingVerticesInSourceCoordinates": [],
+      "underlyingFloorContextIncluded": true,
+      "auditErrors": 0,
+      "auditFixes": 0
     }
   ],
-  "siteExcluded": "G01 polygon transcription is in rectified image pixels, not survey metres. No falsely metric site CAD is exported.",
-  "notes": "SVG is the checked presentation master. DXF geometry is editable source linework; font substitution may vary by CAD application."
+  "notes": "XCLIP preserves source curves/hatches. Underlying floor context remains in apartment files. Use the checked SVG in viewers without XCLIP support.",
+  "siteExcluded": "No metric site CAD: the G01 site trace has image coordinates."
 }

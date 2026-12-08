@@ -4,7 +4,7 @@
 
 **[正式在线体验](https://aimspike.github.io/HangZhouPHMT/)** · [main 开发测试版](https://aimspike.github.io/HangZhouPHMT/preview/main/) · [验证与效果报告索引](https://aimspike.github.io/HangZhouPHMT/preview/main/quality-report/) · [完整变更记录](CHANGELOG.md)
 
-**新增审核：[标准层CAD · 6张户型 / 4张整层平面](https://aimspike.github.io/HangZhouPHMT/preview/main/library/standard-floor-cad-20261207/)** · [本地资料与来源](references/phmt/standard-floor-cad-20261207/README.md)。依据用户提供DWG原线位制作、功能分区配色，原图楼号与最终门牌另核；待用户审核，未替换当前三维。
+**[main综合图册 · CAD修正版](https://aimspike.github.io/HangZhouPHMT/preview/main/library/current-atlas-20261202/)**：六户型、四整层、门窗定位已按[标准层CAD](https://aimspike.github.io/HangZhouPHMT/preview/main/library/standard-floor-cad-20261207/)修正；原线位与功能配色保留，原图楼号/最终门牌和窗改版次分列。本轮二维图册未替换三维或正式release。[本地资料与来源](references/phmt/standard-floor-cad-20261207/README.md)。
 
 ## 当前状态
 

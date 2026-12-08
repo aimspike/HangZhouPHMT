@@ -33,6 +33,12 @@ git switch main
 
 ## 部署与公开验收记录
 
+## 综合图册CAD修正（2026-12-08，仅main）
+
+实现6e34ed5302ce619879ca7bd89789a99f146e81f4经[Actions48013105078](https://github.com/aimspike/HangZhouPHMT/actions/runs/48013105078)成功部署。[main综合图册](https://aimspike.github.io/HangZhouPHMT/preview/main/library/current-atlas-20261202/)更新为REV.06：25页PDF、22张SVG/PNG、10份DXF，六户型及四标准层复用标准CAD原线位，门窗定位按22个源块符号核对。W01窗改与未标版次CAD分列。
+
+公开120资源下载/hash、1280/390/320/740四宽、25打印页、22图排版及41短来源通过；用户指定的正式标准层入口11源件与采用源全hash相同。三应用shell按Pages转换、worker/inventory一致，未重复验收全部runtime。release远程与公开元数据仍6577d208097488471f7cd6757caae089d1525704，正式图册仍REV.05且index/manifest与release相同。证据validation/atlas-cad-20261208-{deployment,browser-public,drafting-public}.json；详细边界见[CAD采用记录](ATLAS_CAD_ADOPTION_20261208.md)。后续记录提交不改已验图册、三维或正式分支。
+
 ## v1.2 清理、跑测与发布（2026-12-08）
 
 用户授权清理和简单跑测，无异常正式发布。本轮以3bac83f应用/第三版媒体为基线，先备份并逐文件校验，删除1954个无现用/发布引用的runtime旧副本357275980B；现用2063项426050882B、入口/worker/inventory、src/assets均保持。重建、资源/40模型、Pages11项和零候选dry-run通过；三户型桌面/手机6页及12画面、三模式/昼夜/门态/装修/C镜像、C手机冷热/已访问离线及媒体四宽108跳转通过。本轮不会把既有全组合、耐久或隐私审核计为重新执行。main验证后按流程快进release，公开结果完成后另补。版本记录[RELEASE_V1_2.md](RELEASE_V1_2.md)；清理与跑测[报告](https://aimspike.github.io/HangZhouPHMT/quality-report/release-v1-2-20261208/)。
